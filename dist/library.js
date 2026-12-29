@@ -71,6 +71,7 @@ function selection(){
  ${list.length?btn('lib:export','download','',false,'Export filtered JSON'):''}
  ${list.length&&filter!=='Archived'?btn('lib:print','print','',false,'Print question paper')+btn('lib:exam','clock','Exam'):''}</div>`
 }
+const srcTag=p=>{const s=(p.source||'').toLowerCase();return s.includes('ushank')?'US':s.includes('exemplar')?'EX':s.includes('kvs')?'KV':s.includes('aps')?'AP':s.includes('dps')?'DP':s.includes('pyq')?'PY':s.includes('ncert')?'NC':'??'}
 function itemHTML(p,i){
  const s=state(p),paper=!!exam||view==='Paper',key='lib:',z=shown.get(p.id)||{},n=z.count||0
  const number='<small class="number">'+num(i+1)+'</small>'
@@ -79,7 +80,7 @@ function itemHTML(p,i){
  const solved=paper&&!exam&&(n||z.answer)?`<div class="working">${p.steps.slice(0,n).map((step,j)=>'<div class="step"><small>'+num(j+1)+'</small><div>'+step.split('||').map(m=>'<p>'+math(m)+'</p>').join('')+'</div></div>').join('')}${z.answer?'<div class="result"><small>Answer</small>'+math(p.answer)+'</div>':''}</div>`:''
  return `<div class="record" id="r${i}"><div class="recordTop">
  ${exam?'':`<input type="checkbox" aria-label="Select question ${i+1}" data-action="lib:pick:${i}" ${picked.has(p.id)?'checked':''}>`}
- ${number}<small class="metadata">${details}</small>
+ ${number}<small class="metadata">${details}</small><small class="srcTag" title="${esc(p.source||'')}">${srcTag(p)}</small>
  ${exam?'':s.archived?btn('lib:restore:'+i,'archive','Restore'):`${btn('lib:mark:'+i,'mark','',s.saved,'Important')}${btn('lib:review:'+i,'review','',s.status==='Review','Review')}${btn('lib:done:'+i,'check','',s.status==='Done','Done')}${btn('edit'+i,'edit','',false,'Edit')}`}</div>
  ${exam||s.archived?'<div class="question">'+question+'</div>':'<button class="question" data-action="pick'+i+'">'+question+'</button>'}
  ${exam?'':labelStrip(p,'library')}

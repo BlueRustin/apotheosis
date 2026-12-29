@@ -3348,7 +3348,7 @@ const bank=[
     "level": "Medium",
     "prompt": "A fair coin is tossed four times. A person wins Rs. $1$ for each head and loses Rs. $1.50$ for each tail. How many different amounts can the person have after four tosses, and what is the probability of each amount?",
     "steps": [
-      "Total outcomes $=2^4=16$. If $h$ heads occur, amount $=h-1.5(4-h)=2.5h-6$, so $h=4,3,2,1,0$ gives \\text{Rs. }$4$, \\text{Rs. }$1.50$, $-\\text{Rs. }1$, $-\\text{Rs. }3.50$, $-\\text{Rs. }6$: five amounts.",
+      "Total outcomes $=2^4=16$. If $h$ heads occur, amount $=h-1.5(4-h)=2.5h-6$, so $h=4,3,2,1,0$ gives Rs. $4$, Rs. $1.50$, $-Rs. 1$, $-Rs. 3.50$, $-Rs. 6$: five amounts.",
       "Count outcomes by choosing head positions: $\\binom44=1$, $\\binom43=4$, $\\binom42=6$, $\\binom41=4$, $\\binom40=1$.",
       "Divide by $16$; check $1+4+6+4+1=16$."
     ],
