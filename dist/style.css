@@ -155,7 +155,9 @@ summary{cursor:pointer;color:var(--ice);margin:16px 0}
  header,canvas,.rail,.lead button,.toolbar,.facets,.batch,.recordTop button,.under,.working,input,dialog,#sync{display:none!important}
  .shelf{display:block}.library{width:100%;margin:0}.record{break-inside:avoid;content-visibility:visible;contain:none}
  .Paper .question{font-size:13pt}.Paper .record{border-top:1px solid #bbb;padding:14pt 0}
- *{animation:none!important;overflow:visible!important}
+ *{animation:none!important}
+ .library,.record,.Paper,.question,.equation,.formula{overflow:visible!important}
+ .katex .hide-tail,.katex .sqrt .hide-tail,.katex .sqrt svg{overflow:hidden!important}
 }
 
 .reading .practice{padding-bottom:145px}
