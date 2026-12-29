@@ -105,8 +105,7 @@
     "tags": [
       "Conjugate product",
       "Squaring first"
-    ],
-    "formula": "$z\\bar{z}=|z|^2$"
+    ]
   },
   {
     "id": "math-complex-numbers-007",
@@ -144,8 +143,7 @@
     "tags": [
       "Modulus",
       "Conjugate product"
-    ],
-    "formula": "$|z|^2=z\\bar{z}$"
+    ]
   },
   {
     "id": "math-complex-numbers-009",

@@ -17,8 +17,7 @@
     "tags": [
       "Subset counting",
       "Factorisation"
-    ],
-    "formula": "$n(P(A))=2^{n(A)}$"
+    ]
   },
   {
     "id": "math-sets-002",
@@ -214,8 +213,7 @@
     "tags": [
       "Set algebra",
       "De Morgan law"
-    ],
-    "formula": "$A-B=A\\cap B'$"
+    ]
   },
   {
     "id": "math-sets-012",
@@ -334,8 +332,7 @@
     "tags": [
       "Inclusion-exclusion",
       "Venn regions"
-    ],
-    "formula": "$n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(A\\cap C)-n(B\\cap C)+n(A\\cap B\\cap C)$"
+    ]
   },
   {
     "id": "math-sets-018",
@@ -411,8 +408,7 @@
     "tags": [
       "Set algebra",
       "De Morgan law"
-    ],
-    "formula": "$A-B=A\\cap B'$"
+    ]
   },
   {
     "id": "math-sets-022",
@@ -431,8 +427,7 @@
     "tags": [
       "Set algebra",
       "Distributive law"
-    ],
-    "formula": "$A-B=A\\cap B'$"
+    ]
   },
   {
     "id": "math-sets-023",
@@ -491,7 +486,6 @@
     "tags": [
       "Inclusion-exclusion",
       "Bounding"
-    ],
-    "formula": "$n(A\\cup B)=n(A)+n(B)-n(A\\cap B)$"
+    ]
   }
 ]

@@ -56,6 +56,8 @@ banks. The internet is used only to fetch the primary sources above.
   question, never changed after entry.
 - All mathematics in KaTeX `$...$`, steps separated with `||`,
   final answer separate and hidden by default.
+- No hints. No formula hint under the question — the student must
+  recall the method himself. The `formula` field is not used.
 - Every question carries: chapter, topic, level (Medium/Hard),
   method tags, and exact source + reference (book exercise, paper,
   or Ushank slide section). No source, no entry.

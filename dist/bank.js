@@ -5,7 +5,6 @@ const bank=[
     "topic": "Collinearity by distance",
     "level": "Medium",
     "prompt": "Show that the points $(-2,3,5)$, $(1,2,3)$ and $(7,0,-1)$ are collinear.",
-    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
     "steps": [
       "Recognise: three points are collinear when the two smaller distances add up to the largest distance. || Name the points $A(-2,3,5)$, $B(1,2,3)$ and $C(7,0,-1)$.",
       "Derive the three distances: $AB=\\sqrt{(1+2)^2+(2-3)^2+(3-5)^2}=\\sqrt{9+1+4}=\\sqrt{14}$ units.",
@@ -29,7 +28,6 @@ const bank=[
     "topic": "Right-angled triangle by distance",
     "level": "Medium",
     "prompt": "Verify that $(0,7,10)$, $(-1,6,6)$ and $(-4,9,6)$ are the vertices of a right-angled triangle.",
-    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
     "steps": [
       "Recognise: compute the squared side lengths and test Pythagoras. || Let $A(0,7,10)$, $B(-1,6,6)$ and $C(-4,9,6)$.",
       "Derive: $AB^2=(-1-0)^2+(6-7)^2+(6-10)^2=1+1+16=18$.",
@@ -53,7 +51,6 @@ const bank=[
     "topic": "Parallelogram by distance",
     "level": "Medium",
     "prompt": "Verify that $(-1,2,1)$, $(1,-2,5)$, $(4,-7,8)$ and $(2,-3,4)$ are the vertices of a parallelogram.",
-    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
     "steps": [
       "Recognise: take the vertices in order $A(-1,2,1)$, $B(1,-2,5)$, $C(4,-7,8)$, $D(2,-3,4)$ and show both pairs of opposite sides are equal.",
       "Derive: $AB=\\sqrt{(1+1)^2+(-2-2)^2+(5-1)^2}=\\sqrt{4+16+16}=6$ units.",
@@ -78,7 +75,6 @@ const bank=[
     "topic": "Locus: equidistant points",
     "level": "Medium",
     "prompt": "Find the equation of the set of points which are equidistant from the points $(1,2,3)$ and $(3,2,-1)$.",
-    "formula": "$PA=PB$ for $P(x,y,z)$",
     "steps": [
       "Recognise: let $P(x,y,z)$ be any point of the set, with $A(1,2,3)$ and $B(3,2,-1)$. Equidistant means $PA=PB$.",
       "Derive: $\\sqrt{(x-1)^2+(y-2)^2+(z-3)^2}=\\sqrt{(x-3)^2+(y-2)^2+(z+1)^2}$.",
@@ -102,7 +98,6 @@ const bank=[
     "topic": "Locus: fixed sum of distances",
     "level": "Hard",
     "prompt": "Find the equation of the set of points $P$, the sum of whose distances from $A(4,0,0)$ and $B(-4,0,0)$ is equal to $10$.",
-    "formula": "$PA+PB=10$ for $P(x,y,z)$",
     "steps": [
       "Recognise: let $P(x,y,z)$. The condition is $PA+PB=10$, so first isolate one distance: $PA=10-PB$.",
       "Derive: squaring both sides, $PA^2=100-20PB+PB^2$. || Now $PA^2-PB^2=(x-4)^2-(x+4)^2=-16x$, the $y^2$ and $z^2$ terms cancelling.",
@@ -128,7 +123,6 @@ const bank=[
     "topic": "Fourth vertex of a parallelogram",
     "level": "Medium",
     "prompt": "Three vertices of a parallelogram $ABCD$ are $A(3,-1,2)$, $B(1,2,-4)$ and $C(-1,1,2)$. Find the coordinates of the fourth vertex.",
-    "formula": "Midpoint of $PQ$: $\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2},\\frac{z_1+z_2}{2}\\right)$",
     "steps": [
       "Recognise: in a parallelogram the diagonals bisect each other, so the midpoint of $AC$ equals the midpoint of $BD$. || Let $D=(a,b,c)$.",
       "Derive: midpoint of $AC$ is $\\left(\\frac{3-1}{2},\\frac{-1+1}{2},\\frac{2+2}{2}\\right)=(1,0,2)$.",
@@ -151,7 +145,6 @@ const bank=[
     "topic": "Lengths of medians",
     "level": "Medium",
     "prompt": "Find the lengths of the medians of the triangle with vertices $A(0,0,6)$, $B(0,4,0)$ and $C(6,0,0)$.",
-    "formula": "Midpoint formula, then the distance formula",
     "steps": [
       "Recognise: each median joins a vertex to the midpoint of the opposite side, so find the three midpoints first.",
       "Derive the midpoints: of $BC$ is $D\\left(\\frac{0+6}{2},\\frac{4+0}{2},\\frac{0+0}{2}\\right)=(3,2,0)$; of $CA$ is $E(3,0,3)$; of $AB$ is $F(0,2,3)$.",
@@ -176,7 +169,6 @@ const bank=[
     "topic": "Locus: fixed sum of squared distances",
     "level": "Hard",
     "prompt": "If $A$ and $B$ are the points $(3,4,5)$ and $(-1,3,-7)$ respectively, find the equation of the set of points $P$ such that $PA^2+PB^2=k^2$, where $k$ is a constant.",
-    "formula": "$PA^2+PB^2=k^2$ for $P(x,y,z)$",
     "steps": [
       "Recognise: let $P(x,y,z)$. Write both squared distances directly, with no square roots to remove.",
       "Derive: $PA^2=(x-3)^2+(y-4)^2+(z-5)^2$ and $PB^2=(x+1)^2+(y-3)^2+(z+7)^2$.",
@@ -200,7 +192,6 @@ const bank=[
     "topic": "Collinearity with division ratio",
     "level": "Medium",
     "prompt": "Show that the three points $A(2,3,4)$, $B(-1,2,-3)$ and $C(-4,1,-10)$ are collinear, and find the ratio in which $C$ divides $AB$.",
-    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
     "steps": [
       "Recognise: use the distance test for collinearity first; the order of the points on the line then gives the ratio.",
       "Derive: $AB=\\sqrt{(-1-2)^2+(2-3)^2+(-3-4)^2}=\\sqrt{9+1+49}=\\sqrt{59}$ units.",
@@ -225,7 +216,6 @@ const bank=[
     "topic": "Vertices from side midpoints",
     "level": "Hard",
     "prompt": "The midpoints of the sides of a triangle are $(1,5,-1)$, $(0,4,-2)$ and $(2,3,4)$. Find its vertices, and also find the centroid of the triangle.",
-    "formula": "Midpoint formula and centroid $\\left(\\frac{x_1+x_2+x_3}{3},\\frac{y_1+y_2+y_3}{3},\\frac{z_1+z_2+z_3}{3}\\right)$",
     "steps": [
       "Recognise: let the vertices be $A$, $B$, $C$, and take $D(1,5,-1)$, $E(0,4,-2)$, $F(2,3,4)$ as the midpoints of $BC$, $CA$, $AB$ respectively. || The midpoint formula gives $B+C=2D$, $C+A=2E$ and $A+B=2F$, coordinate by coordinate.",
       "Derive: adding the last two equations and subtracting the first gives $2A=2E+2F-2D$, so $A=E+F-D=(0+2-1,4+3-5,-2+4+1)=(1,2,3)$.",
@@ -249,7 +239,6 @@ const bank=[
     "topic": "Conjugate expansions",
     "level": "Medium",
     "prompt": "Find $(a+b)^4-(a-b)^4$. Hence evaluate $(\\sqrt3+\\sqrt2)^4-(\\sqrt3-\\sqrt2)^4$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Expand both by Ushank Sir's $(a\\pm b)^n$ expansion and cancel the terms that occur with the same sign.||$(a+b)^4-(a-b)^4=2\\left[{}^4C_1a^3b+{}^4C_3ab^3\\right]$",
       "$=2(4a^3b+4ab^3)=8ab(a^2+b^2)$.",
@@ -270,7 +259,6 @@ const bank=[
     "topic": "Conjugate expansions",
     "level": "Medium",
     "prompt": "Find $(x+1)^6+(x-1)^6$. Hence or otherwise evaluate $(\\sqrt2+1)^6+(\\sqrt2-1)^6$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Expand both and add. The odd-power terms cancel and the even-power terms double.||$(x+1)^6+(x-1)^6=2\\left[x^6+{}^{6}C_2x^4+{}^{6}C_4x^2+1\\right]$",
       "Since ${}^{6}C_2={}^{6}C_4=15$, this is $2(x^6+15x^4+15x^2+1)$.",
@@ -291,7 +279,6 @@ const bank=[
     "topic": "Conjugate expansions",
     "level": "Medium",
     "prompt": "Find the value of $\\left(a^2+\\sqrt{a^2-1}\\right)^4+\\left(a^2-\\sqrt{a^2-1}\\right)^4$, where $a^2\\ge 1$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Use Ushank Sir's substitution: let $X=a^2$ and $Y=\\sqrt{a^2-1}$. Then the expression is $(X+Y)^4+(X-Y)^4$.",
       "Adding the two expansions, the odd powers of $Y$ cancel: $2\\left[X^4+{}^4C_2X^2Y^2+Y^4\\right]=2\\left[X^4+6X^2Y^2+Y^4\\right]$.",
@@ -312,7 +299,6 @@ const bank=[
     "topic": "Trinomial expansion by grouping",
     "level": "Hard",
     "prompt": "Find the expansion of $(3x^2-2ax+3a^2)^3$ using the binomial theorem.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Group the trinomial into a binomial as on the slide: $\\left[(3x^2-2ax)+3a^2\\right]^3$. Put $A=3x^2-2ax$ and $B=3a^2$.||The expansion is $A^3+3A^2B+3AB^2+B^3$.",
       "$A^3=27x^6-54ax^5+36a^2x^4-8a^3x^3$ and $3A^2B=9a^2(9x^4-12ax^3+4a^2x^2)=81a^2x^4-108a^3x^3+36a^4x^2$.",
@@ -334,7 +320,6 @@ const bank=[
     "topic": "Comparison using expansion",
     "level": "Medium",
     "prompt": "Using the binomial theorem, indicate which number is larger: $(1.1)^{10000}$ or $1000$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write $1.1=1+0.1$ and expand: $(1+0.1)^{10000}={}^{10000}C_0+{}^{10000}C_1(0.1)+$ further terms.",
       "Every further term is positive, since $0.1>0$. Hence $(1.1)^{10000}>1+10000(0.1)=1001$.",
@@ -355,7 +340,6 @@ const bank=[
     "topic": "Divisibility by expansion",
     "level": "Medium",
     "prompt": "Show that $9^{n+1}-8n-9$ is divisible by $64$, whenever $n$ is a positive integer.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write $9^{n+1}=(1+8)^{n+1}$ and expand.||$9^{n+1}=1+(n+1)8+{}^{n+1}C_2 8^2+{}^{n+1}C_3 8^3+\\cdots+8^{n+1}$.",
       "Every term from the third onwards contains $8^2=64$, so $9^{n+1}=1+8n+8+64m$ for some integer $m$.",
@@ -376,7 +360,6 @@ const bank=[
     "topic": "Remainder by expansion",
     "level": "Medium",
     "prompt": "Using the binomial theorem, prove that $6^n-5n$ always leaves remainder $1$ when divided by $25$, for a positive integer $n$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write $6^n=(1+5)^n$ and expand: $6^n=1+5n+{}^nC_2 5^2+{}^nC_3 5^3+\\cdots+5^n$ (for $n=1$ there are no terms after $5n$, and the result is checked directly).",
       "Every term from the third onwards contains $5^2=25$, so $6^n=1+5n+25m$ for some integer $m\\ge 0$.",
@@ -397,7 +380,6 @@ const bank=[
     "topic": "Factor proof by expansion",
     "level": "Medium",
     "prompt": "If $a$ and $b$ are distinct integers, prove that $a-b$ is a factor of $a^n-b^n$, whenever $n$ is a positive integer.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write $a=(a-b)+b$, so $a^n=\\left[(a-b)+b\\right]^n$, and expand with first term $a-b$ and second term $b$.",
       "$a^n=(a-b)^n+n(a-b)^{n-1}b+\\cdots+n(a-b)b^{n-1}+b^n$.||Every term except the last contains the factor $a-b$.",
@@ -418,7 +400,6 @@ const bank=[
     "topic": "Recognising a binomial sum",
     "level": "Medium",
     "prompt": "Prove that $\\sum_{r=0}^{n}3^r\\,{}^nC_r=4^n$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write the sum out: ${}^nC_0 3^0+{}^nC_1 3^1+{}^nC_2 3^2+\\cdots+{}^nC_n3^n$.",
       "This is exactly the expansion of $(1+3)^n$, read term by term from Ushank Sir's expansion with $a=1$, $b=3$.",
@@ -439,7 +420,6 @@ const bank=[
     "topic": "Trinomial expansion by grouping",
     "level": "Hard",
     "prompt": "Expand using the binomial theorem $\\left(1+\\dfrac{x}{2}-\\dfrac{2}{x}\\right)^4$, $x\\ne 0$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Group the last two terms: $\\left[1+\\left(\\dfrac{x}{2}-\\dfrac{2}{x}\\right)\\right]^4$. Put $t=\\dfrac{x}{2}-\\dfrac{2}{x}$; the expansion is $1+4t+6t^2+4t^3+t^4$.",
       "$t^2=\\dfrac{x^2}{4}-2+\\dfrac{4}{x^2}$, $t^3=\\dfrac{x^3}{8}-\\dfrac{3x}{2}+\\dfrac{6}{x}-\\dfrac{8}{x^3}$ and $t^4=\\dfrac{x^4}{16}-x^2+6-\\dfrac{16}{x^2}+\\dfrac{16}{x^4}$, each by the same binomial expansion.",
@@ -460,7 +440,6 @@ const bank=[
     "topic": "Comparison using expansion",
     "level": "Hard",
     "prompt": "Which is larger: $99^{50}+100^{50}$ or $101^{50}$?",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write $101=100+1$ and $99=100-1$ and expand both. Subtracting, the even-power terms cancel and the odd-power terms double, as in the conjugate method.",
       "$101^{50}-99^{50}=2\\left[{}^{50}C_1 100^{49}+{}^{50}C_3 100^{47}+\\cdots+{}^{50}C_{49}100\\right]$, and every term in the bracket is positive.",
@@ -481,7 +460,6 @@ const bank=[
     "topic": "Consecutive binomial coefficients",
     "level": "Hard",
     "prompt": "If $a_1,a_2,a_3,a_4$ are the coefficients of any four consecutive terms in the expansion of $(1+x)^n$, prove that $\\dfrac{a_1}{a_1+a_2}+\\dfrac{a_3}{a_3+a_4}=\\dfrac{2a_2}{a_2+a_3}$.",
-    "formula": "${}^nC_r+{}^nC_{r+1}={}^{n+1}C_{r+1}$",
     "steps": [
       "Let the four terms be $T_{r+1},T_{r+2},T_{r+3},T_{r+4}$. Then $a_1={}^nC_r,\\ a_2={}^nC_{r+1},\\ a_3={}^nC_{r+2},\\ a_4={}^nC_{r+3}$.",
       "Use ${}^nC_r+{}^nC_{r+1}={}^{n+1}C_{r+1}$ (adjacent entries of Pascal's triangle add). Then $\\dfrac{a_1}{a_1+a_2}=\\dfrac{{}^nC_r}{{}^{n+1}C_{r+1}}=\\dfrac{r+1}{n+1}$, and similarly $\\dfrac{a_3}{a_3+a_4}=\\dfrac{r+3}{n+1}$ and $\\dfrac{a_2}{a_2+a_3}=\\dfrac{r+2}{n+1}$.",
@@ -502,7 +480,6 @@ const bank=[
     "topic": "Sums of coefficients",
     "level": "Medium",
     "prompt": "If $(1-x+x^2)^n=a_0+a_1x+a_2x^2+\\cdots+a_{2n}x^{2n}$, find $a_0+a_2+a_4+\\cdots+a_{2n}$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Put $x=1$: $1=a_0+a_1+a_2+\\cdots+a_{2n}$.",
       "Put $x=-1$: $3^n=a_0-a_1+a_2-\\cdots+a_{2n}$, since $1-(-1)+(-1)^2=3$.",
@@ -523,7 +500,6 @@ const bank=[
     "topic": "Coefficient in a product",
     "level": "Medium",
     "prompt": "Find the coefficient of $x$ in the expansion of $(1-3x+7x^2)(1-x)^{16}$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Only the first two terms of $(1-x)^{16}$ can contribute to $x^1$ after multiplication: $(1-x)^{16}=1-16x+$ terms in $x^2$ and higher.",
       "Coefficient of $x$ in the product $=1\\cdot(-16)+(-3)\\cdot 1$; the $7x^2$ term cannot give $x^1$.",
@@ -544,7 +520,6 @@ const bank=[
     "topic": "Coefficients in arithmetic progression",
     "level": "Medium",
     "prompt": "If the coefficients of the second, third and fourth terms in the expansion of $(1+x)^{2n}$ are in arithmetic progression, show that $2n^2-9n+7=0$ ($n\\ge2$, so that the fourth term exists).",
-    "formula": "$T_{r+1}={}^nC_ra^{\\,n-r}b^{\\,r}$",
     "steps": [
       "The three coefficients are ${}^{2n}C_1=2n$, ${}^{2n}C_2=\\dfrac{2n(2n-1)}{2}$ and ${}^{2n}C_3=\\dfrac{2n(2n-1)(2n-2)}{6}$.",
       "In an A.P. twice the middle term equals the sum of the other two: $2\\cdot\\dfrac{2n(2n-1)}{2}=2n+\\dfrac{2n(2n-1)(2n-2)}{6}$.",
@@ -565,7 +540,6 @@ const bank=[
     "topic": "Odd and even terms",
     "level": "Hard",
     "prompt": "In the expansion of $(x+a)^n$, let $O$ be the sum of the terms in odd places and $E$ the sum of the terms in even places. Prove that (i) $O^2-E^2=(x^2-a^2)^n$ and (ii) $4OE=(x+a)^{2n}-(x-a)^{2n}$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Adding the expansions of $(x+a)^n$ and $(x-a)^n$ doubles the odd-place terms and cancels the even-place terms; subtracting does the reverse. Hence $O+E=(x+a)^n$ and $O-E=(x-a)^n$.",
       "(i) $O^2-E^2=(O-E)(O+E)=(x-a)^n(x+a)^n=\\left[(x-a)(x+a)\\right]^n=(x^2-a^2)^n$.",
@@ -586,7 +560,6 @@ const bank=[
     "topic": "Divisibility by expansion",
     "level": "Medium",
     "prompt": "Prove that $7^9+9^7$ is divisible by $64$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write both bases around $8$: $7^9=(8-1)^9$ and $9^7=(8+1)^7$, and expand each.",
       "In $(8-1)^9=-1+9\\cdot 8-$ terms each containing $8^2$; those later terms are all divisible by $64$, so $7^9\\equiv -1+72=71\\pmod{64}$.",
@@ -608,7 +581,6 @@ const bank=[
     "topic": "Last digits by expansion",
     "level": "Medium",
     "prompt": "Find the last two digits of $3^{400}$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "$3^{400}=(3^4)^{100}=81^{100}=(80+1)^{100}$. Expand: $1+{}^{100}C_1(80)+{}^{100}C_2(80)^2+\\cdots+(80)^{100}$.",
       "The second term is $100\\cdot 80=8000$, divisible by $100$. Every later term contains $80^2=6400$, also divisible by $100$.",
@@ -735,7 +707,6 @@ const bank=[
       "Conjugate product",
       "Squaring first"
     ],
-    "formula": "$z\\bar{z}=|z|^2$",
     "subject": "Mathematics"
   },
   {
@@ -776,7 +747,6 @@ const bank=[
       "Modulus",
       "Conjugate product"
     ],
-    "formula": "$|z|^2=z\\bar{z}$",
     "subject": "Mathematics"
   },
   {
@@ -943,7 +913,6 @@ const bank=[
     "topic": "Circle",
     "level": "Medium",
     "prompt": "Find the equation of the circle passing through the points $(4,1)$ and $(6,5)$ and whose centre is on the line $4x+y=16$.",
-    "formula": "$(x-h)^2+(y-k)^2=r^2$",
     "steps": [
       "Ushank Sir's method: take centre $(h,k)$ in $(x-h)^2+(y-k)^2=r^2$ and use both points.||$(4-h)^2+(1-k)^2=r^2$ and $(6-h)^2+(5-k)^2=r^2$",
       "Equate the two values of $r^2$; the squares in $h,k$ cancel.||$(4-h)^2+(1-k)^2=(6-h)^2+(5-k)^2\\Rightarrow h+2k=11$",
@@ -966,7 +935,6 @@ const bank=[
     "topic": "Circle",
     "level": "Medium",
     "prompt": "Find the equation of the circle with radius $5$ whose centre lies on the $x$-axis and which passes through the point $(2,3)$.",
-    "formula": "",
     "steps": [
       "Centre on the $x$-axis means centre $(h,0)$; use $(x-h)^2+y^2=5^2$.",
       "Passing through $(2,3)$: $(2-h)^2+3^2=25$, so $(2-h)^2=16$.",
@@ -988,7 +956,6 @@ const bank=[
     "topic": "Circle",
     "level": "Medium",
     "prompt": "Find the equation of the circle passing through $(0,0)$ and making intercepts $a$ and $b$ on the coordinate axes, where $a,b\\ne0$.",
-    "formula": "",
     "steps": [
       "Intercepts $a,b$ mean the circle also passes through $(a,0)$ and $(0,b)$. Take centre $(h,k)$ in $(x-h)^2+(y-k)^2=r^2$.",
       "Through $(0,0)$: $h^2+k^2=r^2$. Through $(a,0)$: $(a-h)^2+k^2=r^2$, so $a^2-2ah=0$ and $h=\\frac a2$ (using $a\\ne0$).",
@@ -1011,7 +978,6 @@ const bank=[
     "topic": "Ellipse",
     "level": "Medium",
     "prompt": "Find the equation of the ellipse with centre at $(0,0)$, major axis on the $y$-axis and passing through the points $(3,2)$ and $(1,6)$.",
-    "formula": "",
     "steps": [
       "Major axis on the $y$-axis: Ushank Sir's vertical form $\\frac{x^2}{b^2}+\\frac{y^2}{a^2}=1$, $a>b$.",
       "Through $(3,2)$ and $(1,6)$: $\\frac{9}{b^2}+\\frac{4}{a^2}=1$ and $\\frac{1}{b^2}+\\frac{36}{a^2}=1$.",
@@ -1034,7 +1000,6 @@ const bank=[
     "topic": "Hyperbola",
     "level": "Hard",
     "prompt": "Find the equation of the hyperbola with foci $(0,\\pm\\sqrt{10})$ passing through $(2,3)$.",
-    "formula": "",
     "steps": [
       "Foci on the $y$-axis: $\\frac{y^2}{a^2}-\\frac{x^2}{b^2}=1$, with Ushank Sir's relation $a^2+b^2=c^2=10$.",
       "Through $(2,3)$: $\\frac{9}{a^2}-\\frac{4}{b^2}=1$. Put $b^2=10-a^2$.||$\\frac{9}{a^2}-\\frac{4}{10-a^2}=1$",
@@ -1058,7 +1023,6 @@ const bank=[
     "topic": "Parabola",
     "level": "Medium",
     "prompt": "An arch is in the form of a parabola with its axis vertical. The arch is $10$ m high and $5$ m wide at the base. How wide is it $2$ m from the vertex of the parabola?",
-    "formula": "",
     "steps": [
       "Vertex at the origin, axis vertical: $x^2=4ay$.",
       "At the base, height $10$ m and half-width $\\frac52$ m, so $\\left(\\frac52,10\\right)$ lies on it: $\\frac{25}{4}=40a$, giving $a=\\frac{5}{32}$ and $x^2=\\frac58y$.",
@@ -1080,7 +1044,6 @@ const bank=[
     "topic": "Ellipse",
     "level": "Medium",
     "prompt": "An arch is in the form of a semi-ellipse. It is $8$ m wide and $2$ m high at the centre. Find the height of the arch at a point $1.5$ m from one end.",
-    "formula": "",
     "steps": [
       "Centre at the origin, major axis horizontal: semi-major axis $4$ m, semi-minor axis $2$ m, so $\\frac{x^2}{16}+\\frac{y^2}{4}=1$ with $y\\ge0$.",
       "A point $1.5$ m from one end has $x=4-1.5=2.5$ m from the centre. Let its height be $h$.",
@@ -1102,7 +1065,6 @@ const bank=[
     "topic": "Parabola",
     "level": "Medium",
     "prompt": "The cable of a uniformly loaded suspension bridge hangs in the form of a parabola. The roadway, which is horizontal and $100$ m long, is supported by vertical wires attached to the cable, the longest wire being $30$ m and the shortest being $6$ m. Find the length of a supporting wire attached to the roadway $18$ m from the middle.",
-    "formula": "",
     "steps": [
       "Put the vertex of the cable at the origin with axis vertical: $x^2=4ay$. The shortest wire ($6$ m) is at the middle.",
       "At an end, $x=50$ m and the cable is $30-6=24$ m above the vertex, so $(50,24)$ lies on the parabola: $2500=96a$.",
@@ -1125,7 +1087,6 @@ const bank=[
     "topic": "Hyperbola",
     "level": "Medium",
     "prompt": "Find the equation of the hyperbola with foci $(\\pm3\\sqrt5,0)$ and latus rectum of length $8$.",
-    "formula": "$\\frac{2b^2}{a}$",
     "steps": [
       "Foci on the $x$-axis: $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ with $c=3\\sqrt5$, so $a^2+b^2=45$ (Ushank Sir's $ae=c=\\sqrt{a^2+b^2}$).",
       "Latus rectum $\\frac{2b^2}{a}=8$ gives $b^2=4a$.",
@@ -1148,7 +1109,6 @@ const bank=[
     "topic": "Ellipse",
     "level": "Hard",
     "prompt": "A rod of length $12$ cm moves with its ends always touching the coordinate axes. Determine the equation of the locus of a point $P$ on the rod, which is $3$ cm from the end in contact with the $x$-axis.",
-    "formula": "$\\cos^2\\theta+\\sin^2\\theta=1$",
     "steps": [
       "Let the rod make angle $\\theta$ with the $x$-axis. Its ends are $A(12\\cos\\theta,0)$ and $B(0,12\\sin\\theta)$.",
       "$P$ is $3$ cm from $A$ along a $12$ cm rod, so $P=A+\\frac14(B-A)=(9\\cos\\theta,\\,3\\sin\\theta)$.",
@@ -1171,7 +1131,6 @@ const bank=[
     "topic": "Parabola",
     "level": "Hard",
     "prompt": "An equilateral triangle is inscribed in the parabola $y^2=4ax$ ($a>0$), where one vertex is at the vertex of the parabola. Find the length of the side of the triangle.",
-    "formula": "",
     "steps": [
       "By symmetry about the $x$-axis, the other vertices are $(x_1,y_1)$ and $(x_1,-y_1)$ with $y_1>0$, and $y_1^2=4ax_1$.",
       "The side between them is $2y_1$. Equilateral means distance from $(0,0)$ to $(x_1,y_1)$ also equals $2y_1$: $x_1^2+y_1^2=4y_1^2$, so $x_1^2=3y_1^2$.",
@@ -1194,7 +1153,6 @@ const bank=[
     "topic": "Circle",
     "level": "Medium",
     "prompt": "Show that the point $(x,y)$ given by $x=\\frac{2at}{1+t^2}$ and $y=\\frac{a(1-t^2)}{1+t^2}$ lies on a circle for all real $t$ with $-1\\le t\\le1$, where $a$ is a given non-zero real number.",
-    "formula": "",
     "steps": [
       "Compute $x^2+y^2$; the denominator $1+t^2$ is never zero for real $t$.||$x^2+y^2=\\frac{a^2\\left[4t^2+(1-t^2)^2\\right]}{(1+t^2)^2}$",
       "The numerator simplifies: $4t^2+1-2t^2+t^4=1+2t^2+t^4=(1+t^2)^2$.",
@@ -1216,7 +1174,6 @@ const bank=[
     "topic": "Circle",
     "level": "Medium",
     "prompt": "If the lines $3x-4y+4=0$ and $6x-8y-7=0$ are tangents to a circle, find the radius of the circle.",
-    "formula": "",
     "steps": [
       "Divide the second line by $2$: $3x-4y-\\frac72=0$. The two tangents are parallel, on opposite sides of the circle.",
       "Distance between parallel lines $=\\frac{\\left|4+\\frac72\\right|}{\\sqrt{3^2+4^2}}=\\frac{15/2}{5}=\\frac32$.",
@@ -1238,7 +1195,6 @@ const bank=[
     "topic": "Circle",
     "level": "Medium",
     "prompt": "Find the equation of a circle which touches both the axes and the line $3x-4y+8=0$ and lies in the third quadrant.",
-    "formula": "",
     "steps": [
       "Touching both axes in the third quadrant: centre $(-r,-r)$, radius $r>0$, using Ushank Sir's centre-radius form.",
       "Tangency to the line means perpendicular distance from centre to line equals $r$: $\\frac{|-3r+4r+8|}{5}=r$, i.e. $|r+8|=5r$.",
@@ -1261,7 +1217,6 @@ const bank=[
     "topic": "Circle",
     "level": "Medium",
     "prompt": "Find the equation of a circle concentric with the circle $x^2+y^2-6x+12y+15=0$ and having double its area.",
-    "formula": "",
     "steps": [
       "Complete the square (Ushank Sir's method): $(x-3)^2+(y+6)^2=9+36-15=30$. Centre $(3,-6)$, radius squared $30$.",
       "Concentric means same centre. Double area means $R^2=2(30)=60$, since area is $\\pi R^2$.",
@@ -1283,7 +1238,6 @@ const bank=[
     "topic": "Ellipse",
     "level": "Medium",
     "prompt": "If the latus rectum of an ellipse is equal to half of its minor axis, find its eccentricity.",
-    "formula": "",
     "steps": [
       "For $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ ($a>b$): latus rectum $=\\frac{2b^2}{a}$ and minor axis $=2b$, from Ushank Sir's ellipse table.",
       "Condition: $\\frac{2b^2}{a}=\\frac12(2b)=b$. Since $b>0$, divide by $b$: $\\frac{2b}{a}=1$, so $b=\\frac a2$.",
@@ -1305,7 +1259,6 @@ const bank=[
     "topic": "Parabola",
     "level": "Medium",
     "prompt": "Find the coordinates of a point on the parabola $y^2=8x$ whose focal distance is $4$.",
-    "formula": "",
     "steps": [
       "Compare with $y^2=4ax$: $a=2$, focus $(2,0)$, directrix $x=-2$.",
       "Focal distance equals distance to the directrix (parabola definition), so for point $(x,y)$: $x+2=4$, giving $x=2$.",
@@ -1327,7 +1280,6 @@ const bank=[
     "topic": "Parabola",
     "level": "Medium",
     "prompt": "Find the length of the line segment joining the vertex of the parabola $y^2=4ax$ ($a>0$) and a point on the parabola where the line segment makes an angle $\\theta$ with the $x$-axis, $0\u003c\\theta\u003c\\frac{\\pi}{2}$.",
-    "formula": "",
     "steps": [
       "Let the point be $P(x_1,y_1)$ on $y^2=4ax$. The segment from the vertex makes angle $\\theta$, so $y_1=x_1\\tan\\theta$.",
       "Substitute in the parabola: $x_1^2\\tan^2\\theta=4ax_1$. Since $x_1\\ne0$, $x_1=\\frac{4a}{\\tan^2\\theta}=4a\\cot^2\\theta$.",
@@ -1349,7 +1301,6 @@ const bank=[
     "topic": "Parabola",
     "level": "Medium",
     "prompt": "If the line $y=mx+1$ is tangent to the parabola $y^2=4x$, find the value of $m$.",
-    "formula": "",
     "steps": [
       "Substitute the line in the parabola: $(mx+1)^2=4x$, i.e. $m^2x^2+(2m-4)x+1=0$.",
       "Tangency means equal roots, so discriminant is zero (for $m\\ne0$): $(2m-4)^2-4m^2=0\\Rightarrow16-16m=0$, so $m=1$.",
@@ -1371,7 +1322,6 @@ const bank=[
     "topic": "Circle",
     "level": "Medium",
     "prompt": "Find the equation of a circle whose centre is $(3,-1)$ and which cuts off a chord of length $6$ units on the line $2x-5y+18=0$.",
-    "formula": "",
     "steps": [
       "The perpendicular from the centre to a chord bisects the chord, so half-chord is $3$.",
       "Distance from $(3,-1)$ to the line: $d=\\frac{|6+5+18|}{\\sqrt{4+25}}=\\frac{29}{\\sqrt{29}}=\\sqrt{29}$.",
@@ -1394,7 +1344,6 @@ const bank=[
     "topic": "Circle",
     "level": "Hard",
     "prompt": "Find the equation of a circle of radius $5$ which is touching another circle $x^2+y^2-2x-4y-20=0$ at $(5,5)$.",
-    "formula": "",
     "steps": [
       "Complete the square for the given circle: $(x-1)^2+(y-2)^2=25$. Centre $C(1,2)$, radius $5$; check $(5,5)$ is on it.",
       "The new centre lies on line $C$ to $(5,5)$, direction $(4,3)$, at distance $5$ (its radius) from the point of contact $(5,5)$.",
@@ -1418,7 +1367,6 @@ const bank=[
     "topic": "Circle",
     "level": "Hard",
     "prompt": "Find the equation of a circle passing through the point $(7,3)$, having radius $3$ units and whose centre lies on the line $y=x-1$.",
-    "formula": "",
     "steps": [
       "Centre on $y=x-1$: write centre as $(h,h-1)$ in Ushank Sir's centre-radius form.",
       "Distance from centre to $(7,3)$ equals radius $3$: $(h-7)^2+(h-4)^2=9$.",
@@ -1441,7 +1389,6 @@ const bank=[
     "topic": "Ellipse",
     "level": "Hard",
     "prompt": "Find the equation of the set of all points the sum of whose distances from the points $(3,0)$ and $(9,0)$ is $12$.",
-    "formula": "",
     "steps": [
       "Constant sum of distances from two foci is an ellipse: $2a=12$, so $a=6$. Centre is the midpoint of the foci, $(6,0)$; $2c=6$, so $c=3$.",
       "Check $a>c$, so a genuine ellipse exists. $b^2=a^2-c^2=36-9=27$.",
@@ -1463,7 +1410,6 @@ const bank=[
     "topic": "Ellipse",
     "level": "Hard",
     "prompt": "Find the equation of the set of all points whose distance from $(0,4)$ is $\\frac23$ of their distance from the line $y=9$.",
-    "formula": "",
     "steps": [
       "Let $P(x,y)$. Condition: $\\sqrt{x^2+(y-4)^2}=\\frac23|y-9|$. Square both sides (both sides non-negative).",
       "$9\\left[x^2+(y-4)^2\\right]=4(y-9)^2$. Expand: $9x^2+9y^2-72y+144=4y^2-72y+324$.",
@@ -1485,7 +1431,6 @@ const bank=[
     "topic": "Hyperbola",
     "level": "Hard",
     "prompt": "Show that the set of all points such that the absolute difference of their distances from $(4,0)$ and $(-4,0)$ is always equal to $2$ represents a hyperbola, and find its equation.",
-    "formula": "",
     "steps": [
       "Constant absolute difference of distances from two foci is Ushank Sir's hyperbola definition: $2a=2$, so $a=1$; foci $(\\pm4,0)$ give $c=4$.",
       "Check $c>a$. Then $b^2=c^2-a^2=16-1=15$.",
@@ -1507,7 +1452,6 @@ const bank=[
     "topic": "Circle",
     "level": "Hard",
     "prompt": "Find the equation of the circle circumscribing the triangle whose sides are the lines $y=x+2$, $3y=4x$ and $2y=3x$.",
-    "formula": "",
     "steps": [
       "Vertices are pairwise intersections: $3y=4x$ with $2y=3x$ gives $(0,0)$; $y=x+2$ with $3y=4x$ gives $(6,8)$; $y=x+2$ with $2y=3x$ gives $(4,6)$.",
       "Take centre $(h,k)$ equidistant from the vertices (Ushank Sir's method). Equating distances to $(0,0)$ and $(6,8)$: $6h+8k=50$. Equating distances to $(0,0)$ and $(4,6)$: $4h+6k=26$.",
@@ -1529,7 +1473,6 @@ const bank=[
     "topic": "Circle",
     "level": "Medium",
     "prompt": "Find the equations of the circles which pass through $(3,6)$ and touch both coordinate axes.",
-    "formula": "",
     "steps": [
       "Touching both axes means the centre is $(\\pm r,\\pm r)$ with radius $r>0$ (Ushank Sir's centre-radius form). The three sign choices other than $(r,r)$ give $r^2-6r+45=0$, $r^2+6r+45=0$ or $r^2+18r+45=0$ on passing through $(3,6)$, none of which has a positive root, so the centre is $(r,r)$.",
       "Passing through $(3,6)$: $(3-r)^2+(6-r)^2=r^2$, i.e. $r^2-18r+45=0$, so $(r-3)(r-15)=0$.",
@@ -3473,7 +3416,6 @@ const bank=[
     "topic": "Addition and complement rules",
     "level": "Medium",
     "prompt": "Events $E$ and $F$ satisfy $P(\\text{not }E\\text{ or not }F)=0.25$. State whether $E$ and $F$ are mutually exclusive.",
-    "formula": "$P(A')=1-P(A)$",
     "steps": [
       "By De Morgan, $(\\text{not }E)\\cup(\\text{not }F)=(E\\cap F)'$.",
       "So $0.25=P((E\\cap F)')=1-P(E\\cap F)$, giving $P(E\\cap F)=0.75$.",
@@ -3495,7 +3437,6 @@ const bank=[
     "topic": "Addition and complement rules",
     "level": "Medium",
     "prompt": "The probability that a student passes both English and Hindi is $0.5$ and the probability of passing neither is $0.1$. If the probability of passing English is $0.75$, find the probability of passing Hindi.",
-    "formula": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$",
     "steps": [
       "Let $E,H$ be passing English, Hindi. Passing at least one is the complement of passing neither: $P(E\\cup H)=1-0.1=0.90$.",
       "Addition rule: $P(E\\cup H)=P(E)+P(H)-P(E\\cap H)$, so $0.90=0.75+P(H)-0.5$.",
@@ -3725,7 +3666,6 @@ const bank=[
     "topic": "Addition and complement rules",
     "level": "Hard",
     "prompt": "If $A,B,C$ are three events, prove that $P(A\\cup B\\cup C)=P(A)+P(B)+P(C)-P(A\\cap B)-P(A\\cap C)-P(B\\cap C)+P(A\\cap B\\cap C)$.",
-    "formula": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$",
     "steps": [
       "Set $E=B\\cup C$. Then $P(A\\cup B\\cup C)=P(A\\cup E)=P(A)+P(E)-P(A\\cap E)$ by the two-event addition rule.",
       "$P(E)=P(B)+P(C)-P(B\\cap C)$. Also $A\\cap E=(A\\cap B)\\cup(A\\cap C)$, so $P(A\\cap E)=P(A\\cap B)+P(A\\cap C)-P(A\\cap B\\cap C)$.",
@@ -5220,7 +5160,6 @@ const bank=[
       "Subset counting",
       "Factorisation"
     ],
-    "formula": "$n(P(A))=2^{n(A)}$",
     "subject": "Mathematics"
   },
   {
@@ -5427,7 +5366,6 @@ const bank=[
       "Set algebra",
       "De Morgan law"
     ],
-    "formula": "$A-B=A\\cap B'$",
     "subject": "Mathematics"
   },
   {
@@ -5553,7 +5491,6 @@ const bank=[
       "Inclusion-exclusion",
       "Venn regions"
     ],
-    "formula": "$n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(A\\cap C)-n(B\\cap C)+n(A\\cap B\\cap C)$",
     "subject": "Mathematics"
   },
   {
@@ -5634,7 +5571,6 @@ const bank=[
       "Set algebra",
       "De Morgan law"
     ],
-    "formula": "$A-B=A\\cap B'$",
     "subject": "Mathematics"
   },
   {
@@ -5655,7 +5591,6 @@ const bank=[
       "Set algebra",
       "Distributive law"
     ],
-    "formula": "$A-B=A\\cap B'$",
     "subject": "Mathematics"
   },
   {
@@ -5718,7 +5653,6 @@ const bank=[
       "Inclusion-exclusion",
       "Bounding"
     ],
-    "formula": "$n(A\\cup B)=n(A)+n(B)-n(A\\cap B)$",
     "subject": "Mathematics"
   },
   {
@@ -6214,7 +6148,6 @@ const bank=[
     "topic": "Angle between two lines",
     "level": "Medium",
     "prompt": "The slope of a line is double the slope of another line. If the tangent of the angle between them is $\\dfrac13$, find the slopes of the lines.",
-    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
     "steps": [
       "Ushank Sir's method: name the smaller slope first, then use the angle-between-lines formula. Let the slopes be $m$ and $2m$. || $\\tan\\theta=\\left|\\dfrac{2m-m}{1+(2m)(m)}\\right|=\\left|\\dfrac{m}{1+2m^2}\\right|$",
       "The denominator $1+2m^2$ is always positive, so removing the modulus gives two cases. || $\\dfrac{m}{1+2m^2}=\\pm\\dfrac13$",
@@ -6260,7 +6193,6 @@ const bank=[
     "topic": "Angle between two lines",
     "level": "Hard",
     "prompt": "Two lines passing through the point $(2,3)$ intersect each other at an angle of $60^\\circ$. If the slope of one line is $2$, find the equation of the other line.",
-    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
     "steps": [
       "Ushank Sir's method: let the unknown slope be $p$ and put the known angle into the angle formula. || $\\tan60^\\circ=\\left|\\dfrac{p-2}{1+2p}\\right|$, i.e. $\\sqrt3=\\left|\\dfrac{p-2}{1+2p}\\right|$",
       "Removing the modulus, $\\sqrt3=\\dfrac{p-2}{1+2p}$ or $-\\sqrt3=\\dfrac{p-2}{1+2p}$. A vertical second line is impossible here: it would make an angle $\\tan^{-1}\\dfrac12\\ne60^\\circ$ with the first line, so $p$ exists.",
@@ -6306,7 +6238,6 @@ const bank=[
     "topic": "Distance of a point from a line",
     "level": "Hard",
     "prompt": "If $p$ and $q$ are the lengths of the perpendiculars from the origin to the lines $x\\cos\\theta-y\\sin\\theta=k\\cos2\\theta$ and $x\\sec\\theta+y\\operatorname{cosec}\\theta=k$, respectively, prove that $p^2+4q^2=k^2$.",
-    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: apply the perpendicular-distance formula to each line separately. Here $\\sin\\theta\\ne0$ and $\\cos\\theta\\ne0$, otherwise $\\sec\\theta$ and $\\operatorname{cosec}\\theta$ are undefined.",
       "For the first line, written as $x\\cos\\theta-y\\sin\\theta-k\\cos2\\theta=0$: || $p=\\dfrac{|{-k\\cos2\\theta}|}{\\sqrt{\\cos^2\\theta+\\sin^2\\theta}}=|k\\cos2\\theta|$",
@@ -6352,7 +6283,6 @@ const bank=[
     "topic": "Angle between two lines",
     "level": "Hard",
     "prompt": "Show that the equation of the line passing through the origin and making an angle $\\theta$ with the line $y=mx+c$ is $\\dfrac{y}{x}=\\dfrac{m\\pm\\tan\\theta}{1\\mp m\\tan\\theta}$.",
-    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
     "steps": [
       "Ushank Sir's method: let the required line through the origin have slope $p$, so its equation is $y=px$. The given line has slope $m$.",
       "The angle between them is $\\theta$, so by the angle formula: || $\\tan\\theta=\\left|\\dfrac{p-m}{1+mp}\\right|$",
@@ -6419,7 +6349,6 @@ const bank=[
     "topic": "Angle between two lines",
     "level": "Hard",
     "prompt": "If the lines $y=3x+1$ and $2y=x+3$ are equally inclined to the line $y=mx+4$, find the value of $m$.",
-    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
     "steps": [
       "Ushank Sir's method: equally inclined means the angle between $y=mx+4$ and the first line equals the angle between $y=mx+4$ and the second line. The three slopes are $m$, $3$ and $\\dfrac12$.",
       "Equating the tangents of the two angles: || $\\left|\\dfrac{m-3}{1+3m}\\right|=\\left|\\dfrac{m-\\frac12}{1+\\frac{m}{2}}\\right|=\\left|\\dfrac{2m-1}{m+2}\\right|$",
@@ -6443,7 +6372,6 @@ const bank=[
     "topic": "Distance between parallel lines",
     "level": "Medium",
     "prompt": "Find the equation of the line which is equidistant from the parallel lines $9x+6y-7=0$ and $3x+2y+6=0$.",
-    "formula": "$d=\\dfrac{|C_1-C_2|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: first make the coefficients of $x$ and $y$ identical. Dividing $9x+6y-7=0$ by $3$ gives $3x+2y-\\dfrac73=0$. The required mid-parallel line has the form $3x+2y+C=0$.",
       "Equidistant from both lines means the distances to each are equal; with identical coefficients this reduces to $C$ being midway between the two constants: || $\\left|C+\\dfrac73\\right|=|C-6|$",
@@ -6555,7 +6483,6 @@ const bank=[
     "topic": "Distance of a point from a line",
     "level": "Hard",
     "prompt": "Find the perpendicular distance from the origin to the line joining the points $(\\cos\\theta,\\sin\\theta)$ and $(\\cos\\phi,\\sin\\phi)$.",
-    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: write the line in two-point form, then use the perpendicular-distance formula. Assume the two points are distinct, i.e. $\\theta\\ne\\phi$ modulo $2\\pi$, otherwise there is no definite line.",
       "Two-point form, cleared of fractions, gives the line: || $(\\sin\\phi-\\sin\\theta)x-(\\cos\\phi-\\cos\\theta)y-(\\cos\\theta\\sin\\phi-\\cos\\phi\\sin\\theta)=0$",
@@ -6646,7 +6573,6 @@ const bank=[
     "topic": "Distance of a point from a line",
     "level": "Hard",
     "prompt": "Prove that the product of the lengths of the perpendiculars drawn from the points $\\left(\\sqrt{a^2-b^2},0\\right)$ and $\\left(-\\sqrt{a^2-b^2},0\\right)$ to the line $\\dfrac{x}{a}\\cos\\theta+\\dfrac{y}{b}\\sin\\theta=1$ is $b^2$.",
-    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: apply the perpendicular-distance formula to each point. Assume $a^2\\ge b^2$ so the points are real, and $a,b\\ne0$. Write the line as $bx\\cos\\theta+ay\\sin\\theta-ab=0$ and let $c=\\sqrt{a^2-b^2}$.",
       "The two perpendicular lengths are || $p_1=\\dfrac{|bc\\cos\\theta-ab|}{\\sqrt{b^2\\cos^2\\theta+a^2\\sin^2\\theta}}$ and $p_2=\\dfrac{|-bc\\cos\\theta-ab|}{\\sqrt{b^2\\cos^2\\theta+a^2\\sin^2\\theta}}$",
@@ -6714,7 +6640,6 @@ const bank=[
     "topic": "Angle between two lines",
     "level": "Hard",
     "prompt": "Find the equation of one of the sides of an isosceles right angled triangle whose hypotenuse is given by $3x+4y=4$ and the opposite vertex of the hypotenuse is $(2,2)$.",
-    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
     "steps": [
       "Ushank Sir's method: in an isosceles right angled triangle each side through the right-angle vertex makes $45^\\circ$ with the hypotenuse. Slope of the hypotenuse $3x+4y=4$ is $-\\dfrac34$. Let a side through $(2,2)$ have slope $m$.",
       "Angle condition: || $\\tan45^\\circ=\\left|\\dfrac{m+\\frac34}{1-\\frac34m}\\right|=1$",
@@ -6738,7 +6663,6 @@ const bank=[
     "topic": "Distance of a point from a line",
     "level": "Hard",
     "prompt": "A variable line passes through a fixed point $P$. For every position of the variable line, the algebraic sum of the perpendiculars drawn from the points $(2,0)$, $(0,2)$ and $(1,1)$ on the line is zero. Find the coordinates of the point $P$.",
-    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: write the variable line through the fixed point $P(x_1,y_1)$ with slope $m$: $y-y_1=m(x-x_1)$, i.e. $mx-y+(y_1-mx_1)=0$. Signed perpendicular distances from a point $(x_0,y_0)$ are $\\dfrac{mx_0-y_0+y_1-mx_1}{\\sqrt{m^2+1}}$ (same sign convention for all three points).",
       "Algebraic sum zero means the numerators sum to zero: || $\\left[2m-0\\right]+\\left[0-2\\right]+\\left[m-1\\right]+3(y_1-mx_1)=0$, i.e. $(3-3x_1)m+(3y_1-3)=0$.",
@@ -6761,7 +6685,6 @@ const bank=[
     "topic": "Distance of a point from a line",
     "level": "Hard",
     "prompt": "Find the equations of the lines through the point of intersection of the lines $x-y+1=0$ and $2x-3y+5=0$ and whose distance from the point $(3,2)$ is $\\dfrac75$.",
-    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: first find the intersection point. From $x-y+1=0$, $x=y-1$; substituting in $2x-3y+5=0$ gives $2y-2-3y+5=0$, so $y=3$ and $x=2$. The lines pass through $(2,3)$.",
       "Check the vertical line $x=2$ separately: its distance from $(3,2)$ is $1\\ne\\dfrac75$, so it is rejected and every required line has a slope $m$: $y-3=m(x-2)$, i.e. $mx-y+(3-2m)=0$.",

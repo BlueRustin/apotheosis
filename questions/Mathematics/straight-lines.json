@@ -5,7 +5,6 @@
     "topic": "Angle between two lines",
     "level": "Medium",
     "prompt": "The slope of a line is double the slope of another line. If the tangent of the angle between them is $\\dfrac13$, find the slopes of the lines.",
-    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
     "steps": [
       "Ushank Sir's method: name the smaller slope first, then use the angle-between-lines formula. Let the slopes be $m$ and $2m$. || $\\tan\\theta=\\left|\\dfrac{2m-m}{1+(2m)(m)}\\right|=\\left|\\dfrac{m}{1+2m^2}\\right|$",
       "The denominator $1+2m^2$ is always positive, so removing the modulus gives two cases. || $\\dfrac{m}{1+2m^2}=\\pm\\dfrac13$",
@@ -49,7 +48,6 @@
     "topic": "Angle between two lines",
     "level": "Hard",
     "prompt": "Two lines passing through the point $(2,3)$ intersect each other at an angle of $60^\\circ$. If the slope of one line is $2$, find the equation of the other line.",
-    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
     "steps": [
       "Ushank Sir's method: let the unknown slope be $p$ and put the known angle into the angle formula. || $\\tan60^\\circ=\\left|\\dfrac{p-2}{1+2p}\\right|$, i.e. $\\sqrt3=\\left|\\dfrac{p-2}{1+2p}\\right|$",
       "Removing the modulus, $\\sqrt3=\\dfrac{p-2}{1+2p}$ or $-\\sqrt3=\\dfrac{p-2}{1+2p}$. A vertical second line is impossible here: it would make an angle $\\tan^{-1}\\dfrac12\\ne60^\\circ$ with the first line, so $p$ exists.",
@@ -93,7 +91,6 @@
     "topic": "Distance of a point from a line",
     "level": "Hard",
     "prompt": "If $p$ and $q$ are the lengths of the perpendiculars from the origin to the lines $x\\cos\\theta-y\\sin\\theta=k\\cos2\\theta$ and $x\\sec\\theta+y\\operatorname{cosec}\\theta=k$, respectively, prove that $p^2+4q^2=k^2$.",
-    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: apply the perpendicular-distance formula to each line separately. Here $\\sin\\theta\\ne0$ and $\\cos\\theta\\ne0$, otherwise $\\sec\\theta$ and $\\operatorname{cosec}\\theta$ are undefined.",
       "For the first line, written as $x\\cos\\theta-y\\sin\\theta-k\\cos2\\theta=0$: || $p=\\dfrac{|{-k\\cos2\\theta}|}{\\sqrt{\\cos^2\\theta+\\sin^2\\theta}}=|k\\cos2\\theta|$",
@@ -137,7 +134,6 @@
     "topic": "Angle between two lines",
     "level": "Hard",
     "prompt": "Show that the equation of the line passing through the origin and making an angle $\\theta$ with the line $y=mx+c$ is $\\dfrac{y}{x}=\\dfrac{m\\pm\\tan\\theta}{1\\mp m\\tan\\theta}$.",
-    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
     "steps": [
       "Ushank Sir's method: let the required line through the origin have slope $p$, so its equation is $y=px$. The given line has slope $m$.",
       "The angle between them is $\\theta$, so by the angle formula: || $\\tan\\theta=\\left|\\dfrac{p-m}{1+mp}\\right|$",
@@ -201,7 +197,6 @@
     "topic": "Angle between two lines",
     "level": "Hard",
     "prompt": "If the lines $y=3x+1$ and $2y=x+3$ are equally inclined to the line $y=mx+4$, find the value of $m$.",
-    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
     "steps": [
       "Ushank Sir's method: equally inclined means the angle between $y=mx+4$ and the first line equals the angle between $y=mx+4$ and the second line. The three slopes are $m$, $3$ and $\\dfrac12$.",
       "Equating the tangents of the two angles: || $\\left|\\dfrac{m-3}{1+3m}\\right|=\\left|\\dfrac{m-\\frac12}{1+\\frac{m}{2}}\\right|=\\left|\\dfrac{2m-1}{m+2}\\right|$",
@@ -224,7 +219,6 @@
     "topic": "Distance between parallel lines",
     "level": "Medium",
     "prompt": "Find the equation of the line which is equidistant from the parallel lines $9x+6y-7=0$ and $3x+2y+6=0$.",
-    "formula": "$d=\\dfrac{|C_1-C_2|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: first make the coefficients of $x$ and $y$ identical. Dividing $9x+6y-7=0$ by $3$ gives $3x+2y-\\dfrac73=0$. The required mid-parallel line has the form $3x+2y+C=0$.",
       "Equidistant from both lines means the distances to each are equal; with identical coefficients this reduces to $C$ being midway between the two constants: || $\\left|C+\\dfrac73\\right|=|C-6|$",
@@ -331,7 +325,6 @@
     "topic": "Distance of a point from a line",
     "level": "Hard",
     "prompt": "Find the perpendicular distance from the origin to the line joining the points $(\\cos\\theta,\\sin\\theta)$ and $(\\cos\\phi,\\sin\\phi)$.",
-    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: write the line in two-point form, then use the perpendicular-distance formula. Assume the two points are distinct, i.e. $\\theta\\ne\\phi$ modulo $2\\pi$, otherwise there is no definite line.",
       "Two-point form, cleared of fractions, gives the line: || $(\\sin\\phi-\\sin\\theta)x-(\\cos\\phi-\\cos\\theta)y-(\\cos\\theta\\sin\\phi-\\cos\\phi\\sin\\theta)=0$",
@@ -418,7 +411,6 @@
     "topic": "Distance of a point from a line",
     "level": "Hard",
     "prompt": "Prove that the product of the lengths of the perpendiculars drawn from the points $\\left(\\sqrt{a^2-b^2},0\\right)$ and $\\left(-\\sqrt{a^2-b^2},0\\right)$ to the line $\\dfrac{x}{a}\\cos\\theta+\\dfrac{y}{b}\\sin\\theta=1$ is $b^2$.",
-    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: apply the perpendicular-distance formula to each point. Assume $a^2\\ge b^2$ so the points are real, and $a,b\\ne0$. Write the line as $bx\\cos\\theta+ay\\sin\\theta-ab=0$ and let $c=\\sqrt{a^2-b^2}$.",
       "The two perpendicular lengths are || $p_1=\\dfrac{|bc\\cos\\theta-ab|}{\\sqrt{b^2\\cos^2\\theta+a^2\\sin^2\\theta}}$ and $p_2=\\dfrac{|-bc\\cos\\theta-ab|}{\\sqrt{b^2\\cos^2\\theta+a^2\\sin^2\\theta}}$",
@@ -483,7 +475,6 @@
     "topic": "Angle between two lines",
     "level": "Hard",
     "prompt": "Find the equation of one of the sides of an isosceles right angled triangle whose hypotenuse is given by $3x+4y=4$ and the opposite vertex of the hypotenuse is $(2,2)$.",
-    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
     "steps": [
       "Ushank Sir's method: in an isosceles right angled triangle each side through the right-angle vertex makes $45^\\circ$ with the hypotenuse. Slope of the hypotenuse $3x+4y=4$ is $-\\dfrac34$. Let a side through $(2,2)$ have slope $m$.",
       "Angle condition: || $\\tan45^\\circ=\\left|\\dfrac{m+\\frac34}{1-\\frac34m}\\right|=1$",
@@ -506,7 +497,6 @@
     "topic": "Distance of a point from a line",
     "level": "Hard",
     "prompt": "A variable line passes through a fixed point $P$. For every position of the variable line, the algebraic sum of the perpendiculars drawn from the points $(2,0)$, $(0,2)$ and $(1,1)$ on the line is zero. Find the coordinates of the point $P$.",
-    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: write the variable line through the fixed point $P(x_1,y_1)$ with slope $m$: $y-y_1=m(x-x_1)$, i.e. $mx-y+(y_1-mx_1)=0$. Signed perpendicular distances from a point $(x_0,y_0)$ are $\\dfrac{mx_0-y_0+y_1-mx_1}{\\sqrt{m^2+1}}$ (same sign convention for all three points).",
       "Algebraic sum zero means the numerators sum to zero: || $\\left[2m-0\\right]+\\left[0-2\\right]+\\left[m-1\\right]+3(y_1-mx_1)=0$, i.e. $(3-3x_1)m+(3y_1-3)=0$.",
@@ -528,7 +518,6 @@
     "topic": "Distance of a point from a line",
     "level": "Hard",
     "prompt": "Find the equations of the lines through the point of intersection of the lines $x-y+1=0$ and $2x-3y+5=0$ and whose distance from the point $(3,2)$ is $\\dfrac75$.",
-    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
     "steps": [
       "Ushank Sir's method: first find the intersection point. From $x-y+1=0$, $x=y-1$; substituting in $2x-3y+5=0$ gives $2y-2-3y+5=0$, so $y=3$ and $x=2$. The lines pass through $(2,3)$.",
       "Check the vertical line $x=2$ separately: its distance from $(3,2)$ is $1\\ne\\dfrac75$, so it is rejected and every required line has a slope $m$: $y-3=m(x-2)$, i.e. $mx-y+(3-2m)=0$.",

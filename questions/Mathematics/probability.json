@@ -84,7 +84,6 @@
     "topic": "Addition and complement rules",
     "level": "Medium",
     "prompt": "Events $E$ and $F$ satisfy $P(\\text{not }E\\text{ or not }F)=0.25$. State whether $E$ and $F$ are mutually exclusive.",
-    "formula": "$P(A')=1-P(A)$",
     "steps": [
       "By De Morgan, $(\\text{not }E)\\cup(\\text{not }F)=(E\\cap F)'$.",
       "So $0.25=P((E\\cap F)')=1-P(E\\cap F)$, giving $P(E\\cap F)=0.75$.",
@@ -105,7 +104,6 @@
     "topic": "Addition and complement rules",
     "level": "Medium",
     "prompt": "The probability that a student passes both English and Hindi is $0.5$ and the probability of passing neither is $0.1$. If the probability of passing English is $0.75$, find the probability of passing Hindi.",
-    "formula": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$",
     "steps": [
       "Let $E,H$ be passing English, Hindi. Passing at least one is the complement of passing neither: $P(E\\cup H)=1-0.1=0.90$.",
       "Addition rule: $P(E\\cup H)=P(E)+P(H)-P(E\\cap H)$, so $0.90=0.75+P(H)-0.5$.",
@@ -324,7 +322,6 @@
     "topic": "Addition and complement rules",
     "level": "Hard",
     "prompt": "If $A,B,C$ are three events, prove that $P(A\\cup B\\cup C)=P(A)+P(B)+P(C)-P(A\\cap B)-P(A\\cap C)-P(B\\cap C)+P(A\\cap B\\cap C)$.",
-    "formula": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$",
     "steps": [
       "Set $E=B\\cup C$. Then $P(A\\cup B\\cup C)=P(A\\cup E)=P(A)+P(E)-P(A\\cap E)$ by the two-event addition rule.",
       "$P(E)=P(B)+P(C)-P(B\\cap C)$. Also $A\\cap E=(A\\cap B)\\cup(A\\cap C)$, so $P(A\\cap E)=P(A\\cap B)+P(A\\cap C)-P(A\\cap B\\cap C)$.",

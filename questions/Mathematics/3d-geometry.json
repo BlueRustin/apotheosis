@@ -5,7 +5,6 @@
     "topic": "Collinearity by distance",
     "level": "Medium",
     "prompt": "Show that the points $(-2,3,5)$, $(1,2,3)$ and $(7,0,-1)$ are collinear.",
-    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
     "steps": [
       "Recognise: three points are collinear when the two smaller distances add up to the largest distance. || Name the points $A(-2,3,5)$, $B(1,2,3)$ and $C(7,0,-1)$.",
       "Derive the three distances: $AB=\\sqrt{(1+2)^2+(2-3)^2+(3-5)^2}=\\sqrt{9+1+4}=\\sqrt{14}$ units.",
@@ -28,7 +27,6 @@
     "topic": "Right-angled triangle by distance",
     "level": "Medium",
     "prompt": "Verify that $(0,7,10)$, $(-1,6,6)$ and $(-4,9,6)$ are the vertices of a right-angled triangle.",
-    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
     "steps": [
       "Recognise: compute the squared side lengths and test Pythagoras. || Let $A(0,7,10)$, $B(-1,6,6)$ and $C(-4,9,6)$.",
       "Derive: $AB^2=(-1-0)^2+(6-7)^2+(6-10)^2=1+1+16=18$.",
@@ -51,7 +49,6 @@
     "topic": "Parallelogram by distance",
     "level": "Medium",
     "prompt": "Verify that $(-1,2,1)$, $(1,-2,5)$, $(4,-7,8)$ and $(2,-3,4)$ are the vertices of a parallelogram.",
-    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
     "steps": [
       "Recognise: take the vertices in order $A(-1,2,1)$, $B(1,-2,5)$, $C(4,-7,8)$, $D(2,-3,4)$ and show both pairs of opposite sides are equal.",
       "Derive: $AB=\\sqrt{(1+1)^2+(-2-2)^2+(5-1)^2}=\\sqrt{4+16+16}=6$ units.",
@@ -75,7 +72,6 @@
     "topic": "Locus: equidistant points",
     "level": "Medium",
     "prompt": "Find the equation of the set of points which are equidistant from the points $(1,2,3)$ and $(3,2,-1)$.",
-    "formula": "$PA=PB$ for $P(x,y,z)$",
     "steps": [
       "Recognise: let $P(x,y,z)$ be any point of the set, with $A(1,2,3)$ and $B(3,2,-1)$. Equidistant means $PA=PB$.",
       "Derive: $\\sqrt{(x-1)^2+(y-2)^2+(z-3)^2}=\\sqrt{(x-3)^2+(y-2)^2+(z+1)^2}$.",
@@ -98,7 +94,6 @@
     "topic": "Locus: fixed sum of distances",
     "level": "Hard",
     "prompt": "Find the equation of the set of points $P$, the sum of whose distances from $A(4,0,0)$ and $B(-4,0,0)$ is equal to $10$.",
-    "formula": "$PA+PB=10$ for $P(x,y,z)$",
     "steps": [
       "Recognise: let $P(x,y,z)$. The condition is $PA+PB=10$, so first isolate one distance: $PA=10-PB$.",
       "Derive: squaring both sides, $PA^2=100-20PB+PB^2$. || Now $PA^2-PB^2=(x-4)^2-(x+4)^2=-16x$, the $y^2$ and $z^2$ terms cancelling.",
@@ -123,7 +118,6 @@
     "topic": "Fourth vertex of a parallelogram",
     "level": "Medium",
     "prompt": "Three vertices of a parallelogram $ABCD$ are $A(3,-1,2)$, $B(1,2,-4)$ and $C(-1,1,2)$. Find the coordinates of the fourth vertex.",
-    "formula": "Midpoint of $PQ$: $\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2},\\frac{z_1+z_2}{2}\\right)$",
     "steps": [
       "Recognise: in a parallelogram the diagonals bisect each other, so the midpoint of $AC$ equals the midpoint of $BD$. || Let $D=(a,b,c)$.",
       "Derive: midpoint of $AC$ is $\\left(\\frac{3-1}{2},\\frac{-1+1}{2},\\frac{2+2}{2}\\right)=(1,0,2)$.",
@@ -145,7 +139,6 @@
     "topic": "Lengths of medians",
     "level": "Medium",
     "prompt": "Find the lengths of the medians of the triangle with vertices $A(0,0,6)$, $B(0,4,0)$ and $C(6,0,0)$.",
-    "formula": "Midpoint formula, then the distance formula",
     "steps": [
       "Recognise: each median joins a vertex to the midpoint of the opposite side, so find the three midpoints first.",
       "Derive the midpoints: of $BC$ is $D\\left(\\frac{0+6}{2},\\frac{4+0}{2},\\frac{0+0}{2}\\right)=(3,2,0)$; of $CA$ is $E(3,0,3)$; of $AB$ is $F(0,2,3)$.",
@@ -169,7 +162,6 @@
     "topic": "Locus: fixed sum of squared distances",
     "level": "Hard",
     "prompt": "If $A$ and $B$ are the points $(3,4,5)$ and $(-1,3,-7)$ respectively, find the equation of the set of points $P$ such that $PA^2+PB^2=k^2$, where $k$ is a constant.",
-    "formula": "$PA^2+PB^2=k^2$ for $P(x,y,z)$",
     "steps": [
       "Recognise: let $P(x,y,z)$. Write both squared distances directly, with no square roots to remove.",
       "Derive: $PA^2=(x-3)^2+(y-4)^2+(z-5)^2$ and $PB^2=(x+1)^2+(y-3)^2+(z+7)^2$.",
@@ -192,7 +184,6 @@
     "topic": "Collinearity with division ratio",
     "level": "Medium",
     "prompt": "Show that the three points $A(2,3,4)$, $B(-1,2,-3)$ and $C(-4,1,-10)$ are collinear, and find the ratio in which $C$ divides $AB$.",
-    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
     "steps": [
       "Recognise: use the distance test for collinearity first; the order of the points on the line then gives the ratio.",
       "Derive: $AB=\\sqrt{(-1-2)^2+(2-3)^2+(-3-4)^2}=\\sqrt{9+1+49}=\\sqrt{59}$ units.",
@@ -216,7 +207,6 @@
     "topic": "Vertices from side midpoints",
     "level": "Hard",
     "prompt": "The midpoints of the sides of a triangle are $(1,5,-1)$, $(0,4,-2)$ and $(2,3,4)$. Find its vertices, and also find the centroid of the triangle.",
-    "formula": "Midpoint formula and centroid $\\left(\\frac{x_1+x_2+x_3}{3},\\frac{y_1+y_2+y_3}{3},\\frac{z_1+z_2+z_3}{3}\\right)$",
     "steps": [
       "Recognise: let the vertices be $A$, $B$, $C$, and take $D(1,5,-1)$, $E(0,4,-2)$, $F(2,3,4)$ as the midpoints of $BC$, $CA$, $AB$ respectively. || The midpoint formula gives $B+C=2D$, $C+A=2E$ and $A+B=2F$, coordinate by coordinate.",
       "Derive: adding the last two equations and subtracting the first gives $2A=2E+2F-2D$, so $A=E+F-D=(0+2-1,4+3-5,-2+4+1)=(1,2,3)$.",

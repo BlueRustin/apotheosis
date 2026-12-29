@@ -5,7 +5,6 @@
     "topic": "Conjugate expansions",
     "level": "Medium",
     "prompt": "Find $(a+b)^4-(a-b)^4$. Hence evaluate $(\\sqrt3+\\sqrt2)^4-(\\sqrt3-\\sqrt2)^4$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Expand both by Ushank Sir's $(a\\pm b)^n$ expansion and cancel the terms that occur with the same sign.||$(a+b)^4-(a-b)^4=2\\left[{}^4C_1a^3b+{}^4C_3ab^3\\right]$",
       "$=2(4a^3b+4ab^3)=8ab(a^2+b^2)$.",
@@ -25,7 +24,6 @@
     "topic": "Conjugate expansions",
     "level": "Medium",
     "prompt": "Find $(x+1)^6+(x-1)^6$. Hence or otherwise evaluate $(\\sqrt2+1)^6+(\\sqrt2-1)^6$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Expand both and add. The odd-power terms cancel and the even-power terms double.||$(x+1)^6+(x-1)^6=2\\left[x^6+{}^{6}C_2x^4+{}^{6}C_4x^2+1\\right]$",
       "Since ${}^{6}C_2={}^{6}C_4=15$, this is $2(x^6+15x^4+15x^2+1)$.",
@@ -45,7 +43,6 @@
     "topic": "Conjugate expansions",
     "level": "Medium",
     "prompt": "Find the value of $\\left(a^2+\\sqrt{a^2-1}\\right)^4+\\left(a^2-\\sqrt{a^2-1}\\right)^4$, where $a^2\\ge 1$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Use Ushank Sir's substitution: let $X=a^2$ and $Y=\\sqrt{a^2-1}$. Then the expression is $(X+Y)^4+(X-Y)^4$.",
       "Adding the two expansions, the odd powers of $Y$ cancel: $2\\left[X^4+{}^4C_2X^2Y^2+Y^4\\right]=2\\left[X^4+6X^2Y^2+Y^4\\right]$.",
@@ -65,7 +62,6 @@
     "topic": "Trinomial expansion by grouping",
     "level": "Hard",
     "prompt": "Find the expansion of $(3x^2-2ax+3a^2)^3$ using the binomial theorem.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Group the trinomial into a binomial as on the slide: $\\left[(3x^2-2ax)+3a^2\\right]^3$. Put $A=3x^2-2ax$ and $B=3a^2$.||The expansion is $A^3+3A^2B+3AB^2+B^3$.",
       "$A^3=27x^6-54ax^5+36a^2x^4-8a^3x^3$ and $3A^2B=9a^2(9x^4-12ax^3+4a^2x^2)=81a^2x^4-108a^3x^3+36a^4x^2$.",
@@ -86,7 +82,6 @@
     "topic": "Comparison using expansion",
     "level": "Medium",
     "prompt": "Using the binomial theorem, indicate which number is larger: $(1.1)^{10000}$ or $1000$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write $1.1=1+0.1$ and expand: $(1+0.1)^{10000}={}^{10000}C_0+{}^{10000}C_1(0.1)+$ further terms.",
       "Every further term is positive, since $0.1>0$. Hence $(1.1)^{10000}>1+10000(0.1)=1001$.",
@@ -106,7 +101,6 @@
     "topic": "Divisibility by expansion",
     "level": "Medium",
     "prompt": "Show that $9^{n+1}-8n-9$ is divisible by $64$, whenever $n$ is a positive integer.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write $9^{n+1}=(1+8)^{n+1}$ and expand.||$9^{n+1}=1+(n+1)8+{}^{n+1}C_2 8^2+{}^{n+1}C_3 8^3+\\cdots+8^{n+1}$.",
       "Every term from the third onwards contains $8^2=64$, so $9^{n+1}=1+8n+8+64m$ for some integer $m$.",
@@ -126,7 +120,6 @@
     "topic": "Remainder by expansion",
     "level": "Medium",
     "prompt": "Using the binomial theorem, prove that $6^n-5n$ always leaves remainder $1$ when divided by $25$, for a positive integer $n$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write $6^n=(1+5)^n$ and expand: $6^n=1+5n+{}^nC_2 5^2+{}^nC_3 5^3+\\cdots+5^n$ (for $n=1$ there are no terms after $5n$, and the result is checked directly).",
       "Every term from the third onwards contains $5^2=25$, so $6^n=1+5n+25m$ for some integer $m\\ge 0$.",
@@ -146,7 +139,6 @@
     "topic": "Factor proof by expansion",
     "level": "Medium",
     "prompt": "If $a$ and $b$ are distinct integers, prove that $a-b$ is a factor of $a^n-b^n$, whenever $n$ is a positive integer.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write $a=(a-b)+b$, so $a^n=\\left[(a-b)+b\\right]^n$, and expand with first term $a-b$ and second term $b$.",
       "$a^n=(a-b)^n+n(a-b)^{n-1}b+\\cdots+n(a-b)b^{n-1}+b^n$.||Every term except the last contains the factor $a-b$.",
@@ -166,7 +158,6 @@
     "topic": "Recognising a binomial sum",
     "level": "Medium",
     "prompt": "Prove that $\\sum_{r=0}^{n}3^r\\,{}^nC_r=4^n$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write the sum out: ${}^nC_0 3^0+{}^nC_1 3^1+{}^nC_2 3^2+\\cdots+{}^nC_n3^n$.",
       "This is exactly the expansion of $(1+3)^n$, read term by term from Ushank Sir's expansion with $a=1$, $b=3$.",
@@ -186,7 +177,6 @@
     "topic": "Trinomial expansion by grouping",
     "level": "Hard",
     "prompt": "Expand using the binomial theorem $\\left(1+\\dfrac{x}{2}-\\dfrac{2}{x}\\right)^4$, $x\\ne 0$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Group the last two terms: $\\left[1+\\left(\\dfrac{x}{2}-\\dfrac{2}{x}\\right)\\right]^4$. Put $t=\\dfrac{x}{2}-\\dfrac{2}{x}$; the expansion is $1+4t+6t^2+4t^3+t^4$.",
       "$t^2=\\dfrac{x^2}{4}-2+\\dfrac{4}{x^2}$, $t^3=\\dfrac{x^3}{8}-\\dfrac{3x}{2}+\\dfrac{6}{x}-\\dfrac{8}{x^3}$ and $t^4=\\dfrac{x^4}{16}-x^2+6-\\dfrac{16}{x^2}+\\dfrac{16}{x^4}$, each by the same binomial expansion.",
@@ -206,7 +196,6 @@
     "topic": "Comparison using expansion",
     "level": "Hard",
     "prompt": "Which is larger: $99^{50}+100^{50}$ or $101^{50}$?",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write $101=100+1$ and $99=100-1$ and expand both. Subtracting, the even-power terms cancel and the odd-power terms double, as in the conjugate method.",
       "$101^{50}-99^{50}=2\\left[{}^{50}C_1 100^{49}+{}^{50}C_3 100^{47}+\\cdots+{}^{50}C_{49}100\\right]$, and every term in the bracket is positive.",
@@ -226,7 +215,6 @@
     "topic": "Consecutive binomial coefficients",
     "level": "Hard",
     "prompt": "If $a_1,a_2,a_3,a_4$ are the coefficients of any four consecutive terms in the expansion of $(1+x)^n$, prove that $\\dfrac{a_1}{a_1+a_2}+\\dfrac{a_3}{a_3+a_4}=\\dfrac{2a_2}{a_2+a_3}$.",
-    "formula": "${}^nC_r+{}^nC_{r+1}={}^{n+1}C_{r+1}$",
     "steps": [
       "Let the four terms be $T_{r+1},T_{r+2},T_{r+3},T_{r+4}$. Then $a_1={}^nC_r,\\ a_2={}^nC_{r+1},\\ a_3={}^nC_{r+2},\\ a_4={}^nC_{r+3}$.",
       "Use ${}^nC_r+{}^nC_{r+1}={}^{n+1}C_{r+1}$ (adjacent entries of Pascal's triangle add). Then $\\dfrac{a_1}{a_1+a_2}=\\dfrac{{}^nC_r}{{}^{n+1}C_{r+1}}=\\dfrac{r+1}{n+1}$, and similarly $\\dfrac{a_3}{a_3+a_4}=\\dfrac{r+3}{n+1}$ and $\\dfrac{a_2}{a_2+a_3}=\\dfrac{r+2}{n+1}$.",
@@ -246,7 +234,6 @@
     "topic": "Sums of coefficients",
     "level": "Medium",
     "prompt": "If $(1-x+x^2)^n=a_0+a_1x+a_2x^2+\\cdots+a_{2n}x^{2n}$, find $a_0+a_2+a_4+\\cdots+a_{2n}$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Put $x=1$: $1=a_0+a_1+a_2+\\cdots+a_{2n}$.",
       "Put $x=-1$: $3^n=a_0-a_1+a_2-\\cdots+a_{2n}$, since $1-(-1)+(-1)^2=3$.",
@@ -266,7 +253,6 @@
     "topic": "Coefficient in a product",
     "level": "Medium",
     "prompt": "Find the coefficient of $x$ in the expansion of $(1-3x+7x^2)(1-x)^{16}$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Only the first two terms of $(1-x)^{16}$ can contribute to $x^1$ after multiplication: $(1-x)^{16}=1-16x+$ terms in $x^2$ and higher.",
       "Coefficient of $x$ in the product $=1\\cdot(-16)+(-3)\\cdot 1$; the $7x^2$ term cannot give $x^1$.",
@@ -286,7 +272,6 @@
     "topic": "Coefficients in arithmetic progression",
     "level": "Medium",
     "prompt": "If the coefficients of the second, third and fourth terms in the expansion of $(1+x)^{2n}$ are in arithmetic progression, show that $2n^2-9n+7=0$ ($n\\ge2$, so that the fourth term exists).",
-    "formula": "$T_{r+1}={}^nC_ra^{\\,n-r}b^{\\,r}$",
     "steps": [
       "The three coefficients are ${}^{2n}C_1=2n$, ${}^{2n}C_2=\\dfrac{2n(2n-1)}{2}$ and ${}^{2n}C_3=\\dfrac{2n(2n-1)(2n-2)}{6}$.",
       "In an A.P. twice the middle term equals the sum of the other two: $2\\cdot\\dfrac{2n(2n-1)}{2}=2n+\\dfrac{2n(2n-1)(2n-2)}{6}$.",
@@ -306,7 +291,6 @@
     "topic": "Odd and even terms",
     "level": "Hard",
     "prompt": "In the expansion of $(x+a)^n$, let $O$ be the sum of the terms in odd places and $E$ the sum of the terms in even places. Prove that (i) $O^2-E^2=(x^2-a^2)^n$ and (ii) $4OE=(x+a)^{2n}-(x-a)^{2n}$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Adding the expansions of $(x+a)^n$ and $(x-a)^n$ doubles the odd-place terms and cancels the even-place terms; subtracting does the reverse. Hence $O+E=(x+a)^n$ and $O-E=(x-a)^n$.",
       "(i) $O^2-E^2=(O-E)(O+E)=(x-a)^n(x+a)^n=\\left[(x-a)(x+a)\\right]^n=(x^2-a^2)^n$.",
@@ -326,7 +310,6 @@
     "topic": "Divisibility by expansion",
     "level": "Medium",
     "prompt": "Prove that $7^9+9^7$ is divisible by $64$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "Write both bases around $8$: $7^9=(8-1)^9$ and $9^7=(8+1)^7$, and expand each.",
       "In $(8-1)^9=-1+9\\cdot 8-$ terms each containing $8^2$; those later terms are all divisible by $64$, so $7^9\\equiv -1+72=71\\pmod{64}$.",
@@ -347,7 +330,6 @@
     "topic": "Last digits by expansion",
     "level": "Medium",
     "prompt": "Find the last two digits of $3^{400}$.",
-    "formula": "$(a+b)^n={}^nC_0a^n+{}^nC_1a^{n-1}b+\\cdots+{}^nC_nb^n$",
     "steps": [
       "$3^{400}=(3^4)^{100}=81^{100}=(80+1)^{100}$. Expand: $1+{}^{100}C_1(80)+{}^{100}C_2(80)^2+\\cdots+(80)^{100}$.",
       "The second term is $100\\cdot 80=8000$, divisible by $100$. Every later term contains $80^2=6400$, also divisible by $100$.",
