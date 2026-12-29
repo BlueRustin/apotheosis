@@ -3352,7 +3352,7 @@ const bank=[
       "Count outcomes by choosing head positions: $\\binom44=1$, $\\binom43=4$, $\\binom42=6$, $\\binom41=4$, $\\binom40=1$.",
       "Divide by $16$; check $1+4+6+4+1=16$."
     ],
-    "answer": "\\text{Rs. }$4:\\frac1{16}$, \\text{Rs. }$1.50:\\frac14$, $-\\text{Rs. }1:\\frac38$, $-\\text{Rs. }3.50:\\frac14$, $-\\text{Rs. }6:\\frac1{16}$.",
+    "answer": "Rs. $4:\\frac1{16}$, Rs. $1.50:\\frac14$, $-$Rs. $1:\\frac38$, $-$Rs. $3.50:\\frac14$, $-$Rs. $6:\\frac1{16}$.",
     "source": "Ushank Sir Super One Shot",
     "sourceRef": "Slide p.16 (NCERT Ex.14.2 Q7)",
     "tags": [
