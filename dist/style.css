@@ -16,7 +16,7 @@ article{width:min(100%,685px);min-width:0;text-align:center}
 .crumbs,.actions{justify-content:center;gap:10px}
 .crumbs button{padding:5px;font-size:14px;font-weight:400;letter-spacing:.1px}
 .crumbs svg{width:14px;color:#65686b}
-h1{font-size:clamp(24px,2.12vw,34px);font-weight:450;line-height:1.45;letter-spacing:-.032em;margin:23px auto 38px;text-wrap:balance}
+h1{font-size:clamp(22.8px,2.01vw,32.3px);font-weight:450;line-height:1.45;letter-spacing:-.032em;margin:23px auto 38px;text-wrap:balance}
 .word,.inline{display:inline-block}
 .katex{font-size:1.06em;letter-spacing:0}
 .formula{font-size:1.29em;margin-top:19px;padding:2px 0}
@@ -61,8 +61,8 @@ form p{color:#ffb592;font-size:14px;margin:12px 0}
 #results{margin-top:14px}
 @media(max-width:640px){
  header{height:66px;padding:0 18px}#brand{font-size:17px;gap:5px}#brand svg{width:25px}nav{gap:0}nav button{padding:9px 7px}#library{margin-right:3px}#library svg{display:none}
- .practice{min-height:calc(100svh - 66px);padding:28px 20px 115px}h1{font-size:23px;margin:16px auto 29px;line-height:1.46}.crumbs{gap:4px}.crumbs button{font-size:13px}.formula{font-size:1.24em}
- .actions{gap:5px;flex-wrap:wrap}.actions button{padding:9px 10px}.actions .primary{padding:10px 14px}.reading h1{font-size:21px}.step{gap:14px}
+ .practice{min-height:calc(100svh - 66px);padding:28px 20px 115px}h1{font-size:21.85px;margin:16px auto 29px;line-height:1.46}.crumbs{gap:4px}.crumbs button{font-size:13px}.formula{font-size:1.24em}
+ .actions{gap:5px;flex-wrap:wrap}.actions button{padding:9px 10px}.actions .primary{padding:10px 14px}.reading h1{font-size:19.95px}.step{gap:14px}
  .folders{grid-template-columns:repeat(3,1fr);gap:6px;margin:24px 0}.folder{font-size:13px}.folder small{font-size:12px}.folder i{scale:.76;margin:0 0 4px}.filters select{width:100%}.filters button{font-size:13px;padding:8px}
  .entry button{padding:7px}.entry button:first-child{font-size:15px}.library{margin-top:14px}.library .primary{padding:10px}
  footer{bottom:24px}footer>button{padding:0 8px}.row h2{font-size:21px}
