@@ -1,0 +1,236 @@
+[
+  {
+    "id": "math-3d-geometry-001",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Collinearity by distance",
+    "level": "Medium",
+    "prompt": "Show that the points $(-2,3,5)$, $(1,2,3)$ and $(7,0,-1)$ are collinear.",
+    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
+    "steps": [
+      "Recognise: three points are collinear when the two smaller distances add up to the largest distance. || Name the points $A(-2,3,5)$, $B(1,2,3)$ and $C(7,0,-1)$.",
+      "Derive the three distances: $AB=\\sqrt{(1+2)^2+(2-3)^2+(3-5)^2}=\\sqrt{9+1+4}=\\sqrt{14}$ units.",
+      "$BC=\\sqrt{(7-1)^2+(0-2)^2+(-1-3)^2}=\\sqrt{36+4+16}=\\sqrt{56}=2\\sqrt{14}$ units.",
+      "$AC=\\sqrt{(7+2)^2+(0-3)^2+(-1-5)^2}=\\sqrt{81+9+36}=\\sqrt{126}=3\\sqrt{14}$ units.",
+      "Verify: $AB+BC=\\sqrt{14}+2\\sqrt{14}=3\\sqrt{14}=AC$. || So $B$ lies on the segment $AC$, and $A$, $B$, $C$ are collinear."
+    ],
+    "answer": "Collinear, with $AB=\\sqrt{14}$, $BC=2\\sqrt{14}$ and $AC=3\\sqrt{14}$ units",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.10 (also NCERT Class 11, Exercise 11.2 Q2)",
+    "tags": [
+      "Distance formula",
+      "Collinearity test",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-3d-geometry-002",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Right-angled triangle by distance",
+    "level": "Medium",
+    "prompt": "Verify that $(0,7,10)$, $(-1,6,6)$ and $(-4,9,6)$ are the vertices of a right-angled triangle.",
+    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
+    "steps": [
+      "Recognise: compute the squared side lengths and test Pythagoras. || Let $A(0,7,10)$, $B(-1,6,6)$ and $C(-4,9,6)$.",
+      "Derive: $AB^2=(-1-0)^2+(6-7)^2+(6-10)^2=1+1+16=18$.",
+      "$BC^2=(-4+1)^2+(9-6)^2+(6-6)^2=9+9+0=18$.",
+      "$AC^2=(-4-0)^2+(9-7)^2+(6-10)^2=16+4+16=36$.",
+      "Verify: $AB^2+BC^2=18+18=36=AC^2$. || By the converse of Pythagoras, the angle at $B$ is a right angle (and $AB=BC$, so it is also isosceles)."
+    ],
+    "answer": "Right-angled at $B$: $AB^2=BC^2=18$ and $AC^2=36$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.12 (also NCERT Class 11, Exercise 11.2 Q3(ii))",
+    "tags": [
+      "Distance formula",
+      "Pythagoras converse",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-3d-geometry-003",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Parallelogram by distance",
+    "level": "Medium",
+    "prompt": "Verify that $(-1,2,1)$, $(1,-2,5)$, $(4,-7,8)$ and $(2,-3,4)$ are the vertices of a parallelogram.",
+    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
+    "steps": [
+      "Recognise: take the vertices in order $A(-1,2,1)$, $B(1,-2,5)$, $C(4,-7,8)$, $D(2,-3,4)$ and show both pairs of opposite sides are equal.",
+      "Derive: $AB=\\sqrt{(1+1)^2+(-2-2)^2+(5-1)^2}=\\sqrt{4+16+16}=6$ units.",
+      "$BC=\\sqrt{(4-1)^2+(-7+2)^2+(8-5)^2}=\\sqrt{9+25+9}=\\sqrt{43}$ units.",
+      "$CD=\\sqrt{(2-4)^2+(-3+7)^2+(4-8)^2}=\\sqrt{4+16+16}=6$ units.",
+      "$DA=\\sqrt{(-1-2)^2+(2+3)^2+(1-4)^2}=\\sqrt{9+25+9}=\\sqrt{43}$ units.",
+      "Verify: $AB=CD$ and $BC=DA$. In space this alone is not enough, so also check the diagonals bisect each other: midpoint of $AC$ is $\\left(\\frac32,-\\frac52,\\frac92\\right)$ and midpoint of $BD$ is the same point. || Hence $ABCD$ is a parallelogram. As a check, the diagonals are $AC=\\sqrt{155}$ and $BD=\\sqrt3$, which are unequal, so it is not a rectangle."
+    ],
+    "answer": "Parallelogram: $AB=CD=6$ units and $BC=DA=\\sqrt{43}$ units",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.13 (also NCERT Class 11, Exercise 11.2 Q3(iii))",
+    "tags": [
+      "Distance formula",
+      "Opposite sides equal",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-3d-geometry-004",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Locus: equidistant points",
+    "level": "Medium",
+    "prompt": "Find the equation of the set of points which are equidistant from the points $(1,2,3)$ and $(3,2,-1)$.",
+    "formula": "$PA=PB$ for $P(x,y,z)$",
+    "steps": [
+      "Recognise: let $P(x,y,z)$ be any point of the set, with $A(1,2,3)$ and $B(3,2,-1)$. Equidistant means $PA=PB$.",
+      "Derive: $\\sqrt{(x-1)^2+(y-2)^2+(z-3)^2}=\\sqrt{(x-3)^2+(y-2)^2+(z+1)^2}$.",
+      "Squaring both sides and cancelling $(y-2)^2$: $(x-1)^2+(z-3)^2=(x-3)^2+(z+1)^2$.",
+      "Simplify: $x^2-2x+1+z^2-6z+9=x^2-6x+9+z^2+2z+1$, so $4x-8z=0$.",
+      "Verify: the midpoint $(2,2,1)$ of $AB$ satisfies $2-2(1)=0$, as an equidistant point must."
+    ],
+    "answer": "$x-2z=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.14 (also NCERT Class 11, Exercise 11.2 Q4)",
+    "tags": [
+      "Locus",
+      "Equidistant",
+      "Squaring both sides"
+    ]
+  },
+  {
+    "id": "math-3d-geometry-005",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Locus: fixed sum of distances",
+    "level": "Hard",
+    "prompt": "Find the equation of the set of points $P$, the sum of whose distances from $A(4,0,0)$ and $B(-4,0,0)$ is equal to $10$.",
+    "formula": "$PA+PB=10$ for $P(x,y,z)$",
+    "steps": [
+      "Recognise: let $P(x,y,z)$. The condition is $PA+PB=10$, so first isolate one distance: $PA=10-PB$.",
+      "Derive: squaring both sides, $PA^2=100-20PB+PB^2$. || Now $PA^2-PB^2=(x-4)^2-(x+4)^2=-16x$, the $y^2$ and $z^2$ terms cancelling.",
+      "So $-16x=100-20PB$, giving $20PB=100+16x$, that is $5PB=25+4x$.",
+      "Square both sides again: $25\\left[(x+4)^2+y^2+z^2\\right]=(4x+25)^2$.",
+      "Simplify: $25x^2+200x+400+25y^2+25z^2=16x^2+200x+625$, so $9x^2+25y^2+25z^2=225$.",
+      "Verify: $(5,0,0)$ gives distances $1$ and $9$, and $(0,3,0)$ gives $5$ and $5$; both sums are $10$ and both points satisfy the equation. || No extraneous points arise: the equation forces $|x|\\le5$, so $25+4x>0$ as $5PB$ requires, and $PB=\\frac{25+4x}{5}\\le9<10$, so $PA=10-PB$ is non-negative as required."
+    ],
+    "answer": "$9x^2+25y^2+25z^2=225$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.15 (also NCERT Class 11, Exercise 11.2 Q5)",
+    "tags": [
+      "Locus",
+      "Sum of distances",
+      "Squaring both sides",
+      "Extraneous root check"
+    ]
+  },
+  {
+    "id": "math-3d-geometry-006",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Fourth vertex of a parallelogram",
+    "level": "Medium",
+    "prompt": "Three vertices of a parallelogram $ABCD$ are $A(3,-1,2)$, $B(1,2,-4)$ and $C(-1,1,2)$. Find the coordinates of the fourth vertex.",
+    "formula": "Midpoint of $PQ$: $\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2},\\frac{z_1+z_2}{2}\\right)$",
+    "steps": [
+      "Recognise: in a parallelogram the diagonals bisect each other, so the midpoint of $AC$ equals the midpoint of $BD$. || Let $D=(a,b,c)$.",
+      "Derive: midpoint of $AC$ is $\\left(\\frac{3-1}{2},\\frac{-1+1}{2},\\frac{2+2}{2}\\right)=(1,0,2)$.",
+      "Midpoint of $BD$ is $\\left(\\frac{a+1}{2},\\frac{b+2}{2},\\frac{c-4}{2}\\right)$. Equating coordinates: $\\frac{a+1}{2}=1$, $\\frac{b+2}{2}=0$, $\\frac{c-4}{2}=2$.",
+      "Simplify: $a=1$, $b=-2$ and $c=8$.",
+      "Verify: the midpoint of $B(1,2,-4)$ and $D(1,-2,8)$ is $(1,0,2)$, matching the midpoint of $AC$."
+    ],
+    "answer": "$D(1,-2,8)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.17 (also NCERT Class 11, Miscellaneous Exercise Q1)",
+    "tags": [
+      "Midpoint formula",
+      "Diagonals bisect each other"
+    ]
+  },
+  {
+    "id": "math-3d-geometry-007",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Lengths of medians",
+    "level": "Medium",
+    "prompt": "Find the lengths of the medians of the triangle with vertices $A(0,0,6)$, $B(0,4,0)$ and $C(6,0,0)$.",
+    "formula": "Midpoint formula, then the distance formula",
+    "steps": [
+      "Recognise: each median joins a vertex to the midpoint of the opposite side, so find the three midpoints first.",
+      "Derive the midpoints: of $BC$ is $D\\left(\\frac{0+6}{2},\\frac{4+0}{2},\\frac{0+0}{2}\\right)=(3,2,0)$; of $CA$ is $E(3,0,3)$; of $AB$ is $F(0,2,3)$.",
+      "Median from $A$: $AD=\\sqrt{(3-0)^2+(2-0)^2+(0-6)^2}=\\sqrt{9+4+36}=7$ units.",
+      "Median from $B$: $BE=\\sqrt{(3-0)^2+(0-4)^2+(3-0)^2}=\\sqrt{9+16+9}=\\sqrt{34}$ units.",
+      "Median from $C$: $CF=\\sqrt{(0-6)^2+(2-0)^2+(3-0)^2}=\\sqrt{36+4+9}=7$ units.",
+      "Verify: two medians are equal, matching the equal sides $AB=CB=\\sqrt{52}$ opposite them."
+    ],
+    "answer": "Medians from $A$, $B$, $C$ are $7$, $\\sqrt{34}$ and $7$ units respectively",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.18 (also NCERT Class 11, Miscellaneous Exercise Q2)",
+    "tags": [
+      "Midpoint formula",
+      "Distance formula",
+      "Medians"
+    ]
+  },
+  {
+    "id": "math-3d-geometry-008",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Locus: fixed sum of squared distances",
+    "level": "Hard",
+    "prompt": "If $A$ and $B$ are the points $(3,4,5)$ and $(-1,3,-7)$ respectively, find the equation of the set of points $P$ such that $PA^2+PB^2=k^2$, where $k$ is a constant.",
+    "formula": "$PA^2+PB^2=k^2$ for $P(x,y,z)$",
+    "steps": [
+      "Recognise: let $P(x,y,z)$. Write both squared distances directly, with no square roots to remove.",
+      "Derive: $PA^2=(x-3)^2+(y-4)^2+(z-5)^2$ and $PB^2=(x+1)^2+(y-3)^2+(z+7)^2$.",
+      "Add and expand: $(x^2-6x+9+x^2+2x+1)+(y^2-8y+16+y^2-6y+9)+(z^2-10z+25+z^2+14z+49)=k^2$.",
+      "Simplify: $2x^2+2y^2+2z^2-4x-14y+4z+109=k^2$, so $x^2+y^2+z^2-2x-7y+2z=\\frac{k^2-109}{2}$.",
+      "Verify: completing the square gives $(x-1)^2+\\left(y-\\frac72\\right)^2+(z+1)^2=\\frac{2k^2-161}{4}$, centred at the midpoint $\\left(1,\\frac72,-1\\right)$ of $AB$. || So real points exist only when $k^2\\ge\\frac{161}{2}$."
+    ],
+    "answer": "$x^2+y^2+z^2-2x-7y+2z=\\frac{k^2-109}{2}$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise on Chapter 11, Q4",
+    "tags": [
+      "Locus",
+      "Squared distances",
+      "Completing the square"
+    ]
+  },
+  {
+    "id": "math-3d-geometry-009",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Collinearity with division ratio",
+    "level": "Medium",
+    "prompt": "Show that the three points $A(2,3,4)$, $B(-1,2,-3)$ and $C(-4,1,-10)$ are collinear, and find the ratio in which $C$ divides $AB$.",
+    "formula": "$PQ=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$",
+    "steps": [
+      "Recognise: use the distance test for collinearity first; the order of the points on the line then gives the ratio.",
+      "Derive: $AB=\\sqrt{(-1-2)^2+(2-3)^2+(-3-4)^2}=\\sqrt{9+1+49}=\\sqrt{59}$ units.",
+      "$BC=\\sqrt{(-4+1)^2+(1-2)^2+(-10+3)^2}=\\sqrt{9+1+49}=\\sqrt{59}$ units.",
+      "$AC=\\sqrt{(-4-2)^2+(1-3)^2+(-10-4)^2}=\\sqrt{36+4+196}=\\sqrt{236}=2\\sqrt{59}$ units.",
+      "Verify: $AB+BC=2\\sqrt{59}=AC$, so the points are collinear and $B$ lies between $A$ and $C$. || Hence $C$ is outside the segment $AB$, with $CA:CB=2\\sqrt{59}:\\sqrt{59}=2:1$."
+    ],
+    "answer": "Collinear; $C$ divides $AB$ externally in the ratio $2:1$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 12, Exercise 12.3, Long Answer Q18",
+    "tags": [
+      "Distance formula",
+      "Collinearity test",
+      "External division ratio",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-3d-geometry-010",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Vertices from side midpoints",
+    "level": "Hard",
+    "prompt": "The midpoints of the sides of a triangle are $(1,5,-1)$, $(0,4,-2)$ and $(2,3,4)$. Find its vertices, and also find the centroid of the triangle.",
+    "formula": "Midpoint formula and centroid $\\left(\\frac{x_1+x_2+x_3}{3},\\frac{y_1+y_2+y_3}{3},\\frac{z_1+z_2+z_3}{3}\\right)$",
+    "steps": [
+      "Recognise: let the vertices be $A$, $B$, $C$, and take $D(1,5,-1)$, $E(0,4,-2)$, $F(2,3,4)$ as the midpoints of $BC$, $CA$, $AB$ respectively. || The midpoint formula gives $B+C=2D$, $C+A=2E$ and $A+B=2F$, coordinate by coordinate.",
+      "Derive: adding the last two equations and subtracting the first gives $2A=2E+2F-2D$, so $A=E+F-D=(0+2-1,4+3-5,-2+4+1)=(1,2,3)$.",
+      "Similarly $B=F+D-E=(2+1-0,3+5-4,4-1+2)=(3,4,5)$ and $C=D+E-F=(1+0-2,5+4-3,-1-2-4)=(-1,6,-7)$.",
+      "Centroid: $\\left(\\frac{1+3-1}{3},\\frac{2+4+6}{3},\\frac{3+5-7}{3}\\right)=\\left(1,4,\\frac13\\right)$.",
+      "Verify: the midpoint of $B(3,4,5)$ and $C(-1,6,-7)$ is $(1,5,-1)=D$, and likewise for the other two sides."
+    ],
+    "answer": "Vertices $(1,2,3)$, $(3,4,5)$, $(-1,6,-7)$; centroid $\\left(1,4,\\frac13\\right)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 12, Exercise 12.3, Long Answer Q19",
+    "tags": [
+      "Midpoint formula",
+      "Simultaneous equations",
+      "Centroid"
+    ]
+  }
+]

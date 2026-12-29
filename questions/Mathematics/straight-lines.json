@@ -1,0 +1,612 @@
+[
+  {
+    "id": "math-straight-lines-001",
+    "chapter": "Straight Lines",
+    "topic": "Angle between two lines",
+    "level": "Medium",
+    "prompt": "The slope of a line is double the slope of another line. If the tangent of the angle between them is $\\dfrac13$, find the slopes of the lines.",
+    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
+    "steps": [
+      "Ushank Sir's method: name the smaller slope first, then use the angle-between-lines formula. Let the slopes be $m$ and $2m$. || $\\tan\\theta=\\left|\\dfrac{2m-m}{1+(2m)(m)}\\right|=\\left|\\dfrac{m}{1+2m^2}\\right|$",
+      "The denominator $1+2m^2$ is always positive, so removing the modulus gives two cases. || $\\dfrac{m}{1+2m^2}=\\pm\\dfrac13$",
+      "Case 1: $3m=1+2m^2$, i.e. $2m^2-3m+1=0=(2m-1)(m-1)$, so $m=\\dfrac12$ or $m=1$. || Case 2: $3m=-(1+2m^2)$, i.e. $2m^2+3m+1=0=(2m+1)(m+1)$, so $m=-\\dfrac12$ or $m=-1$.",
+      "Verify: for $(m,2m)=(1,2)$, $\\left|\\dfrac{2-1}{1+2}\\right|=\\dfrac13$; the other three pairs check the same way. No root is rejected."
+    ],
+    "answer": "The pairs of slopes are $(1,2)$, $\\left(\\dfrac12,1\\right)$, $(-1,-2)$ and $\\left(-\\dfrac12,-1\\right)$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 17 (also NCERT Ex 9.1 Q10)",
+    "tags": [
+      "Angle between lines",
+      "Case work",
+      "Quadratic"
+    ]
+  },
+  {
+    "id": "math-straight-lines-002",
+    "chapter": "Straight Lines",
+    "topic": "Perpendicular lines",
+    "level": "Medium",
+    "prompt": "A line perpendicular to the line segment joining the points $(1,0)$ and $(2,3)$ divides it in the ratio $1:n$. Find the equation of the line.",
+    "steps": [
+      "Ushank Sir's method: first find the point where the required line cuts the segment, using the section formula. Let $A(1,0)$, $B(2,3)$ and let $C$ divide $AB$ in the ratio $1:n$ ($n>0$ for internal division). || $C=\\left(\\dfrac{1\\cdot2+n\\cdot1}{1+n},\\dfrac{1\\cdot3+n\\cdot0}{1+n}\\right)=\\left(\\dfrac{n+2}{n+1},\\dfrac{3}{n+1}\\right)$",
+      "Slope of $AB$ is $\\dfrac{3-0}{2-1}=3$. For perpendicular lines $m_1m_2=-1$, so the required slope is $-\\dfrac13$.",
+      "Point-slope form through $C$: || $y-\\dfrac{3}{n+1}=-\\dfrac13\\left(x-\\dfrac{n+2}{n+1}\\right)$",
+      "Multiply by $3(n+1)$ and simplify: || $x+3y=\\dfrac{n+11}{n+1}$",
+      "Verify with $n=1$: $C$ is the midpoint $\\left(\\dfrac32,\\dfrac32\\right)$ and $\\dfrac32+3\\cdot\\dfrac32=6=\\dfrac{12}{2}$. Correct."
+    ],
+    "answer": "$x+3y=\\dfrac{n+11}{n+1}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 28 (also NCERT Ex 9.2 Q10)",
+    "tags": [
+      "Section formula",
+      "Perpendicular slopes",
+      "Point-slope form"
+    ]
+  },
+  {
+    "id": "math-straight-lines-003",
+    "chapter": "Straight Lines",
+    "topic": "Angle between two lines",
+    "level": "Hard",
+    "prompt": "Two lines passing through the point $(2,3)$ intersect each other at an angle of $60^\\circ$. If the slope of one line is $2$, find the equation of the other line.",
+    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
+    "steps": [
+      "Ushank Sir's method: let the unknown slope be $p$ and put the known angle into the angle formula. || $\\tan60^\\circ=\\left|\\dfrac{p-2}{1+2p}\\right|$, i.e. $\\sqrt3=\\left|\\dfrac{p-2}{1+2p}\\right|$",
+      "Removing the modulus, $\\sqrt3=\\dfrac{p-2}{1+2p}$ or $-\\sqrt3=\\dfrac{p-2}{1+2p}$. A vertical second line is impossible here: it would make an angle $\\tan^{-1}\\dfrac12\\ne60^\\circ$ with the first line, so $p$ exists.",
+      "Case 1: $\\sqrt3+2\\sqrt3\\,p=p-2$, giving $p=\\dfrac{2+\\sqrt3}{1-2\\sqrt3}=-\\dfrac{8+5\\sqrt3}{11}$. || Case 2: $-\\sqrt3-2\\sqrt3\\,p=p-2$, giving $p=\\dfrac{2-\\sqrt3}{1+2\\sqrt3}=\\dfrac{5\\sqrt3-8}{11}$.",
+      "Point-slope form through $(2,3)$ for each value of $p$: || $y-3=-\\dfrac{8+5\\sqrt3}{11}(x-2)$ and $y-3=\\dfrac{5\\sqrt3-8}{11}(x-2)$",
+      "Verify numerically: $p\\approx-1.51$ gives $\\left|\\dfrac{p-2}{1+2p}\\right|\\approx1.73=\\tan60^\\circ$; $p\\approx0.06$ gives the same. Both lines are valid."
+    ],
+    "answer": "$y-3=-\\dfrac{8+5\\sqrt3}{11}(x-2)$ or $y-3=\\dfrac{5\\sqrt3-8}{11}(x-2)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 46 (also NCERT Ex 9.3 Q11)",
+    "tags": [
+      "Angle between lines",
+      "Case work",
+      "Point-slope form"
+    ]
+  },
+  {
+    "id": "math-straight-lines-004",
+    "chapter": "Straight Lines",
+    "topic": "Foot of perpendicular",
+    "level": "Medium",
+    "prompt": "Find the coordinates of the foot of the perpendicular from the point $(-1,3)$ to the line $3x-4y-16=0$.",
+    "steps": [
+      "Ushank Sir's method: the foot is the intersection of the given line with the perpendicular through the point. Slope of $3x-4y-16=0$ is $\\dfrac34$, so the perpendicular has slope $-\\dfrac43$ (product of slopes $=-1$).",
+      "Equation of the perpendicular through $(-1,3)$: || $y-3=-\\dfrac43(x+1)$, i.e. $4x+3y-5=0$",
+      "Solve $3x-4y=16$ and $4x+3y=5$ together: multiply the first by $3$ and the second by $4$ and add to get $25x=68$; similarly $25y=-49$. || $x=\\dfrac{68}{25},\\qquad y=-\\dfrac{49}{25}$",
+      "Verify: $3\\cdot\\dfrac{68}{25}-4\\cdot\\left(-\\dfrac{49}{25}\\right)=\\dfrac{204+196}{25}=16$, so the point lies on the given line."
+    ],
+    "answer": "$\\left(\\dfrac{68}{25},-\\dfrac{49}{25}\\right)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 47 (also NCERT Ex 9.3 Q13)",
+    "tags": [
+      "Foot of perpendicular",
+      "Perpendicular slopes",
+      "Solving linear equations"
+    ]
+  },
+  {
+    "id": "math-straight-lines-005",
+    "chapter": "Straight Lines",
+    "topic": "Distance of a point from a line",
+    "level": "Hard",
+    "prompt": "If $p$ and $q$ are the lengths of the perpendiculars from the origin to the lines $x\\cos\\theta-y\\sin\\theta=k\\cos2\\theta$ and $x\\sec\\theta+y\\operatorname{cosec}\\theta=k$, respectively, prove that $p^2+4q^2=k^2$.",
+    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
+    "steps": [
+      "Ushank Sir's method: apply the perpendicular-distance formula to each line separately. Here $\\sin\\theta\\ne0$ and $\\cos\\theta\\ne0$, otherwise $\\sec\\theta$ and $\\operatorname{cosec}\\theta$ are undefined.",
+      "For the first line, written as $x\\cos\\theta-y\\sin\\theta-k\\cos2\\theta=0$: || $p=\\dfrac{|{-k\\cos2\\theta}|}{\\sqrt{\\cos^2\\theta+\\sin^2\\theta}}=|k\\cos2\\theta|$",
+      "For the second line: || $q=\\dfrac{|k|}{\\sqrt{\\sec^2\\theta+\\operatorname{cosec}^2\\theta}}=\\dfrac{|k|}{\\sqrt{\\dfrac{1}{\\cos^2\\theta}+\\dfrac{1}{\\sin^2\\theta}}}=|k\\sin\\theta\\cos\\theta|$",
+      "Therefore || $p^2+4q^2=k^2\\cos^22\\theta+4k^2\\sin^2\\theta\\cos^2\\theta=k^2\\left(\\cos^22\\theta+\\sin^22\\theta\\right)=k^2$",
+      "since $2\\sin\\theta\\cos\\theta=\\sin2\\theta$. This proves the result."
+    ],
+    "answer": "$p^2+4q^2=k^2$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 49 (also NCERT Ex 9.3 Q15)",
+    "tags": [
+      "Perpendicular distance",
+      "Trigonometric identities",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-straight-lines-006",
+    "chapter": "Straight Lines",
+    "topic": "Intercept form",
+    "level": "Medium",
+    "prompt": "Find the equations of the lines which cut off intercepts on the axes whose sum and product are $1$ and $-6$, respectively.",
+    "steps": [
+      "Ushank Sir's method: let the intercepts be $a$ and $b$ and use the intercept form $\\dfrac{x}{a}+\\dfrac{y}{b}=1$ ($a,b\\ne0$). Given $a+b=1$ and $ab=-6$.",
+      "From $ab=-6$, $a=-\\dfrac6b$. Substituting in $a+b=1$: || $-\\dfrac6b+b=1\\ \\Longrightarrow\\ b^2-b-6=0\\ \\Longrightarrow\\ (b-3)(b+2)=0$",
+      "So $b=3$ or $b=-2$. If $b=3$ then $a=-2$; if $b=-2$ then $a=3$. Both pairs satisfy sum $1$ and product $-6$.",
+      "The two lines are || $\\dfrac{x}{-2}+\\dfrac{y}{3}=1$ and $\\dfrac{x}{3}+\\dfrac{y}{-2}=1$, i.e. $-3x+2y=6$ and $2x-3y=6$."
+    ],
+    "answer": "$-3x+2y=6$ and $2x-3y=6$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 51 (also NCERT Miscellaneous Exercise Q2)",
+    "tags": [
+      "Intercept form",
+      "Quadratic",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-007",
+    "chapter": "Straight Lines",
+    "topic": "Angle between two lines",
+    "level": "Hard",
+    "prompt": "Show that the equation of the line passing through the origin and making an angle $\\theta$ with the line $y=mx+c$ is $\\dfrac{y}{x}=\\dfrac{m\\pm\\tan\\theta}{1\\mp m\\tan\\theta}$.",
+    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
+    "steps": [
+      "Ushank Sir's method: let the required line through the origin have slope $p$, so its equation is $y=px$. The given line has slope $m$.",
+      "The angle between them is $\\theta$, so by the angle formula: || $\\tan\\theta=\\left|\\dfrac{p-m}{1+mp}\\right|$",
+      "Removing the modulus, $\\pm\\tan\\theta=\\dfrac{p-m}{1+mp}$. Cross-multiplying: $\\pm\\tan\\theta\\pm mp\\tan\\theta=p-m$, so collecting the terms in $p$: || $m\\pm\\tan\\theta=p\\left(1\\mp m\\tan\\theta\\right)$",
+      "Provided $1\\mp m\\tan\\theta\\ne0$, $p=\\dfrac{m\\pm\\tan\\theta}{1\\mp m\\tan\\theta}$. Since $y=px$, for $x\\ne0$: || $\\dfrac{y}{x}=\\dfrac{m\\pm\\tan\\theta}{1\\mp m\\tan\\theta}$",
+      "Note: if $1\\mp m\\tan\\theta=0$ the required line is vertical ($x=0$) and the formula is undefined, which is exactly the excluded case. The two signs give the two lines making angle $\\theta$ with the given line."
+    ],
+    "answer": "$\\dfrac{y}{x}=\\dfrac{m\\pm\\tan\\theta}{1\\mp m\\tan\\theta}$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 54 (also NCERT Miscellaneous Exercise Q12)",
+    "tags": [
+      "Angle between lines",
+      "Proving",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-008",
+    "chapter": "Straight Lines",
+    "topic": "Distance along a line",
+    "level": "Medium",
+    "prompt": "Find the distance of the line $4x+7y+5=0$ from the point $(1,2)$ along the line $2x-y=0$.",
+    "steps": [
+      "Ushank Sir's method: 'distance along a line' means travel from the point along the second line until you hit the first line, so find where the two lines meet. From $2x-y=0$, $y=2x$.",
+      "Substituting in $4x+7y+5=0$: $4x+14x+5=0$, so $x=-\\dfrac{5}{18}$ and $y=-\\dfrac59$. The meeting point is $Q\\left(-\\dfrac{5}{18},-\\dfrac59\\right)$.",
+      "The required distance is $PQ$ where $P(1,2)$: || $PQ=\\sqrt{\\left(1+\\dfrac{5}{18}\\right)^2+\\left(2+\\dfrac59\\right)^2}=\\sqrt{\\left(\\dfrac{23}{18}\\right)^2+\\left(\\dfrac{23}{9}\\right)^2}=\\dfrac{23}{18}\\sqrt{1+4}=\\dfrac{23\\sqrt5}{18}$ units.",
+      "Verify: $Q$ satisfies $2x-y=-\\dfrac{10}{18}+\\dfrac{10}{18}=0$ and $4x+7y+5=-\\dfrac{20}{18}-\\dfrac{70}{18}+5=0$. Correct."
+    ],
+    "answer": "$\\dfrac{23\\sqrt5}{18}$ units",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 55 (also NCERT Miscellaneous Exercise Q14)",
+    "tags": [
+      "Intersection of lines",
+      "Distance formula"
+    ]
+  },
+  {
+    "id": "math-straight-lines-009",
+    "chapter": "Straight Lines",
+    "topic": "Distance formula",
+    "level": "Medium",
+    "prompt": "Find the direction in which a straight line must be drawn through the point $(-1,2)$ so that its point of intersection with the line $x+y=4$ may be at a distance of $3$ units from this point.",
+    "steps": [
+      "Ushank Sir's method: let the intersection point be $A(a,b)$. It lies on $x+y=4$, so $a+b=4$, and its distance from $B(-1,2)$ is $3$: || $\\sqrt{(a+1)^2+(b-2)^2}=3$",
+      "Put $a=4-b$ and square: $(5-b)^2+(b-2)^2=9$, i.e. $2b^2-14b+20=0$, so $b^2-7b+10=0=(b-5)(b-2)$. Hence $b=5$ or $b=2$.",
+      "If $b=5$, $a=-1$: the line through $(-1,2)$ and $(-1,5)$ is vertical, parallel to the $y$-axis. If $b=2$, $a=2$: the line through $(-1,2)$ and $(2,2)$ is horizontal, parallel to the $x$-axis.",
+      "Verify: both points satisfy $x+y=4$ and are exactly $3$ units from $(-1,2)$. Both directions are valid."
+    ],
+    "answer": "Parallel to the $x$-axis or parallel to the $y$-axis",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 56 (also NCERT Miscellaneous Exercise Q15)",
+    "tags": [
+      "Distance formula",
+      "Quadratic",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-010",
+    "chapter": "Straight Lines",
+    "topic": "Angle between two lines",
+    "level": "Hard",
+    "prompt": "If the lines $y=3x+1$ and $2y=x+3$ are equally inclined to the line $y=mx+4$, find the value of $m$.",
+    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
+    "steps": [
+      "Ushank Sir's method: equally inclined means the angle between $y=mx+4$ and the first line equals the angle between $y=mx+4$ and the second line. The three slopes are $m$, $3$ and $\\dfrac12$.",
+      "Equating the tangents of the two angles: || $\\left|\\dfrac{m-3}{1+3m}\\right|=\\left|\\dfrac{m-\\frac12}{1+\\frac{m}{2}}\\right|=\\left|\\dfrac{2m-1}{m+2}\\right|$",
+      "Case 1 (same sign): $(m-3)(m+2)=(2m-1)(3m+1)$, i.e. $m^2-m-6=6m^2-m-1$, giving $5m^2+5=0$, which has no real solution. This case is rejected.",
+      "Case 2 (opposite signs): $(m-3)(m+2)=-(2m-1)(3m+1)$, i.e. $7m^2-2m-7=0$. || $m=\\dfrac{2\\pm\\sqrt{4+196}}{14}=\\dfrac{1\\pm5\\sqrt2}{7}$",
+      "Verify numerically for $m=\\dfrac{1+5\\sqrt2}{7}\\approx1.15$: both sides of the angle equation are approximately $0.41$. The denominators $1+3m$ and $m+2$ are non-zero for both values."
+    ],
+    "answer": "$m=\\dfrac{1+5\\sqrt2}{7}$ or $m=\\dfrac{1-5\\sqrt2}{7}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 57 (also NCERT Miscellaneous Exercise Q18)",
+    "tags": [
+      "Angle between lines",
+      "Case work",
+      "Quadratic"
+    ]
+  },
+  {
+    "id": "math-straight-lines-011",
+    "chapter": "Straight Lines",
+    "topic": "Distance between parallel lines",
+    "level": "Medium",
+    "prompt": "Find the equation of the line which is equidistant from the parallel lines $9x+6y-7=0$ and $3x+2y+6=0$.",
+    "formula": "$d=\\dfrac{|C_1-C_2|}{\\sqrt{A^2+B^2}}$",
+    "steps": [
+      "Ushank Sir's method: first make the coefficients of $x$ and $y$ identical. Dividing $9x+6y-7=0$ by $3$ gives $3x+2y-\\dfrac73=0$. The required mid-parallel line has the form $3x+2y+C=0$.",
+      "Equidistant from both lines means the distances to each are equal; with identical coefficients this reduces to $C$ being midway between the two constants: || $\\left|C+\\dfrac73\\right|=|C-6|$",
+      "The solution between $-\\dfrac73$ and $6$ is $C=\\dfrac{-\\frac73+6}{2}=\\dfrac{11}{6}$. (The other sign case gives $-\\dfrac73=6$, impossible.)",
+      "Hence the line is $3x+2y+\\dfrac{11}{6}=0$, i.e. || $18x+12y+11=0$",
+      "Verify: distance to each given line is $\\dfrac{|11/6+7/3|}{\\sqrt{13}}=\\dfrac{25}{6\\sqrt{13}}$ and $\\dfrac{|11/6-6|}{\\sqrt{13}}=\\dfrac{25}{6\\sqrt{13}}$. Equal, as required."
+    ],
+    "answer": "$18x+12y+11=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 58 (also NCERT Miscellaneous Exercise Q20)",
+    "tags": [
+      "Parallel lines",
+      "Perpendicular distance"
+    ]
+  },
+  {
+    "id": "math-straight-lines-012",
+    "chapter": "Straight Lines",
+    "topic": "Reflection",
+    "level": "Medium",
+    "prompt": "A ray of light passing through the point $(1,2)$ reflects on the $x$-axis at point $A$ and the reflected ray passes through the point $(5,3)$. Find the coordinates of $A$.",
+    "steps": [
+      "Ushank Sir's method: let $A=(a,0)$. Reflection means the incident and reflected rays make equal angles with the $x$-axis, on opposite sides, so their slopes have equal magnitude and opposite signs.",
+      "Slope of the incident ray through $(1,2)$ and $(a,0)$ is $\\dfrac{0-2}{a-1}=-\\dfrac{2}{a-1}$. Slope of the reflected ray through $(a,0)$ and $(5,3)$ is $\\dfrac{3-0}{5-a}=\\dfrac{3}{5-a}$.",
+      "Equal magnitude, opposite sign: || $-\\dfrac{2}{a-1}=-\\dfrac{3}{5-a}\\ \\Longrightarrow\\ 2(5-a)=3(a-1)\\ \\Longrightarrow\\ a=\\dfrac{13}{5}$",
+      "Verify: incident slope $=-\\dfrac{2}{8/5}=-\\dfrac54$ and reflected slope $=\\dfrac{3}{12/5}=\\dfrac54$. Equal and opposite, as reflection requires. (The other modulus case, $a=-7$, gives both slopes equal to $\\dfrac14$; that is a straight-through ray, not a reflection, so it is rejected.)"
+    ],
+    "answer": "$A=\\left(\\dfrac{13}{5},0\\right)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 59 (also NCERT Miscellaneous Exercise Q21)",
+    "tags": [
+      "Reflection",
+      "Slope",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-013",
+    "chapter": "Straight Lines",
+    "topic": "Perpendicular lines",
+    "level": "Medium",
+    "prompt": "A person standing at the junction (crossing) of two straight paths represented by the equations $2x-3y+4=0$ and $3x+4y-5=0$ wants to reach the path whose equation is $6x-7y+8=0$ in the least time. Find the equation of the path that he should follow.",
+    "steps": [
+      "Ushank Sir's method: least time means shortest distance, i.e. walk perpendicular to the target path, starting from the junction. First find the junction: solve $2x-3y=-4$ and $3x+4y=5$.",
+      "Multiplying the first by $4$ and the second by $3$ and adding: $17x=-1$, so $x=-\\dfrac{1}{17}$; then $y=\\dfrac{22}{17}$. The junction is $\\left(-\\dfrac{1}{17},\\dfrac{22}{17}\\right)$.",
+      "Slope of the target path $6x-7y+8=0$ is $\\dfrac67$, so the perpendicular path has slope $-\\dfrac76$ (product of slopes $=-1$).",
+      "Point-slope form through the junction: || $y-\\dfrac{22}{17}=-\\dfrac76\\left(x+\\dfrac{1}{17}\\right)$",
+      "Multiplying by $102$ and simplifying: || $119x+102y-125=0$",
+      "Verify: the junction satisfies it, since $119\\left(-\\dfrac{1}{17}\\right)+102\\left(\\dfrac{22}{17}\\right)-125=-7+132-125=0$."
+    ],
+    "answer": "$119x+102y-125=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 60 (also NCERT Miscellaneous Exercise Q23)",
+    "tags": [
+      "Intersection of lines",
+      "Perpendicular slopes",
+      "Point-slope form"
+    ]
+  },
+  {
+    "id": "math-straight-lines-014",
+    "chapter": "Straight Lines",
+    "topic": "Altitude of a triangle",
+    "level": "Medium",
+    "prompt": "In the triangle $ABC$ with vertices $A(2,3)$, $B(4,-1)$ and $C(1,2)$, find the equation and length of the altitude from the vertex $A$.",
+    "steps": [
+      "Ushank Sir's method: the altitude from $A$ is the line through $A$ perpendicular to $BC$. Slope of $BC$ is $\\dfrac{2-(-1)}{1-4}=-1$, so the altitude has slope $1$ (product of slopes $=-1$).",
+      "Point-slope form through $A(2,3)$: || $y-3=1(x-2)$, i.e. $x-y+1=0$",
+      "Equation of $BC$: $y-2=-1(x-1)$, i.e. $x+y-3=0$. The length of the altitude is the perpendicular distance from $A$ to $BC$: || $d=\\dfrac{|2+3-3|}{\\sqrt{1^2+1^2}}=\\dfrac{2}{\\sqrt2}=\\sqrt2$ units.",
+      "Verify: $A(2,3)$ satisfies $x-y+1=0$, and the foot of the altitude, found by solving $x-y+1=0$ with $x+y-3=0$, is $(1,2)=C$ itself, at distance $\\sqrt{(2-1)^2+(3-2)^2}=\\sqrt2$ from $A$."
+    ],
+    "answer": "Altitude: $x-y+1=0$; length $\\sqrt2$ units",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Ex 9.3 Q16",
+    "tags": [
+      "Altitude",
+      "Perpendicular distance",
+      "Point-slope form"
+    ]
+  },
+  {
+    "id": "math-straight-lines-015",
+    "chapter": "Straight Lines",
+    "topic": "General equation of a line",
+    "level": "Medium",
+    "prompt": "Find the values of $k$ for which the line $(k-3)x-(4-k^2)y+k^2-7k+6=0$ is (a) parallel to the $x$-axis, (b) parallel to the $y$-axis, (c) passing through the origin.",
+    "steps": [
+      "Ushank Sir's method: read off which coefficient must vanish, then check the line does not degenerate. Write the line as $Ax+By+C=0$ with $A=k-3$, $B=-(4-k^2)$, $C=k^2-7k+6$.",
+      "(a) Parallel to the $x$-axis means $A=0$ and $B\\ne0$: $k=3$, and then $B=-(4-9)=5\\ne0$. Valid.",
+      "(b) Parallel to the $y$-axis means $B=0$ and $A\\ne0$: $4-k^2=0$, so $k=\\pm2$; then $A=-1$ or $-5$, both non-zero. Valid.",
+      "(c) Passing through the origin means $C=0$: $k^2-7k+6=(k-1)(k-6)=0$, so $k=1$ or $k=6$. For $k=1$ the line is $-2x-3y=0$ and for $k=6$ it is $3x+32y=0$; neither degenerates. Valid."
+    ],
+    "answer": "(a) $k=3$; (b) $k=2$ or $k=-2$; (c) $k=1$ or $k=6$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise Q1",
+    "tags": [
+      "General equation",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-016",
+    "chapter": "Straight Lines",
+    "topic": "Distance of a point from a line",
+    "level": "Hard",
+    "prompt": "Find the perpendicular distance from the origin to the line joining the points $(\\cos\\theta,\\sin\\theta)$ and $(\\cos\\phi,\\sin\\phi)$.",
+    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
+    "steps": [
+      "Ushank Sir's method: write the line in two-point form, then use the perpendicular-distance formula. Assume the two points are distinct, i.e. $\\theta\\ne\\phi$ modulo $2\\pi$, otherwise there is no definite line.",
+      "Two-point form, cleared of fractions, gives the line: || $(\\sin\\phi-\\sin\\theta)x-(\\cos\\phi-\\cos\\theta)y-(\\cos\\theta\\sin\\phi-\\cos\\phi\\sin\\theta)=0$",
+      "Distance from the origin: || $d=\\dfrac{|\\cos\\theta\\sin\\phi-\\cos\\phi\\sin\\theta|}{\\sqrt{(\\sin\\phi-\\sin\\theta)^2+(\\cos\\phi-\\cos\\theta)^2}}=\\dfrac{|\\sin(\\phi-\\theta)|}{\\sqrt{2-2\\cos(\\phi-\\theta)}}$",
+      "Now $2-2\\cos(\\phi-\\theta)=4\\sin^2\\dfrac{\\phi-\\theta}{2}$ and $\\sin(\\phi-\\theta)=2\\sin\\dfrac{\\phi-\\theta}{2}\\cos\\dfrac{\\phi-\\theta}{2}$, so the $\\sin\\dfrac{\\phi-\\theta}{2}$ factors cancel (non-zero since the points are distinct): || $d=\\left|\\cos\\dfrac{\\phi-\\theta}{2}\\right|$ units.",
+      "Verify with $\\theta=0$, $\\phi=90^\\circ$: the line joins $(1,0)$ and $(0,1)$, i.e. $x+y=1$, whose distance from the origin is $\\dfrac{1}{\\sqrt2}=\\cos45^\\circ$. Correct."
+    ],
+    "answer": "$\\left|\\cos\\dfrac{\\phi-\\theta}{2}\\right|$ units",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise Q4",
+    "tags": [
+      "Two-point form",
+      "Perpendicular distance",
+      "Trigonometric identities"
+    ]
+  },
+  {
+    "id": "math-straight-lines-017",
+    "chapter": "Straight Lines",
+    "topic": "Concurrent lines",
+    "level": "Hard",
+    "prompt": "If the three lines $y=m_1x+c_1$, $y=m_2x+c_2$ and $y=m_3x+c_3$ are concurrent, show that $m_1(c_2-c_3)+m_2(c_3-c_1)+m_3(c_1-c_2)=0$.",
+    "steps": [
+      "Ushank Sir's method for concurrent lines: find where two lines meet and force the third through that point. First suppose $m_1\\ne m_2$. Solving $m_1x+c_1=m_2x+c_2$ gives the intersection point with || $x=\\dfrac{c_2-c_1}{m_1-m_2}$",
+      "This point lies on the third line, and also $y=m_1x+c_1=m_3x+c_3$, so $(m_1-m_3)x=c_3-c_1$. Substituting $x$: || $(m_1-m_3)(c_2-c_1)=(c_3-c_1)(m_1-m_2)$",
+      "Expanding and collecting terms: $m_1c_2-m_1c_1-m_3c_2+m_3c_1=m_1c_3-m_2c_3-m_1c_1+m_2c_1$, which rearranges to || $m_1(c_2-c_3)+m_2(c_3-c_1)+m_3(c_1-c_2)=0$",
+      "Remaining cases: if two slopes are equal, say $m_1=m_2$, concurrency forces $c_1=c_2$ (otherwise the lines are parallel and distinct), and direct substitution makes the expression $0$. If all three slopes are equal, concurrency forces $c_1=c_2=c_3$ and the expression is again $0$. So the result holds in all cases."
+    ],
+    "answer": "$m_1(c_2-c_3)+m_2(c_3-c_1)+m_3(c_1-c_2)=0$ (proved)",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise Q9",
+    "tags": [
+      "Concurrent lines",
+      "Proving",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-018",
+    "chapter": "Straight Lines",
+    "topic": "Intercept form",
+    "level": "Medium",
+    "prompt": "Find the equation of the line passing through the point of intersection of the lines $4x+7y-3=0$ and $2x-3y+1=0$ that has equal intercepts on the axes.",
+    "steps": [
+      "Ushank Sir's method: first find the intersection point. Solve $4x+7y=3$ and $2x-3y=-1$: doubling the second gives $4x-6y=-2$, and subtracting from the first gives $13y=5$.",
+      "So $y=\\dfrac{5}{13}$ and $x=\\dfrac{1}{13}$. The line passes through $\\left(\\dfrac{1}{13},\\dfrac{5}{13}\\right)$.",
+      "Equal intercepts are taken in the NCERT signed sense ($a=b$, not merely equal in magnitude), so equal intercepts $a$ on both axes means the intercept form is $\\dfrac{x}{a}+\\dfrac{y}{a}=1$, i.e. $x+y=a$ ($a\\ne0$). Substituting the point: $a=\\dfrac{1}{13}+\\dfrac{5}{13}=\\dfrac{6}{13}$.",
+      "Hence the line is || $x+y=\\dfrac{6}{13}$, i.e. $13x+13y=6$.",
+      "Verify: $\\left(\\dfrac{1}{13},\\dfrac{5}{13}\\right)$ satisfies $4x+7y=\\dfrac{4+35}{13}=3$ and $2x-3y=\\dfrac{2-15}{13}=-1$. Correct."
+    ],
+    "answer": "$13x+13y=6$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise Q11",
+    "tags": [
+      "Intersection of lines",
+      "Intercept form"
+    ]
+  },
+  {
+    "id": "math-straight-lines-019",
+    "chapter": "Straight Lines",
+    "topic": "Reflection",
+    "level": "Medium",
+    "prompt": "Find the image of the point $(3,8)$ with respect to the line $x+3y=7$, assuming the line to be a plane mirror.",
+    "steps": [
+      "Ushank Sir's method: the mirror line is the perpendicular bisector of the segment joining the point and its image. Let the image be $(h,k)$.",
+      "Mid-point condition: $\\left(\\dfrac{h+3}{2},\\dfrac{k+8}{2}\\right)$ lies on $x+3y=7$, so || $(h+3)+3(k+8)=14$, i.e. $h+3k=-13$.",
+      "Perpendicular condition: the mirror has slope $-\\dfrac13$, so the join of $(3,8)$ and $(h,k)$ has slope $3$: || $\\dfrac{k-8}{h-3}=3$, i.e. $3h-k=1$.",
+      "Solving $h+3k=-13$ and $3h-k=1$: multiply the second by $3$ and add, giving $10h=-10$, so $h=-1$ and $k=-4$.",
+      "Verify: mid-point of $(3,8)$ and $(-1,-4)$ is $(1,2)$, and $1+3(2)=7$, so it lies on the mirror; slope of the join is $\\dfrac{-4-8}{-1-3}=3$, perpendicular to the mirror. Correct."
+    ],
+    "answer": "$(-1,-4)$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise Q17",
+    "tags": [
+      "Reflection",
+      "Mid-point formula",
+      "Perpendicular slopes"
+    ]
+  },
+  {
+    "id": "math-straight-lines-020",
+    "chapter": "Straight Lines",
+    "topic": "Distance of a point from a line",
+    "level": "Hard",
+    "prompt": "Prove that the product of the lengths of the perpendiculars drawn from the points $\\left(\\sqrt{a^2-b^2},0\\right)$ and $\\left(-\\sqrt{a^2-b^2},0\\right)$ to the line $\\dfrac{x}{a}\\cos\\theta+\\dfrac{y}{b}\\sin\\theta=1$ is $b^2$.",
+    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
+    "steps": [
+      "Ushank Sir's method: apply the perpendicular-distance formula to each point. Assume $a^2\\ge b^2$ so the points are real, and $a,b\\ne0$. Write the line as $bx\\cos\\theta+ay\\sin\\theta-ab=0$ and let $c=\\sqrt{a^2-b^2}$.",
+      "The two perpendicular lengths are || $p_1=\\dfrac{|bc\\cos\\theta-ab|}{\\sqrt{b^2\\cos^2\\theta+a^2\\sin^2\\theta}}$ and $p_2=\\dfrac{|-bc\\cos\\theta-ab|}{\\sqrt{b^2\\cos^2\\theta+a^2\\sin^2\\theta}}$",
+      "Their product is || $p_1p_2=\\dfrac{|b^2c^2\\cos^2\\theta-a^2b^2|}{b^2\\cos^2\\theta+a^2\\sin^2\\theta}=\\dfrac{b^2\\left|(a^2-b^2)\\cos^2\\theta-a^2\\right|}{b^2\\cos^2\\theta+a^2\\sin^2\\theta}$",
+      "Now $(a^2-b^2)\\cos^2\\theta-a^2=-a^2\\sin^2\\theta-b^2\\cos^2\\theta$, whose absolute value is exactly the denominator. Hence || $p_1p_2=b^2$",
+      "Verify with $\\theta=0$: the line is $x=a$, the distances are $a-c$ and $a+c$ (for $a>0$), and their product is $a^2-c^2=b^2$. Correct."
+    ],
+    "answer": "$b^2$ (proved)",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise Q22",
+    "tags": [
+      "Perpendicular distance",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-straight-lines-021",
+    "chapter": "Straight Lines",
+    "topic": "Mid-point formula",
+    "level": "Hard",
+    "prompt": "A line is such that its segment between the lines $5x-y+4=0$ and $3x+4y-4=0$ is bisected at the point $(1,5)$. Obtain its equation.",
+    "steps": [
+      "Ushank Sir's method: name the two endpoints of the segment and use the mid-point condition. Let the line meet $5x-y+4=0$ at $(\\alpha_1,\\beta_1)$ and $3x+4y-4=0$ at $(\\alpha_2,\\beta_2)$. Then $\\beta_1=5\\alpha_1+4$ and $\\beta_2=\\dfrac{4-3\\alpha_2}{4}$.",
+      "Mid-point $(1,5)$ gives $\\alpha_1+\\alpha_2=2$ and $\\beta_1+\\beta_2=10$, i.e. || $5\\alpha_1+4+\\dfrac{4-3\\alpha_2}{4}=10\\ \\Longrightarrow\\ 20\\alpha_1-3\\alpha_2=20$",
+      "Solving with $\\alpha_2=2-\\alpha_1$: $20\\alpha_1-3(2-\\alpha_1)=20$, so $23\\alpha_1=26$ and $\\alpha_1=\\dfrac{26}{23}$, $\\beta_1=5\\cdot\\dfrac{26}{23}+4=\\dfrac{222}{23}$.",
+      "The required line passes through $(1,5)$ and $\\left(\\dfrac{26}{23},\\dfrac{222}{23}\\right)$, so its slope is $\\dfrac{222/23-5}{26/23-1}=\\dfrac{107}{3}$. Point-slope form: || $y-5=\\dfrac{107}{3}(x-1)$, i.e. $107x-3y-92=0$.",
+      "Verify: the second endpoint is $\\left(\\dfrac{20}{23},\\dfrac{8}{23}\\right)$; mid-point of the endpoints is $\\left(\\dfrac{46/23}{2},\\dfrac{230/23}{2}\\right)=(1,5)$. Correct."
+    ],
+    "answer": "$107x-3y-92=0$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Example 15",
+    "tags": [
+      "Mid-point formula",
+      "Point-slope form",
+      "Solving linear equations"
+    ]
+  },
+  {
+    "id": "math-straight-lines-022",
+    "chapter": "Straight Lines",
+    "topic": "Slope of a line",
+    "level": "Medium",
+    "prompt": "Find the equation of lines passing through $(1,2)$ and making an angle of $30^\\circ$ with the $y$-axis.",
+    "steps": [
+      "Ushank Sir's method: convert the angle with the $y$-axis into inclination with the positive $x$-axis. A line making $30^\\circ$ with the $y$-axis can lean either way, so its inclination is $90^\\circ-30^\\circ=60^\\circ$ or $90^\\circ+30^\\circ=120^\\circ$.",
+      "The slopes are therefore $\\tan60^\\circ=\\sqrt3$ and $\\tan120^\\circ=-\\sqrt3$. Both cases must be kept.",
+      "Point-slope form through $(1,2)$: || $y-2=\\sqrt3(x-1)$ and $y-2=-\\sqrt3(x-1)$",
+      "Verify: each line passes through $(1,2)$, and inclinations $60^\\circ$ and $120^\\circ$ are each $30^\\circ$ from the $y$-axis direction ($90^\\circ$)."
+    ],
+    "answer": "$y-2=\\sqrt3(x-1)$ and $y-2=-\\sqrt3(x-1)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise 10.3 Q7 (Short Answer)",
+    "tags": [
+      "Inclination",
+      "Point-slope form",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-023",
+    "chapter": "Straight Lines",
+    "topic": "Angle between two lines",
+    "level": "Hard",
+    "prompt": "Find the equation of one of the sides of an isosceles right angled triangle whose hypotenuse is given by $3x+4y=4$ and the opposite vertex of the hypotenuse is $(2,2)$.",
+    "formula": "$\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|$",
+    "steps": [
+      "Ushank Sir's method: in an isosceles right angled triangle each side through the right-angle vertex makes $45^\\circ$ with the hypotenuse. Slope of the hypotenuse $3x+4y=4$ is $-\\dfrac34$. Let a side through $(2,2)$ have slope $m$.",
+      "Angle condition: || $\\tan45^\\circ=\\left|\\dfrac{m+\\frac34}{1-\\frac34m}\\right|=1$",
+      "Case 1: $m+\\dfrac34=1-\\dfrac34m$, giving $\\dfrac74m=\\dfrac14$, so $m=\\dfrac17$. Case 2: $m+\\dfrac34=-\\left(1-\\dfrac34m\\right)$, giving $\\dfrac14m=-\\dfrac74$, so $m=-7$. (A vertical side is impossible: it would make an angle $\\tan^{-1}\\dfrac43\\ne45^\\circ$ with the hypotenuse.)",
+      "Point-slope form through $(2,2)$: || $y-2=\\dfrac17(x-2)$, i.e. $x-7y+12=0$; and $y-2=-7(x-2)$, i.e. $7x+y-16=0$.",
+      "Verify: the two sides are perpendicular since $\\dfrac17\\times(-7)=-1$, as they must be at the right-angle vertex, and $(2,2)$ satisfies both equations."
+    ],
+    "answer": "$x-7y+12=0$ and $7x+y-16=0$ (the two sides through $(2,2)$)",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise 10.3 Q12 (Short Answer)",
+    "tags": [
+      "Angle between lines",
+      "Case work",
+      "Point-slope form"
+    ]
+  },
+  {
+    "id": "math-straight-lines-024",
+    "chapter": "Straight Lines",
+    "topic": "Distance of a point from a line",
+    "level": "Hard",
+    "prompt": "A variable line passes through a fixed point $P$. For every position of the variable line, the algebraic sum of the perpendiculars drawn from the points $(2,0)$, $(0,2)$ and $(1,1)$ on the line is zero. Find the coordinates of the point $P$.",
+    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
+    "steps": [
+      "Ushank Sir's method: write the variable line through the fixed point $P(x_1,y_1)$ with slope $m$: $y-y_1=m(x-x_1)$, i.e. $mx-y+(y_1-mx_1)=0$. Signed perpendicular distances from a point $(x_0,y_0)$ are $\\dfrac{mx_0-y_0+y_1-mx_1}{\\sqrt{m^2+1}}$ (same sign convention for all three points).",
+      "Algebraic sum zero means the numerators sum to zero: || $\\left[2m-0\\right]+\\left[0-2\\right]+\\left[m-1\\right]+3(y_1-mx_1)=0$, i.e. $(3-3x_1)m+(3y_1-3)=0$.",
+      "This must hold for every slope $m$ (the line is variable), so both coefficients vanish: $3-3x_1=0$ and $3y_1-3=0$, giving $x_1=1$, $y_1=1$.",
+      "Check the vertical case separately: line $x=x_1$ has signed distances $(2-x_1)+(0-x_1)+(1-x_1)=3-3x_1=0$, again giving $x_1=1$, consistent with $P(1,1)$. Note the sum is algebraic (signed); with absolute lengths the conclusion would not follow."
+    ],
+    "answer": "$P=(1,1)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise 10.3 Q14 (Long Answer)",
+    "tags": [
+      "Perpendicular distance",
+      "Fixed point",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-025",
+    "chapter": "Straight Lines",
+    "topic": "Distance of a point from a line",
+    "level": "Hard",
+    "prompt": "Find the equations of the lines through the point of intersection of the lines $x-y+1=0$ and $2x-3y+5=0$ and whose distance from the point $(3,2)$ is $\\dfrac75$.",
+    "formula": "$d=\\dfrac{|Ax_1+By_1+C|}{\\sqrt{A^2+B^2}}$",
+    "steps": [
+      "Ushank Sir's method: first find the intersection point. From $x-y+1=0$, $x=y-1$; substituting in $2x-3y+5=0$ gives $2y-2-3y+5=0$, so $y=3$ and $x=2$. The lines pass through $(2,3)$.",
+      "Check the vertical line $x=2$ separately: its distance from $(3,2)$ is $1\\ne\\dfrac75$, so it is rejected and every required line has a slope $m$: $y-3=m(x-2)$, i.e. $mx-y+(3-2m)=0$.",
+      "Distance from $(3,2)$ equals $\\dfrac75$: || $\\dfrac{|3m-2+3-2m|}{\\sqrt{m^2+1}}=\\dfrac75\\ \\Longrightarrow\\ 25(m+1)^2=49(m^2+1)$",
+      "Simplifying: $24m^2-50m+24=0$, i.e. $12m^2-25m+12=(3m-4)(4m-3)=0$, so $m=\\dfrac43$ or $m=\\dfrac34$.",
+      "The lines are $y-3=\\dfrac43(x-2)$ and $y-3=\\dfrac34(x-2)$, i.e. || $4x-3y+1=0$ and $3x-4y+6=0$.",
+      "Verify: distance from $(3,2)$ to the first is $\\dfrac{|12-6+1|}{5}=\\dfrac75$; to the second $\\dfrac{|9-8+6|}{5}=\\dfrac75$. Correct."
+    ],
+    "answer": "$4x-3y+1=0$ and $3x-4y+6=0$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise 10.3 Q18 (Long Answer)",
+    "tags": [
+      "Intersection of lines",
+      "Perpendicular distance",
+      "Quadratic",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-026",
+    "chapter": "Straight Lines",
+    "topic": "Locus",
+    "level": "Medium",
+    "prompt": "If the sum of the distances of a moving point in a plane from the axes is $1$, then find the locus of the point.",
+    "steps": [
+      "Ushank Sir's method for locus: let the moving point be $P(x,y)$. Its distance from the $y$-axis is $|x|$ and from the $x$-axis is $|y|$.",
+      "The condition is therefore || $|x|+|y|=1$",
+      "Removing the moduli quadrant by quadrant: in the first quadrant $x+y=1$; second $-x+y=1$; third $-x-y=1$; fourth $x-y=1$, each restricted to its quadrant.",
+      "Together these are the four sides of the square with vertices $(1,0)$, $(0,1)$, $(-1,0)$ and $(0,-1)$. Verify: the mid-point $\\left(\\dfrac12,\\dfrac12\\right)$ of the first side has distance sum $\\dfrac12+\\dfrac12=1$. Correct."
+    ],
+    "answer": "$|x|+|y|=1$, the four sides of the square with vertices $(1,0),(0,1),(-1,0),(0,-1)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise 10.3 Q19 (Long Answer)",
+    "tags": [
+      "Locus",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-027",
+    "chapter": "Straight Lines",
+    "topic": "Centroid",
+    "level": "Hard",
+    "prompt": "One vertex of the equilateral triangle with centroid at the origin and one side as $x+y-2=0$ is to be found. Find that vertex.",
+    "steps": [
+      "Ushank Sir's method: let the required vertex be $A(h,k)$ and let $D$ be the mid-point of the opposite side $x+y-2=0$. The centroid $G$ divides the median $AD$ in the ratio $2:1$, so with $G$ at the origin: || $(0,0)=\\left(\\dfrac{h+2\\alpha}{3},\\dfrac{k+2\\beta}{3}\\right)$ where $D=(\\alpha,\\beta)$, giving $\\alpha=-\\dfrac{h}{2}$, $\\beta=-\\dfrac{k}{2}$.",
+      "$D$ lies on the side: $-\\dfrac{h}{2}-\\dfrac{k}{2}-2=0$, i.e. $h+k=-4$.",
+      "In an equilateral triangle the median $AD$ is perpendicular to the side. The side has slope $-1$, so $AD$ has slope $1$. Slope of $AD$ is $\\dfrac{\\beta-k}{\\alpha-h}=\\dfrac{-3k/2}{-3h/2}=\\dfrac{k}{h}$ (note $h\\ne0$, else $AD$ would be vertical, not slope $1$). Hence $\\dfrac{k}{h}=1$, i.e. $k=h$.",
+      "With $h+k=-4$ and $k=h$: $h=k=-2$.",
+      "Verify: $D=(1,1)$ lies on $x+y-2=0$; centroid of $A(-2,-2)$ with side mid-point $(1,1)$ is $\\left(\\dfrac{-2+2}{3},\\dfrac{-2+2}{3}\\right)=(0,0)$; distance from $A$ to the side is $\\dfrac{|-2-2-2|}{\\sqrt2}=3\\sqrt2$, and the side length from the altitude of an equilateral triangle is $\\dfrac{2}{\\sqrt3}\\times3\\sqrt2=2\\sqrt6$, consistent."
+    ],
+    "answer": "$(-2,-2)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise 10.3 Q41 (Objective Type, options removed)",
+    "tags": [
+      "Centroid",
+      "Perpendicular slopes",
+      "Mid-point formula"
+    ]
+  },
+  {
+    "id": "math-straight-lines-028",
+    "chapter": "Straight Lines",
+    "topic": "Fixed point",
+    "level": "Medium",
+    "prompt": "If $a$, $b$, $c$ are in A.P., then the straight lines $ax+by+c=0$ will always pass through which fixed point?",
+    "steps": [
+      "Ushank Sir's method: use the A.P. condition to eliminate one coefficient. $a,b,c$ in A.P. means $a+c=2b$, i.e. $c=2b-a$.",
+      "Substituting: $ax+by+2b-a=0$, i.e. || $a(x-1)+b(y+2)=0$",
+      "This is satisfied for all $a,b$ when $x-1=0$ and $y+2=0$, i.e. at $(1,-2)$ (provided the line is genuine, i.e. $a,b$ not both zero).",
+      "Verify: at $(1,-2)$, $ax+by+c=a-2b+c=0$ exactly because $a+c=2b$. Correct."
+    ],
+    "answer": "$(1,-2)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise 10.3 Q42 (Fill in the Blank)",
+    "tags": [
+      "Fixed point",
+      "Arithmetic progression"
+    ]
+  }
+]

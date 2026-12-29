@@ -1,0 +1,739 @@
+[
+  {
+    "id": "math-limits-and-derivatives-001",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Hard",
+    "prompt": "Find the derivative of $f(x)=x\\sin x$ from first principle.",
+    "steps": [
+      "First principle: $f'(x)=\\lim_{h\\to0}\\frac{(x+h)\\sin(x+h)-x\\sin x}{h}$||Use $\\sin(x+h)=\\sin x\\cos h+\\cos x\\sin h$, exactly as on the board.",
+      "Numerator $=(x+h)(\\sin x\\cos h+\\cos x\\sin h)-x\\sin x$||$=x\\sin x(\\cos h-1)+x\\cos x\\sin h+h\\sin x\\cos h+h\\cos x\\sin h$.",
+      "Divide by $h$: $f'(x)=\\lim_{h\\to0}\\left[x\\sin x\\cdot\\frac{\\cos h-1}{h}+x\\cos x\\cdot\\frac{\\sin h}{h}+\\sin x\\cos h+\\cos x\\sin h\\right]$.",
+      "Standard limits: $\\frac{\\cos h-1}{h}\\to0$, $\\frac{\\sin h}{h}\\to1$, $\\cos h\\to1$, $\\sin h\\to0$.||So $f'(x)=0+x\\cos x+\\sin x+0$."
+    ],
+    "answer": "$f'(x)=x\\cos x+\\sin x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 33, first principle example $f(x)=x\\sin x$ (last slide)",
+    "tags": [
+      "First principle",
+      "Standard trig limits",
+      "Product form"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-002",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Hard",
+    "prompt": "Find the derivative of $f(x)=\\sec x$ from first principle, stating where it is defined.",
+    "steps": [
+      "$f$ is defined where $\\cos x\\ne0$. First principle: $f'(x)=\\lim_{h\\to0}\\frac{\\sec(x+h)-\\sec x}{h}=\\lim_{h\\to0}\\frac{1}{h}\\left(\\frac{1}{\\cos(x+h)}-\\frac{1}{\\cos x}\\right)$.",
+      "$=\\lim_{h\\to0}\\frac{\\cos x-\\cos(x+h)}{h\\cos(x+h)\\cos x}$||Use $\\cos C-\\cos D=-2\\sin\\frac{C+D}{2}\\sin\\frac{C-D}{2}$: numerator $=-2\\sin\\frac{2x+h}{2}\\sin\\frac{-h}{2}=2\\sin\\frac{2x+h}{2}\\sin\\frac{h}{2}$.",
+      "$f'(x)=\\lim_{h\\to0}\\frac{\\sin\\frac{2x+h}{2}}{\\cos(x+h)\\cos x}\\cdot\\frac{\\sin(h/2)}{h/2}$ since $\\frac{2\\sin(h/2)}{h}=\\frac{\\sin(h/2)}{h/2}\\to1$.",
+      "As $h\\to0$: $\\sin\\frac{2x+h}{2}\\to\\sin x$ and $\\cos(x+h)\\to\\cos x$.||$f'(x)=\\frac{\\sin x}{\\cos^2x}=\\sec x\\tan x$, for $\\cos x\\ne0$."
+    ],
+    "answer": "$f'(x)=\\sec x\\tan x\\ (\\cos x\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 31, first principle example 10, $f(x)=\\sec x$",
+    "tags": [
+      "First principle",
+      "Domain check",
+      "Standard trig limits"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-003",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Medium",
+    "prompt": "Find the derivative of $f(x)=\\tan x$ from first principle, stating where it is defined.",
+    "steps": [
+      "Defined where $\\cos x\\ne0$. $f'(x)=\\lim_{h\\to0}\\frac{\\tan(x+h)-\\tan x}{h}=\\lim_{h\\to0}\\frac{1}{h}\\left(\\frac{\\sin(x+h)}{\\cos(x+h)}-\\frac{\\sin x}{\\cos x}\\right)$.",
+      "Numerator over common denominator: $\\sin(x+h)\\cos x-\\cos(x+h)\\sin x=\\sin((x+h)-x)=\\sin h$.||So $f'(x)=\\lim_{h\\to0}\\frac{\\sin h}{h\\cos(x+h)\\cos x}$.",
+      "$\\frac{\\sin h}{h}\\to1$ and $\\cos(x+h)\\to\\cos x$, giving $f'(x)=\\frac{1}{\\cos^2x}=\\sec^2x$."
+    ],
+    "answer": "$f'(x)=\\sec^2x\\ (\\cos x\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 32, first principle example 11, $f(x)=\\tan x$",
+    "tags": [
+      "First principle",
+      "Domain check",
+      "Standard trig limits"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-004",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Medium",
+    "prompt": "Find the derivative of $f(x)=\\frac{2x+1}{x-1}$ from first principle, stating where it is defined.",
+    "steps": [
+      "Defined for $x\\ne1$. $f'(x)=\\lim_{h\\to0}\\frac{1}{h}\\left(\\frac{2(x+h)+1}{x+h-1}-\\frac{2x+1}{x-1}\\right)$.",
+      "Combine: numerator $=(2x+2h+1)(x-1)-(2x+1)(x+h-1)$ over $(x+h-1)(x-1)$, all divided by $h$.||Expanding, every term cancels except $-3h$: numerator $=-3h$.",
+      "$f'(x)=\\lim_{h\\to0}\\frac{-3h}{h(x+h-1)(x-1)}=\\lim_{h\\to0}\\frac{-3}{(x+h-1)(x-1)}=\\frac{-3}{(x-1)^2}$, for $x\\ne1$."
+    ],
+    "answer": "$f'(x)=\\frac{-3}{(x-1)^2}\\ (x\\ne1)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 29, first principle example 8, $f(x)=(2x+1)/(x-1)$",
+    "tags": [
+      "First principle",
+      "Domain check",
+      "Rational function"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-005",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Medium",
+    "prompt": "Find the derivative of $f(x)=\\sqrt{x}$ from first principle, stating where the derivative exists.",
+    "steps": [
+      "$f'(x)=\\lim_{h\\to0}\\frac{\\sqrt{x+h}-\\sqrt{x}}{h}$. Rationalise the numerator: multiply top and bottom by $\\sqrt{x+h}+\\sqrt{x}$.",
+      "$f'(x)=\\lim_{h\\to0}\\frac{(x+h)-x}{h(\\sqrt{x+h}+\\sqrt{x})}=\\lim_{h\\to0}\\frac{h}{h(\\sqrt{x+h}+\\sqrt{x})}=\\lim_{h\\to0}\\frac{1}{\\sqrt{x+h}+\\sqrt{x}}$.",
+      "As $h\\to0$ this is $\\frac{1}{2\\sqrt{x}}$, which needs $x>0$ (at $x=0$ the difference quotient is unbounded, so no derivative there)."
+    ],
+    "answer": "$f'(x)=\\frac{1}{2\\sqrt{x}}\\ (x>0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 28, first principle example 7, $f(x)=\\sqrt{x}$",
+    "tags": [
+      "First principle",
+      "Rationalisation",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-006",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Medium",
+    "prompt": "Prove from first principle that the derivative of $f(x)=x^n$ is $nx^{n-1}$, where $n$ is a positive integer, using Ushank Sir's substitution.",
+    "steps": [
+      "$f'(x)=\\lim_{h\\to0}\\frac{(x+h)^n-x^n}{h}$. Put $x+h=\\theta$, so $h=\\theta-x$ and $h\\to0$ means $\\theta\\to x$, exactly as on the board.",
+      "$f'(x)=\\lim_{\\theta\\to x}\\frac{\\theta^n-x^n}{\\theta-x}$.",
+      "This is the standard algebraic limit $\\lim_{\\theta\\to x}\\frac{\\theta^n-x^n}{\\theta-x}=nx^{n-1}$.||Hence $f'(x)=nx^{n-1}$."
+    ],
+    "answer": "$f'(x)=nx^{n-1}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 27, first principle example 4, $f(x)=x^n$ with $x+h=\\theta$",
+    "tags": [
+      "First principle",
+      "Proving",
+      "Standard algebraic limit",
+      "Substitution"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-007",
+    "chapter": "Limits and Derivatives",
+    "topic": "Product and chain rule",
+    "level": "Hard",
+    "prompt": "Differentiate $y=(x+a)^m(x+b)^n$ with respect to $x$, where $a,b$ are constants and $m,n$ are integers. Give the answer in factorised form.",
+    "steps": [
+      "Product rule, $y=uv$: $\\frac{dy}{dx}=u\\frac{dv}{dx}+v\\frac{du}{dx}$ with $u=(x+a)^m$, $v=(x+b)^n$.",
+      "Chain step (power, power minus one, derivative of inside): $\\frac{du}{dx}=m(x+a)^{m-1}(1+0)$ and $\\frac{dv}{dx}=n(x+b)^{n-1}(1+0)$.",
+      "$\\frac{dy}{dx}=(x+a)^m\\cdot n(x+b)^{n-1}+(x+b)^n\\cdot m(x+a)^{m-1}$.",
+      "Take out $(x+a)^{m-1}(x+b)^{n-1}$: $\\frac{dy}{dx}=(x+a)^{m-1}(x+b)^{n-1}\\left[n(x+a)+m(x+b)\\right]$.",
+      "Domain: this holds wherever $y$ is defined; if $m\\le0$ then $x\\ne-a$, and if $n\\le0$ then $x\\ne-b$."
+    ],
+    "answer": "$\\frac{dy}{dx}=(x+a)^{m-1}(x+b)^{n-1}\\left[n(x+a)+m(x+b)\\right]$ (where defined)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 15, direct-formula example 26, $y=(x+a)^m(x+b)^n$",
+    "tags": [
+      "Product rule",
+      "Chain rule",
+      "Factorisation"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-008",
+    "chapter": "Limits and Derivatives",
+    "topic": "Product and chain rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=(x+3)^6(x-2)$ with respect to $x$ and factorise the answer.",
+    "steps": [
+      "Product rule: $\\frac{dy}{dx}=(x+3)^6\\frac{d}{dx}(x-2)+(x-2)\\frac{d}{dx}(x+3)^6$.",
+      "Chain step: $\\frac{d}{dx}(x+3)^6=6(x+3)^5(1+0)$, and $\\frac{d}{dx}(x-2)=1$.||So $\\frac{dy}{dx}=(x+3)^6+(x-2)\\cdot6(x+3)^5$.",
+      "Take out $(x+3)^5$: $\\frac{dy}{dx}=(x+3)^5\\left[(x+3)+6(x-2)\\right]=(x+3)^5(7x-9)$."
+    ],
+    "answer": "$\\frac{dy}{dx}=(x+3)^5(7x-9)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 13, direct-formula example 23, $y=(x+3)^6(x-2)$",
+    "tags": [
+      "Product rule",
+      "Chain rule",
+      "Factorisation"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-009",
+    "chapter": "Limits and Derivatives",
+    "topic": "Chain rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=5\\sqrt{3\\sin x+\\cos x}$ with respect to $x$, stating where the derivative exists.",
+    "steps": [
+      "Write $y=5(3\\sin x+\\cos x)^{1/2}$. Root formula with chain step: $\\frac{dy}{dx}=\\frac{5}{2\\sqrt{3\\sin x+\\cos x}}\\cdot\\frac{d}{dx}(3\\sin x+\\cos x)$.",
+      "Inside derivative: $3\\cos x-\\sin x$.||So $\\frac{dy}{dx}=\\frac{5(3\\cos x-\\sin x)}{2\\sqrt{3\\sin x+\\cos x}}=\\frac{15\\cos x-5\\sin x}{2\\sqrt{3\\sin x+\\cos x}}$.",
+      "This needs $3\\sin x+\\cos x>0$; where it equals $0$ the root is defined but the derivative is not."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{15\\cos x-5\\sin x}{2\\sqrt{3\\sin x+\\cos x}}\\ (3\\sin x+\\cos x>0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 11, direct-formula example 18, $y=5\\sqrt{3\\sin x+\\cos x}$",
+    "tags": [
+      "Chain rule",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-010",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Hard",
+    "prompt": "Differentiate $y=\\frac{x}{\\sin^n x}$ with respect to $x$, where $n$ is a positive integer, and simplify.",
+    "steps": [
+      "Quotient rule $\\left(\\frac{u}{v}\\right)'=\\frac{v u'-u v'}{v^2}$ with $u=x$, $v=\\sin^n x$, defined where $\\sin x\\ne0$.",
+      "Chain step: $v'=n\\sin^{n-1}x\\cdot\\cos x$ (power, power minus one, derivative of $\\sin x$).||$\\frac{dy}{dx}=\\frac{\\sin^n x\\cdot1-x\\cdot n\\sin^{n-1}x\\cos x}{\\sin^{2n}x}$.",
+      "Take out $\\sin^{n-1}x$ in the numerator and cancel: $\\frac{dy}{dx}=\\frac{\\sin x-nx\\cos x}{\\sin^{n+1}x}$."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{\\sin x-nx\\cos x}{\\sin^{n+1}x}\\ (\\sin x\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 25, common-doubts example 30, $y=x/\\sin^n x$ (same question as NCERT Miscellaneous Exercise Q30)",
+    "tags": [
+      "Quotient rule",
+      "Chain rule",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-011",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\frac{\\sin x+\\cos x}{\\sin x-\\cos x}$ with respect to $x$ and simplify fully.",
+    "steps": [
+      "Quotient rule with $u=\\sin x+\\cos x$, $v=\\sin x-\\cos x$; defined where $\\sin x\\ne\\cos x$.||$u'=\\cos x-\\sin x$, $v'=\\cos x+\\sin x$.",
+      "$\\frac{dy}{dx}=\\frac{(\\sin x-\\cos x)(\\cos x-\\sin x)-(\\sin x+\\cos x)(\\cos x+\\sin x)}{(\\sin x-\\cos x)^2}$.",
+      "Note $\\cos x-\\sin x=-(\\sin x-\\cos x)$, so numerator $=-(\\sin x-\\cos x)^2-(\\sin x+\\cos x)^2$||$=-(1-2\\sin x\\cos x)-(1+2\\sin x\\cos x)=-2$.",
+      "$\\frac{dy}{dx}=\\frac{-2}{(\\sin x-\\cos x)^2}$."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{-2}{(\\sin x-\\cos x)^2}\\ (\\sin x\\ne\\cos x)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 19, direct-formula example 32, $y=(\\sin x+\\cos x)/(\\sin x-\\cos x)$ (same question as NCERT Miscellaneous Exercise Q17)",
+    "tags": [
+      "Quotient rule",
+      "Trig identity",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-012",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of rational functions",
+    "level": "Medium",
+    "prompt": "Evaluate $\\lim_{x\\to3}\\frac{x^4-81}{2x^2-5x-3}$.",
+    "steps": [
+      "Direct substitution gives $\\frac{0}{0}$, so factorise. Numerator: $x^4-81=(x^2-9)(x^2+9)=(x-3)(x+3)(x^2+9)$.",
+      "Denominator: $2x^2-5x-3=(x-3)(2x+1)$.||For $x\\ne3$ the factor $(x-3)$ cancels: expression $=\\frac{(x+3)(x^2+9)}{2x+1}$.",
+      "Now substitute $x=3$: $\\frac{(6)(18)}{7}=\\frac{108}{7}$."
+    ],
+    "answer": "$\\frac{108}{7}$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.1, Q8",
+    "tags": [
+      "Factorisation",
+      "0/0 form"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-013",
+    "chapter": "Limits and Derivatives",
+    "topic": "Standard algebraic limit",
+    "level": "Medium",
+    "prompt": "Evaluate $\\lim_{z\\to1}\\frac{z^{1/3}-1}{z^{1/6}-1}$.",
+    "steps": [
+      "Substitution gives $\\frac{0}{0}$. Write $z^{1/3}=(z^{1/6})^2$, so numerator $=(z^{1/6})^2-1=(z^{1/6}-1)(z^{1/6}+1)$.",
+      "For $z>0$, $z\\ne1$ (so the real sixth root is defined), cancel $(z^{1/6}-1)$: expression $=z^{1/6}+1$.",
+      "As $z\\to1$, $z^{1/6}\\to1$, so the limit is $1+1=2$."
+    ],
+    "answer": "$2$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.1, Q10",
+    "tags": [
+      "Factorisation",
+      "Fractional powers"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-014",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of trigonometric functions",
+    "level": "Medium",
+    "prompt": "Evaluate $\\lim_{x\\to0}\\frac{\\cos 2x-1}{\\cos x-1}$.",
+    "steps": [
+      "Both parts tend to $0$. Use $\\cos2x=2\\cos^2x-1$, so $\\cos2x-1=2\\cos^2x-2=2(\\cos x-1)(\\cos x+1)$.",
+      "For $x$ near $0$, $x\\ne0$, $\\cos x-1\\ne0$, so cancel it: expression $=2(\\cos x+1)$.",
+      "As $x\\to0$, $\\cos x\\to1$, giving $2(2)=4$."
+    ],
+    "answer": "$4$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.1, Q17",
+    "tags": [
+      "Trig identity",
+      "Factorisation"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-015",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of trigonometric functions",
+    "level": "Medium",
+    "prompt": "Evaluate $\\lim_{x\\to0}\\frac{ax+x\\cos x}{b\\sin x}$, where $b\\ne0$.",
+    "steps": [
+      "Take out $x$ in the numerator: expression $=\\frac{x(a+\\cos x)}{b\\sin x}=\\frac{a+\\cos x}{b}\\cdot\\frac{x}{\\sin x}$.",
+      "Standard limit $\\frac{\\sin x}{x}\\to1$, so $\\frac{x}{\\sin x}\\to1$; also $\\cos x\\to1$.",
+      "Limit $=\\frac{a+1}{b}\\cdot1=\\frac{a+1}{b}$."
+    ],
+    "answer": "$\\frac{a+1}{b}$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.1, Q18",
+    "tags": [
+      "Standard trig limits"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-016",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of trigonometric functions",
+    "level": "Medium",
+    "prompt": "Evaluate $\\lim_{x\\to0}\\frac{\\sin(ax+bx)}{ax+\\sin bx}$, where $a,b,a+b\\ne0$.",
+    "steps": [
+      "Divide numerator and denominator by $x$: expression $=\\frac{\\sin((a+b)x)/x}{a+\\sin(bx)/x}$.",
+      "Write each part with the standard limit: $\\frac{\\sin((a+b)x)}{x}=(a+b)\\cdot\\frac{\\sin((a+b)x)}{(a+b)x}\\to a+b$, and $\\frac{\\sin bx}{x}=b\\cdot\\frac{\\sin bx}{bx}\\to b$.",
+      "So the limit is $\\frac{a+b}{a+b}=1$, using $a+b\\ne0$."
+    ],
+    "answer": "$1$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.1, Q20",
+    "tags": [
+      "Standard trig limits",
+      "Parameter condition"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-017",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of trigonometric functions",
+    "level": "Medium",
+    "prompt": "Evaluate $\\lim_{x\\to0}(\\operatorname{cosec}x-\\cot x)$.",
+    "steps": [
+      "Write in sine and cosine: $\\operatorname{cosec}x-\\cot x=\\frac{1}{\\sin x}-\\frac{\\cos x}{\\sin x}=\\frac{1-\\cos x}{\\sin x}$.",
+      "Use $1-\\cos x=2\\sin^2\\frac{x}{2}$ and $\\sin x=2\\sin\\frac{x}{2}\\cos\\frac{x}{2}$: expression $=\\frac{2\\sin^2(x/2)}{2\\sin(x/2)\\cos(x/2)}=\\tan\\frac{x}{2}$ for $x\\ne0$ near $0$.",
+      "As $x\\to0$, $\\tan\\frac{x}{2}\\to0$."
+    ],
+    "answer": "$0$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.1, Q21",
+    "tags": [
+      "Trig identity",
+      "Half-angle"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-018",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of trigonometric functions",
+    "level": "Hard",
+    "prompt": "Evaluate $\\lim_{x\\to\\pi/2}\\frac{\\tan 2x}{x-\\pi/2}$.",
+    "steps": [
+      "Put $x=\\frac{\\pi}{2}+h$, so $h\\to0$ and $2x=\\pi+2h$. Then $\\tan2x=\\tan(\\pi+2h)=\\tan2h$ since tangent has period $\\pi$.",
+      "Expression $=\\frac{\\tan2h}{h}=2\\cdot\\frac{\\tan2h}{2h}=2\\cdot\\frac{\\sin2h}{2h}\\cdot\\frac{1}{\\cos2h}$.",
+      "As $h\\to0$, $\\frac{\\sin2h}{2h}\\to1$ and $\\cos2h\\to1$, so the limit is $2$."
+    ],
+    "answer": "$2$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.1, Q22",
+    "tags": [
+      "Substitution",
+      "Standard trig limits",
+      "Periodicity"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-019",
+    "chapter": "Limits and Derivatives",
+    "topic": "One-sided limits",
+    "level": "Medium",
+    "prompt": "Suppose $f(x)=a+bx$ for $x<1$, $f(x)=4$ for $x=1$, and $f(x)=b-ax$ for $x>1$. If $\\lim_{x\\to1}f(x)=f(1)$, what are the possible values of $a$ and $b$?",
+    "steps": [
+      "Left-hand limit: $\\lim_{x\\to1^-}(a+bx)=a+b$. Right-hand limit: $\\lim_{x\\to1^+}(b-ax)=b-a$.",
+      "The limit exists and equals $f(1)=4$, so both one-sided limits equal $4$: $a+b=4$ and $b-a=4$.",
+      "Adding: $2b=8$, so $b=4$; then $a=0$."
+    ],
+    "answer": "$a=0,\\ b=4$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.1, Q28",
+    "tags": [
+      "One-sided limits",
+      "Piecewise function",
+      "Parameter condition"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-020",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of polynomials",
+    "level": "Hard",
+    "prompt": "Let $a_1,a_2,\\dots,a_n$ be fixed real numbers and $f(x)=(x-a_1)(x-a_2)\\cdots(x-a_n)$. What is $\\lim_{x\\to a_1}f(x)$? For $a\\ne a_1,a_2,\\dots,a_n$, compute $\\lim_{x\\to a_1}\\frac{f(x)}{x-a_1}$.",
+    "steps": [
+      "$f$ is a polynomial, so its limit at $a_1$ is its value there: $f(a_1)=0$ because the factor $(x-a_1)$ vanishes. So $\\lim_{x\\to a_1}f(x)=0$.",
+      "For $x\\ne a_1$, cancel the factor $(x-a_1)$: $\\frac{f(x)}{x-a_1}=(x-a_2)(x-a_3)\\cdots(x-a_n)$, again a polynomial.",
+      "Substitute $x=a_1$: limit $=(a_1-a_2)(a_1-a_3)\\cdots(a_1-a_n)$."
+    ],
+    "answer": "$0$ and $(a_1-a_2)(a_1-a_3)\\cdots(a_1-a_n)$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.1, Q29",
+    "tags": [
+      "Polynomial limit",
+      "Factorisation",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-021",
+    "chapter": "Limits and Derivatives",
+    "topic": "Algebra of limits",
+    "level": "Medium",
+    "prompt": "If $\\lim_{x\\to1}\\frac{f(x)-2}{x^2-1}=\\pi$, evaluate $\\lim_{x\\to1}f(x)$.",
+    "steps": [
+      "Write $f(x)-2=\\frac{f(x)-2}{x^2-1}\\cdot(x^2-1)$ for $x\\ne1$.",
+      "Take limits: $\\lim_{x\\to1}(f(x)-2)=\\pi\\cdot\\lim_{x\\to1}(x^2-1)=\\pi\\cdot0=0$, by the product rule for limits.",
+      "So $\\lim_{x\\to1}f(x)=2$. The value $\\pi$ does not survive because it is multiplied by a factor tending to $0$."
+    ],
+    "answer": "$2$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.1, Q31",
+    "tags": [
+      "Algebra of limits",
+      "Non-obvious first move"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-022",
+    "chapter": "Limits and Derivatives",
+    "topic": "Derivatives of polynomials",
+    "level": "Medium",
+    "prompt": "For $f(x)=\\frac{x^{100}}{100}+\\frac{x^{99}}{99}+\\cdots+\\frac{x^2}{2}+x+1$, prove that $f'(1)=100f'(0)$.",
+    "steps": [
+      "Differentiate term by term (power rule): $f'(x)=x^{99}+x^{98}+\\cdots+x+1$, since $\\frac{d}{dx}\\frac{x^k}{k}=x^{k-1}$ and the constant $1$ differentiates to $0$.",
+      "At $x=1$: $f'(1)=1+1+\\cdots+1$ with $100$ terms $=100$.",
+      "At $x=0$: every term with a positive power of $x$ vanishes, leaving $f'(0)=1$.||Hence $f'(1)=100=100f'(0)$."
+    ],
+    "answer": "$f'(1)=100,\\ f'(0)=1$, so $f'(1)=100f'(0)$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.2, Q5 (also Ushank slide 22, common doubts)",
+    "tags": [
+      "Proving",
+      "Power rule",
+      "Term-by-term"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-023",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Medium",
+    "prompt": "Find the derivative of $\\frac{x^n-a^n}{x-a}$ with respect to $x$, where $a$ is a constant and $n$ is a positive integer. State where it is valid.",
+    "steps": [
+      "Quotient rule with $u=x^n-a^n$, $v=x-a$; valid for $x\\ne a$. Here $a^n$ is a constant, so $u'=nx^{n-1}$ and $v'=1$.",
+      "$\\frac{d}{dx}\\left(\\frac{x^n-a^n}{x-a}\\right)=\\frac{(x-a)\\cdot nx^{n-1}-(x^n-a^n)\\cdot1}{(x-a)^2}$.",
+      "That is $\\frac{nx^n-nax^{n-1}-x^n+a^n}{(x-a)^2}=\\frac{(n-1)x^n-nax^{n-1}+a^n}{(x-a)^2}$, for $x\\ne a$."
+    ],
+    "answer": "$\\frac{(n-1)x^n-nax^{n-1}+a^n}{(x-a)^2}\\ (x\\ne a)$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 12.2, Q8 (also Ushank slide 23, common doubts)",
+    "tags": [
+      "Quotient rule",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-024",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Medium",
+    "prompt": "Find the derivative of $\\sin(x+1)$ from first principle.",
+    "steps": [
+      "Let $f(x)=\\sin(x+1)$. $f'(x)=\\lim_{h\\to0}\\frac{\\sin(x+1+h)-\\sin(x+1)}{h}$.",
+      "Use $\\sin C-\\sin D=2\\cos\\frac{C+D}{2}\\sin\\frac{C-D}{2}$: numerator $=2\\cos\\left(x+1+\\frac{h}{2}\\right)\\sin\\frac{h}{2}$.",
+      "$f'(x)=\\lim_{h\\to0}\\cos\\left(x+1+\\frac{h}{2}\\right)\\cdot\\frac{\\sin(h/2)}{h/2}=\\cos(x+1)\\cdot1$."
+    ],
+    "answer": "$\\cos(x+1)$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise, Q1(iii)",
+    "tags": [
+      "First principle",
+      "Standard trig limits"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-025",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\frac{\\sec x-1}{\\sec x+1}$ with respect to $x$ and simplify, stating where it is defined.",
+    "steps": [
+      "Defined where $\\cos x\\ne0$ and $\\sec x\\ne-1$. Quotient rule with $u=\\sec x-1$, $v=\\sec x+1$; $u'=v'=\\sec x\\tan x$.",
+      "$\\frac{dy}{dx}=\\frac{(\\sec x+1)\\sec x\\tan x-(\\sec x-1)\\sec x\\tan x}{(\\sec x+1)^2}=\\frac{2\\sec x\\tan x}{(\\sec x+1)^2}$.",
+      "Simplify with $\\sec x=1/\\cos x$: $\\frac{dy}{dx}=\\frac{2\\sin x}{(1+\\cos x)^2}$, valid wherever the original function is defined."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{2\\sec x\\tan x}{(\\sec x+1)^2}=\\frac{2\\sin x}{(1+\\cos x)^2}\\ (\\cos x\\ne0,\\ \\sec x\\ne-1)$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise, Q18",
+    "tags": [
+      "Quotient rule",
+      "Domain check",
+      "Simplification"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-026",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of rational functions",
+    "level": "Hard",
+    "prompt": "Evaluate $\\lim_{x\\to2}\\left(\\frac{1}{x-2}-\\frac{2(2x-3)}{x^3-3x^2+2x}\\right)$.",
+    "steps": [
+      "Each term alone blows up at $x=2$, so combine first. Denominator factorises: $x^3-3x^2+2x=x(x-1)(x-2)$.",
+      "Common denominator $x(x-1)(x-2)$: expression $=\\frac{x(x-1)-2(2x-3)}{x(x-1)(x-2)}=\\frac{x^2-5x+6}{x(x-1)(x-2)}$.",
+      "Numerator $=(x-2)(x-3)$; cancel $(x-2)$ for $x\\ne2$: $=\\frac{x-3}{x(x-1)}$.",
+      "Substitute $x=2$: $\\frac{-1}{2\\cdot1}=-\\frac{1}{2}$."
+    ],
+    "answer": "$-\\frac{1}{2}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.2 Solved Examples, Example 1 (Short Answer Type)",
+    "tags": [
+      "Factorisation",
+      "Combining fractions",
+      "0/0 form"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-027",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of trigonometric functions",
+    "level": "Hard",
+    "prompt": "Evaluate $\\lim_{x\\to0}\\frac{\\tan x-\\sin x}{x^3}$.",
+    "steps": [
+      "Write $\\tan x-\\sin x=\\frac{\\sin x}{\\cos x}-\\sin x=\\sin x\\cdot\\frac{1-\\cos x}{\\cos x}$.",
+      "Expression $=\\frac{\\sin x}{x}\\cdot\\frac{1-\\cos x}{x^2}\\cdot\\frac{1}{\\cos x}$.",
+      "Use $1-\\cos x=2\\sin^2\\frac{x}{2}$: $\\frac{1-\\cos x}{x^2}=\\frac{1}{2}\\left(\\frac{\\sin(x/2)}{x/2}\\right)^2\\to\\frac{1}{2}$.",
+      "With $\\frac{\\sin x}{x}\\to1$ and $\\cos x\\to1$, the limit is $1\\cdot\\frac{1}{2}\\cdot1=\\frac{1}{2}$."
+    ],
+    "answer": "$\\frac{1}{2}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.2 Solved Examples, Example 15 (Long Answer Type)",
+    "tags": [
+      "Standard trig limits",
+      "Half-angle"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-028",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of trigonometric functions",
+    "level": "Hard",
+    "prompt": "Evaluate $\\lim_{x\\to0}\\frac{\\cos ax-\\cos bx}{\\cos cx-1}$, where $c\\ne0$.",
+    "steps": [
+      "Use $\\cos C-\\cos D=-2\\sin\\frac{C+D}{2}\\sin\\frac{C-D}{2}$: numerator $=-2\\sin\\frac{(a+b)x}{2}\\sin\\frac{(a-b)x}{2}$.",
+      "Denominator: $\\cos cx-1=-2\\sin^2\\frac{cx}{2}$. The $-2$ cancels: expression $=\\frac{\\sin\\frac{(a+b)x}{2}\\sin\\frac{(a-b)x}{2}}{\\sin^2\\frac{cx}{2}}$.",
+      "Divide top and bottom to create standard limits: $=\\frac{(a+b)(a-b)}{c^2}\\cdot\\frac{\\sin\\frac{(a+b)x}{2}}{\\frac{(a+b)x}{2}}\\cdot\\frac{\\sin\\frac{(a-b)x}{2}}{\\frac{(a-b)x}{2}}\\Big/\\left(\\frac{\\sin\\frac{cx}{2}}{\\frac{cx}{2}}\\right)^2$ (if $a=\\pm b$ the numerator is identically $0$ and the formula still gives $0$).",
+      "Each standard-limit factor tends to $1$, so the limit is $\\frac{a^2-b^2}{c^2}$."
+    ],
+    "answer": "$\\frac{a^2-b^2}{c^2}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.2 Solved Examples, Example 17 (Long Answer Type)",
+    "tags": [
+      "Standard trig limits",
+      "Trig identity",
+      "Parameter condition"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-029",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Hard",
+    "prompt": "Find the derivative of $f(x)=\\sqrt{\\sin x}$ from first principle, stating where it exists.",
+    "steps": [
+      "Needs $\\sin x>0$ for the derivative (at $\\sin x=0$ the difference quotient is unbounded). $f'(x)=\\lim_{h\\to0}\\frac{\\sqrt{\\sin(x+h)}-\\sqrt{\\sin x}}{h}$.",
+      "Rationalise: multiply top and bottom by $\\sqrt{\\sin(x+h)}+\\sqrt{\\sin x}$: $f'(x)=\\lim_{h\\to0}\\frac{\\sin(x+h)-\\sin x}{h\\left(\\sqrt{\\sin(x+h)}+\\sqrt{\\sin x}\\right)}$.",
+      "Numerator $=2\\cos\\left(x+\\frac{h}{2}\\right)\\sin\\frac{h}{2}$, so $\\frac{\\sin(x+h)-\\sin x}{h}=\\cos\\left(x+\\frac{h}{2}\\right)\\cdot\\frac{\\sin(h/2)}{h/2}\\to\\cos x$.",
+      "Denominator factor tends to $2\\sqrt{\\sin x}$. Hence $f'(x)=\\frac{\\cos x}{2\\sqrt{\\sin x}}$, for $\\sin x>0$."
+    ],
+    "answer": "$f'(x)=\\frac{\\cos x}{2\\sqrt{\\sin x}}\\ (\\sin x>0)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.2 Solved Examples, Example 20 (Long Answer Type)",
+    "tags": [
+      "First principle",
+      "Rationalisation",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-030",
+    "chapter": "Limits and Derivatives",
+    "topic": "Standard algebraic limit",
+    "level": "Medium",
+    "prompt": "Evaluate $\\lim_{x\\to-3}\\frac{x^5+243}{x^3+27}$.",
+    "steps": [
+      "Write $243=3^5$ and $27=3^3$, and note $x\\to-3$: numerator $=x^5-(-3)^5$, denominator $=x^3-(-3)^3$.",
+      "Divide top and bottom by $(x-(-3))=(x+3)$: expression $=\\frac{(x^5-(-3)^5)/(x+3)}{(x^3-(-3)^3)/(x+3)}$.",
+      "Standard limit $\\lim_{x\\to a}\\frac{x^n-a^n}{x-a}=na^{n-1}$ with $a=-3$: top $\\to5(-3)^4=405$, bottom $\\to3(-3)^2=27$.",
+      "Limit $=\\frac{405}{27}=15$."
+    ],
+    "answer": "$15$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.3 Exercise, Short Answer Type Q12",
+    "tags": [
+      "Standard algebraic limit",
+      "Negative approach point"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-031",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of trigonometric functions",
+    "level": "Medium",
+    "prompt": "Evaluate $\\lim_{x\\to\\pi/6}\\frac{\\sqrt{3}\\sin x-\\cos x}{x-\\pi/6}$.",
+    "steps": [
+      "At $x=\\pi/6$: $\\sqrt{3}\\sin\\frac{\\pi}{6}-\\cos\\frac{\\pi}{6}=\\sqrt{3}\\cdot\\frac{1}{2}-\\frac{\\sqrt{3}}{2}=0$, so it is a $\\frac{0}{0}$ form. Put $x=\\frac{\\pi}{6}+h$, $h\\to0$.",
+      "Numerator: $\\sqrt{3}\\sin\\left(\\frac{\\pi}{6}+h\\right)-\\cos\\left(\\frac{\\pi}{6}+h\\right)=\\sqrt{3}\\left(\\frac{1}{2}\\cos h+\\frac{\\sqrt{3}}{2}\\sin h\\right)-\\left(\\frac{\\sqrt{3}}{2}\\cos h-\\frac{1}{2}\\sin h\\right)=2\\sin h$.",
+      "Expression $=\\frac{2\\sin h}{h}\\to2\\cdot1=2$."
+    ],
+    "answer": "$2$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.3 Exercise, Short Answer Type Q22",
+    "tags": [
+      "Substitution",
+      "Standard trig limits"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-032",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of trigonometric functions",
+    "level": "Hard",
+    "prompt": "Evaluate $\\lim_{x\\to a}\\frac{\\sin x-\\sin a}{\\sqrt{x}-\\sqrt{a}}$, where $a>0$.",
+    "steps": [
+      "Multiply numerator and denominator by $\\sqrt{x}+\\sqrt{a}$: denominator becomes $x-a$. Expression $=\\frac{(\\sin x-\\sin a)(\\sqrt{x}+\\sqrt{a})}{x-a}$.",
+      "Use $\\sin x-\\sin a=2\\cos\\frac{x+a}{2}\\sin\\frac{x-a}{2}$: $\\frac{\\sin x-\\sin a}{x-a}=\\cos\\frac{x+a}{2}\\cdot\\frac{\\sin\\frac{x-a}{2}}{\\frac{x-a}{2}}\\to\\cos a\\cdot1$.",
+      "And $\\sqrt{x}+\\sqrt{a}\\to2\\sqrt{a}$. So the limit is $2\\sqrt{a}\\cos a$."
+    ],
+    "answer": "$2\\sqrt{a}\\cos a\\ (a>0)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.3 Exercise, Short Answer Type Q24",
+    "tags": [
+      "Rationalisation",
+      "Standard trig limits",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-033",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Hard",
+    "prompt": "Differentiate $\\cos(x^2+1)$ with respect to $x$ using first principle.",
+    "steps": [
+      "Let $f(x)=\\cos(x^2+1)$. $f'(x)=\\lim_{h\\to0}\\frac{\\cos((x+h)^2+1)-\\cos(x^2+1)}{h}$.",
+      "Use $\\cos C-\\cos D=-2\\sin\\frac{C+D}{2}\\sin\\frac{C-D}{2}$ with $C=(x+h)^2+1$, $D=x^2+1$: $\\frac{C+D}{2}=x^2+xh+\\frac{h^2}{2}+1$ and $\\frac{C-D}{2}=xh+\\frac{h^2}{2}=\\frac{h(2x+h)}{2}$.",
+      "$f'(x)=\\lim_{h\\to0}\\left[-\\sin\\left(x^2+xh+\\frac{h^2}{2}+1\\right)\\cdot\\frac{\\sin\\frac{h(2x+h)}{2}}{\\frac{h(2x+h)}{2}}\\cdot(2x+h)\\right]$.",
+      "As $h\\to0$ the sine-ratio tends to $1$, giving $f'(x)=-2x\\sin(x^2+1)$."
+    ],
+    "answer": "$-2x\\sin(x^2+1)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.3 Exercise, Long Answer Type Q43",
+    "tags": [
+      "First principle",
+      "Chain form",
+      "Standard trig limits"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-034",
+    "chapter": "Limits and Derivatives",
+    "topic": "Derivative as a limit",
+    "level": "Hard",
+    "prompt": "Evaluate $\\lim_{y\\to0}\\frac{(x+y)\\sec(x+y)-x\\sec x}{y}$, where $\\cos x\\ne0$.",
+    "steps": [
+      "Recognise the form: with $f(t)=t\\sec t$, the expression is $\\frac{f(x+y)-f(x)}{y}$, which is exactly the first-principle definition of $f'(x)$ with $y$ in place of $h$.",
+      "So the limit equals $f'(x)$. Differentiate by the product rule: $f'(t)=t\\cdot\\sec t\\tan t+\\sec t\\cdot1$.",
+      "At $t=x$: limit $=x\\sec x\\tan x+\\sec x=\\sec x\\,(x\\tan x+1)$."
+    ],
+    "answer": "$\\sec x\\,(x\\tan x+1)\\ (\\cos x\\ne0)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.3 Exercise, Long Answer Type Q47",
+    "tags": [
+      "Derivative recognition",
+      "Product rule",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-035",
+    "chapter": "Limits and Derivatives",
+    "topic": "One-sided limits",
+    "level": "Medium",
+    "prompt": "Show that $\\lim_{x\\to4}\\frac{|x-4|}{x-4}$ does not exist.",
+    "steps": [
+      "For $x>4$, $|x-4|=x-4$, so the expression equals $1$; right-hand limit $=1$.",
+      "For $x<4$, $|x-4|=-(x-4)$, so the expression equals $-1$; left-hand limit $=-1$.",
+      "The one-sided limits differ, so the two-sided limit does not exist."
+    ],
+    "answer": "Does not exist (LHL $=-1$, RHL $=1$)",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.3 Exercise, Long Answer Type Q51",
+    "tags": [
+      "One-sided limits",
+      "Modulus",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-036",
+    "chapter": "Limits and Derivatives",
+    "topic": "Limits of trigonometric functions",
+    "level": "Medium",
+    "prompt": "Let $f(x)=\\frac{k\\cos x}{\\pi-2x}$ for $x\\ne\\pi/2$ and $f(\\pi/2)=3$. If $\\lim_{x\\to\\pi/2}f(x)=f(\\pi/2)$, find $k$.",
+    "steps": [
+      "Put $x=\\frac{\\pi}{2}-h$, $h\\to0$. Then $\\cos x=\\cos\\left(\\frac{\\pi}{2}-h\\right)=\\sin h$ and $\\pi-2x=2h$.",
+      "$\\lim_{x\\to\\pi/2}f(x)=\\lim_{h\\to0}\\frac{k\\sin h}{2h}=\\frac{k}{2}\\cdot1=\\frac{k}{2}$.",
+      "Set equal to $f(\\pi/2)=3$: $\\frac{k}{2}=3$, so $k=6$."
+    ],
+    "answer": "$k=6$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.3 Exercise, Long Answer Type Q52",
+    "tags": [
+      "Substitution",
+      "Standard trig limits",
+      "Parameter condition"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-037",
+    "chapter": "Limits and Derivatives",
+    "topic": "Derivatives of polynomials",
+    "level": "Medium",
+    "prompt": "If $f(x)=1-x+x^2-x^3+\\cdots-x^{99}+x^{100}$, find $f'(1)$.",
+    "steps": [
+      "Differentiate term by term: $f'(x)=-1+2x-3x^2+4x^3-\\cdots-99x^{98}+100x^{99}$.",
+      "At $x=1$: $f'(1)=-1+2-3+4-\\cdots-99+100$.",
+      "Pair consecutive terms: $(-1+2)+(-3+4)+\\cdots+(-99+100)=1+1+\\cdots+1$ with $50$ pairs $=50$."
+    ],
+    "answer": "$50$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "13.3 Exercise, Objective Type Q76 (asked as evaluate, not MCQ)",
+    "tags": [
+      "Power rule",
+      "Pairing terms"
+    ]
+  }
+]

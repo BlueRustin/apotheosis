@@ -1,0 +1,583 @@
+[
+  {
+    "id": "math-conic-sections-001",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Medium",
+    "prompt": "Find the equation of the circle passing through the points $(4,1)$ and $(6,5)$ and whose centre is on the line $4x+y=16$.",
+    "formula": "$(x-h)^2+(y-k)^2=r^2$",
+    "steps": [
+      "Ushank Sir's method: take centre $(h,k)$ in $(x-h)^2+(y-k)^2=r^2$ and use both points.||$(4-h)^2+(1-k)^2=r^2$ and $(6-h)^2+(5-k)^2=r^2$",
+      "Equate the two values of $r^2$; the squares in $h,k$ cancel.||$(4-h)^2+(1-k)^2=(6-h)^2+(5-k)^2\\Rightarrow h+2k=11$",
+      "The centre also lies on $4x+y=16$, so $4h+k=16$. Solving with $h+2k=11$ gives $h=3,\\ k=4$.",
+      "Now $r^2=(4-3)^2+(1-4)^2=10$. Verify with $(6,5)$: $(6-3)^2+(5-4)^2=10$.||$(x-3)^2+(y-4)^2=10$"
+    ],
+    "answer": "$(x-3)^2+(y-4)^2=10$, i.e. $x^2+y^2-6x-8y+15=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.10 (also NCERT Exercise 10.1 Q10)",
+    "tags": [
+      "Centre-radius form",
+      "Equidistant centre",
+      "Simultaneous equations"
+    ]
+  },
+  {
+    "id": "math-conic-sections-002",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Medium",
+    "prompt": "Find the equation of the circle with radius $5$ whose centre lies on the $x$-axis and which passes through the point $(2,3)$.",
+    "formula": "",
+    "steps": [
+      "Centre on the $x$-axis means centre $(h,0)$; use $(x-h)^2+y^2=5^2$.",
+      "Passing through $(2,3)$: $(2-h)^2+3^2=25$, so $(2-h)^2=16$.",
+      "Keep both signs: $2-h=\\pm4$, giving $h=-2$ or $h=6$. Both centres are at distance $5$ from $(2,3)$, so both circles are valid."
+    ],
+    "answer": "$(x+2)^2+y^2=25$ or $(x-6)^2+y^2=25$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.11 (also NCERT Exercise 10.1 Q12)",
+    "tags": [
+      "Centre-radius form",
+      "Case work",
+      "Rejected roots check"
+    ]
+  },
+  {
+    "id": "math-conic-sections-003",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Medium",
+    "prompt": "Find the equation of the circle passing through $(0,0)$ and making intercepts $a$ and $b$ on the coordinate axes, where $a,b\\ne0$.",
+    "formula": "",
+    "steps": [
+      "Intercepts $a,b$ mean the circle also passes through $(a,0)$ and $(0,b)$. Take centre $(h,k)$ in $(x-h)^2+(y-k)^2=r^2$.",
+      "Through $(0,0)$: $h^2+k^2=r^2$. Through $(a,0)$: $(a-h)^2+k^2=r^2$, so $a^2-2ah=0$ and $h=\\frac a2$ (using $a\\ne0$).",
+      "Similarly through $(0,b)$ gives $k=\\frac b2$. Hence centre is $\\left(\\frac a2,\\frac b2\\right)$ and $r^2=\\frac{a^2+b^2}{4}$.",
+      "Expand and verify all three points satisfy it.||$\\left(x-\\frac a2\\right)^2+\\left(y-\\frac b2\\right)^2=\\frac{a^2+b^2}{4}$"
+    ],
+    "answer": "$x^2+y^2-ax-by=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.12 (also NCERT Exercise 10.1 Q13)",
+    "tags": [
+      "Centre-radius form",
+      "Intercepts",
+      "General parameters"
+    ]
+  },
+  {
+    "id": "math-conic-sections-004",
+    "chapter": "Conic Sections",
+    "topic": "Ellipse",
+    "level": "Medium",
+    "prompt": "Find the equation of the ellipse with centre at $(0,0)$, major axis on the $y$-axis and passing through the points $(3,2)$ and $(1,6)$.",
+    "formula": "",
+    "steps": [
+      "Major axis on the $y$-axis: Ushank Sir's vertical form $\\frac{x^2}{b^2}+\\frac{y^2}{a^2}=1$, $a>b$.",
+      "Through $(3,2)$ and $(1,6)$: $\\frac{9}{b^2}+\\frac{4}{a^2}=1$ and $\\frac{1}{b^2}+\\frac{36}{a^2}=1$.",
+      "Multiply the first equation by $9$ and subtract the second to eliminate $\\frac1{a^2}$: $\\frac{80}{b^2}=8$, so $b^2=10$.",
+      "Then $\\frac{9}{10}+\\frac{4}{a^2}=1$ gives $a^2=40$. Check $a>b$ and verify $(1,6)$: $\\frac1{10}+\\frac{36}{40}=1$."
+    ],
+    "answer": "$\\frac{x^2}{10}+\\frac{y^2}{40}=1$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.32 (also NCERT Exercise 10.3 Q19)",
+    "tags": [
+      "Vertical ellipse",
+      "Two-point substitution",
+      "Elimination"
+    ]
+  },
+  {
+    "id": "math-conic-sections-005",
+    "chapter": "Conic Sections",
+    "topic": "Hyperbola",
+    "level": "Hard",
+    "prompt": "Find the equation of the hyperbola with foci $(0,\\pm\\sqrt{10})$ passing through $(2,3)$.",
+    "formula": "",
+    "steps": [
+      "Foci on the $y$-axis: $\\frac{y^2}{a^2}-\\frac{x^2}{b^2}=1$, with Ushank Sir's relation $a^2+b^2=c^2=10$.",
+      "Through $(2,3)$: $\\frac{9}{a^2}-\\frac{4}{b^2}=1$. Put $b^2=10-a^2$.||$\\frac{9}{a^2}-\\frac{4}{10-a^2}=1$",
+      "Clear denominators: $9(10-a^2)-4a^2=a^2(10-a^2)$, i.e. $a^4-23a^2+90=0$, so $(a^2-5)(a^2-18)=0$.",
+      "Reject $a^2=18$ because then $b^2=10-18<0$. Hence $a^2=5,\\ b^2=5$. Verify: $\\frac95-\\frac45=1$."
+    ],
+    "answer": "$\\frac{y^2}{5}-\\frac{x^2}{5}=1$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.41 (also NCERT Exercise 10.4 Q15)",
+    "tags": [
+      "Vertical hyperbola",
+      "ae equals c",
+      "Quadratic in a squared",
+      "Rejected root"
+    ]
+  },
+  {
+    "id": "math-conic-sections-006",
+    "chapter": "Conic Sections",
+    "topic": "Parabola",
+    "level": "Medium",
+    "prompt": "An arch is in the form of a parabola with its axis vertical. The arch is $10$ m high and $5$ m wide at the base. How wide is it $2$ m from the vertex of the parabola?",
+    "formula": "",
+    "steps": [
+      "Vertex at the origin, axis vertical: $x^2=4ay$.",
+      "At the base, height $10$ m and half-width $\\frac52$ m, so $\\left(\\frac52,10\\right)$ lies on it: $\\frac{25}{4}=40a$, giving $a=\\frac{5}{32}$ and $x^2=\\frac58y$.",
+      "At $y=2$: $x^2=\\frac54$, so half-width $|x|=\\frac{\\sqrt5}{2}$ m. Full width is $2|x|=\\sqrt5$ m $\\approx2.24$ m."
+    ],
+    "answer": "$\\sqrt5$ m, approximately $2.24$ m",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.43 (also NCERT Miscellaneous Exercise Q2)",
+    "tags": [
+      "Parabola modelling",
+      "Standard form",
+      "Half-width"
+    ]
+  },
+  {
+    "id": "math-conic-sections-007",
+    "chapter": "Conic Sections",
+    "topic": "Ellipse",
+    "level": "Medium",
+    "prompt": "An arch is in the form of a semi-ellipse. It is $8$ m wide and $2$ m high at the centre. Find the height of the arch at a point $1.5$ m from one end.",
+    "formula": "",
+    "steps": [
+      "Centre at the origin, major axis horizontal: semi-major axis $4$ m, semi-minor axis $2$ m, so $\\frac{x^2}{16}+\\frac{y^2}{4}=1$ with $y\\ge0$.",
+      "A point $1.5$ m from one end has $x=4-1.5=2.5$ m from the centre. Let its height be $h$.",
+      "$\\frac{(2.5)^2}{16}+\\frac{h^2}{4}=1\\Rightarrow\\frac{h^2}{4}=1-\\frac{25}{64}=\\frac{39}{64}$, so $h^2=\\frac{39}{16}$ and $h=\\frac{\\sqrt{39}}{4}$ m (positive root, height)."
+    ],
+    "answer": "$\\frac{\\sqrt{39}}{4}$ m, approximately $1.56$ m",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.44 (also NCERT Miscellaneous Exercise Q4)",
+    "tags": [
+      "Ellipse modelling",
+      "Standard form",
+      "Positive root"
+    ]
+  },
+  {
+    "id": "math-conic-sections-008",
+    "chapter": "Conic Sections",
+    "topic": "Parabola",
+    "level": "Medium",
+    "prompt": "The cable of a uniformly loaded suspension bridge hangs in the form of a parabola. The roadway, which is horizontal and $100$ m long, is supported by vertical wires attached to the cable, the longest wire being $30$ m and the shortest being $6$ m. Find the length of a supporting wire attached to the roadway $18$ m from the middle.",
+    "formula": "",
+    "steps": [
+      "Put the vertex of the cable at the origin with axis vertical: $x^2=4ay$. The shortest wire ($6$ m) is at the middle.",
+      "At an end, $x=50$ m and the cable is $30-6=24$ m above the vertex, so $(50,24)$ lies on the parabola: $2500=96a$.",
+      "At $x=18$: $y=\\frac{18^2}{4a}=\\frac{324\\times24}{2500}=3.1104$ m above the vertex.",
+      "Add the shortest wire: wire length $=6+3.1104=9.1104$ m $\\approx9.11$ m."
+    ],
+    "answer": "Approximately $9.11$ m",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.46 (also NCERT Miscellaneous Exercise Q3)",
+    "tags": [
+      "Parabola modelling",
+      "Standard form",
+      "Offset from vertex"
+    ]
+  },
+  {
+    "id": "math-conic-sections-009",
+    "chapter": "Conic Sections",
+    "topic": "Hyperbola",
+    "level": "Medium",
+    "prompt": "Find the equation of the hyperbola with foci $(\\pm3\\sqrt5,0)$ and latus rectum of length $8$.",
+    "formula": "$\\frac{2b^2}{a}$",
+    "steps": [
+      "Foci on the $x$-axis: $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ with $c=3\\sqrt5$, so $a^2+b^2=45$ (Ushank Sir's $ae=c=\\sqrt{a^2+b^2}$).",
+      "Latus rectum $\\frac{2b^2}{a}=8$ gives $b^2=4a$.",
+      "Substitute: $a^2+4a=45$, i.e. $a^2+4a-45=0$, so $a=5$ or $a=-9$. Reject $a<0$; then $b^2=20$.",
+      "Verify $c=\\sqrt{25+20}=3\\sqrt5$ and latus rectum $=\\frac{40}{5}=8$."
+    ],
+    "answer": "$\\frac{x^2}{25}-\\frac{y^2}{20}=1$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 10.4 Q12",
+    "tags": [
+      "Hyperbola latus rectum",
+      "Quadratic in a",
+      "Rejected root"
+    ]
+  },
+  {
+    "id": "math-conic-sections-010",
+    "chapter": "Conic Sections",
+    "topic": "Ellipse",
+    "level": "Hard",
+    "prompt": "A rod of length $12$ cm moves with its ends always touching the coordinate axes. Determine the equation of the locus of a point $P$ on the rod, which is $3$ cm from the end in contact with the $x$-axis.",
+    "formula": "$\\cos^2\\theta+\\sin^2\\theta=1$",
+    "steps": [
+      "Let the rod make angle $\\theta$ with the $x$-axis. Its ends are $A(12\\cos\\theta,0)$ and $B(0,12\\sin\\theta)$.",
+      "$P$ is $3$ cm from $A$ along a $12$ cm rod, so $P=A+\\frac14(B-A)=(9\\cos\\theta,\\,3\\sin\\theta)$.",
+      "Write $x=9\\cos\\theta,\\ y=3\\sin\\theta$. Then $\\frac{x^2}{81}+\\frac{y^2}{9}=\\cos^2\\theta+\\sin^2\\theta=1$.",
+      "This is an ellipse with semi-axes $9$ and $3$ (the locus is the part traced as the rod moves in the first quadrant)."
+    ],
+    "answer": "$\\frac{x^2}{81}+\\frac{y^2}{9}=1$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise Q5",
+    "tags": [
+      "Locus",
+      "Parametric point",
+      "Ellipse"
+    ]
+  },
+  {
+    "id": "math-conic-sections-011",
+    "chapter": "Conic Sections",
+    "topic": "Parabola",
+    "level": "Hard",
+    "prompt": "An equilateral triangle is inscribed in the parabola $y^2=4ax$ ($a>0$), where one vertex is at the vertex of the parabola. Find the length of the side of the triangle.",
+    "formula": "",
+    "steps": [
+      "By symmetry about the $x$-axis, the other vertices are $(x_1,y_1)$ and $(x_1,-y_1)$ with $y_1>0$, and $y_1^2=4ax_1$.",
+      "The side between them is $2y_1$. Equilateral means distance from $(0,0)$ to $(x_1,y_1)$ also equals $2y_1$: $x_1^2+y_1^2=4y_1^2$, so $x_1^2=3y_1^2$.",
+      "Using $y_1^2=4ax_1$: $x_1^2=12ax_1$. Since $x_1\\ne0$, $x_1=12a$. Then $y_1^2=48a^2$, so $y_1=4\\sqrt3\\,a$.",
+      "Side $=2y_1=8\\sqrt3\\,a$."
+    ],
+    "answer": "$8\\sqrt3\\,a$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise Q8",
+    "tags": [
+      "Symmetry",
+      "Latus rectum form",
+      "Equilateral condition"
+    ]
+  },
+  {
+    "id": "math-conic-sections-012",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Medium",
+    "prompt": "Show that the point $(x,y)$ given by $x=\\frac{2at}{1+t^2}$ and $y=\\frac{a(1-t^2)}{1+t^2}$ lies on a circle for all real $t$ with $-1\\le t\\le1$, where $a$ is a given non-zero real number.",
+    "formula": "",
+    "steps": [
+      "Compute $x^2+y^2$; the denominator $1+t^2$ is never zero for real $t$.||$x^2+y^2=\\frac{a^2\\left[4t^2+(1-t^2)^2\\right]}{(1+t^2)^2}$",
+      "The numerator simplifies: $4t^2+1-2t^2+t^4=1+2t^2+t^4=(1+t^2)^2$.",
+      "Hence $x^2+y^2=a^2$, independent of $t$: the point lies on the circle centre origin, radius $|a|$ (a genuine circle when $a\\ne0$)."
+    ],
+    "answer": "All such points satisfy $x^2+y^2=a^2$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q2 (Short Answer)",
+    "tags": [
+      "Proving",
+      "Parametric point",
+      "Algebraic simplification"
+    ]
+  },
+  {
+    "id": "math-conic-sections-013",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Medium",
+    "prompt": "If the lines $3x-4y+4=0$ and $6x-8y-7=0$ are tangents to a circle, find the radius of the circle.",
+    "formula": "",
+    "steps": [
+      "Divide the second line by $2$: $3x-4y-\\frac72=0$. The two tangents are parallel, on opposite sides of the circle.",
+      "Distance between parallel lines $=\\frac{\\left|4+\\frac72\\right|}{\\sqrt{3^2+4^2}}=\\frac{15/2}{5}=\\frac32$.",
+      "For parallel tangents this distance is the diameter, so radius $=\\frac12\\cdot\\frac32=\\frac34$."
+    ],
+    "answer": "$\\frac34$ units",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q5 (Short Answer)",
+    "tags": [
+      "Tangency",
+      "Distance between parallel lines",
+      "Diameter"
+    ]
+  },
+  {
+    "id": "math-conic-sections-014",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Medium",
+    "prompt": "Find the equation of a circle which touches both the axes and the line $3x-4y+8=0$ and lies in the third quadrant.",
+    "formula": "",
+    "steps": [
+      "Touching both axes in the third quadrant: centre $(-r,-r)$, radius $r>0$, using Ushank Sir's centre-radius form.",
+      "Tangency to the line means perpendicular distance from centre to line equals $r$: $\\frac{|-3r+4r+8|}{5}=r$, i.e. $|r+8|=5r$.",
+      "Since $r>0$, $r+8=5r$ gives $r=2$; the other sign gives $r<0$ and is rejected.",
+      "Centre $(-2,-2)$, radius $2$. Verify distance to the line: $\\frac{|-6+8+8|}{5}=2$."
+    ],
+    "answer": "$(x+2)^2+(y+2)^2=4$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q6 (Short Answer)",
+    "tags": [
+      "Tangency",
+      "Distance from point to line",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-conic-sections-015",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Medium",
+    "prompt": "Find the equation of a circle concentric with the circle $x^2+y^2-6x+12y+15=0$ and having double its area.",
+    "formula": "",
+    "steps": [
+      "Complete the square (Ushank Sir's method): $(x-3)^2+(y+6)^2=9+36-15=30$. Centre $(3,-6)$, radius squared $30$.",
+      "Concentric means same centre. Double area means $R^2=2(30)=60$, since area is $\\pi R^2$.",
+      "Hence $(x-3)^2+(y+6)^2=60$."
+    ],
+    "answer": "$x^2+y^2-6x+12y-15=0$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q10 (Short Answer)",
+    "tags": [
+      "Completing the square",
+      "Concentric circles",
+      "Area scaling"
+    ]
+  },
+  {
+    "id": "math-conic-sections-016",
+    "chapter": "Conic Sections",
+    "topic": "Ellipse",
+    "level": "Medium",
+    "prompt": "If the latus rectum of an ellipse is equal to half of its minor axis, find its eccentricity.",
+    "formula": "",
+    "steps": [
+      "For $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ ($a>b$): latus rectum $=\\frac{2b^2}{a}$ and minor axis $=2b$, from Ushank Sir's ellipse table.",
+      "Condition: $\\frac{2b^2}{a}=\\frac12(2b)=b$. Since $b>0$, divide by $b$: $\\frac{2b}{a}=1$, so $b=\\frac a2$.",
+      "$e=\\sqrt{1-\\frac{b^2}{a^2}}=\\sqrt{1-\\frac14}=\\frac{\\sqrt3}{2}$, which is less than $1$ as required."
+    ],
+    "answer": "$e=\\frac{\\sqrt3}{2}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q11 (Short Answer)",
+    "tags": [
+      "Latus rectum",
+      "Eccentricity",
+      "Relation between a and b"
+    ]
+  },
+  {
+    "id": "math-conic-sections-017",
+    "chapter": "Conic Sections",
+    "topic": "Parabola",
+    "level": "Medium",
+    "prompt": "Find the coordinates of a point on the parabola $y^2=8x$ whose focal distance is $4$.",
+    "formula": "",
+    "steps": [
+      "Compare with $y^2=4ax$: $a=2$, focus $(2,0)$, directrix $x=-2$.",
+      "Focal distance equals distance to the directrix (parabola definition), so for point $(x,y)$: $x+2=4$, giving $x=2$.",
+      "Then $y^2=16$, so $y=\\pm4$. Both points check: distance to $(2,0)$ is $4$."
+    ],
+    "answer": "$(2,4)$ and $(2,-4)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q16 (Short Answer)",
+    "tags": [
+      "Focal distance",
+      "Directrix",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-conic-sections-018",
+    "chapter": "Conic Sections",
+    "topic": "Parabola",
+    "level": "Medium",
+    "prompt": "Find the length of the line segment joining the vertex of the parabola $y^2=4ax$ ($a>0$) and a point on the parabola where the line segment makes an angle $\\theta$ with the $x$-axis, $0<\\theta<\\frac{\\pi}{2}$.",
+    "formula": "",
+    "steps": [
+      "Let the point be $P(x_1,y_1)$ on $y^2=4ax$. The segment from the vertex makes angle $\\theta$, so $y_1=x_1\\tan\\theta$.",
+      "Substitute in the parabola: $x_1^2\\tan^2\\theta=4ax_1$. Since $x_1\\ne0$, $x_1=\\frac{4a}{\\tan^2\\theta}=4a\\cot^2\\theta$.",
+      "Length $OP=\\frac{x_1}{\\cos\\theta}=4a\\cot^2\\theta\\sec\\theta=\\frac{4a\\cos\\theta}{\\sin^2\\theta}$."
+    ],
+    "answer": "$\\frac{4a\\cos\\theta}{\\sin^2\\theta}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q17 (Short Answer)",
+    "tags": [
+      "Parabola point",
+      "Trigonometric condition",
+      "Standard form"
+    ]
+  },
+  {
+    "id": "math-conic-sections-019",
+    "chapter": "Conic Sections",
+    "topic": "Parabola",
+    "level": "Medium",
+    "prompt": "If the line $y=mx+1$ is tangent to the parabola $y^2=4x$, find the value of $m$.",
+    "formula": "",
+    "steps": [
+      "Substitute the line in the parabola: $(mx+1)^2=4x$, i.e. $m^2x^2+(2m-4)x+1=0$.",
+      "Tangency means equal roots, so discriminant is zero (for $m\\ne0$): $(2m-4)^2-4m^2=0\\Rightarrow16-16m=0$, so $m=1$.",
+      "Check $m=0$: line $y=1$ meets $y^2=4x$ once but is parallel to the axis, not a tangent. For $m=1$ the point of contact is $(1,2)$."
+    ],
+    "answer": "$m=1$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q19 (Short Answer)",
+    "tags": [
+      "Tangency",
+      "Discriminant",
+      "Case check"
+    ]
+  },
+  {
+    "id": "math-conic-sections-020",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Medium",
+    "prompt": "Find the equation of a circle whose centre is $(3,-1)$ and which cuts off a chord of length $6$ units on the line $2x-5y+18=0$.",
+    "formula": "",
+    "steps": [
+      "The perpendicular from the centre to a chord bisects the chord, so half-chord is $3$.",
+      "Distance from $(3,-1)$ to the line: $d=\\frac{|6+5+18|}{\\sqrt{4+25}}=\\frac{29}{\\sqrt{29}}=\\sqrt{29}$.",
+      "By Pythagoras in the triangle centre–chord midpoint–chord end: $r^2=d^2+3^2=29+9=38$.",
+      "Hence $(x-3)^2+(y+1)^2=38$."
+    ],
+    "answer": "$(x-3)^2+(y+1)^2=38$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q25 (Long Answer)",
+    "tags": [
+      "Chord length",
+      "Distance from point to line",
+      "Pythagoras"
+    ]
+  },
+  {
+    "id": "math-conic-sections-021",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Hard",
+    "prompt": "Find the equation of a circle of radius $5$ which is touching another circle $x^2+y^2-2x-4y-20=0$ at $(5,5)$.",
+    "formula": "",
+    "steps": [
+      "Complete the square for the given circle: $(x-1)^2+(y-2)^2=25$. Centre $C(1,2)$, radius $5$; check $(5,5)$ is on it.",
+      "The new centre lies on line $C$ to $(5,5)$, direction $(4,3)$, at distance $5$ (its radius) from the point of contact $(5,5)$.",
+      "Unit direction is $\\left(\\frac45,\\frac35\\right)$, so new centre is $(5,5)\\pm5\\left(\\frac45,\\frac35\\right)=(9,8)$ or $(1,2)$.",
+      "$(1,2)$ gives the original circle itself, not another circle, so reject it. New centre $(9,8)$, radius $5$."
+    ],
+    "answer": "$(x-9)^2+(y-8)^2=25$, i.e. $x^2+y^2-18x-16y+120=0$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q26 (Long Answer)",
+    "tags": [
+      "Touching circles",
+      "Completing the square",
+      "Case work",
+      "Rejected case"
+    ]
+  },
+  {
+    "id": "math-conic-sections-022",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Hard",
+    "prompt": "Find the equation of a circle passing through the point $(7,3)$, having radius $3$ units and whose centre lies on the line $y=x-1$.",
+    "formula": "",
+    "steps": [
+      "Centre on $y=x-1$: write centre as $(h,h-1)$ in Ushank Sir's centre-radius form.",
+      "Distance from centre to $(7,3)$ equals radius $3$: $(h-7)^2+(h-4)^2=9$.",
+      "Expand: $2h^2-22h+56=0$, i.e. $h^2-11h+28=0$, so $h=4$ or $h=7$. Keep both; both satisfy the conditions.",
+      "Centres $(4,3)$ and $(7,6)$, each radius $3$."
+    ],
+    "answer": "$(x-4)^2+(y-3)^2=9$ or $(x-7)^2+(y-6)^2=9$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q27 (Long Answer)",
+    "tags": [
+      "Centre on a line",
+      "Quadratic",
+      "Two circles"
+    ]
+  },
+  {
+    "id": "math-conic-sections-023",
+    "chapter": "Conic Sections",
+    "topic": "Ellipse",
+    "level": "Hard",
+    "prompt": "Find the equation of the set of all points the sum of whose distances from the points $(3,0)$ and $(9,0)$ is $12$.",
+    "formula": "",
+    "steps": [
+      "Constant sum of distances from two foci is an ellipse: $2a=12$, so $a=6$. Centre is the midpoint of the foci, $(6,0)$; $2c=6$, so $c=3$.",
+      "Check $a>c$, so a genuine ellipse exists. $b^2=a^2-c^2=36-9=27$.",
+      "With centre shifted to $(6,0)$: $\\frac{(x-6)^2}{36}+\\frac{y^2}{27}=1$. Verify a vertex $(12,0)$: distances $9+3=12$."
+    ],
+    "answer": "$3x^2+4y^2-36x=0$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q29 (Long Answer)",
+    "tags": [
+      "Locus",
+      "Ellipse definition",
+      "Shifted centre"
+    ]
+  },
+  {
+    "id": "math-conic-sections-024",
+    "chapter": "Conic Sections",
+    "topic": "Ellipse",
+    "level": "Hard",
+    "prompt": "Find the equation of the set of all points whose distance from $(0,4)$ is $\\frac23$ of their distance from the line $y=9$.",
+    "formula": "",
+    "steps": [
+      "Let $P(x,y)$. Condition: $\\sqrt{x^2+(y-4)^2}=\\frac23|y-9|$. Square both sides (both sides non-negative).",
+      "$9\\left[x^2+(y-4)^2\\right]=4(y-9)^2$. Expand: $9x^2+9y^2-72y+144=4y^2-72y+324$.",
+      "Simplify: $9x^2+5y^2=180$, i.e. $\\frac{x^2}{20}+\\frac{y^2}{36}=1$, an ellipse. Verify $(0,6)$: distance to $(0,4)$ is $2$, distance to $y=9$ is $3$, ratio $\\frac23$."
+    ],
+    "answer": "$9x^2+5y^2=180$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q30 (Long Answer)",
+    "tags": [
+      "Locus",
+      "Focus-directrix ratio",
+      "Squaring"
+    ]
+  },
+  {
+    "id": "math-conic-sections-025",
+    "chapter": "Conic Sections",
+    "topic": "Hyperbola",
+    "level": "Hard",
+    "prompt": "Show that the set of all points such that the absolute difference of their distances from $(4,0)$ and $(-4,0)$ is always equal to $2$ represents a hyperbola, and find its equation.",
+    "formula": "",
+    "steps": [
+      "Constant absolute difference of distances from two foci is Ushank Sir's hyperbola definition: $2a=2$, so $a=1$; foci $(\\pm4,0)$ give $c=4$.",
+      "Check $c>a$. Then $b^2=c^2-a^2=16-1=15$.",
+      "Centre is the origin and transverse axis is the $x$-axis, so $\\frac{x^2}{1}-\\frac{y^2}{15}=1$. Verify vertex $(1,0)$: distances $3$ and $5$, difference $2$."
+    ],
+    "answer": "$\\frac{x^2}{1}-\\frac{y^2}{15}=1$, a hyperbola",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q31 (Long Answer)",
+    "tags": [
+      "Locus",
+      "Hyperbola definition",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-conic-sections-026",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Hard",
+    "prompt": "Find the equation of the circle circumscribing the triangle whose sides are the lines $y=x+2$, $3y=4x$ and $2y=3x$.",
+    "formula": "",
+    "steps": [
+      "Vertices are pairwise intersections: $3y=4x$ with $2y=3x$ gives $(0,0)$; $y=x+2$ with $3y=4x$ gives $(6,8)$; $y=x+2$ with $2y=3x$ gives $(4,6)$.",
+      "Take centre $(h,k)$ equidistant from the vertices (Ushank Sir's method). Equating distances to $(0,0)$ and $(6,8)$: $6h+8k=50$. Equating distances to $(0,0)$ and $(4,6)$: $4h+6k=26$.",
+      "Solve: from these, $h=23,\\ k=-11$. Then $r^2=23^2+11^2=650$. Verify distance to $(6,8)$: $17^2+19^2=650$."
+    ],
+    "answer": "$(x-23)^2+(y+11)^2=650$, i.e. $x^2+y^2-46x+22y=0$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q42 (Fill in the Blanks, asked as find-the-equation)",
+    "tags": [
+      "Circumcircle",
+      "Intersection of lines",
+      "Equidistant centre"
+    ]
+  },
+  {
+    "id": "math-conic-sections-027",
+    "chapter": "Conic Sections",
+    "topic": "Circle",
+    "level": "Medium",
+    "prompt": "Find the equations of the circles which pass through $(3,6)$ and touch both coordinate axes.",
+    "formula": "",
+    "steps": [
+      "Touching both axes means the centre is $(\\pm r,\\pm r)$ with radius $r>0$ (Ushank Sir's centre-radius form). The three sign choices other than $(r,r)$ give $r^2-6r+45=0$, $r^2+6r+45=0$ or $r^2+18r+45=0$ on passing through $(3,6)$, none of which has a positive root, so the centre is $(r,r)$.",
+      "Passing through $(3,6)$: $(3-r)^2+(6-r)^2=r^2$, i.e. $r^2-18r+45=0$, so $(r-3)(r-15)=0$.",
+      "Keep both roots: $r=3$ (centre $(3,3)$) and $r=15$ (centre $(15,15)$). Both pass through $(3,6)$: check $0^2+3^2=9$ and $12^2+9^2=225$."
+    ],
+    "answer": "$(x-3)^2+(y-3)^2=9$ or $(x-15)^2+(y-15)^2=225$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Q48 (Objective Type, asked without options)",
+    "tags": [
+      "Tangency to axes",
+      "Quadratic",
+      "Two circles"
+    ]
+  }
+]
