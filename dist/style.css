@@ -102,7 +102,7 @@ input[type=checkbox]{margin:0;accent-color:#c8e4ef;width:15px;height:15px;cursor
 .recordTop{gap:4px}
 .recordTop small{font-size:13px}
 .recordTop .number{font:13px Consolas;color:#91979e;margin:0 8px}
-.srcTag{flex:none;font-size:10px;font-weight:650;letter-spacing:.08em;color:#9aa3ab;border:1px solid #ffffff22;border-radius:999px;padding:2px 7px;margin-left:auto}
+.srcTag{flex:none;font-size:9px;font-weight:400;letter-spacing:.14em;color:#8b939c;border:.5px solid #ffffff1f;border-radius:999px;padding:1px 6px;margin-left:auto}
 .recordTop .metadata{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .recordTop button{padding:6px;color:#848b92}
 .recordTop button:hover,.recordTop button.on{color:#e1e6eb}
@@ -158,7 +158,7 @@ summary{cursor:pointer;color:var(--ice);margin:16px 0}
  .Paper .question{font-size:13pt}.Paper .record{border-top:1px solid #bbb;padding:14pt 0}
  *{animation:none!important}
  .library,.record,.Paper,.question,.equation,.formula{overflow:visible!important}
- .srcTag{color:black!important;border-color:#999!important}
+ .srcTag{color:#555!important;border-color:#bbb!important}
  .katex .hide-tail,.katex .sqrt .hide-tail,.katex .sqrt svg{overflow:hidden!important}
 }
 
