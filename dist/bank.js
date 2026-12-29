@@ -3346,7 +3346,7 @@ const bank=[
     "chapter": "Probability",
     "topic": "Sample space and equally likely outcomes",
     "level": "Medium",
-    "prompt": "A fair coin is tossed four times. A person wins \\text{Rs. }$1$ for each head and loses \\text{Rs. }$1.50$ for each tail. How many different amounts can the person have after four tosses, and what is the probability of each amount?",
+    "prompt": "A fair coin is tossed four times. A person wins Rs. $1$ for each head and loses Rs. $1.50$ for each tail. How many different amounts can the person have after four tosses, and what is the probability of each amount?",
     "steps": [
       "Total outcomes $=2^4=16$. If $h$ heads occur, amount $=h-1.5(4-h)=2.5h-6$, so $h=4,3,2,1,0$ gives \\text{Rs. }$4$, \\text{Rs. }$1.50$, $-\\text{Rs. }1$, $-\\text{Rs. }3.50$, $-\\text{Rs. }6$: five amounts.",
       "Count outcomes by choosing head positions: $\\binom44=1$, $\\binom43=4$, $\\binom42=6$, $\\binom41=4$, $\\binom40=1$.",
