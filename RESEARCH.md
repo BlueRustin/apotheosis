@@ -6,11 +6,12 @@ Anything outside them is rejected, however good it looks.
 ## Allowed sources — only these
 
 1. **Ushank Sir slide PDFs** (Class 11 Maths Super One Shot) — the teacher
-   source. ALL his questions enter, including easy/basic (owner rule,
-   29 Dec 2026 night), with two exceptions: Sets (only proving/hard
-   questions enter) and Relations and Functions (easy and MCQ-type
-   too-easy questions do not enter; judgement applies). Theory-only
-   slides, duplicates and deleted topics never enter.
+   source. ALL his Medium/Hard questions enter (owner rule, 29 Dec
+   2026 night; completeness over the hard end). Easy questions —
+   definition recall, one-line substitution, basic drill — do not
+   enter. Sets: proving/hard only. Relations and Functions: no
+   easy/MCQ-type questions. Theory-only slides, duplicates and
+   deleted topics never enter.
 2. **NCERT** Class 11 textbook — exercises and worked examples that pass
    the difficulty filter below.
 3. **NCERT Exemplar** Class 11 — same filter.
@@ -22,9 +23,9 @@ banks. The internet is used only to fetch the primary sources above.
 
 ## Difficulty filter
 
-- Research sources (NCERT, Exemplar, PYQ): Medium to Hard only, no
-  super-hard either. Ushank layer: all questions enter per rule 1
-  above, Easy included except Sets / Relations exceptions.
+- Medium to Hard only for every source, no super-hard either.
+  Ushank layer must be complete at Medium/Hard: no missing
+  Medium/Hard slide question, Easy excluded per rule 1.
 - Target level is APS / KVS / DPS school-paper level: the hardest
   questions a good school paper actually asks. Not JEE Advanced.
   Think strategically: will a school examiner plausibly set this,
