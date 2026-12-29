@@ -574,5 +574,158 @@
       "Volume and surface area",
       "Quadratic in r"
     ]
+  },
+  {
+    "id": "math-sequences-and-series-029",
+    "chapter": "Sequences and Series",
+    "topic": "Geometric progression — which term",
+    "level": "Medium",
+    "prompt": "Which term of the sequence $2,\\ 2\\sqrt{2},\\ 4,\\ \\ldots$ is $128$?",
+    "steps": [
+      "Here $a=2$ and $r=\\dfrac{a_2}{a_1}=\\dfrac{2\\sqrt{2}}{2}=\\sqrt{2}$. Let $128$ be the $n^{\\text{th}}$ term.",
+      "$ar^{\\,n-1}=128$, so $2\\left(\\sqrt{2}\\right)^{n-1}=128$ and $\\left(\\sqrt{2}\\right)^{n-1}=64=2^6$.",
+      "Write $\\left(\\sqrt{2}\\right)^{n-1}=2^{(n-1)/2}$, so $\\dfrac{n-1}{2}=6$, $n-1=12$ and $n=13$. || $n$ is a natural number, as it must be."
+    ],
+    "answer": "The $13^{\\text{th}}$ term",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.13; also NCERT Ex. 8.2 Q5(a)",
+    "tags": [
+      "Which term",
+      "Equating powers"
+    ]
+  },
+  {
+    "id": "math-sequences-and-series-030",
+    "chapter": "Sequences and Series",
+    "topic": "Geometric progression — which term",
+    "level": "Medium",
+    "prompt": "Which term of the sequence $\\sqrt{3},\\ 3,\\ 3\\sqrt{3},\\ \\ldots$ is $729$?",
+    "steps": [
+      "Here $a=\\sqrt{3}$ and $r=\\dfrac{3}{\\sqrt{3}}=\\sqrt{3}$. Let $729$ be the $n^{\\text{th}}$ term.",
+      "$ar^{\\,n-1}=729$, so $\\sqrt{3}\\left(\\sqrt{3}\\right)^{n-1}=729$, i.e. $\\left(\\sqrt{3}\\right)^n=3^6$.",
+      "Write $\\left(\\sqrt{3}\\right)^n=3^{n/2}$, so $\\dfrac{n}{2}=6$ and $n=12$."
+    ],
+    "answer": "The $12^{\\text{th}}$ term",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.13; also NCERT Ex. 8.2 Q5(b)",
+    "tags": [
+      "Which term",
+      "Equating powers"
+    ]
+  },
+  {
+    "id": "math-sequences-and-series-031",
+    "chapter": "Sequences and Series",
+    "topic": "Geometric progression — corresponding products",
+    "level": "Medium",
+    "prompt": "Find the sum of the products of the corresponding terms of the sequences $2,\\ 4,\\ 8,\\ 16,\\ 32$ and $128,\\ 32,\\ 8,\\ 2,\\ \\dfrac{1}{2}$.",
+    "steps": [
+      "Multiply corresponding terms: $2(128),\\ 4(32),\\ 8(8),\\ 16(2),\\ 32\\left(\\dfrac{1}{2}\\right)$, i.e. $256,\\ 128,\\ 64,\\ 32,\\ 16$.",
+      "This is a G.P. with $a=256$ and $r=\\dfrac{128}{256}=\\dfrac{1}{2}<1$, with $5$ terms.",
+      "$S_5=256\\left[\\dfrac{1-\\left(\\dfrac{1}{2}\\right)^5}{1-\\dfrac{1}{2}}\\right]=512\\left(\\dfrac{31}{32}\\right)=496$. || Check directly: $256+128+64+32+16=496$."
+    ],
+    "answer": "$496$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.25; also NCERT Ex. 8.2 Q19",
+    "tags": [
+      "Corresponding products",
+      "GP sum"
+    ]
+  },
+  {
+    "id": "math-sequences-and-series-032",
+    "chapter": "Sequences and Series",
+    "topic": "A.M. and G.M. — ratio of numbers",
+    "level": "Medium",
+    "prompt": "The sum of two (positive) numbers is $6$ times their geometric mean. Show that the numbers are in the ratio $\\left(3+2\\sqrt{2}\\right):\\left(3-2\\sqrt{2}\\right)$.",
+    "steps": [
+      "Let the numbers be $a$ and $b$ with $a>b$. Then $a+b=6\\sqrt{ab}$, so $\\dfrac{a+b}{2\\sqrt{ab}}=\\dfrac{3}{1}$.",
+      "By componendo and dividendo: $\\dfrac{a+b+2\\sqrt{ab}}{a+b-2\\sqrt{ab}}=\\dfrac{3+1}{3-1}$, i.e. $\\dfrac{\\left(\\sqrt{a}+\\sqrt{b}\\right)^2}{\\left(\\sqrt{a}-\\sqrt{b}\\right)^2}=\\dfrac{2}{1}$, so $\\dfrac{\\sqrt{a}+\\sqrt{b}}{\\sqrt{a}-\\sqrt{b}}=\\dfrac{\\sqrt{2}}{1}$.",
+      "Apply componendo and dividendo again: $\\dfrac{2\\sqrt{a}}{2\\sqrt{b}}=\\dfrac{\\sqrt{2}+1}{\\sqrt{2}-1}$, so $\\dfrac{\\sqrt{a}}{\\sqrt{b}}=\\dfrac{\\sqrt{2}+1}{\\sqrt{2}-1}$.",
+      "Squaring, $\\dfrac{a}{b}=\\dfrac{\\left(\\sqrt{2}+1\\right)^2}{\\left(\\sqrt{2}-1\\right)^2}=\\dfrac{3+2\\sqrt{2}}{3-2\\sqrt{2}}$. || Hence $a:b=\\left(3+2\\sqrt{2}\\right):\\left(3-2\\sqrt{2}\\right)$ (the reciprocal if the smaller number is taken first)."
+    ],
+    "answer": "$a:b=\\left(3+2\\sqrt{2}\\right):\\left(3-2\\sqrt{2}\\right)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.33; also NCERT Ex. 8.2 Q28",
+    "tags": [
+      "Componendo and dividendo",
+      "Geometric mean",
+      "Ratio"
+    ]
+  },
+  {
+    "id": "math-sequences-and-series-033",
+    "chapter": "Sequences and Series",
+    "topic": "Geometric mean — finding x",
+    "level": "Medium",
+    "prompt": "For what values of $x$ are the numbers $-\\dfrac{2}{7},\\ x,\\ -\\dfrac{7}{2}$ in G.P.?",
+    "steps": [
+      "In a G.P. the middle term is the geometric mean of its neighbours, so $x^2=\\left(-\\dfrac{2}{7}\\right)\\left(-\\dfrac{7}{2}\\right)=1$.",
+      "Hence $x=\\pm\\sqrt{1}=\\pm1$. || Check: for $x=1$ the common ratio is $-\\dfrac{7}{2}$, and for $x=-1$ it is $\\dfrac{7}{2}$."
+    ],
+    "answer": "$x=1$ or $x=-1$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.14; also NCERT Ex. 8.2 Q6",
+    "tags": [
+      "Geometric mean",
+      "Sign cases"
+    ]
+  },
+  {
+    "id": "math-sequences-and-series-034",
+    "chapter": "Sequences and Series",
+    "topic": "Sum of a G.P. — number of terms",
+    "level": "Medium",
+    "prompt": "How many terms of the G.P. $3,\\ 3^2,\\ 3^3,\\ \\ldots$ are needed to give the sum $120$?",
+    "steps": [
+      "Here $a=3$ and $r=3>1$. Let $n$ terms be needed, so $S_n=3\\left[\\dfrac{3^n-1}{3-1}\\right]=120$.",
+      "Then $\\dfrac{3^n-1}{2}=40$, so $3^n-1=80$ and $3^n=81=3^4$. Hence $n=4$. || Check: $3+9+27+81=120$."
+    ],
+    "answer": "$4$ terms",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.20 (homework); also NCERT Ex. 8.2 Q13",
+    "tags": [
+      "GP sum",
+      "Equating powers"
+    ]
+  },
+  {
+    "id": "math-sequences-and-series-035",
+    "chapter": "Sequences and Series",
+    "topic": "Geometric progression — inserting terms",
+    "level": "Medium",
+    "prompt": "Insert two numbers between $3$ and $81$ so that the resulting sequence is a G.P.",
+    "steps": [
+      "Let the G.P. be $3,\\ \\square,\\ \\square,\\ 81$, so $a=3$ and $a_4=81$.",
+      "$ar^3=81$, so $3r^3=81$, $r^3=27$ and $r=3$.",
+      "The inserted numbers are $a_2=3(3)=9$ and $a_3=3(3)^2=27$."
+    ],
+    "answer": "$9$ and $27$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.31; also NCERT Ex. 8.2 Q26",
+    "tags": [
+      "Inserting geometric means",
+      "General term"
+    ]
+  },
+  {
+    "id": "math-sequences-and-series-036",
+    "chapter": "Sequences and Series",
+    "topic": "A.M. and G.M. — quadratic equation",
+    "level": "Medium",
+    "prompt": "If the A.M. and G.M. of the roots of a quadratic equation are $8$ and $5$ respectively, obtain the quadratic equation.",
+    "steps": [
+      "Let the roots be $a$ and $b$. A.M. $=\\dfrac{a+b}{2}=8$, so $a+b=16$.",
+      "G.M. $=\\sqrt{ab}=5$, so $ab=25$.",
+      "The equation with roots $a,b$ is $x^2-(a+b)x+ab=0$, i.e. $x^2-16x+25=0$."
+    ],
+    "answer": "$x^2-16x+25=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.35; also NCERT Ex. 8.2 Q32",
+    "tags": [
+      "Arithmetic mean",
+      "Geometric mean",
+      "Quadratic equation"
+    ]
   }
 ]

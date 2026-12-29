@@ -294,5 +294,477 @@
       "Case work",
       "Comparing parts"
     ]
+  },
+  {
+    "id": "math-complex-numbers-017",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Equality of complex numbers",
+    "level": "Medium",
+    "prompt": "Find the real values of $x$ and $y$ if $(1-i)x+(1+i)y=1-3i$.",
+    "steps": [
+      "Expand and collect real and imaginary parts: $(x+y)+i(-x+y)=1-3i$.",
+      "Comparing parts, $x+y=1$ and $-x+y=-3$. Adding gives $2y=-2$, so $y=-1$.||Then $x=1-y=2$."
+    ],
+    "answer": "$x=2,\\ y=-1$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.3",
+    "tags": [
+      "Comparing parts",
+      "Simultaneous equations"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-018",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "Express $(-\\sqrt{3}+\\sqrt{-2})(2\\sqrt{3}-i)$ in the form $a+ib$.",
+    "steps": [
+      "Write $\\sqrt{-2}=\\sqrt{2}i$, so the product is $(-\\sqrt{3}+\\sqrt{2}i)(2\\sqrt{3}-i)$.",
+      "Expanding: $-6+\\sqrt{3}i+2\\sqrt{6}i-\\sqrt{2}i^2=-6+\\sqrt{2}+(\\sqrt{3}+2\\sqrt{6})i$.||Hence it is $(\\sqrt{2}-6)+i(\\sqrt{3}+2\\sqrt{6})$."
+    ],
+    "answer": "$(\\sqrt{2}-6)+i(\\sqrt{3}+2\\sqrt{6})$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.5",
+    "tags": [
+      "Standard form",
+      "Surds"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-019",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Powers of i",
+    "level": "Medium",
+    "prompt": "Evaluate $\\left[i^{19}+\\left(\\dfrac{1}{i}\\right)^{25}\\right]^2$.",
+    "steps": [
+      "Reduce by the cycle of four: $i^{19}=i^{18}\\cdot i=-i$, and $\\dfrac{1}{i}=-i$ so $\\left(\\dfrac{1}{i}\\right)^{25}=(-i)^{25}=-i$.",
+      "The bracket is $-2i$.||Squaring, $(-2i)^2=4i^2=-4$."
+    ],
+    "answer": "$-4$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.10",
+    "tags": [
+      "Powers of i",
+      "Cycle of four"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-020",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Powers of i",
+    "level": "Medium",
+    "prompt": "Evaluate $\\dfrac{i^{592}+i^{590}+i^{588}+i^{586}+i^{584}}{i^{582}+i^{580}+i^{578}+i^{576}+i^{574}}$.",
+    "steps": [
+      "Factor the lowest power from each part, as on the slide: numerator $=i^{584}(i^8+i^6+i^4+i^2+1)$ and denominator $=i^{574}(i^8+i^6+i^4+i^2+1)$.",
+      "The brackets are equal and non-zero ($1-1+1-1+1=1$), so they cancel, leaving $i^{10}$.||Now $i^{10}=(i^2)^5=(-1)^5=-1$."
+    ],
+    "answer": "$-1$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.11",
+    "tags": [
+      "Powers of i",
+      "Factorising"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-021",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "Express $\\left(\\dfrac{1}{3}+3i\\right)^3$ in the form $a+ib$.",
+    "steps": [
+      "Use $(a+b)^3=a^3+b^3+3a^2b+3ab^2$ with $a=\\dfrac{1}{3}$ and $b=3i$, as on the slide: $\\dfrac{1}{27}+27i^3+3\\cdot\\dfrac{1}{9}\\cdot3i+3\\cdot\\dfrac{1}{3}\\cdot9i^2$.",
+      "This is $\\dfrac{1}{27}-27i+i-9=\\left(\\dfrac{1}{27}-9\\right)-26i$.||Hence the value is $-\\dfrac{242}{27}-26i$."
+    ],
+    "answer": "$-\\dfrac{242}{27}-26i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.13",
+    "tags": [
+      "Cube expansion",
+      "Standard form"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-022",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Powers of a complex number",
+    "level": "Medium",
+    "prompt": "Express $(1-i)^4$ in the form $a+ib$.",
+    "steps": [
+      "Square first: $(1-i)^2=1+i^2-2i=-2i$.",
+      "Then $(1-i)^4=\\left[(1-i)^2\\right]^2=(-2i)^2=4i^2=-4$.||So the standard form is $-4+0i$."
+    ],
+    "answer": "$-4+0i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.14",
+    "tags": [
+      "Squaring first",
+      "Standard form"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-023",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Powers of a complex number",
+    "level": "Medium",
+    "prompt": "Evaluate $(1+i)^8+(1-i)^8$.",
+    "steps": [
+      "Square first: $(1+i)^2=2i$ and $(1-i)^2=-2i$, so the expression is $(2i)^4+(-2i)^4$.",
+      "Each term is $16i^4=16$.||Hence the sum is $32$."
+    ],
+    "answer": "$32$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.15",
+    "tags": [
+      "Squaring first",
+      "Powers of i"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-024",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "Express $\\dfrac{(3+i\\sqrt{5})(3-i\\sqrt{5})}{(\\sqrt{3}+\\sqrt{2}i)-(\\sqrt{3}-i\\sqrt{2})}$ in the form $a+ib$.",
+    "steps": [
+      "The numerator is $3^2-(i\\sqrt{5})^2=9+5=14$, and the denominator simplifies to $2\\sqrt{2}i$.",
+      "So the value is $\\dfrac{14}{2\\sqrt{2}i}=\\dfrac{7}{\\sqrt{2}i}$. Rationalising, $\\dfrac{7}{\\sqrt{2}i}\\times\\dfrac{\\sqrt{2}i}{\\sqrt{2}i}=\\dfrac{7\\sqrt{2}i}{2i^2}=-\\dfrac{7\\sqrt{2}}{2}i$.||Hence it is $0-\\dfrac{7\\sqrt{2}}{2}i$."
+    ],
+    "answer": "$0-\\dfrac{7\\sqrt{2}}{2}i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.17",
+    "tags": [
+      "Rationalising",
+      "Standard form"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-025",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "If $\\left(\\dfrac{1+i}{1-i}\\right)^3-\\left(\\dfrac{1-i}{1+i}\\right)^3=x+iy$ with $x,y$ real, find $(x,y)$.",
+    "steps": [
+      "Rationalise each base first: $\\dfrac{1+i}{1-i}=\\dfrac{(1+i)^2}{2}=i$ and $\\dfrac{1-i}{1+i}=\\dfrac{(1-i)^2}{2}=-i$.",
+      "So the expression is $i^3-(-i)^3=-i-i=-2i=0-2i$.||Comparing with $x+iy$ gives $x=0$ and $y=-2$."
+    ],
+    "answer": "$(x,y)=(0,-2)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.25",
+    "tags": [
+      "Rationalising",
+      "Comparing parts"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-026",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "Write $\\dfrac{1}{(1-\\cos\\theta)+i\\sin\\theta}$ in the form $a+ib$.",
+    "steps": [
+      "Rationalise by the conjugate of the denominator: $\\dfrac{(1-\\cos\\theta)-i\\sin\\theta}{(1-\\cos\\theta)^2+\\sin^2\\theta}=\\dfrac{(1-\\cos\\theta)-i\\sin\\theta}{2(1-\\cos\\theta)}$, provided $\\theta\\ne2n\\pi$.",
+      "So the value is $\\dfrac{1}{2}-i\\dfrac{\\sin\\theta}{2(1-\\cos\\theta)}$. Using $\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}$ and $1-\\cos\\theta=2\\sin^2\\dfrac{\\theta}{2}$, the fraction becomes $\\dfrac{1}{2}\\cot\\dfrac{\\theta}{2}$.||Hence it is $\\dfrac{1}{2}-\\dfrac{i}{2}\\cot\\dfrac{\\theta}{2}$ for $\\theta\\ne2n\\pi$."
+    ],
+    "answer": "$\\dfrac{1}{2}-\\dfrac{i}{2}\\cot\\dfrac{\\theta}{2}\\ (\\theta\\ne2n\\pi)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.27",
+    "tags": [
+      "Rationalising",
+      "Trigonometric form",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-027",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Hard",
+    "prompt": "If $x=\\cos\\alpha+i\\sin\\alpha$ and $y=\\cos\\beta+i\\sin\\beta$, prove that $\\dfrac{x-y}{x+y}=i\\tan\\left(\\dfrac{\\alpha-\\beta}{2}\\right)$.",
+    "steps": [
+      "Write $\\dfrac{x-y}{x+y}=\\dfrac{(\\cos\\alpha-\\cos\\beta)+i(\\sin\\alpha-\\sin\\beta)}{(\\cos\\alpha+\\cos\\beta)+i(\\sin\\alpha+\\sin\\beta)}$ and apply the sum-to-product formulae, as on the slide. The numerator becomes $2\\sin\\dfrac{\\alpha-\\beta}{2}\\left[-\\sin\\dfrac{\\alpha+\\beta}{2}+i\\cos\\dfrac{\\alpha+\\beta}{2}\\right]$ and the denominator $2\\cos\\dfrac{\\alpha-\\beta}{2}\\left[\\cos\\dfrac{\\alpha+\\beta}{2}+i\\sin\\dfrac{\\alpha+\\beta}{2}\\right]$.",
+      "Factor $i$ from the bracket in the numerator: $-\\sin\\dfrac{\\alpha+\\beta}{2}+i\\cos\\dfrac{\\alpha+\\beta}{2}=i\\left[\\cos\\dfrac{\\alpha+\\beta}{2}+i\\sin\\dfrac{\\alpha+\\beta}{2}\\right]$, which cancels with the denominator bracket (when $x+y\\ne0$).||What remains is $i\\tan\\dfrac{\\alpha-\\beta}{2}$, as required."
+    ],
+    "answer": "$\\dfrac{x-y}{x+y}=i\\tan\\left(\\dfrac{\\alpha-\\beta}{2}\\right)$ (proved, for $x+y\\ne0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide pp.28-29",
+    "tags": [
+      "Sum to product",
+      "Trigonometric form",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-028",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "Express $\\dfrac{1-i}{\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}}$ in standard form.",
+    "steps": [
+      "Put in the values $\\cos\\dfrac{\\pi}{3}=\\dfrac{1}{2}$ and $\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt{3}}{2}$: the expression is $\\dfrac{1-i}{\\frac{1}{2}+i\\frac{\\sqrt{3}}{2}}=\\dfrac{2-2i}{1+\\sqrt{3}i}$, as begun on the slide.",
+      "Rationalise: $\\dfrac{2-2i}{1+\\sqrt{3}i}\\times\\dfrac{1-\\sqrt{3}i}{1-\\sqrt{3}i}=\\dfrac{2-2\\sqrt{3}i-2i+2\\sqrt{3}i^2}{1+3}=\\dfrac{(2-2\\sqrt{3})-(2+2\\sqrt{3})i}{4}$.||Hence the standard form is $\\dfrac{1-\\sqrt{3}}{2}-\\dfrac{1+\\sqrt{3}}{2}i$."
+    ],
+    "answer": "$\\dfrac{1-\\sqrt{3}}{2}-\\dfrac{1+\\sqrt{3}}{2}i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.30 (comment/homework slide)",
+    "tags": [
+      "Rationalising",
+      "Standard form"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-029",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Powers of a complex number",
+    "level": "Medium",
+    "prompt": "Evaluate $(1+i)^6+(1-i)^3$.",
+    "steps": [
+      "Square first in the first term: $(1+i)^6=\\left[(1+i)^2\\right]^3=(2i)^3=8i^3=-8i$.",
+      "Expand the cube: $(1-i)^3=1-i^3-3i+3i^2=1+i-3i-3=-2-2i$.||Adding, the value is $-2-10i$."
+    ],
+    "answer": "$-2-10i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.32",
+    "tags": [
+      "Squaring first",
+      "Cube expansion"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-030",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Cube relation",
+    "level": "Hard",
+    "prompt": "If $(x+iy)^3=u+iv$, where $x,y,u,v$ are real and $x\\ne0$, $y\\ne0$, show that $\\dfrac{u}{x}+\\dfrac{v}{y}=4(x^2-y^2)$.",
+    "steps": [
+      "Expand the cube: $(x+iy)^3=(x^3-3xy^2)+i(3x^2y-y^3)$. Comparing parts, $u=x(x^2-3y^2)$ and $v=y(3x^2-y^2)$, as on the slide.",
+      "Hence $\\dfrac{u}{x}=x^2-3y^2$ and $\\dfrac{v}{y}=3x^2-y^2$.||Adding gives $\\dfrac{u}{x}+\\dfrac{v}{y}=4x^2-4y^2=4(x^2-y^2)$."
+    ],
+    "answer": "$\\dfrac{u}{x}+\\dfrac{v}{y}=4(x^2-y^2)$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.33",
+    "tags": [
+      "Cubing both sides",
+      "Comparing parts"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-031",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "If $a=\\cos\\theta+i\\sin\\theta$, find $\\dfrac{1+a}{1-a}$ in terms of $\\theta$.",
+    "steps": [
+      "Substitute: $\\dfrac{1+a}{1-a}=\\dfrac{(1+\\cos\\theta)+i\\sin\\theta}{(1-\\cos\\theta)-i\\sin\\theta}$. Rationalising as begun on the slide, multiply numerator and denominator by $(1-\\cos\\theta)+i\\sin\\theta$; the denominator becomes $(1-\\cos\\theta)^2+\\sin^2\\theta=2(1-\\cos\\theta)$ and the numerator $2i\\sin\\theta$.",
+      "So $\\dfrac{1+a}{1-a}=i\\dfrac{\\sin\\theta}{1-\\cos\\theta}$ for $\\theta\\ne2n\\pi$. Using $\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}$ and $1-\\cos\\theta=2\\sin^2\\dfrac{\\theta}{2}$ gives $i\\cot\\dfrac{\\theta}{2}$.||Hence $\\dfrac{1+a}{1-a}=i\\cot\\dfrac{\\theta}{2}$."
+    ],
+    "answer": "$i\\cot\\dfrac{\\theta}{2}\\ (\\theta\\ne2n\\pi)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.35 (comment/homework slide)",
+    "tags": [
+      "Rationalising",
+      "Trigonometric form",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-032",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Conjugate",
+    "level": "Medium",
+    "prompt": "Find the conjugate of $\\dfrac{(3-2i)(2+3i)}{(1+2i)(2-i)}$.",
+    "steps": [
+      "Expand top and bottom: the numerator is $6+9i-4i-6i^2=12+5i$ and the denominator is $2-i+4i-2i^2=4+3i$.",
+      "Rationalise: $\\dfrac{12+5i}{4+3i}\\times\\dfrac{4-3i}{4-3i}=\\dfrac{48-36i+20i-15i^2}{16+9}=\\dfrac{63-16i}{25}$.||Changing the sign of the imaginary part, the conjugate is $\\dfrac{63}{25}+\\dfrac{16}{25}i$."
+    ],
+    "answer": "$\\dfrac{63}{25}+\\dfrac{16}{25}i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.39",
+    "tags": [
+      "Rationalising",
+      "Conjugate"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-033",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Equality of complex numbers",
+    "level": "Medium",
+    "prompt": "Find the real numbers $x$ and $y$ if $(x-iy)(3+5i)$ is the conjugate of $-6-24i$.",
+    "steps": [
+      "The conjugate of $-6-24i$ is $-6+24i$. Expanding the left side, $(x-iy)(3+5i)=(3x+5y)+(5x-3y)i$.",
+      "Comparing parts, $3x+5y=-6$ and $5x-3y=24$. Solving these together gives $x=3$ and $y=-3$, which check in both equations.||Hence $x=3,\\ y=-3$."
+    ],
+    "answer": "$x=3,\\ y=-3$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.42 (comment/homework slide)",
+    "tags": [
+      "Conjugate",
+      "Comparing parts",
+      "Simultaneous equations"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-034",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Modulus",
+    "level": "Medium",
+    "prompt": "If $z_1=2-i$ and $z_2=1+i$, find $\\left|\\dfrac{z_1+z_2+1}{z_1-z_2+1}\\right|$.",
+    "steps": [
+      "Substitute: $z_1+z_2+1=(2-i)+(1+i)+1=4$ and $z_1-z_2+1=(2-i)-(1+i)+1=2-2i$, so the expression inside the modulus is $\\dfrac{4}{2-2i}=\\dfrac{2}{1-i}$.",
+      "Rationalise: $\\dfrac{2}{1-i}\\times\\dfrac{1+i}{1+i}=\\dfrac{2(1+i)}{2}=1+i$.||Hence the modulus is $|1+i|=\\sqrt{2}$."
+    ],
+    "answer": "$\\sqrt{2}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.43",
+    "tags": [
+      "Rationalising",
+      "Modulus"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-035",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Real and imaginary parts",
+    "level": "Medium",
+    "prompt": "Let $z_1=2-i$ and $z_2=-2+i$. Find (i) $\\operatorname{Re}\\left(\\dfrac{z_1z_2}{\\bar{z}_1}\\right)$ and (ii) $\\operatorname{Im}\\left(\\dfrac{1}{z_1\\bar{z}_2}\\right)$.",
+    "steps": [
+      "(i) $\\bar{z}_1=2+i$ and $z_1z_2=(2-i)(-2+i)=-3+4i$, so $\\dfrac{z_1z_2}{\\bar{z}_1}=\\dfrac{-3+4i}{2+i}\\times\\dfrac{2-i}{2-i}=\\dfrac{-2+11i}{5}$, whose real part is $-\\dfrac{2}{5}$.",
+      "(ii) $\\bar{z}_2=-2-i$, so $z_1\\bar{z}_2=(2-i)(-2-i)=-5$ and $\\dfrac{1}{z_1\\bar{z}_2}=-\\dfrac{1}{5}$, which is real.||Hence (i) $-\\dfrac{2}{5}$ and (ii) $0$."
+    ],
+    "answer": "(i) $-\\dfrac{2}{5}$, (ii) $0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.44",
+    "tags": [
+      "Rationalising",
+      "Conjugate",
+      "Comparing parts"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-036",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Conjugate product",
+    "level": "Medium",
+    "prompt": "If $a+ib=\\dfrac{(x+i)^2}{2x^2+1}$, where $a,b,x$ are real, prove that $a^2+b^2=\\dfrac{(x^2+1)^2}{(2x^2+1)^2}$.",
+    "steps": [
+      "Taking conjugates, $a-ib=\\dfrac{(x-i)^2}{2x^2+1}$, since $2x^2+1$ is real.",
+      "Multiplying, $a^2+b^2=(a+ib)(a-ib)=\\dfrac{\\left[(x+i)(x-i)\\right]^2}{(2x^2+1)^2}=\\dfrac{(x^2+1)^2}{(2x^2+1)^2}$.||This is the required result."
+    ],
+    "answer": "$a^2+b^2=\\dfrac{(x^2+1)^2}{(2x^2+1)^2}$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.47",
+    "tags": [
+      "Conjugate product"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-037",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Conjugate product",
+    "level": "Medium",
+    "prompt": "If $(a+ib)(c+id)(e+if)(g+ih)=A+iB$, where all letters denote real numbers, show that $(a^2+b^2)(c^2+d^2)(e^2+f^2)(g^2+h^2)=A^2+B^2$.",
+    "steps": [
+      "Taking conjugates of both sides, $(a-ib)(c-id)(e-if)(g-ih)=A-iB$.",
+      "Multiplying the two equations pairs each factor with its conjugate: $(a^2+b^2)(c^2+d^2)(e^2+f^2)(g^2+h^2)=(A+iB)(A-iB)=A^2+B^2$.||This proves the result."
+    ],
+    "answer": "$(a^2+b^2)(c^2+d^2)(e^2+f^2)(g^2+h^2)=A^2+B^2$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.48 (homework slide)",
+    "tags": [
+      "Conjugate product"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-038",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Locus",
+    "level": "Medium",
+    "prompt": "Where does $z$ lie if $\\left|\\dfrac{z-5i}{z+5i}\\right|=1$?",
+    "steps": [
+      "Then $|z-5i|=|z+5i|$. Put $z=x+iy$: $|x+(y-5)i|=|x+(y+5)i|$.",
+      "Squaring both sides, $x^2+(y-5)^2=x^2+(y+5)^2$, which simplifies to $-10y=10y$, so $y=0$.||Hence $z$ lies on the real axis ($z=x+0i$)."
+    ],
+    "answer": "On the real axis ($y=0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.51",
+    "tags": [
+      "Locus",
+      "Standard form"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-039",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Locus",
+    "level": "Hard",
+    "prompt": "If $\\left|\\dfrac{z-2}{z+2}\\right|=\\dfrac{\\pi}{6}$, find the locus of $z$.",
+    "steps": [
+      "Write $6|z-2|=\\pi|z+2|$ and put $z=x+iy$: $6\\sqrt{(x-2)^2+y^2}=\\pi\\sqrt{(x+2)^2+y^2}$.",
+      "Squaring both sides, $36\\left(x^2+y^2-4x+4\\right)=\\pi^2\\left(x^2+y^2+4x+4\\right)$, which rearranges to $(36-\\pi^2)(x^2+y^2)-(144+4\\pi^2)x+(144-4\\pi^2)=0$. The coefficients of $x^2$ and $y^2$ are equal, so this is a circle, as noted on the slide.",
+      "Completing the square gives centre $\\left(\\dfrac{2(36+\\pi^2)}{36-\\pi^2},0\\right)$ and radius $\\dfrac{24\\pi}{36-\\pi^2}$.||Hence the locus is that circle."
+    ],
+    "answer": "Circle with centre $\\left(\\dfrac{2(36+\\pi^2)}{36-\\pi^2},0\\right)$ and radius $\\dfrac{24\\pi}{36-\\pi^2}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.54",
+    "tags": [
+      "Locus",
+      "Completing the square"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-040",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Locus",
+    "level": "Medium",
+    "prompt": "The complex number $z$ satisfies $\\left|\\dfrac{i+z}{i-z}\\right|=1$. On which line does $z$ lie?",
+    "steps": [
+      "Then $|z+i|=|z-i|$. Put $z=x+iy$: $|x+(y+1)i|=|x+(y-1)i|$.",
+      "Squaring both sides, $x^2+(y+1)^2=x^2+(y-1)^2$, which simplifies to $2y=-2y$, so $y=0$.||Hence $z$ lies on the $x$-axis (the real axis)."
+    ],
+    "answer": "On the $x$-axis ($y=0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.56 (homework slide)",
+    "tags": [
+      "Locus",
+      "Standard form"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-041",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Conjugate equations",
+    "level": "Medium",
+    "prompt": "If $(1+i)z=(1-i)\\bar{z}$, show that $z=-i\\bar{z}$.",
+    "steps": [
+      "Rearrange to $\\dfrac{z}{\\bar{z}}=\\dfrac{1-i}{1+i}$ (for $\\bar{z}\\ne0$; if $\\bar{z}=0$ then $z=0$ and the result holds trivially).",
+      "Rationalise: $\\dfrac{1-i}{1+i}\\times\\dfrac{1-i}{1-i}=\\dfrac{1+i^2-2i}{1-i^2}=\\dfrac{-2i}{2}=-i$.||Hence $\\dfrac{z}{\\bar{z}}=-i$, i.e. $z=-i\\bar{z}$."
+    ],
+    "answer": "$z=-i\\bar{z}$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.58",
+    "tags": [
+      "Rationalising",
+      "Conjugate"
+    ]
+  },
+  {
+    "id": "math-complex-numbers-042",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Argand plane",
+    "level": "Medium",
+    "prompt": "If $z_1=\\sqrt{3}+i\\sqrt{3}$ and $z_2=\\sqrt{3}+i$, find the quadrant in which $\\dfrac{z_1}{z_2}$ lies.",
+    "steps": [
+      "Rationalise: $\\dfrac{z_1}{z_2}=\\dfrac{\\sqrt{3}+\\sqrt{3}i}{\\sqrt{3}+i}\\times\\dfrac{\\sqrt{3}-i}{\\sqrt{3}-i}=\\dfrac{3-\\sqrt{3}i+3i-\\sqrt{3}i^2}{3-i^2}=\\dfrac{(3+\\sqrt{3})+(3-\\sqrt{3})i}{4}$.",
+      "Both parts are positive, since $3>\\sqrt{3}$.||Hence $\\dfrac{z_1}{z_2}$ lies in the first quadrant."
+    ],
+    "answer": "First quadrant",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.60",
+    "tags": [
+      "Rationalising",
+      "Argand plane"
+    ]
   }
 ]

@@ -606,5 +606,45 @@
       "Bounds",
       "Proving"
     ]
+  },
+  {
+    "id": "math-probability-032",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "If $E$ and $F$ are events such that $P(E)=\\frac14$, $P(F)=\\frac12$ and $P(E\\text{ and }F)=\\frac18$, find (i) $P(E\\text{ or }F)$, (ii) $P(\\text{not }E\\text{ and not }F)$.",
+    "steps": [
+      "\"Or\" means union and \"and\" means intersection, so $P(E\\cup F)=P(E)+P(F)-P(E\\cap F)$.||Substitute: $P(E\\cup F)=\\frac14+\\frac12-\\frac18=\\frac{2+4-1}{8}=\\frac58$.",
+      "\"Not $E$ and not $F$\" is the complement of $E$ or $F$: neither event occurs.||So $P(\\text{not }E\\text{ and not }F)=1-P(E\\cup F)=1-\\frac58=\\frac38$."
+    ],
+    "answer": "(i) $\\frac58$ (ii) $\\frac38$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.18 (NCERT Ex.14.2 Q9)",
+    "tags": [
+      "Addition rule",
+      "Complement",
+      "De Morgan",
+      "Neither event"
+    ]
+  },
+  {
+    "id": "math-probability-033",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "In an entrance test graded on the basis of two examinations, the probability of a randomly chosen student passing the first examination is $0.8$ and the probability of passing the second examination is $0.7$. The probability of passing at least one of them is $0.95$. What is the probability of passing both?",
+    "steps": [
+      "Let $I$ and $II$ be the events of passing the first and second examinations. Passing at least one is $I\\cup II$, so $P(I)=0.8$, $P(II)=0.7$ and $P(I\\cup II)=0.95$.",
+      "Use the addition rule in reverse: $P(I\\cup II)=P(I)+P(II)-P(I\\cap II)$.||Hence $0.95=0.8+0.7-P(I\\cap II)$, giving $P(I\\cap II)=1.5-0.95=0.55$."
+    ],
+    "answer": "$0.55$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.22 (NCERT Ex.14.2 Q14)",
+    "tags": [
+      "Addition rule",
+      "At least one",
+      "Reverse addition rule",
+      "Word problem"
+    ]
   }
 ]

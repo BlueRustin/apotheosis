@@ -234,6 +234,50 @@ const bank=[
     "subject": "Mathematics"
   },
   {
+    "id": "math-3d-geometry-011",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Isosceles triangle by distance",
+    "level": "Medium",
+    "prompt": "Verify that $(0,7,-10)$, $(1,6,-6)$ and $(4,9,-6)$ are the vertices of an isosceles triangle.",
+    "steps": [
+      "Recognise: compute the three side lengths; the triangle is isosceles when two of them are equal. || Let $A(0,7,-10)$, $B(1,6,-6)$ and $C(4,9,-6)$.",
+      "Derive: $AB=\\sqrt{(1-0)^2+(6-7)^2+(-6+10)^2}=\\sqrt{1+1+16}=\\sqrt{18}$ units.",
+      "$BC=\\sqrt{(4-1)^2+(9-6)^2+(-6+6)^2}=\\sqrt{9+9+0}=\\sqrt{18}$ units.",
+      "$AC=\\sqrt{(4-0)^2+(9-7)^2+(-6+10)^2}=\\sqrt{16+4+16}=\\sqrt{36}=6$ units.",
+      "Verify: since $AB=BC=\\sqrt{18}$, two sides are equal. || Hence $ABC$ is an isosceles triangle."
+    ],
+    "answer": "Isosceles, with $AB=BC=\\sqrt{18}$ units and $AC=6$ units",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.11 (also NCERT Class 11, Exercise 11.2 Q3(i), with the signs of the second and third points printed without minus signs on the slide)",
+    "tags": [
+      "Distance formula",
+      "Isosceles triangle",
+      "Proving"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-3d-geometry-012",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Centroid at the origin",
+    "level": "Medium",
+    "prompt": "If the origin is the centroid of the triangle $PQR$ with vertices $P(2a,2,6)$, $Q(-4,3b,-10)$ and $R(8,14,2c)$, find the values of $a$, $b$ and $c$.",
+    "steps": [
+      "Recognise: the centroid is the average of the three vertices, and here it is the origin $(0,0,0)$.",
+      "Derive: $(0,0,0)=\\left(\\frac{2a-4+8}{3},\\frac{2+3b+14}{3},\\frac{6-10+2c}{3}\\right)$. || Equate each coordinate to $0$.",
+      "From $\\frac{2a+4}{3}=0$, $a=-2$. From $\\frac{3b+16}{3}=0$, $b=-\\frac{16}{3}$. From $\\frac{2c-4}{3}=0$, $c=2$.",
+      "Verify: with these values the coordinate sums are $-4-4+8=0$, $2-16+14=0$ and $6-10+4=0$, so the centroid is the origin."
+    ],
+    "answer": "$a=-2$, $b=-\\frac{16}{3}$ and $c=2$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.19 (also NCERT Class 11, Miscellaneous Exercise Q3)",
+    "tags": [
+      "Centroid",
+      "Equating coordinates"
+    ],
+    "subject": "Mathematics"
+  },
+  {
     "id": "math-binomial-theorem-001",
     "chapter": "Binomial Theorem",
     "topic": "Conjugate expansions",
@@ -596,6 +640,46 @@ const bank=[
     "subject": "Mathematics"
   },
   {
+    "id": "math-binomial-theorem-019",
+    "chapter": "Binomial Theorem",
+    "topic": "Direct binomial expansion",
+    "level": "Medium",
+    "prompt": "Expand $\\left(\\dfrac{2}{x}-\\dfrac{x}{2}\\right)^5$ using the binomial theorem, where $x\\ne 0$.",
+    "steps": [
+      "Use Ushank Sir's $(a-b)^n$ expansion with $a=\\dfrac{2}{x}$, $b=\\dfrac{x}{2}$ and $n=5$.||$\\left(\\dfrac{2}{x}-\\dfrac{x}{2}\\right)^5={}^5C_0\\left(\\dfrac{2}{x}\\right)^5-{}^5C_1\\left(\\dfrac{2}{x}\\right)^4\\left(\\dfrac{x}{2}\\right)+{}^5C_2\\left(\\dfrac{2}{x}\\right)^3\\left(\\dfrac{x}{2}\\right)^2-{}^5C_3\\left(\\dfrac{2}{x}\\right)^2\\left(\\dfrac{x}{2}\\right)^3+{}^5C_4\\left(\\dfrac{2}{x}\\right)\\left(\\dfrac{x}{2}\\right)^4-{}^5C_5\\left(\\dfrac{x}{2}\\right)^5$.",
+      "Put ${}^5C_0={}^5C_5=1$, ${}^5C_1={}^5C_4=5$ and ${}^5C_2={}^5C_3=10$, and simplify each term.||The terms are $\\dfrac{32}{x^5}$, $-\\dfrac{40}{x^3}$, $\\dfrac{20}{x}$, $-5x$, $\\dfrac{5x^3}{8}$ and $-\\dfrac{x^5}{32}$.",
+      "Hence $\\left(\\dfrac{2}{x}-\\dfrac{x}{2}\\right)^5=\\dfrac{32}{x^5}-\\dfrac{40}{x^3}+\\dfrac{20}{x}-5x+\\dfrac{5x^3}{8}-\\dfrac{x^5}{32}$."
+    ],
+    "answer": "$\\dfrac{32}{x^5}-\\dfrac{40}{x^3}+\\dfrac{20}{x}-5x+\\dfrac{5x^3}{8}-\\dfrac{x^5}{32}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.4 (also NCERT Exercise 7.1 Q2)",
+    "tags": [
+      "Direct expansion",
+      "Simplifying powers"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-binomial-theorem-020",
+    "chapter": "Binomial Theorem",
+    "topic": "Approximation by expansion",
+    "level": "Medium",
+    "prompt": "Find an approximation of $(0.99)^5$ using the first three terms of its expansion.",
+    "steps": [
+      "Write $0.99=1-0.01$, as on the slide. The first three terms of $(1-0.01)^5$ are ${}^5C_0(1)^5(0.01)^0-{}^5C_1(1)^4(0.01)+{}^5C_2(1)^3(0.01)^2$.",
+      "Put ${}^5C_0=1$, ${}^5C_1=5$ and ${}^5C_2=10$.||This gives $1-5(0.01)+10(0.0001)=1-0.05+0.001$.",
+      "Hence $(0.99)^5\\approx 0.951$."
+    ],
+    "answer": "$(0.99)^5\\approx 0.951$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.12 (also NCERT Miscellaneous Exercise Q4)",
+    "tags": [
+      "First three terms",
+      "Approximation"
+    ],
+    "subject": "Mathematics"
+  },
+  {
     "id": "math-complex-numbers-001",
     "chapter": "Complex Numbers and Quadratic Equations",
     "topic": "Powers of a complex number",
@@ -904,6 +988,504 @@ const bank=[
       "Standard form",
       "Case work",
       "Comparing parts"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-017",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Equality of complex numbers",
+    "level": "Medium",
+    "prompt": "Find the real values of $x$ and $y$ if $(1-i)x+(1+i)y=1-3i$.",
+    "steps": [
+      "Expand and collect real and imaginary parts: $(x+y)+i(-x+y)=1-3i$.",
+      "Comparing parts, $x+y=1$ and $-x+y=-3$. Adding gives $2y=-2$, so $y=-1$.||Then $x=1-y=2$."
+    ],
+    "answer": "$x=2,\\ y=-1$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.3",
+    "tags": [
+      "Comparing parts",
+      "Simultaneous equations"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-018",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "Express $(-\\sqrt{3}+\\sqrt{-2})(2\\sqrt{3}-i)$ in the form $a+ib$.",
+    "steps": [
+      "Write $\\sqrt{-2}=\\sqrt{2}i$, so the product is $(-\\sqrt{3}+\\sqrt{2}i)(2\\sqrt{3}-i)$.",
+      "Expanding: $-6+\\sqrt{3}i+2\\sqrt{6}i-\\sqrt{2}i^2=-6+\\sqrt{2}+(\\sqrt{3}+2\\sqrt{6})i$.||Hence it is $(\\sqrt{2}-6)+i(\\sqrt{3}+2\\sqrt{6})$."
+    ],
+    "answer": "$(\\sqrt{2}-6)+i(\\sqrt{3}+2\\sqrt{6})$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.5",
+    "tags": [
+      "Standard form",
+      "Surds"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-019",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Powers of i",
+    "level": "Medium",
+    "prompt": "Evaluate $\\left[i^{19}+\\left(\\dfrac{1}{i}\\right)^{25}\\right]^2$.",
+    "steps": [
+      "Reduce by the cycle of four: $i^{19}=i^{18}\\cdot i=-i$, and $\\dfrac{1}{i}=-i$ so $\\left(\\dfrac{1}{i}\\right)^{25}=(-i)^{25}=-i$.",
+      "The bracket is $-2i$.||Squaring, $(-2i)^2=4i^2=-4$."
+    ],
+    "answer": "$-4$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.10",
+    "tags": [
+      "Powers of i",
+      "Cycle of four"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-020",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Powers of i",
+    "level": "Medium",
+    "prompt": "Evaluate $\\dfrac{i^{592}+i^{590}+i^{588}+i^{586}+i^{584}}{i^{582}+i^{580}+i^{578}+i^{576}+i^{574}}$.",
+    "steps": [
+      "Factor the lowest power from each part, as on the slide: numerator $=i^{584}(i^8+i^6+i^4+i^2+1)$ and denominator $=i^{574}(i^8+i^6+i^4+i^2+1)$.",
+      "The brackets are equal and non-zero ($1-1+1-1+1=1$), so they cancel, leaving $i^{10}$.||Now $i^{10}=(i^2)^5=(-1)^5=-1$."
+    ],
+    "answer": "$-1$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.11",
+    "tags": [
+      "Powers of i",
+      "Factorising"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-021",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "Express $\\left(\\dfrac{1}{3}+3i\\right)^3$ in the form $a+ib$.",
+    "steps": [
+      "Use $(a+b)^3=a^3+b^3+3a^2b+3ab^2$ with $a=\\dfrac{1}{3}$ and $b=3i$, as on the slide: $\\dfrac{1}{27}+27i^3+3\\cdot\\dfrac{1}{9}\\cdot3i+3\\cdot\\dfrac{1}{3}\\cdot9i^2$.",
+      "This is $\\dfrac{1}{27}-27i+i-9=\\left(\\dfrac{1}{27}-9\\right)-26i$.||Hence the value is $-\\dfrac{242}{27}-26i$."
+    ],
+    "answer": "$-\\dfrac{242}{27}-26i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.13",
+    "tags": [
+      "Cube expansion",
+      "Standard form"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-022",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Powers of a complex number",
+    "level": "Medium",
+    "prompt": "Express $(1-i)^4$ in the form $a+ib$.",
+    "steps": [
+      "Square first: $(1-i)^2=1+i^2-2i=-2i$.",
+      "Then $(1-i)^4=\\left[(1-i)^2\\right]^2=(-2i)^2=4i^2=-4$.||So the standard form is $-4+0i$."
+    ],
+    "answer": "$-4+0i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.14",
+    "tags": [
+      "Squaring first",
+      "Standard form"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-023",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Powers of a complex number",
+    "level": "Medium",
+    "prompt": "Evaluate $(1+i)^8+(1-i)^8$.",
+    "steps": [
+      "Square first: $(1+i)^2=2i$ and $(1-i)^2=-2i$, so the expression is $(2i)^4+(-2i)^4$.",
+      "Each term is $16i^4=16$.||Hence the sum is $32$."
+    ],
+    "answer": "$32$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.15",
+    "tags": [
+      "Squaring first",
+      "Powers of i"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-024",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "Express $\\dfrac{(3+i\\sqrt{5})(3-i\\sqrt{5})}{(\\sqrt{3}+\\sqrt{2}i)-(\\sqrt{3}-i\\sqrt{2})}$ in the form $a+ib$.",
+    "steps": [
+      "The numerator is $3^2-(i\\sqrt{5})^2=9+5=14$, and the denominator simplifies to $2\\sqrt{2}i$.",
+      "So the value is $\\dfrac{14}{2\\sqrt{2}i}=\\dfrac{7}{\\sqrt{2}i}$. Rationalising, $\\dfrac{7}{\\sqrt{2}i}\\times\\dfrac{\\sqrt{2}i}{\\sqrt{2}i}=\\dfrac{7\\sqrt{2}i}{2i^2}=-\\dfrac{7\\sqrt{2}}{2}i$.||Hence it is $0-\\dfrac{7\\sqrt{2}}{2}i$."
+    ],
+    "answer": "$0-\\dfrac{7\\sqrt{2}}{2}i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.17",
+    "tags": [
+      "Rationalising",
+      "Standard form"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-025",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "If $\\left(\\dfrac{1+i}{1-i}\\right)^3-\\left(\\dfrac{1-i}{1+i}\\right)^3=x+iy$ with $x,y$ real, find $(x,y)$.",
+    "steps": [
+      "Rationalise each base first: $\\dfrac{1+i}{1-i}=\\dfrac{(1+i)^2}{2}=i$ and $\\dfrac{1-i}{1+i}=\\dfrac{(1-i)^2}{2}=-i$.",
+      "So the expression is $i^3-(-i)^3=-i-i=-2i=0-2i$.||Comparing with $x+iy$ gives $x=0$ and $y=-2$."
+    ],
+    "answer": "$(x,y)=(0,-2)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.25",
+    "tags": [
+      "Rationalising",
+      "Comparing parts"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-026",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "Write $\\dfrac{1}{(1-\\cos\\theta)+i\\sin\\theta}$ in the form $a+ib$.",
+    "steps": [
+      "Rationalise by the conjugate of the denominator: $\\dfrac{(1-\\cos\\theta)-i\\sin\\theta}{(1-\\cos\\theta)^2+\\sin^2\\theta}=\\dfrac{(1-\\cos\\theta)-i\\sin\\theta}{2(1-\\cos\\theta)}$, provided $\\theta\\ne2n\\pi$.",
+      "So the value is $\\dfrac{1}{2}-i\\dfrac{\\sin\\theta}{2(1-\\cos\\theta)}$. Using $\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}$ and $1-\\cos\\theta=2\\sin^2\\dfrac{\\theta}{2}$, the fraction becomes $\\dfrac{1}{2}\\cot\\dfrac{\\theta}{2}$.||Hence it is $\\dfrac{1}{2}-\\dfrac{i}{2}\\cot\\dfrac{\\theta}{2}$ for $\\theta\\ne2n\\pi$."
+    ],
+    "answer": "$\\dfrac{1}{2}-\\dfrac{i}{2}\\cot\\dfrac{\\theta}{2}\\ (\\theta\\ne2n\\pi)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.27",
+    "tags": [
+      "Rationalising",
+      "Trigonometric form",
+      "Domain check"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-027",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Hard",
+    "prompt": "If $x=\\cos\\alpha+i\\sin\\alpha$ and $y=\\cos\\beta+i\\sin\\beta$, prove that $\\dfrac{x-y}{x+y}=i\\tan\\left(\\dfrac{\\alpha-\\beta}{2}\\right)$.",
+    "steps": [
+      "Write $\\dfrac{x-y}{x+y}=\\dfrac{(\\cos\\alpha-\\cos\\beta)+i(\\sin\\alpha-\\sin\\beta)}{(\\cos\\alpha+\\cos\\beta)+i(\\sin\\alpha+\\sin\\beta)}$ and apply the sum-to-product formulae, as on the slide. The numerator becomes $2\\sin\\dfrac{\\alpha-\\beta}{2}\\left[-\\sin\\dfrac{\\alpha+\\beta}{2}+i\\cos\\dfrac{\\alpha+\\beta}{2}\\right]$ and the denominator $2\\cos\\dfrac{\\alpha-\\beta}{2}\\left[\\cos\\dfrac{\\alpha+\\beta}{2}+i\\sin\\dfrac{\\alpha+\\beta}{2}\\right]$.",
+      "Factor $i$ from the bracket in the numerator: $-\\sin\\dfrac{\\alpha+\\beta}{2}+i\\cos\\dfrac{\\alpha+\\beta}{2}=i\\left[\\cos\\dfrac{\\alpha+\\beta}{2}+i\\sin\\dfrac{\\alpha+\\beta}{2}\\right]$, which cancels with the denominator bracket (when $x+y\\ne0$).||What remains is $i\\tan\\dfrac{\\alpha-\\beta}{2}$, as required."
+    ],
+    "answer": "$\\dfrac{x-y}{x+y}=i\\tan\\left(\\dfrac{\\alpha-\\beta}{2}\\right)$ (proved, for $x+y\\ne0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide pp.28-29",
+    "tags": [
+      "Sum to product",
+      "Trigonometric form",
+      "Domain check"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-028",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "Express $\\dfrac{1-i}{\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}}$ in standard form.",
+    "steps": [
+      "Put in the values $\\cos\\dfrac{\\pi}{3}=\\dfrac{1}{2}$ and $\\sin\\dfrac{\\pi}{3}=\\dfrac{\\sqrt{3}}{2}$: the expression is $\\dfrac{1-i}{\\frac{1}{2}+i\\frac{\\sqrt{3}}{2}}=\\dfrac{2-2i}{1+\\sqrt{3}i}$, as begun on the slide.",
+      "Rationalise: $\\dfrac{2-2i}{1+\\sqrt{3}i}\\times\\dfrac{1-\\sqrt{3}i}{1-\\sqrt{3}i}=\\dfrac{2-2\\sqrt{3}i-2i+2\\sqrt{3}i^2}{1+3}=\\dfrac{(2-2\\sqrt{3})-(2+2\\sqrt{3})i}{4}$.||Hence the standard form is $\\dfrac{1-\\sqrt{3}}{2}-\\dfrac{1+\\sqrt{3}}{2}i$."
+    ],
+    "answer": "$\\dfrac{1-\\sqrt{3}}{2}-\\dfrac{1+\\sqrt{3}}{2}i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.30 (comment/homework slide)",
+    "tags": [
+      "Rationalising",
+      "Standard form"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-029",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Powers of a complex number",
+    "level": "Medium",
+    "prompt": "Evaluate $(1+i)^6+(1-i)^3$.",
+    "steps": [
+      "Square first in the first term: $(1+i)^6=\\left[(1+i)^2\\right]^3=(2i)^3=8i^3=-8i$.",
+      "Expand the cube: $(1-i)^3=1-i^3-3i+3i^2=1+i-3i-3=-2-2i$.||Adding, the value is $-2-10i$."
+    ],
+    "answer": "$-2-10i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.32",
+    "tags": [
+      "Squaring first",
+      "Cube expansion"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-030",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Cube relation",
+    "level": "Hard",
+    "prompt": "If $(x+iy)^3=u+iv$, where $x,y,u,v$ are real and $x\\ne0$, $y\\ne0$, show that $\\dfrac{u}{x}+\\dfrac{v}{y}=4(x^2-y^2)$.",
+    "steps": [
+      "Expand the cube: $(x+iy)^3=(x^3-3xy^2)+i(3x^2y-y^3)$. Comparing parts, $u=x(x^2-3y^2)$ and $v=y(3x^2-y^2)$, as on the slide.",
+      "Hence $\\dfrac{u}{x}=x^2-3y^2$ and $\\dfrac{v}{y}=3x^2-y^2$.||Adding gives $\\dfrac{u}{x}+\\dfrac{v}{y}=4x^2-4y^2=4(x^2-y^2)$."
+    ],
+    "answer": "$\\dfrac{u}{x}+\\dfrac{v}{y}=4(x^2-y^2)$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.33",
+    "tags": [
+      "Cubing both sides",
+      "Comparing parts"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-031",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Algebra of complex numbers",
+    "level": "Medium",
+    "prompt": "If $a=\\cos\\theta+i\\sin\\theta$, find $\\dfrac{1+a}{1-a}$ in terms of $\\theta$.",
+    "steps": [
+      "Substitute: $\\dfrac{1+a}{1-a}=\\dfrac{(1+\\cos\\theta)+i\\sin\\theta}{(1-\\cos\\theta)-i\\sin\\theta}$. Rationalising as begun on the slide, multiply numerator and denominator by $(1-\\cos\\theta)+i\\sin\\theta$; the denominator becomes $(1-\\cos\\theta)^2+\\sin^2\\theta=2(1-\\cos\\theta)$ and the numerator $2i\\sin\\theta$.",
+      "So $\\dfrac{1+a}{1-a}=i\\dfrac{\\sin\\theta}{1-\\cos\\theta}$ for $\\theta\\ne2n\\pi$. Using $\\sin\\theta=2\\sin\\dfrac{\\theta}{2}\\cos\\dfrac{\\theta}{2}$ and $1-\\cos\\theta=2\\sin^2\\dfrac{\\theta}{2}$ gives $i\\cot\\dfrac{\\theta}{2}$.||Hence $\\dfrac{1+a}{1-a}=i\\cot\\dfrac{\\theta}{2}$."
+    ],
+    "answer": "$i\\cot\\dfrac{\\theta}{2}\\ (\\theta\\ne2n\\pi)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.35 (comment/homework slide)",
+    "tags": [
+      "Rationalising",
+      "Trigonometric form",
+      "Domain check"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-032",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Conjugate",
+    "level": "Medium",
+    "prompt": "Find the conjugate of $\\dfrac{(3-2i)(2+3i)}{(1+2i)(2-i)}$.",
+    "steps": [
+      "Expand top and bottom: the numerator is $6+9i-4i-6i^2=12+5i$ and the denominator is $2-i+4i-2i^2=4+3i$.",
+      "Rationalise: $\\dfrac{12+5i}{4+3i}\\times\\dfrac{4-3i}{4-3i}=\\dfrac{48-36i+20i-15i^2}{16+9}=\\dfrac{63-16i}{25}$.||Changing the sign of the imaginary part, the conjugate is $\\dfrac{63}{25}+\\dfrac{16}{25}i$."
+    ],
+    "answer": "$\\dfrac{63}{25}+\\dfrac{16}{25}i$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.39",
+    "tags": [
+      "Rationalising",
+      "Conjugate"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-033",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Equality of complex numbers",
+    "level": "Medium",
+    "prompt": "Find the real numbers $x$ and $y$ if $(x-iy)(3+5i)$ is the conjugate of $-6-24i$.",
+    "steps": [
+      "The conjugate of $-6-24i$ is $-6+24i$. Expanding the left side, $(x-iy)(3+5i)=(3x+5y)+(5x-3y)i$.",
+      "Comparing parts, $3x+5y=-6$ and $5x-3y=24$. Solving these together gives $x=3$ and $y=-3$, which check in both equations.||Hence $x=3,\\ y=-3$."
+    ],
+    "answer": "$x=3,\\ y=-3$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.42 (comment/homework slide)",
+    "tags": [
+      "Conjugate",
+      "Comparing parts",
+      "Simultaneous equations"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-034",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Modulus",
+    "level": "Medium",
+    "prompt": "If $z_1=2-i$ and $z_2=1+i$, find $\\left|\\dfrac{z_1+z_2+1}{z_1-z_2+1}\\right|$.",
+    "steps": [
+      "Substitute: $z_1+z_2+1=(2-i)+(1+i)+1=4$ and $z_1-z_2+1=(2-i)-(1+i)+1=2-2i$, so the expression inside the modulus is $\\dfrac{4}{2-2i}=\\dfrac{2}{1-i}$.",
+      "Rationalise: $\\dfrac{2}{1-i}\\times\\dfrac{1+i}{1+i}=\\dfrac{2(1+i)}{2}=1+i$.||Hence the modulus is $|1+i|=\\sqrt{2}$."
+    ],
+    "answer": "$\\sqrt{2}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.43",
+    "tags": [
+      "Rationalising",
+      "Modulus"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-035",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Real and imaginary parts",
+    "level": "Medium",
+    "prompt": "Let $z_1=2-i$ and $z_2=-2+i$. Find (i) $\\operatorname{Re}\\left(\\dfrac{z_1z_2}{\\bar{z}_1}\\right)$ and (ii) $\\operatorname{Im}\\left(\\dfrac{1}{z_1\\bar{z}_2}\\right)$.",
+    "steps": [
+      "(i) $\\bar{z}_1=2+i$ and $z_1z_2=(2-i)(-2+i)=-3+4i$, so $\\dfrac{z_1z_2}{\\bar{z}_1}=\\dfrac{-3+4i}{2+i}\\times\\dfrac{2-i}{2-i}=\\dfrac{-2+11i}{5}$, whose real part is $-\\dfrac{2}{5}$.",
+      "(ii) $\\bar{z}_2=-2-i$, so $z_1\\bar{z}_2=(2-i)(-2-i)=-5$ and $\\dfrac{1}{z_1\\bar{z}_2}=-\\dfrac{1}{5}$, which is real.||Hence (i) $-\\dfrac{2}{5}$ and (ii) $0$."
+    ],
+    "answer": "(i) $-\\dfrac{2}{5}$, (ii) $0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.44",
+    "tags": [
+      "Rationalising",
+      "Conjugate",
+      "Comparing parts"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-036",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Conjugate product",
+    "level": "Medium",
+    "prompt": "If $a+ib=\\dfrac{(x+i)^2}{2x^2+1}$, where $a,b,x$ are real, prove that $a^2+b^2=\\dfrac{(x^2+1)^2}{(2x^2+1)^2}$.",
+    "steps": [
+      "Taking conjugates, $a-ib=\\dfrac{(x-i)^2}{2x^2+1}$, since $2x^2+1$ is real.",
+      "Multiplying, $a^2+b^2=(a+ib)(a-ib)=\\dfrac{\\left[(x+i)(x-i)\\right]^2}{(2x^2+1)^2}=\\dfrac{(x^2+1)^2}{(2x^2+1)^2}$.||This is the required result."
+    ],
+    "answer": "$a^2+b^2=\\dfrac{(x^2+1)^2}{(2x^2+1)^2}$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.47",
+    "tags": [
+      "Conjugate product"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-037",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Conjugate product",
+    "level": "Medium",
+    "prompt": "If $(a+ib)(c+id)(e+if)(g+ih)=A+iB$, where all letters denote real numbers, show that $(a^2+b^2)(c^2+d^2)(e^2+f^2)(g^2+h^2)=A^2+B^2$.",
+    "steps": [
+      "Taking conjugates of both sides, $(a-ib)(c-id)(e-if)(g-ih)=A-iB$.",
+      "Multiplying the two equations pairs each factor with its conjugate: $(a^2+b^2)(c^2+d^2)(e^2+f^2)(g^2+h^2)=(A+iB)(A-iB)=A^2+B^2$.||This proves the result."
+    ],
+    "answer": "$(a^2+b^2)(c^2+d^2)(e^2+f^2)(g^2+h^2)=A^2+B^2$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.48 (homework slide)",
+    "tags": [
+      "Conjugate product"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-038",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Locus",
+    "level": "Medium",
+    "prompt": "Where does $z$ lie if $\\left|\\dfrac{z-5i}{z+5i}\\right|=1$?",
+    "steps": [
+      "Then $|z-5i|=|z+5i|$. Put $z=x+iy$: $|x+(y-5)i|=|x+(y+5)i|$.",
+      "Squaring both sides, $x^2+(y-5)^2=x^2+(y+5)^2$, which simplifies to $-10y=10y$, so $y=0$.||Hence $z$ lies on the real axis ($z=x+0i$)."
+    ],
+    "answer": "On the real axis ($y=0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.51",
+    "tags": [
+      "Locus",
+      "Standard form"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-039",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Locus",
+    "level": "Hard",
+    "prompt": "If $\\left|\\dfrac{z-2}{z+2}\\right|=\\dfrac{\\pi}{6}$, find the locus of $z$.",
+    "steps": [
+      "Write $6|z-2|=\\pi|z+2|$ and put $z=x+iy$: $6\\sqrt{(x-2)^2+y^2}=\\pi\\sqrt{(x+2)^2+y^2}$.",
+      "Squaring both sides, $36\\left(x^2+y^2-4x+4\\right)=\\pi^2\\left(x^2+y^2+4x+4\\right)$, which rearranges to $(36-\\pi^2)(x^2+y^2)-(144+4\\pi^2)x+(144-4\\pi^2)=0$. The coefficients of $x^2$ and $y^2$ are equal, so this is a circle, as noted on the slide.",
+      "Completing the square gives centre $\\left(\\dfrac{2(36+\\pi^2)}{36-\\pi^2},0\\right)$ and radius $\\dfrac{24\\pi}{36-\\pi^2}$.||Hence the locus is that circle."
+    ],
+    "answer": "Circle with centre $\\left(\\dfrac{2(36+\\pi^2)}{36-\\pi^2},0\\right)$ and radius $\\dfrac{24\\pi}{36-\\pi^2}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.54",
+    "tags": [
+      "Locus",
+      "Completing the square"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-040",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Locus",
+    "level": "Medium",
+    "prompt": "The complex number $z$ satisfies $\\left|\\dfrac{i+z}{i-z}\\right|=1$. On which line does $z$ lie?",
+    "steps": [
+      "Then $|z+i|=|z-i|$. Put $z=x+iy$: $|x+(y+1)i|=|x+(y-1)i|$.",
+      "Squaring both sides, $x^2+(y+1)^2=x^2+(y-1)^2$, which simplifies to $2y=-2y$, so $y=0$.||Hence $z$ lies on the $x$-axis (the real axis)."
+    ],
+    "answer": "On the $x$-axis ($y=0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.56 (homework slide)",
+    "tags": [
+      "Locus",
+      "Standard form"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-041",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Conjugate equations",
+    "level": "Medium",
+    "prompt": "If $(1+i)z=(1-i)\\bar{z}$, show that $z=-i\\bar{z}$.",
+    "steps": [
+      "Rearrange to $\\dfrac{z}{\\bar{z}}=\\dfrac{1-i}{1+i}$ (for $\\bar{z}\\ne0$; if $\\bar{z}=0$ then $z=0$ and the result holds trivially).",
+      "Rationalise: $\\dfrac{1-i}{1+i}\\times\\dfrac{1-i}{1-i}=\\dfrac{1+i^2-2i}{1-i^2}=\\dfrac{-2i}{2}=-i$.||Hence $\\dfrac{z}{\\bar{z}}=-i$, i.e. $z=-i\\bar{z}$."
+    ],
+    "answer": "$z=-i\\bar{z}$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.58",
+    "tags": [
+      "Rationalising",
+      "Conjugate"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-complex-numbers-042",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "topic": "Argand plane",
+    "level": "Medium",
+    "prompt": "If $z_1=\\sqrt{3}+i\\sqrt{3}$ and $z_2=\\sqrt{3}+i$, find the quadrant in which $\\dfrac{z_1}{z_2}$ lies.",
+    "steps": [
+      "Rationalise: $\\dfrac{z_1}{z_2}=\\dfrac{\\sqrt{3}+\\sqrt{3}i}{\\sqrt{3}+i}\\times\\dfrac{\\sqrt{3}-i}{\\sqrt{3}-i}=\\dfrac{3-\\sqrt{3}i+3i-\\sqrt{3}i^2}{3-i^2}=\\dfrac{(3+\\sqrt{3})+(3-\\sqrt{3})i}{4}$.",
+      "Both parts are positive, since $3>\\sqrt{3}$.||Hence $\\dfrac{z_1}{z_2}$ lies in the first quadrant."
+    ],
+    "answer": "First quadrant",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.60",
+    "tags": [
+      "Rationalising",
+      "Argand plane"
     ],
     "subject": "Mathematics"
   },
@@ -1486,6 +2068,50 @@ const bank=[
       "Quadratic",
       "Two circles"
     ],
+    "subject": "Mathematics"
+  },
+  {
+    "answer": "The focus is $5$ cm from the vertex of the reflector",
+    "chapter": "Conic Sections",
+    "id": "math-conic-sections-028",
+    "level": "Medium",
+    "prompt": "If a parabolic reflector is $20$ cm in diameter and $5$ cm deep, find the focus.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.42 (also NCERT Miscellaneous Exercise Q1)",
+    "steps": [
+      "Put the vertex at the origin and the axis of the reflector on the $x$-axis, as Ushank Sir does: $y^2=4ax$.",
+      "The rim is $5$ cm from the vertex (the depth) and its half-diameter is $\\frac{20}{2}=10$ cm, so the rim point $(5,10)$ lies on the parabola.",
+      "Substitute: $10^2=4a(5)$, i.e. $100=20a$, so $a=5$.",
+      "The focus of $y^2=4ax$ is $(a,0)=(5,0)$: it is $5$ cm from the vertex, in the plane of the rim."
+    ],
+    "tags": [
+      "Parabola modelling",
+      "Standard form",
+      "Rim point"
+    ],
+    "topic": "Parabola",
+    "subject": "Mathematics"
+  },
+  {
+    "answer": "$18$ square units",
+    "chapter": "Conic Sections",
+    "id": "math-conic-sections-029",
+    "level": "Medium",
+    "prompt": "Find the area of the triangle formed by the lines joining the vertex of the parabola $x^2=12y$ to the ends of its latus rectum.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.45 (also NCERT Miscellaneous Exercise Q6)",
+    "steps": [
+      "Compare with $x^2=4ay$: $4a=12$, so $a=3$, as on Ushank Sir's slide.",
+      "The latus rectum has length $4a=12$ and is the base of the triangle; its ends are $(\\pm6,3)$.",
+      "The vertex is $(0,0)$, so the altitude from the vertex to the latus rectum (the line $y=3$) is $a=3$.",
+      "Area $=\\frac12\\times\\text{base}\\times\\text{altitude}=\\frac12\\times12\\times3=18$ square units."
+    ],
+    "tags": [
+      "Latus rectum",
+      "Area of triangle",
+      "Standard form"
+    ],
+    "topic": "Parabola",
     "subject": "Mathematics"
   },
   {
@@ -2263,6 +2889,228 @@ const bank=[
     "subject": "Mathematics"
   },
   {
+    "id": "math-limits-and-derivatives-038",
+    "chapter": "Limits and Derivatives",
+    "topic": "Chain rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\left(4x^3-\\frac{2}{3}x^2-14x+5\\right)^9$ with respect to $x$.",
+    "steps": [
+      "$\\frac{dy}{dx}=9\\left(4x^3-\\frac{2}{3}x^2-14x+5\\right)^8\\left[4(3x^2)-\\frac{2}{3}(2x)-14\\right]$."
+    ],
+    "answer": "$\\frac{dy}{dx}=9\\left(4x^3-\\frac{2}{3}x^2-14x+5\\right)^8\\left(12x^2-\\frac{4}{3}x-14\\right)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.8, direct-formula example (numbered 10 again on board; board slip $-5$ for $+5$ in derivative lines corrected)",
+    "tags": [
+      "Chain rule",
+      "Power rule"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-limits-and-derivatives-039",
+    "chapter": "Limits and Derivatives",
+    "topic": "Trigonometric derivatives",
+    "level": "Medium",
+    "prompt": "Differentiate $y=3\\tan x-4\\cos^2x$ with respect to $x$. State where it is valid.",
+    "steps": [
+      "$\\frac{dy}{dx}=3\\sec^2x-4[2\\cos x(-\\sin x)]$||valid where $\\cos x\\ne0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=3\\sec^2x+8\\sin x\\cos x\\ (\\cos x\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.9, direct-formula example 12",
+    "tags": [
+      "Chain rule",
+      "Trigonometric derivative"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-limits-and-derivatives-040",
+    "chapter": "Limits and Derivatives",
+    "topic": "Expand then differentiate",
+    "level": "Medium",
+    "prompt": "Differentiate $y=x^{3/2}[2x^2-6x+5]$ with respect to $x$. State where the derivative exists.",
+    "steps": [
+      "Expand first: $y=2x^{7/2}-6x^{5/2}+5x^{3/2}$.||$\\frac{dy}{dx}=2\\left[\\frac{7}{2}x^{5/2}\\right]-6\\left[\\frac{5}{2}x^{3/2}\\right]+5\\left[\\frac{3}{2}x^{1/2}\\right]$, for $x>0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=7x^{5/2}-15x^{3/2}+\\frac{15}{2}x^{1/2}\\ (x>0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.12, direct-formula example 20",
+    "tags": [
+      "Expand first",
+      "Fractional power"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-limits-and-derivatives-041",
+    "chapter": "Limits and Derivatives",
+    "topic": "Product rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\sqrt{x}\\operatorname{cosec}x$ with respect to $x$. State where the derivative exists.",
+    "steps": [
+      "Product rule: $\\frac{dy}{dx}=\\sqrt{x}(-\\operatorname{cosec}x\\cot x)+\\operatorname{cosec}x\\cdot\\frac{1}{2\\sqrt{x}}$||exists for $x>0$ with $\\sin x\\ne0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=-\\sqrt{x}\\operatorname{cosec}x\\cot x+\\frac{\\operatorname{cosec}x}{2\\sqrt{x}}\\ (x>0,\\ \\sin x\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.14, direct-formula example 25",
+    "tags": [
+      "Product rule",
+      "Root rule"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-limits-and-derivatives-042",
+    "chapter": "Limits and Derivatives",
+    "topic": "Product and chain rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=(ax+b)^m(cx+d)^n$ with respect to $x$, where $a,b,c,d$ are constants and $m,n$ are integers. Give the answer in factorised form where defined.",
+    "steps": [
+      "Product rule: $\\frac{dy}{dx}=(ax+b)^m[n(cx+d)^{n-1}(c)]+(cx+d)^n[m(ax+b)^{m-1}(a)]$.",
+      "Factorise common powers: $\\frac{dy}{dx}=(ax+b)^{m-1}(cx+d)^{n-1}[cn(ax+b)+am(cx+d)]$||where the original is defined (if $m\\le0$, $ax+b\\ne0$; if $n\\le0$, $cx+d\\ne0$)."
+    ],
+    "answer": "$\\frac{dy}{dx}=(ax+b)^{m-1}(cx+d)^{n-1}[cn(ax+b)+am(cx+d)]$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.15, direct-formula example below example 26 (number and left edge hidden by teacher; function recovered from visible working)",
+    "tags": [
+      "Product rule",
+      "Chain rule",
+      "Factorise"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-limits-and-derivatives-043",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\frac{3x-5}{6x^2-2}$ with respect to $x$. and simplify. State where it is valid.",
+    "steps": [
+      "$\\frac{dy}{dx}=\\frac{(6x^2-2)\\frac{d}{dx}(3x-5)-(3x-5)\\frac{d}{dx}(6x^2-2)}{(6x^2-2)^2}=\\frac{(6x^2-2)(3)-(3x-5)(12x)}{(6x^2-2)^2}$",
+      "Numerator $=18x^2-6-36x^2+60x=-18x^2+60x-6$||valid for $x\\ne\\pm\\frac{1}{\\sqrt{3}}$."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{-18x^2+60x-6}{(6x^2-2)^2}\\ \\left(x\\ne\\pm\\frac{1}{\\sqrt{3}}\\right)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.17, direct-formula example 30",
+    "tags": [
+      "Quotient rule"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-limits-and-derivatives-044",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\frac{px^2+qx+r}{ax+b}$ with respect to $x$, where $a,b,p,q,r$ are constants, and simplify. State where it is valid.",
+    "steps": [
+      "Quotient rule: $\\frac{dy}{dx}=\\frac{(ax+b)[p(2x)+q(1)+0]-(px^2+qx+r)(a)}{(ax+b)^2}$.",
+      "Expand numerator: $(ax+b)(2px+q)-a(px^2+qx+r)=apx^2+2bpx+bq-ar$||valid where $ax+b\\ne0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{apx^2+2bpx+bq-ar}{(ax+b)^2}\\ (ax+b\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.20, direct-formula example 33",
+    "tags": [
+      "Quotient rule",
+      "Parameters"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-limits-and-derivatives-045",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\frac{ax+b}{cx+d}$ with respect to $x$, where $a,b,c,d$ are constants, and simplify. State where it is valid.",
+    "steps": [
+      "Quotient rule: $\\frac{dy}{dx}=\\frac{(cx+d)(a)-(ax+b)(c)}{(cx+d)^2}$||numerator $=acx+ad-acx-bc=ad-bc$, valid where $cx+d\\ne0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{ad-bc}{(cx+d)^2}\\ (cx+d\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.21, direct-formula example 34",
+    "tags": [
+      "Quotient rule",
+      "Parameters"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-limits-and-derivatives-046",
+    "chapter": "Limits and Derivatives",
+    "topic": "Derivatives of polynomials",
+    "level": "Medium",
+    "prompt": "Find $f'(x)$ for $f(x)=x^n+ax^{n-1}+a^2x^{n-2}+a^3x^{n-3}+\\cdots+a^{n-1}x+a^n$, where $a$ is a constant and $n$ is a positive integer.",
+    "steps": [
+      "Differentiate term by term, treating $a$ as constant: $f'(x)=nx^{n-1}+a(n-1)x^{n-2}+a^2(n-2)x^{n-3}+a^3(n-3)x^{n-4}+\\cdots+a^{n-1}+0$."
+    ],
+    "answer": "$f'(x)=nx^{n-1}+a(n-1)x^{n-2}+a^2(n-2)x^{n-3}+\\cdots+a^{n-1}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.23, common doubts Q6; NCERT Exercise 12.2, Q6",
+    "tags": [
+      "Polynomial",
+      "Parameters"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-limits-and-derivatives-047",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\frac{\\sin(x+a)}{\\cos x}$ with respect to $x$, where $a$ is a constant, and simplify. State where it is valid.",
+    "steps": [
+      "Quotient rule: $\\frac{dy}{dx}=\\frac{\\cos x\\cos(x+a)-\\sin(x+a)(-\\sin x)}{\\cos^2x}=\\frac{\\cos x\\cos(x+a)+\\sin(x+a)\\sin x}{\\cos^2x}$.",
+      "Numerator is $\\cos((x+a)-x)=\\cos a$||valid where $\\cos x\\ne0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{\\cos a}{\\cos^2x}\\ (\\cos x\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.24, common doubts (boxed, unnumbered)",
+    "tags": [
+      "Quotient rule",
+      "Trig identity"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-limits-and-derivatives-048",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Medium",
+    "prompt": "Find the derivative of $f(x)=\\frac{1}{x}$ from first principle, stating where it is defined.",
+    "steps": [
+      "$f'(x)=\\lim_{h\\to0}\\frac{\\frac{1}{x+h}-\\frac{1}{x}}{h}=\\lim_{h\\to0}\\frac{\\frac{x-(x+h)}{x(x+h)}}{h}$",
+      "$=\\lim_{h\\to0}\\frac{-h}{hx(x+h)}=\\lim_{h\\to0}\\frac{-1}{x(x+h)}$||for $x\\ne0$."
+    ],
+    "answer": "$f'(x)=-\\frac{1}{x^2}\\ (x\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.28, first principle example 6",
+    "tags": [
+      "First principle"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-limits-and-derivatives-049",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Medium",
+    "prompt": "Find the derivative of $f(x)=\\sin x$ from first principle.",
+    "steps": [
+      "$f'(x)=\\lim_{h\\to0}\\frac{\\sin(x+h)-\\sin x}{h}$||use $\\sin C-\\sin D=2\\cos\\frac{C+D}{2}\\sin\\frac{C-D}{2}$.",
+      "Numerator $=2\\cos\\frac{x+h+x}{2}\\sin\\frac{x+h-x}{2}=2\\cos\\frac{2x+h}{2}\\sin\\frac{h}{2}$||so $f'(x)=\\lim_{h\\to0}\\cos\\frac{2x+h}{2}\\cdot\\frac{\\sin(h/2)}{h/2}$.",
+      "$\\frac{\\sin(h/2)}{h/2}\\to1$ and $\\cos\\frac{2x+h}{2}\\to\\cos x$."
+    ],
+    "answer": "$f'(x)=\\cos x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.30, first principle example 9",
+    "tags": [
+      "First principle",
+      "Standard trig limits"
+    ],
+    "subject": "Mathematics"
+  },
+  {
     "id": "math-linear-inequalities-001",
     "chapter": "Linear Inequalities",
     "topic": "Rational inequalities",
@@ -2628,6 +3476,167 @@ const bank=[
       "Intersection",
       "Empty set",
       "No cross-multiplication"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-linear-inequalities-018",
+    "chapter": "Linear Inequalities",
+    "topic": "Mixture problems",
+    "level": "Medium",
+    "prompt": "A manufacturer has $600$ litres of a $12\\%$ solution of acid. How many litres of a $30\\%$ acid solution must be added to it so that the acid content in the resulting mixture will be more than $15\\%$ but less than $18\\%$?",
+    "steps": [
+      "Let $x$ litres of the $30\\%$ solution be added. The acid in the mixture is $\\dfrac{12}{100}(600)+\\dfrac{30}{100}x$ litres, in a total of $(600+x)$ litres.",
+      "More than $15\\%$ but less than $18\\%$ gives $\\dfrac{15}{100}(600+x)\u003c\\dfrac{12(600)+30x}{100}\u003c\\dfrac{18}{100}(600+x)$, i.e. $15(600+x)\u003c7200+30x\u003c18(600+x)$.",
+      "Left part: $9000+15x\u003c7200+30x\\Rightarrow1800\u003c15x\\Rightarrow x>120$.||Right part: $7200+30x\u003c10800+18x\\Rightarrow12x\u003c3600\\Rightarrow x\u003c300$. Both bounds are strict."
+    ],
+    "answer": "More than $120$ litres but less than $300$ litres, i.e. $x\\in(120,300)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.30",
+    "tags": [
+      "Mixture",
+      "Double inequality",
+      "Word problem"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-linear-inequalities-019",
+    "chapter": "Linear Inequalities",
+    "topic": "System of inequalities in one variable",
+    "level": "Medium",
+    "prompt": "Solve the inequalities and represent the solution graphically on the number line: $5x+1>-24$ and $5x-1\u003c24$.",
+    "steps": [
+      "First inequality: $5x>-25$, so $x>-5$.||Second inequality: $5x\u003c25$, so $x\u003c5$.",
+      "Both must hold together, so take the common part: open circles at $-5$ and $5$ with the segment between them shaded."
+    ],
+    "answer": "$x\\in(-5,5)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.13",
+    "tags": [
+      "Intersection",
+      "Number line",
+      "System"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-linear-inequalities-020",
+    "chapter": "Linear Inequalities",
+    "topic": "Modulus inequalities",
+    "level": "Medium",
+    "prompt": "Solve for real $x$: $|3-4x|\\ge9$.",
+    "steps": [
+      "For $a>0$, $|u|\\ge a$ means $u\\le-a$ or $u\\ge a$. So $3-4x\\le-9$ or $3-4x\\ge9$.",
+      "First case: $-4x\\le-12$; dividing by $-4$ reverses the sign, giving $x\\ge3$.||Second case: $-4x\\ge6$; dividing by $-4$ reverses the sign, giving $x\\le-\\dfrac32$.",
+      "Combine the two cases; both endpoints give $|3-4x|=9$, so both are included."
+    ],
+    "answer": "$x\\in\\left(-\\infty,-\\dfrac32\\right]\\cup[3,\\infty)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.18",
+    "tags": [
+      "Modulus cases",
+      "Sign reversal"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-linear-inequalities-021",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "Find all pairs of consecutive even positive integers, both of which are larger than $5$, such that their sum is less than $23$.",
+    "steps": [
+      "Let the smaller even integer be $x$; the next consecutive even integer is $x+2$. Both are larger than $5$, so $x>5$.",
+      "The sum is less than $23$: $x+(x+2)\u003c23\\Rightarrow2x\u003c21\\Rightarrow x\u003c10.5$.",
+      "So $5\u003cx\u003c10.5$ with $x$ even, giving $x=6$, $8$ or $10$."
+    ],
+    "answer": "$(6,8)$, $(8,10)$ and $(10,12)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.23",
+    "tags": [
+      "Integer domain",
+      "Word problem",
+      "Two conditions"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-linear-inequalities-022",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "The longest side of a triangle is $3$ times the shortest side and the third side is $2$ cm shorter than the longest side. If the perimeter of the triangle is at least $61$ cm, find the minimum length of the shortest side.",
+    "steps": [
+      "Let the shortest side be $x$ cm. Then the longest side is $3x$ cm and the third side is $(3x-2)$ cm.",
+      "Perimeter at least $61$ cm: $x+3x+(3x-2)\\ge61\\Rightarrow7x\\ge63\\Rightarrow x\\ge9$.",
+      "The bound is attained at $x=9$ cm, where the perimeter is exactly $61$ cm."
+    ],
+    "answer": "Minimum length $9$ cm",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.24",
+    "tags": [
+      "Word problem",
+      "Endpoint check"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-linear-inequalities-023",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "A solution is to be kept between $68^\\circ\\mathrm{F}$ and $77^\\circ\\mathrm{F}$. What is the range of temperature in degrees Celsius ($C$) if the Celsius/Fahrenheit ($F$) conversion formula is given by $F=\\dfrac95C+32$?",
+    "steps": [
+      "Between $68^\\circ\\mathrm{F}$ and $77^\\circ\\mathrm{F}$ means $68\u003cF\u003c77$, i.e. $68\u003c\\dfrac95C+32\u003c77$.",
+      "Subtracting $32$ from all three parts: $36\u003c\\dfrac95C\u003c45$. Multiplying all three parts by $\\dfrac59$ (positive, signs unchanged): $20\u003cC\u003c25$."
+    ],
+    "answer": "$20^\\circ\\mathrm{C}\u003cC\u003c25^\\circ\\mathrm{C}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.26",
+    "tags": [
+      "Double inequality",
+      "Word problem"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-linear-inequalities-024",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "The IQ of a person is given by the formula $\\mathrm{IQ}=\\dfrac{\\mathrm{MA}}{\\mathrm{CA}}\\times100$, where $\\mathrm{MA}$ is mental age and $\\mathrm{CA}$ is chronological age. If $80\\le\\mathrm{IQ}\\le140$ for a group of $12$-year-old children, find the range of their mental age.",
+    "steps": [
+      "Here $\\mathrm{CA}=12$, so $80\\le\\dfrac{\\mathrm{MA}}{12}\\times100\\le140$.",
+      "Multiplying all three parts by $\\dfrac{12}{100}$ (positive, signs unchanged): $\\dfrac{80\\times12}{100}\\le\\mathrm{MA}\\le\\dfrac{140\\times12}{100}$, i.e. $9.6\\le\\mathrm{MA}\\le16.8$."
+    ],
+    "answer": "Mental age between $9.6$ years and $16.8$ years, i.e. $9.6\\le\\mathrm{MA}\\le16.8$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.27",
+    "tags": [
+      "Double inequality",
+      "Word problem"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-linear-inequalities-025",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "A company manufactures cassettes. Its cost and revenue functions are $C(x)=26000+30x$ and $R(x)=43x$, respectively, where $x$ is the number of cassettes produced and sold in a week. How many cassettes must be sold by the company to realise some profit?",
+    "steps": [
+      "Profit is $P(x)=R(x)-C(x)=43x-(26000+30x)=13x-26000$. Some profit means $P(x)>0$.",
+      "So $13x-26000>0\\Rightarrow13x>26000\\Rightarrow x>2000$.",
+      "Since $x$ counts cassettes it is a whole number, so at least $2001$ cassettes must be sold; $2000$ gives exactly zero profit."
+    ],
+    "answer": "$x>2000$, i.e. at least $2001$ cassettes",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.31",
+    "tags": [
+      "Profit",
+      "Word problem",
+      "Integer domain"
     ],
     "subject": "Mathematics"
   },
@@ -3280,6 +4289,116 @@ const bank=[
     "subject": "Mathematics"
   },
   {
+    "id": "math-permutations-and-combinations-034",
+    "chapter": "Permutations and Combinations",
+    "topic": "Select then arrange",
+    "level": "Medium",
+    "prompt": "The English alphabet has 5 vowels and 21 consonants. How many words with two different vowels and two different consonants can be formed from the alphabet?",
+    "steps": [
+      "Mix of P and C: first select, then arrange. Choose $2$ vowels from $5$ and $2$ consonants from $21$.||Then arrange the $4$ chosen letters in $4!$ ways: ${}^{5}C_{2}\\times{}^{21}C_{2}\\times4!=10\\times210\\times24=50400$."
+    ],
+    "answer": "$50400$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.51; NCERT Miscellaneous Exercise Q8",
+    "tags": [
+      "Select then arrange"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-permutations-and-combinations-035",
+    "chapter": "Permutations and Combinations",
+    "topic": "Select then arrange",
+    "level": "Medium",
+    "prompt": "How many words, with or without meaning, each of 3 vowels and 2 consonants can be formed from the letters of the word INVOLUTE?",
+    "steps": [
+      "INVOLUTE has $4$ vowels (I, O, U, E) and $4$ consonants (N, V, L, T). Select first: ${}^{4}C_{3}$ ways for the vowels and ${}^{4}C_{2}$ for the consonants.||Then arrange the $5$ chosen letters in $5!$ ways: ${}^{4}C_{3}\\times{}^{4}C_{2}\\times5!=4\\times6\\times120=2880$."
+    ],
+    "answer": "$2880$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.57",
+    "tags": [
+      "Select then arrange"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-permutations-and-combinations-036",
+    "chapter": "Permutations and Combinations",
+    "topic": "Casework in selections",
+    "level": "Medium",
+    "prompt": "A group consists of 4 girls and 7 boys. In how many ways can a team of 5 members be selected if the team has (i) no girl, (ii) at least one boy and one girl, (iii) at least 3 girls?",
+    "steps": [
+      "(i) No girl means all $5$ are boys: ${}^{7}C_{5}=21$.",
+      "(ii) Total teams ${}^{11}C_{5}=462$, minus the $21$ all-boy teams (an all-girl team is impossible, as there are only $4$ girls): $462-21=441$.",
+      "(iii) Split into cases: $3$ girls and $2$ boys, or $4$ girls and $1$ boy.||${}^{4}C_{3}\\times{}^{7}C_{2}+{}^{4}C_{4}\\times{}^{7}C_{1}=84+7=91$."
+    ],
+    "answer": "(i) $21$  (ii) $441$  (iii) $91$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.58",
+    "tags": [
+      "Casework",
+      "Combinations",
+      "Complement"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-permutations-and-combinations-037",
+    "chapter": "Permutations and Combinations",
+    "topic": "Casework in selections",
+    "level": "Medium",
+    "prompt": "In a village, there are 87 families, of which 52 families have at most 2 children. In a rural development programme, 20 families are to be chosen for assistance, of which at least 18 families must have at most 2 children. In how many ways can the choice be made?",
+    "steps": [
+      "Split the $87$ families into $52$ with at most $2$ children and $35$ others. At least $18$ of the $20$ chosen must come from the first group, so split into cases.||$18$ from the first group and $2$ from the second: ${}^{52}C_{18}\\times{}^{35}C_{2}$; $19$ and $1$: ${}^{52}C_{19}\\times{}^{35}C_{1}$; $20$ and $0$: ${}^{52}C_{20}\\times{}^{35}C_{0}$.",
+      "Add the disjoint cases: ${}^{52}C_{18}\\times{}^{35}C_{2}+{}^{52}C_{19}\\times{}^{35}C_{1}+{}^{52}C_{20}$."
+    ],
+    "answer": "${}^{52}C_{18}\\times{}^{35}C_{2}+{}^{52}C_{19}\\times{}^{35}C_{1}+{}^{52}C_{20}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.65",
+    "tags": [
+      "Casework",
+      "Combinations"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-permutations-and-combinations-038",
+    "chapter": "Permutations and Combinations",
+    "topic": "Dictionary rank",
+    "level": "Medium",
+    "prompt": "The letters of the word MOTAR are written in all possible orders and listed as in a dictionary. Find the rank of the word MOTAR.",
+    "steps": [
+      "Alphabetical order of the letters: A, M, O, R, T. Count complete blocks before MOTAR, as on the slide.||Words starting with A: $4!=24$. Words starting with MA: $3!=6$. Words starting with MOA: $2!=2$. Words starting with MOR: $2!=2$.",
+      "These give $24+6+2+2=34$ words before MOTAR, so MOTAR is the $35$th word."
+    ],
+    "answer": "Rank $35$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.68",
+    "tags": [
+      "Dictionary rank"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-permutations-and-combinations-039",
+    "chapter": "Permutations and Combinations",
+    "topic": "Dictionary rank",
+    "level": "Medium",
+    "prompt": "The letters of the word RANDOM are written in all possible orders and listed as in a dictionary. Find the rank of the word RANDOM.",
+    "steps": [
+      "Alphabetical order of the letters: A, D, M, N, O, R. Count complete blocks before RANDOM.||Words starting with A, D, M, N or O: $5\\times5!=600$. Words starting with RAD: $3!=6$. Words starting with RAM: $3!=6$.",
+      "That is $612$ words before RANDMO, so RANDMO is $613$th and RANDOM is $614$th."
+    ],
+    "answer": "Rank $614$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.69",
+    "tags": [
+      "Dictionary rank"
+    ],
+    "subject": "Mathematics"
+  },
+  {
     "id": "math-probability-001",
     "chapter": "Probability",
     "topic": "Events and mutually exclusive events",
@@ -3919,6 +5038,48 @@ const bank=[
     "subject": "Mathematics"
   },
   {
+    "id": "math-probability-032",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "If $E$ and $F$ are events such that $P(E)=\\frac14$, $P(F)=\\frac12$ and $P(E\\text{ and }F)=\\frac18$, find (i) $P(E\\text{ or }F)$, (ii) $P(\\text{not }E\\text{ and not }F)$.",
+    "steps": [
+      "\"Or\" means union and \"and\" means intersection, so $P(E\\cup F)=P(E)+P(F)-P(E\\cap F)$.||Substitute: $P(E\\cup F)=\\frac14+\\frac12-\\frac18=\\frac{2+4-1}{8}=\\frac58$.",
+      "\"Not $E$ and not $F$\" is the complement of $E$ or $F$: neither event occurs.||So $P(\\text{not }E\\text{ and not }F)=1-P(E\\cup F)=1-\\frac58=\\frac38$."
+    ],
+    "answer": "(i) $\\frac58$ (ii) $\\frac38$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.18 (NCERT Ex.14.2 Q9)",
+    "tags": [
+      "Addition rule",
+      "Complement",
+      "De Morgan",
+      "Neither event"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-probability-033",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "In an entrance test graded on the basis of two examinations, the probability of a randomly chosen student passing the first examination is $0.8$ and the probability of passing the second examination is $0.7$. The probability of passing at least one of them is $0.95$. What is the probability of passing both?",
+    "steps": [
+      "Let $I$ and $II$ be the events of passing the first and second examinations. Passing at least one is $I\\cup II$, so $P(I)=0.8$, $P(II)=0.7$ and $P(I\\cup II)=0.95$.",
+      "Use the addition rule in reverse: $P(I\\cup II)=P(I)+P(II)-P(I\\cap II)$.||Hence $0.95=0.8+0.7-P(I\\cap II)$, giving $P(I\\cap II)=1.5-0.95=0.55$."
+    ],
+    "answer": "$0.55$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.22 (NCERT Ex.14.2 Q14)",
+    "tags": [
+      "Addition rule",
+      "At least one",
+      "Reverse addition rule",
+      "Word problem"
+    ],
+    "subject": "Mathematics"
+  },
+  {
     "id": "math-relations-and-functions-001",
     "chapter": "Relations and Functions",
     "topic": "Functions",
@@ -4458,6 +5619,151 @@ const bank=[
       "Proving",
       "Inequality",
       "Square root"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-relations-and-functions-028",
+    "chapter": "Relations and Functions",
+    "topic": "Cartesian product",
+    "level": "Medium",
+    "prompt": "Let $A=\\{1,2\\}$, $B=\\{1,2,3,4\\}$, $C=\\{5,6\\}$ and $D=\\{5,6,7,8\\}$. Verify that (i) $A\\times(B\\cap C)=(A\\times B)\\cap(A\\times C)$ and (ii) $A\\times C$ is a subset of $B\\times D$.",
+    "steps": [
+      "(i) Ushank's method: compute each side separately. $B\\cap C=\\emptyset$, since $B$ and $C$ have no common element, so $A\\times(B\\cap C)=A\\times\\emptyset=\\emptyset$. || Now $A\\times B=\\{(1,1),(1,2),(1,3),(1,4),(2,1),(2,2),(2,3),(2,4)\\}$ and $A\\times C=\\{(1,5),(1,6),(2,5),(2,6)\\}$.",
+      "These two products have no ordered pair in common, so $(A\\times B)\\cap(A\\times C)=\\emptyset$. || Hence both sides equal $\\emptyset$, which verifies (i).",
+      "(ii) List $B\\times D$: its pairs have first coordinate in $\\{1,2,3,4\\}$ and second coordinate in $\\{5,6,7,8\\}$. || Each pair of $A\\times C$, namely $(1,5),(1,6),(2,5),(2,6)$, appears in that list, because $1,2\\in B$ and $5,6\\in D$. Hence $A\\times C\\subseteq B\\times D$."
+    ],
+    "answer": "(i) Both sides equal $\\emptyset$. (ii) $A\\times C\\subseteq B\\times D$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.8; NCERT Exercise 2.1, Q7 type",
+    "tags": [
+      "Cartesian product",
+      "Verifying",
+      "Intersection",
+      "Subset"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-relations-and-functions-029",
+    "chapter": "Relations and Functions",
+    "topic": "Relations",
+    "level": "Medium",
+    "prompt": "Let $A=\\{1,2,3,5\\}$ and $B=\\{4,6,9\\}$. Define a relation $R$ from $A$ to $B$ by $R=\\{(x,y):\\text{the difference between }x\\text{ and }y\\text{ is odd},\\ x\\in A,\\ y\\in B\\}$. Write $R$ in roster form.",
+    "steps": [
+      "Ushank's method: fix each $x$ in turn and test every $y$ in $B$. A difference is odd exactly when one number is even and the other is odd. || $x=1$ (odd): $y=4,6$ work, $y=9$ does not. $x=2$ (even): only $y=9$ works.",
+      "$x=3$ (odd): $y=4,6$ work. $x=5$ (odd): $y=4,6$ work. || Collecting all the pairs gives $R$."
+    ],
+    "answer": "$R=\\{(1,4),(1,6),(2,9),(3,4),(3,6),(5,4),(5,6)\\}$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.20",
+    "tags": [
+      "Relation roster",
+      "Parity",
+      "Systematic listing"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-relations-and-functions-030",
+    "chapter": "Relations and Functions",
+    "topic": "Relations",
+    "level": "Medium",
+    "prompt": "Given $R=\\{(x,y):x,y\\in W,\\ x^2+y^2=25\\}$, where $W$ is the set of whole numbers, find the domain and range of $R$.",
+    "steps": [
+      "Since $x,y\\ge0$ and $x^2\\le25$, test $x=0,1,2,3,4,5$ and check whether $25-x^2$ is a perfect square, as Ushank does on the board. || $x=0$ gives $y^2=25$, so $y=5$; $x=3$ gives $y^2=16$, so $y=4$; $x=4$ gives $y^2=9$, so $y=3$; $x=5$ gives $y=0$. The values $x=1,2$ give $y^2=24,21$, which have no whole-number $y$.",
+      "So $R=\\{(0,5),(3,4),(4,3),(5,0)\\}$. || The domain is the set of first coordinates and the range is the set of second coordinates."
+    ],
+    "answer": "$R=\\{(0,5),(3,4),(4,3),(5,0)\\}$; domain $\\{0,3,4,5\\}$, range $\\{0,3,4,5\\}$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.24",
+    "tags": [
+      "Relation roster",
+      "Domain and range",
+      "Integer solutions",
+      "Case work"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-relations-and-functions-031",
+    "chapter": "Relations and Functions",
+    "topic": "Functions",
+    "level": "Medium",
+    "prompt": "Let $f=\\{(1,1),(2,3),(0,-1),(-1,-3)\\}$ be a function from $\\mathbb{Z}$ to $\\mathbb{Z}$ defined by $f(x)=ax+b$, for some integers $a$ and $b$. Determine $a$ and $b$.",
+    "steps": [
+      "Use two of the given pairs to get two equations, as Ushank does. From $(1,1)$: $a+b=1$. || From $(2,3)$: $2a+b=3$.",
+      "Subtract the first equation from the second: $a=2$. Then $b=1-a=-1$. || Check against the remaining pairs: $f(0)=-1$ and $f(-1)=-2-1=-3$, both as given, so the values are consistent."
+    ],
+    "answer": "$a=2$ and $b=-1$, i.e. $f(x)=2x-1$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.30; NCERT Miscellaneous Exercise type",
+    "tags": [
+      "Functions",
+      "Simultaneous equations",
+      "Verification"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-relations-and-functions-032",
+    "chapter": "Relations and Functions",
+    "topic": "Domain and range",
+    "level": "Medium",
+    "prompt": "Find the domain and range of $f(x)=\\dfrac{1}{\\sqrt{x-1}}$.",
+    "steps": [
+      "The quantity inside a square root in a denominator must be strictly positive: $x-1>0$, i.e. $x>1$. Ushank's sign chart gives the same: $x-1$ is negative before $1$ and positive after $1$, and $x=1$ itself is excluded. || So the domain is $(1,\\infty)$.",
+      "For $x>1$, $\\sqrt{x-1}$ takes every positive value, so its reciprocal $\\dfrac{1}{\\sqrt{x-1}}$ also takes every positive value. || Check attainment: for any $y>0$, $x=1+\\dfrac{1}{y^2}>1$ gives $f(x)=y$. Hence the range is $(0,\\infty)$."
+    ],
+    "answer": "Domain $(1,\\infty)$; range $(0,\\infty)$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.39, domain-range list Q8",
+    "tags": [
+      "Domain check",
+      "Range",
+      "Square root",
+      "Strict inequality"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-relations-and-functions-033",
+    "chapter": "Relations and Functions",
+    "topic": "Domain and range",
+    "level": "Medium",
+    "prompt": "Find the domain and range of $f(x)=\\sqrt{9-x^2}$.",
+    "steps": [
+      "Inside the root must be non-negative: $9-x^2\\ge0$, i.e. $x^2\\le9$. Ushank's sign chart for $9-x^2=(3-x)(3+x)$ is positive between $-3$ and $3$ and negative outside. || Including the endpoints, where the root is $0$, the domain is $[-3,3]$.",
+      "On this domain $0\\le 9-x^2\\le9$, with the maximum $9$ at $x=0$, so $0\\le\\sqrt{9-x^2}\\le3$. || Every value in $[0,3]$ is attained: for $0\\le y\\le3$, $x=\\sqrt{9-y^2}$ lies in $[-3,3]$ and gives $f(x)=y$."
+    ],
+    "answer": "Domain $[-3,3]$; range $[0,3]$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.40, domain-range list Q11; NCERT Exercise 2.3, Q2(ii) type",
+    "tags": [
+      "Domain check",
+      "Range",
+      "Square root",
+      "Sign chart"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-relations-and-functions-034",
+    "chapter": "Relations and Functions",
+    "topic": "Domain and range",
+    "level": "Medium",
+    "prompt": "Find the domain and range of $f(x)=\\dfrac{4-x}{x-4}$.",
+    "steps": [
+      "Domain first, cancellation later: the denominator is zero at $x=4$, so the domain is $\\mathbb{R}-\\{4\\}$. || For $x\\ne4$, the numerator is the negative of the denominator: $4-x=-(x-4)$.",
+      "Hence $f(x)=\\dfrac{-(x-4)}{x-4}=-1$ for every $x$ in the domain. || So the only value taken is $-1$, and the range is $\\{-1\\}$."
+    ],
+    "answer": "Domain $\\mathbb{R}-\\{4\\}$; range $\\{-1\\}$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.41, domain-range list Q16",
+    "tags": [
+      "Domain check",
+      "Range",
+      "Cancellation trap"
     ],
     "subject": "Mathematics"
   },
@@ -5062,6 +6368,167 @@ const bank=[
       "Symmetric terms",
       "Volume and surface area",
       "Quadratic in r"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-sequences-and-series-029",
+    "chapter": "Sequences and Series",
+    "topic": "Geometric progression — which term",
+    "level": "Medium",
+    "prompt": "Which term of the sequence $2,\\ 2\\sqrt{2},\\ 4,\\ \\ldots$ is $128$?",
+    "steps": [
+      "Here $a=2$ and $r=\\dfrac{a_2}{a_1}=\\dfrac{2\\sqrt{2}}{2}=\\sqrt{2}$. Let $128$ be the $n^{\\text{th}}$ term.",
+      "$ar^{\\,n-1}=128$, so $2\\left(\\sqrt{2}\\right)^{n-1}=128$ and $\\left(\\sqrt{2}\\right)^{n-1}=64=2^6$.",
+      "Write $\\left(\\sqrt{2}\\right)^{n-1}=2^{(n-1)/2}$, so $\\dfrac{n-1}{2}=6$, $n-1=12$ and $n=13$. || $n$ is a natural number, as it must be."
+    ],
+    "answer": "The $13^{\\text{th}}$ term",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.13; also NCERT Ex. 8.2 Q5(a)",
+    "tags": [
+      "Which term",
+      "Equating powers"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-sequences-and-series-030",
+    "chapter": "Sequences and Series",
+    "topic": "Geometric progression — which term",
+    "level": "Medium",
+    "prompt": "Which term of the sequence $\\sqrt{3},\\ 3,\\ 3\\sqrt{3},\\ \\ldots$ is $729$?",
+    "steps": [
+      "Here $a=\\sqrt{3}$ and $r=\\dfrac{3}{\\sqrt{3}}=\\sqrt{3}$. Let $729$ be the $n^{\\text{th}}$ term.",
+      "$ar^{\\,n-1}=729$, so $\\sqrt{3}\\left(\\sqrt{3}\\right)^{n-1}=729$, i.e. $\\left(\\sqrt{3}\\right)^n=3^6$.",
+      "Write $\\left(\\sqrt{3}\\right)^n=3^{n/2}$, so $\\dfrac{n}{2}=6$ and $n=12$."
+    ],
+    "answer": "The $12^{\\text{th}}$ term",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.13; also NCERT Ex. 8.2 Q5(b)",
+    "tags": [
+      "Which term",
+      "Equating powers"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-sequences-and-series-031",
+    "chapter": "Sequences and Series",
+    "topic": "Geometric progression — corresponding products",
+    "level": "Medium",
+    "prompt": "Find the sum of the products of the corresponding terms of the sequences $2,\\ 4,\\ 8,\\ 16,\\ 32$ and $128,\\ 32,\\ 8,\\ 2,\\ \\dfrac{1}{2}$.",
+    "steps": [
+      "Multiply corresponding terms: $2(128),\\ 4(32),\\ 8(8),\\ 16(2),\\ 32\\left(\\dfrac{1}{2}\\right)$, i.e. $256,\\ 128,\\ 64,\\ 32,\\ 16$.",
+      "This is a G.P. with $a=256$ and $r=\\dfrac{128}{256}=\\dfrac{1}{2}\u003c1$, with $5$ terms.",
+      "$S_5=256\\left[\\dfrac{1-\\left(\\dfrac{1}{2}\\right)^5}{1-\\dfrac{1}{2}}\\right]=512\\left(\\dfrac{31}{32}\\right)=496$. || Check directly: $256+128+64+32+16=496$."
+    ],
+    "answer": "$496$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.25; also NCERT Ex. 8.2 Q19",
+    "tags": [
+      "Corresponding products",
+      "GP sum"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-sequences-and-series-032",
+    "chapter": "Sequences and Series",
+    "topic": "A.M. and G.M. — ratio of numbers",
+    "level": "Medium",
+    "prompt": "The sum of two (positive) numbers is $6$ times their geometric mean. Show that the numbers are in the ratio $\\left(3+2\\sqrt{2}\\right):\\left(3-2\\sqrt{2}\\right)$.",
+    "steps": [
+      "Let the numbers be $a$ and $b$ with $a>b$. Then $a+b=6\\sqrt{ab}$, so $\\dfrac{a+b}{2\\sqrt{ab}}=\\dfrac{3}{1}$.",
+      "By componendo and dividendo: $\\dfrac{a+b+2\\sqrt{ab}}{a+b-2\\sqrt{ab}}=\\dfrac{3+1}{3-1}$, i.e. $\\dfrac{\\left(\\sqrt{a}+\\sqrt{b}\\right)^2}{\\left(\\sqrt{a}-\\sqrt{b}\\right)^2}=\\dfrac{2}{1}$, so $\\dfrac{\\sqrt{a}+\\sqrt{b}}{\\sqrt{a}-\\sqrt{b}}=\\dfrac{\\sqrt{2}}{1}$.",
+      "Apply componendo and dividendo again: $\\dfrac{2\\sqrt{a}}{2\\sqrt{b}}=\\dfrac{\\sqrt{2}+1}{\\sqrt{2}-1}$, so $\\dfrac{\\sqrt{a}}{\\sqrt{b}}=\\dfrac{\\sqrt{2}+1}{\\sqrt{2}-1}$.",
+      "Squaring, $\\dfrac{a}{b}=\\dfrac{\\left(\\sqrt{2}+1\\right)^2}{\\left(\\sqrt{2}-1\\right)^2}=\\dfrac{3+2\\sqrt{2}}{3-2\\sqrt{2}}$. || Hence $a:b=\\left(3+2\\sqrt{2}\\right):\\left(3-2\\sqrt{2}\\right)$ (the reciprocal if the smaller number is taken first)."
+    ],
+    "answer": "$a:b=\\left(3+2\\sqrt{2}\\right):\\left(3-2\\sqrt{2}\\right)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.33; also NCERT Ex. 8.2 Q28",
+    "tags": [
+      "Componendo and dividendo",
+      "Geometric mean",
+      "Ratio"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-sequences-and-series-033",
+    "chapter": "Sequences and Series",
+    "topic": "Geometric mean — finding x",
+    "level": "Medium",
+    "prompt": "For what values of $x$ are the numbers $-\\dfrac{2}{7},\\ x,\\ -\\dfrac{7}{2}$ in G.P.?",
+    "steps": [
+      "In a G.P. the middle term is the geometric mean of its neighbours, so $x^2=\\left(-\\dfrac{2}{7}\\right)\\left(-\\dfrac{7}{2}\\right)=1$.",
+      "Hence $x=\\pm\\sqrt{1}=\\pm1$. || Check: for $x=1$ the common ratio is $-\\dfrac{7}{2}$, and for $x=-1$ it is $\\dfrac{7}{2}$."
+    ],
+    "answer": "$x=1$ or $x=-1$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.14; also NCERT Ex. 8.2 Q6",
+    "tags": [
+      "Geometric mean",
+      "Sign cases"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-sequences-and-series-034",
+    "chapter": "Sequences and Series",
+    "topic": "Sum of a G.P. — number of terms",
+    "level": "Medium",
+    "prompt": "How many terms of the G.P. $3,\\ 3^2,\\ 3^3,\\ \\ldots$ are needed to give the sum $120$?",
+    "steps": [
+      "Here $a=3$ and $r=3>1$. Let $n$ terms be needed, so $S_n=3\\left[\\dfrac{3^n-1}{3-1}\\right]=120$.",
+      "Then $\\dfrac{3^n-1}{2}=40$, so $3^n-1=80$ and $3^n=81=3^4$. Hence $n=4$. || Check: $3+9+27+81=120$."
+    ],
+    "answer": "$4$ terms",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.20 (homework); also NCERT Ex. 8.2 Q13",
+    "tags": [
+      "GP sum",
+      "Equating powers"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-sequences-and-series-035",
+    "chapter": "Sequences and Series",
+    "topic": "Geometric progression — inserting terms",
+    "level": "Medium",
+    "prompt": "Insert two numbers between $3$ and $81$ so that the resulting sequence is a G.P.",
+    "steps": [
+      "Let the G.P. be $3,\\ \\square,\\ \\square,\\ 81$, so $a=3$ and $a_4=81$.",
+      "$ar^3=81$, so $3r^3=81$, $r^3=27$ and $r=3$.",
+      "The inserted numbers are $a_2=3(3)=9$ and $a_3=3(3)^2=27$."
+    ],
+    "answer": "$9$ and $27$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.31; also NCERT Ex. 8.2 Q26",
+    "tags": [
+      "Inserting geometric means",
+      "General term"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-sequences-and-series-036",
+    "chapter": "Sequences and Series",
+    "topic": "A.M. and G.M. — quadratic equation",
+    "level": "Medium",
+    "prompt": "If the A.M. and G.M. of the roots of a quadratic equation are $8$ and $5$ respectively, obtain the quadratic equation.",
+    "steps": [
+      "Let the roots be $a$ and $b$. A.M. $=\\dfrac{a+b}{2}=8$, so $a+b=16$.",
+      "G.M. $=\\sqrt{ab}=5$, so $ab=25$.",
+      "The equation with roots $a,b$ is $x^2-(a+b)x+ab=0$, i.e. $x^2-16x+25=0$."
+    ],
+    "answer": "$x^2-16x+25=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.35; also NCERT Ex. 8.2 Q32",
+    "tags": [
+      "Arithmetic mean",
+      "Geometric mean",
+      "Quadratic equation"
     ],
     "subject": "Mathematics"
   },
@@ -6067,6 +7534,179 @@ const bank=[
     "subject": "Mathematics"
   },
   {
+    "id": "math-statistics-024",
+    "chapter": "Statistics",
+    "topic": "Mean deviation about mean: grouped data, assumed mean",
+    "level": "Medium",
+    "prompt": "Find the mean deviation about the mean for the daily income data: $\\begin{array}{c|cccccccc}\\text{Income per day} & 0\\text{-}100 & 100\\text{-}200 & 200\\text{-}300 & 300\\text{-}400 & 400\\text{-}500 & 500\\text{-}600 & 600\\text{-}700 & 700\\text{-}800\\\\ \\hline \\text{Number of persons} & 4 & 8 & 9 & 10 & 7 & 5 & 4 & 3\\end{array}$",
+    "steps": [
+      "Class marks $x$ are $50,150,250,350,450,550,650,750$ with frequencies $4,8,9,10,7,5,4,3$, so $\\sum f=50$. Take assumed mean $A=350$ and $d=x-A$: $d=-300,-200,-100,0,100,200,300,400$.",
+      "$\\sum fd=4(-300)+8(-200)+9(-100)+10(0)+7(100)+5(200)+4(300)+3(400)=400$, so $\\bar x=A+\\dfrac{\\sum fd}{\\sum f}=350+\\dfrac{400}{50}=358$.",
+      "$|x-\\bar x|$ values are $308,208,108,8,92,192,292,392$, giving $\\sum f|x-\\bar x|=1232+1664+972+80+644+960+1168+1176=7896$.",
+      "M.D. about mean $=\\dfrac{\\sum f|x-\\bar x|}{\\sum f}=\\dfrac{7896}{50}=157.92$."
+    ],
+    "answer": "Mean $=358$; mean deviation about the mean $=157.92$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.4",
+    "tags": [
+      "Mean deviation",
+      "Grouped data",
+      "Assumed mean",
+      "Class marks"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-statistics-025",
+    "chapter": "Statistics",
+    "topic": "Mean deviation about median: discrete data",
+    "level": "Medium",
+    "prompt": "Find the mean deviation about the median for the data: $\\begin{array}{c|cccccc}x_i & 5 & 7 & 9 & 10 & 12 & 15\\\\ \\hline f_i & 8 & 6 & 2 & 2 & 2 & 6\\end{array}$",
+    "steps": [
+      "Cumulative frequencies are $8,14,16,18,20,26$, so $N=26$ and $N/2=13$. The $13$th and $14$th observations both lie in the cumulative frequency $14$, i.e. both equal $7$, so median $=7$.",
+      "$|x-\\text{Med}|$ values are $2,0,2,3,5,8$, so $\\sum f|x-\\text{Med}|=8(2)+6(0)+2(2)+2(3)+2(5)+6(8)=84$.",
+      "M.D. about median $=\\dfrac{\\sum f|x-\\text{Med}|}{\\sum f}=\\dfrac{84}{26}\\approx3.23$."
+    ],
+    "answer": "Median $=7$; mean deviation about the median $\\approx3.23$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.7",
+    "tags": [
+      "Mean deviation",
+      "Median",
+      "Cumulative frequency"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-statistics-026",
+    "chapter": "Statistics",
+    "topic": "Mean deviation about median: grouped data",
+    "level": "Medium",
+    "prompt": "Find the mean deviation about the median for the marks data: $\\begin{array}{c|cccccc}\\text{Marks} & 0\\text{-}10 & 10\\text{-}20 & 20\\text{-}30 & 30\\text{-}40 & 40\\text{-}50 & 50\\text{-}60\\\\ \\hline \\text{Number of girls} & 6 & 8 & 14 & 16 & 4 & 2\\end{array}$",
+    "steps": [
+      "$N=50$, cumulative frequencies are $6,14,28,44,48,50$. Since $N/2=25$, the median class is $20\\text{-}30$.",
+      "Median $=l+\\dfrac{N/2-cf}{f}\\times h=20+\\dfrac{25-14}{14}\\times10=20+\\dfrac{110}{14}\\approx27.86$. Class marks are $5,15,25,35,45,55$.",
+      "$\\sum f|x_i-\\text{Med}|\\approx6(22.86)+8(12.86)+14(2.86)+16(7.14)+4(17.14)+2(27.14)\\approx517.14$.",
+      "M.D. about median $=\\dfrac{517.14}{50}\\approx10.34$ marks."
+    ],
+    "answer": "Median $\\approx27.86$ marks; mean deviation about the median $\\approx10.34$ marks.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.8",
+    "tags": [
+      "Mean deviation",
+      "Median class",
+      "Grouped data",
+      "Class marks"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-statistics-027",
+    "chapter": "Statistics",
+    "topic": "Mean and standard deviation: discrete data",
+    "level": "Medium",
+    "prompt": "Find the mean and standard deviation for the data: $\\begin{array}{c|ccccccccc}x_i & 60 & 61 & 62 & 63 & 64 & 65 & 66 & 67 & 68\\\\ \\hline f_i & 2 & 1 & 12 & 29 & 25 & 12 & 10 & 4 & 5\\end{array}$",
+    "steps": [
+      "$\\sum f=100$ and $\\sum fx=120+61+744+1827+1600+780+660+268+340=6400$, so $\\bar x=\\dfrac{6400}{100}=64$.",
+      "Deviations $x-\\bar x$ are $-4,-3,-2,-1,0,1,2,3,4$, so $\\sum f(x-\\bar x)^2=32+9+48+29+0+12+40+36+80=286$.",
+      "Variance $=\\dfrac{286}{100}=2.86$, so S.D. $=\\sqrt{2.86}\\approx1.69$."
+    ],
+    "answer": "Mean $=64$; standard deviation $\\approx1.69$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.11",
+    "tags": [
+      "Standard deviation",
+      "Discrete data"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-statistics-028",
+    "chapter": "Statistics",
+    "topic": "Mean and standard deviation: shortcut formula",
+    "level": "Medium",
+    "prompt": "Find the mean and standard deviation using the shortcut method for the data: $\\begin{array}{c|ccccccccc}x_i & 60 & 61 & 62 & 63 & 64 & 65 & 66 & 67 & 68\\\\ \\hline f_i & 2 & 1 & 12 & 29 & 25 & 12 & 10 & 4 & 5\\end{array}$",
+    "steps": [
+      "$\\sum f=100$ and $\\sum fx=6400$, so $\\bar x=\\dfrac{6400}{100}=64$.",
+      "$\\sum fx^2=2(60^2)+1(61^2)+12(62^2)+29(63^2)+25(64^2)+12(65^2)+10(66^2)+4(67^2)+5(68^2)=409886$.",
+      "By the shortcut formula, variance $=\\dfrac{\\sum fx^2}{\\sum f}-\\bar x^2=\\dfrac{409886}{100}-64^2=4098.86-4096=2.86$.",
+      "S.D. $=\\sqrt{2.86}\\approx1.69$."
+    ],
+    "answer": "Mean $=64$; standard deviation $\\approx1.69$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.12",
+    "tags": [
+      "Standard deviation",
+      "Shortcut method"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-statistics-029",
+    "chapter": "Statistics",
+    "topic": "Mean and standard deviation: assumed-mean method",
+    "level": "Medium",
+    "prompt": "Find the mean and standard deviation using the shortcut (assumed-mean) method for the data: $\\begin{array}{c|ccccccccc}x_i & 60 & 61 & 62 & 63 & 64 & 65 & 66 & 67 & 68\\\\ \\hline f_i & 2 & 1 & 12 & 29 & 25 & 12 & 10 & 4 & 5\\end{array}$",
+    "steps": [
+      "Take assumed mean $A=63$ and $d=x-A$, giving $d=-3,-2,-1,0,1,2,3,4,5$ with $\\sum f=100$.",
+      "$\\sum fd=-6-2-12+0+25+24+30+16+25=100$, so $\\bar x=A+\\dfrac{\\sum fd}{\\sum f}=63+\\dfrac{100}{100}=64$.",
+      "$\\sum fd^2=18+4+12+0+25+48+90+64+125=386$. Variance $=\\dfrac{\\sum fd^2}{\\sum f}-\\left(\\dfrac{\\sum fd}{\\sum f}\\right)^2=\\dfrac{386}{100}-\\left(\\dfrac{100}{100}\\right)^2=3.86-1=2.86$.",
+      "S.D. $=\\sqrt{2.86}\\approx1.69$."
+    ],
+    "answer": "Mean $=64$; standard deviation $\\approx1.69$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.13",
+    "tags": [
+      "Standard deviation",
+      "Assumed mean",
+      "Shortcut method"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-statistics-030",
+    "chapter": "Statistics",
+    "topic": "Mean and variance: grouped data",
+    "level": "Medium",
+    "prompt": "Find the mean and variance for the frequency distribution: $\\begin{array}{c|ccccccc}\\text{Class} & 0\\text{-}30 & 30\\text{-}60 & 60\\text{-}90 & 90\\text{-}120 & 120\\text{-}150 & 150\\text{-}180 & 180\\text{-}210\\\\ \\hline \\text{Frequency} & 2 & 3 & 5 & 10 & 3 & 5 & 2\\end{array}$",
+    "steps": [
+      "Class marks $x$ are $15,45,75,105,135,165,195$ with frequencies $2,3,5,10,3,5,2$, so $\\sum f=30$.",
+      "$\\sum fx=30+135+375+1050+405+825+390=3210$, so $\\bar x=\\dfrac{3210}{30}=107$.",
+      "Deviations $x-\\bar x$ are $-92,-62,-32,-2,28,58,88$, so $\\sum f(x-\\bar x)^2=16928+11532+5120+40+2352+16820+15488=68280$.",
+      "Variance $=\\dfrac{68280}{30}=2276$."
+    ],
+    "answer": "Mean $=107$; variance $=2276$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.14",
+    "tags": [
+      "Variance",
+      "Grouped data",
+      "Class marks"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-statistics-031",
+    "chapter": "Statistics",
+    "topic": "Mean and variance: step-deviation method",
+    "level": "Medium",
+    "prompt": "Find the mean and variance using the shortcut (step-deviation) method for the frequency distribution: $\\begin{array}{c|ccccccc}\\text{Class} & 0\\text{-}30 & 30\\text{-}60 & 60\\text{-}90 & 90\\text{-}120 & 120\\text{-}150 & 150\\text{-}180 & 180\\text{-}210\\\\ \\hline \\text{Frequency} & 2 & 3 & 5 & 10 & 3 & 5 & 2\\end{array}$",
+    "steps": [
+      "Class marks are $15,45,75,105,135,165,195$. Take assumed mean $A=105$ and class width $h=30$, so $d=\\dfrac{x-A}{h}$ takes values $-3,-2,-1,0,1,2,3$ with $\\sum f=30$.",
+      "$\\sum fd=-6-6-5+0+3+10+6=2$, so $\\bar x=A+h\\dfrac{\\sum fd}{\\sum f}=105+30\\times\\dfrac{2}{30}=107$.",
+      "$\\sum fd^2=18+12+5+0+3+20+18=76$. Variance $=h^2\\left[\\dfrac{\\sum fd^2}{\\sum f}-\\left(\\dfrac{\\sum fd}{\\sum f}\\right)^2\\right]=900\\left[\\dfrac{76}{30}-\\left(\\dfrac{2}{30}\\right)^2\\right]=2276$."
+    ],
+    "answer": "Mean $=107$; variance $=2276$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.15",
+    "tags": [
+      "Variance",
+      "Step-deviation method",
+      "Assumed mean"
+    ],
+    "subject": "Mathematics"
+  },
+  {
     "id": "math-straight-lines-001",
     "chapter": "Straight Lines",
     "topic": "Angle between two lines",
@@ -6690,6 +8330,400 @@ const bank=[
     "tags": [
       "Fixed point",
       "Arithmetic progression"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-029",
+    "chapter": "Straight Lines",
+    "topic": "Area of a quadrilateral",
+    "level": "Medium",
+    "prompt": "Draw a quadrilateral in the Cartesian plane, whose vertices are $(-4,5)$, $(0,7)$, $(5,-5)$ and $(-4,-2)$. Also, find its area.",
+    "steps": [
+      "Ushank Sir's method: join a diagonal and split the quadrilateral into two triangles. Let the vertices in order be $A(-4,5)$, $B(0,7)$, $C(5,-5)$ and $D(-4,-2)$, and split along diagonal $AC$.",
+      "Area of triangle $ABC$ by the coordinate area formula: || $\\dfrac12\\left|-4(7+5)+0(-5-5)+5(5-7)\\right|=\\dfrac12|-48-10|=29$ sq. units.",
+      "Area of triangle $CDA$: || $\\dfrac12\\left|5(-2-5)+(-4)(5+5)+(-4)(-5+2)\\right|=\\dfrac12|-35-40+12|=\\dfrac{63}{2}$ sq. units.",
+      "Adding the two parts: || $29+\\dfrac{63}{2}=\\dfrac{121}{2}=60.5$ sq. units."
+    ],
+    "answer": "$\\dfrac{121}{2}$ sq. units",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.7",
+    "tags": [
+      "Area formula",
+      "Splitting into triangles"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-030",
+    "chapter": "Straight Lines",
+    "topic": "Distance formula",
+    "level": "Medium",
+    "prompt": "The base of an equilateral triangle with side $2a$ lies along the $y$-axis such that the mid-point of the base is at the origin. Find the vertices of the triangle.",
+    "steps": [
+      "Ushank Sir's method: the base has length $2a$ on the $y$-axis with mid-point at the origin, so its endpoints are $B(0,a)$ and $C(0,-a)$ (taking $a>0$). Let the third vertex be $A(x,0)$; it must lie on the $x$-axis, the perpendicular bisector of the base.",
+      "In triangle $AOB$, where $O$ is the origin, Pythagoras gives $AB^2=BO^2+AO^2$, i.e. || $(2a)^2=a^2+AO^2\\ \\Longrightarrow\\ AO^2=3a^2\\ \\Longrightarrow\\ AO=\\sqrt3\\,a$",
+      "$A$ can lie on either side of the $y$-axis, so $A=(\\sqrt3\\,a,0)$ or $A=(-\\sqrt3\\,a,0)$. Both cases are kept.",
+      "Verify: distance from $(\\pm\\sqrt3\\,a,0)$ to each of $(0,a)$ and $(0,-a)$ is $\\sqrt{3a^2+a^2}=2a$, and $BC=2a$, so the triangle is equilateral."
+    ],
+    "answer": "$(\\sqrt3\\,a,0)$ or $(-\\sqrt3\\,a,0)$, together with $(0,a)$ and $(0,-a)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.8 (also NCERT Ex 9.1 Q2)",
+    "tags": [
+      "Distance formula",
+      "Pythagoras theorem",
+      "Case work"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-031",
+    "chapter": "Straight Lines",
+    "topic": "Distance formula",
+    "level": "Medium",
+    "prompt": "Find a point on the $x$-axis, which is equidistant from the points $(7,6)$ and $(3,4)$.",
+    "steps": [
+      "Ushank Sir's method: let the point on the $x$-axis be $P(a,0)$, and equate its distances from $A(7,6)$ and $B(3,4)$: $PA=PB$.",
+      "Squaring both sides: || $(a-7)^2+(0-6)^2=(a-3)^2+(0-4)^2$",
+      "Expanding, $a^2-14a+49+36=a^2-6a+9+16$, so $-8a=-60$ and $a=\\dfrac{15}{2}$.",
+      "Verify: $PA^2=\\left(\\dfrac12\\right)^2+36=\\dfrac{145}{4}$ and $PB^2=\\left(\\dfrac92\\right)^2+16=\\dfrac{145}{4}$. Equal, as required."
+    ],
+    "answer": "$\\left(\\dfrac{15}{2},0\\right)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.10",
+    "tags": [
+      "Distance formula",
+      "Equidistant point"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-032",
+    "chapter": "Straight Lines",
+    "topic": "Perpendicular lines",
+    "level": "Medium",
+    "prompt": "Without using the Pythagoras theorem, show that the points $(4,4)$, $(3,5)$ and $(-1,-1)$ are the vertices of a right angled triangle.",
+    "steps": [
+      "Ushank Sir's method: without Pythagoras, use slopes — two sides are perpendicular exactly when the product of their slopes is $-1$. Let $A(4,4)$, $B(3,5)$ and $C(-1,-1)$.",
+      "Slope of $AB$ is $\\dfrac{5-4}{3-4}=-1$. Slope of $AC$ is $\\dfrac{-1-4}{-1-4}=1$. (Slope of $BC$ is $\\dfrac{-1-5}{-1-3}=\\dfrac32$, not needed for the right angle.)",
+      "Product of the slopes of $AB$ and $AC$ is $(-1)(1)=-1$, so $AB$ is perpendicular to $AC$.",
+      "Hence the angle at $A$ is a right angle, and $ABC$ is a right angled triangle."
+    ],
+    "answer": "Right angled at $(4,4)$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.12",
+    "tags": [
+      "Slope",
+      "Perpendicular slopes",
+      "Proving"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-033",
+    "chapter": "Straight Lines",
+    "topic": "Collinear points",
+    "level": "Medium",
+    "prompt": "If three points $(h,0)$, $(a,b)$ and $(0,k)$ lie on a line, show that $\\dfrac{a}{h}+\\dfrac{b}{k}=1$.",
+    "steps": [
+      "Ushank Sir's method: three points on one line give equal slopes for the two segments. Let $A(h,0)$, $B(a,b)$ and $C(0,k)$, with $h\\ne0$ and $k\\ne0$ so that the required expression is defined.",
+      "Slope of $AB$ equals slope of $BC$: || $\\dfrac{b-0}{a-h}=\\dfrac{k-b}{0-a}$",
+      "Cross-multiplying: $-ab=(a-h)(k-b)=ak-ab-hk+bh$, so the $-ab$ terms cancel and $hk=ak+bh$.",
+      "Dividing by $hk$: || $1=\\dfrac{a}{h}+\\dfrac{b}{k}$",
+      "This is exactly the intercept form of the line through $(h,0)$ and $(0,k)$ satisfied by $(a,b)$."
+    ],
+    "answer": "$\\dfrac{a}{h}+\\dfrac{b}{k}=1$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.18",
+    "tags": [
+      "Slope",
+      "Collinear points",
+      "Proving"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-034",
+    "chapter": "Straight Lines",
+    "topic": "Point-slope form",
+    "level": "Medium",
+    "prompt": "Find the equation of the line passing through $(2,2\\sqrt3)$ and inclined with the $x$-axis at an angle of $75^\\circ$.",
+    "steps": [
+      "Ushank Sir's method: first get the slope from the inclination, $m=\\tan75^\\circ=\\tan(45^\\circ+30^\\circ)$.",
+      "Using the tangent addition formula: || $m=\\dfrac{\\tan45^\\circ+\\tan30^\\circ}{1-\\tan45^\\circ\\tan30^\\circ}=\\dfrac{1+\\frac{1}{\\sqrt3}}{1-\\frac{1}{\\sqrt3}}=\\dfrac{\\sqrt3+1}{\\sqrt3-1}$",
+      "Point-slope form through $(2,2\\sqrt3)$: || $y-2\\sqrt3=\\dfrac{\\sqrt3+1}{\\sqrt3-1}(x-2)$",
+      "Clearing fractions and simplifying: || $(\\sqrt3+1)x-(\\sqrt3-1)y+4-4\\sqrt3=0$",
+      "Verify: substituting $(2,2\\sqrt3)$ gives $2\\sqrt3+2-(6-2\\sqrt3)+4-4\\sqrt3=0$. Correct."
+    ],
+    "answer": "$(\\sqrt3+1)x-(\\sqrt3-1)y+4-4\\sqrt3=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.24",
+    "tags": [
+      "Inclination",
+      "Point-slope form",
+      "Tangent addition formula"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-035",
+    "chapter": "Straight Lines",
+    "topic": "Median of a triangle",
+    "level": "Medium",
+    "prompt": "The vertices of triangle $PQR$ are $P(2,1)$, $Q(-2,3)$ and $R(4,5)$. Find the equation of the median through the vertex $R$.",
+    "steps": [
+      "Ushank Sir's method: a median joins a vertex to the mid-point of the opposite side. The median through $R$ meets $PQ$ at its mid-point $M$.",
+      "$M=\\left(\\dfrac{2+(-2)}{2},\\dfrac{1+3}{2}\\right)=(0,2)$.",
+      "Two-point form for the line through $R(4,5)$ and $M(0,2)$: || $y-5=\\dfrac{2-5}{0-4}(x-4)=\\dfrac34(x-4)$",
+      "Simplifying: || $3x-4y+8=0$",
+      "Verify: $R$ gives $12-20+8=0$ and $M$ gives $0-8+8=0$. Correct."
+    ],
+    "answer": "$3x-4y+8=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.26",
+    "tags": [
+      "Mid-point formula",
+      "Median",
+      "Two-point form"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-036",
+    "chapter": "Straight Lines",
+    "topic": "Perpendicular lines",
+    "level": "Medium",
+    "prompt": "Find the equation of the line passing through $(-3,5)$ and perpendicular to the line through the points $(2,5)$ and $(-3,6)$.",
+    "steps": [
+      "Ushank Sir's method: name the two lines and their slopes first. The given line through $(2,5)$ and $(-3,6)$ has slope $m_1=\\dfrac{6-5}{-3-2}=-\\dfrac15$.",
+      "For perpendicular lines $m_1m_2=-1$, so the required slope is $m_2=5$.",
+      "Point-slope form through $(-3,5)$: || $y-5=5(x+3)$",
+      "Simplifying: || $5x-y+20=0$",
+      "Verify: $(-3,5)$ gives $-15-5+20=0$, and the slopes $-\\dfrac15$ and $5$ multiply to $-1$."
+    ],
+    "answer": "$5x-y+20=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.27",
+    "tags": [
+      "Perpendicular slopes",
+      "Point-slope form"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-037",
+    "chapter": "Straight Lines",
+    "topic": "Intercept form",
+    "level": "Medium",
+    "prompt": "Find the equation of the line passing through the point $(2,2)$ and cutting off intercepts on the axes whose sum is $9$.",
+    "steps": [
+      "Ushank Sir's method: let the intercepts be $a$ and $b$, so the line is $\\dfrac{x}{a}+\\dfrac{y}{b}=1$ with $a+b=9$, i.e. $b=9-a$ ($a\\ne0$, $a\\ne9$).",
+      "The line passes through $(2,2)$: || $\\dfrac{2}{a}+\\dfrac{2}{9-a}=1\\ \\Longrightarrow\\ 18=a(9-a)$",
+      "So $a^2-9a+18=0=(a-3)(a-6)$, giving $a=3$ or $a=6$. If $a=3$ then $b=6$; if $a=6$ then $b=3$. Both cases are kept.",
+      "The two lines are $\\dfrac{x}{3}+\\dfrac{y}{6}=1$ and $\\dfrac{x}{6}+\\dfrac{y}{3}=1$, i.e. || $2x+y=6$ and $x+2y=6$.",
+      "Verify: $(2,2)$ satisfies both, and the intercepts $(3,6)$ and $(6,3)$ each sum to $9$."
+    ],
+    "answer": "$2x+y=6$ and $x+2y=6$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.30",
+    "tags": [
+      "Intercept form",
+      "Quadratic",
+      "Case work"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-038",
+    "chapter": "Straight Lines",
+    "topic": "Intercept form",
+    "level": "Medium",
+    "prompt": "$P(a,b)$ is the mid-point of a line segment between the axes. Show that the equation of the line is $\\dfrac{x}{a}+\\dfrac{y}{b}=2$.",
+    "steps": [
+      "Ushank Sir's method: call the axis points $(h,0)$ and $(0,k)$, so the line is $\\dfrac{x}{h}+\\dfrac{y}{k}=1$ in intercept form ($a,b\\ne0$).",
+      "$P(a,b)$ is the mid-point of the segment joining them: || $(a,b)=\\left(\\dfrac{h+0}{2},\\dfrac{0+k}{2}\\right)$, so $h=2a$ and $k=2b$.",
+      "Substituting in the intercept form: $\\dfrac{x}{2a}+\\dfrac{y}{2b}=1$, i.e. || $\\dfrac{x}{a}+\\dfrac{y}{b}=2$",
+      "Verify: $P(a,b)$ itself gives $1+1=2$, and the intercepts read off are $2a$ and $2b$, whose segment indeed has mid-point $(a,b)$."
+    ],
+    "answer": "$\\dfrac{x}{a}+\\dfrac{y}{b}=2$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.32",
+    "tags": [
+      "Intercept form",
+      "Mid-point formula",
+      "Proving"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-039",
+    "chapter": "Straight Lines",
+    "topic": "Intercept form",
+    "level": "Medium",
+    "prompt": "Point $R(h,k)$ divides a line segment between the axes in the ratio $1:2$. Find the equation of the line.",
+    "steps": [
+      "Ushank Sir's method: call the axis points $A(a,0)$ and $B(0,b)$, so the line is $\\dfrac{x}{a}+\\dfrac{y}{b}=1$. As drawn on the slide, $R$ divides $AB$ in the ratio $AR:RB=1:2$ (the part towards the $y$-intercept is the longer part).",
+      "Section formula: || $R=\\left(\\dfrac{1\\cdot0+2a}{1+2},\\dfrac{1\\cdot b+2\\cdot0}{1+2}\\right)=\\left(\\dfrac{2a}{3},\\dfrac{b}{3}\\right)$",
+      "So $h=\\dfrac{2a}{3}$ and $k=\\dfrac{b}{3}$, giving $a=\\dfrac{3h}{2}$ and $b=3k$ ($h,k\\ne0$).",
+      "Substituting in the intercept form: $\\dfrac{x}{3h/2}+\\dfrac{y}{3k}=1$, i.e. || $2kx+hy=3hk$",
+      "Verify: $R(h,k)$ gives $2kh+hk=3hk$, and the intercepts are $\\dfrac{3h}{2}$ and $3k$, as required."
+    ],
+    "answer": "$2kx+hy=3hk$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.33 (also NCERT Ex 9.2 Q18)",
+    "tags": [
+      "Intercept form",
+      "Section formula"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-040",
+    "chapter": "Straight Lines",
+    "topic": "Distance of a point from a line",
+    "level": "Medium",
+    "prompt": "Find the points on the $x$-axis, whose distances from the line $\\dfrac{x}{3}+\\dfrac{y}{4}=1$ are $4$ units.",
+    "steps": [
+      "Ushank Sir's method: let the point on the $x$-axis be $P(a,0)$, and first rewrite the line in general form: $4x+3y-12=0$.",
+      "Distance from $P$ to the line is $4$: || $\\dfrac{|4a+3(0)-12|}{\\sqrt{4^2+3^2}}=4\\ \\Longrightarrow\\ |4a-12|=20$",
+      "Removing the modulus gives two cases. Case 1: $4a-12=20$, so $a=8$. Case 2: $4a-12=-20$, so $a=-2$. Both cases are kept.",
+      "Verify: for $(8,0)$, distance $=\\dfrac{|32-12|}{5}=4$; for $(-2,0)$, distance $=\\dfrac{|-8-12|}{5}=4$. Correct."
+    ],
+    "answer": "$(8,0)$ and $(-2,0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.39",
+    "tags": [
+      "Perpendicular distance",
+      "Case work"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-041",
+    "chapter": "Straight Lines",
+    "topic": "Angle between two lines",
+    "level": "Medium",
+    "prompt": "Find the angles between the lines $\\sqrt3\\,x+y=1$ and $x+\\sqrt3\\,y=1$.",
+    "steps": [
+      "Ushank Sir's method: read off the two slopes first. The first line has slope $m_1=-\\sqrt3$ and the second has slope $m_2=-\\dfrac{1}{\\sqrt3}$.",
+      "Angle formula: || $\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|=\\left|\\dfrac{-\\frac{1}{\\sqrt3}+\\sqrt3}{1+(-\\sqrt3)\\left(-\\frac{1}{\\sqrt3}\\right)}\\right|=\\left|\\dfrac{2/\\sqrt3}{2}\\right|=\\dfrac{1}{\\sqrt3}$",
+      "So the acute angle is $\\theta=30^\\circ$, and the obtuse angle between the lines is $180^\\circ-30^\\circ=150^\\circ$.",
+      "Verify from inclinations: the slopes $-\\sqrt3$ and $-\\dfrac{1}{\\sqrt3}$ give inclinations $120^\\circ$ and $150^\\circ$, differing by $30^\\circ$. Correct."
+    ],
+    "answer": "$30^\\circ$ and $150^\\circ$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.44",
+    "tags": [
+      "Angle between lines",
+      "Slope"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-042",
+    "chapter": "Straight Lines",
+    "topic": "Perpendicular lines",
+    "level": "Medium",
+    "prompt": "The line through the points $(h,3)$ and $(4,1)$ intersects the line $7x-9y-19=0$ at right angle. Find the value of $h$.",
+    "steps": [
+      "Ushank Sir's method: name the two slopes and use the perpendicular condition $m_1m_2=-1$. The line through $(h,3)$ and $(4,1)$ has slope $m_1=\\dfrac{1-3}{4-h}=-\\dfrac{2}{4-h}$ (so $h\\ne4$; a vertical line would not be perpendicular to the given line, whose slope is not $0$).",
+      "The given line $7x-9y-19=0$ has slope $m_2=\\dfrac79$.",
+      "Perpendicular condition: || $-\\dfrac{2}{4-h}\\times\\dfrac79=-1\\ \\Longrightarrow\\ 14=9(4-h)=36-9h$",
+      "Hence $9h=22$, i.e. $h=\\dfrac{22}{9}$.",
+      "Verify: then $m_1=-\\dfrac{2}{4-22/9}=-\\dfrac{9}{7}$, and $\\left(-\\dfrac97\\right)\\left(\\dfrac79\\right)=-1$. Correct."
+    ],
+    "answer": "$h=\\dfrac{22}{9}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.45",
+    "tags": [
+      "Perpendicular slopes",
+      "Slope"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-043",
+    "chapter": "Straight Lines",
+    "topic": "Foot of perpendicular",
+    "level": "Medium",
+    "prompt": "The perpendicular from the origin to the line $y=mx+c$ meets it at the point $(-1,2)$. Find the values of $m$ and $c$.",
+    "steps": [
+      "Ushank Sir's method: the perpendicular from the origin to the foot $(-1,2)$ has slope $\\dfrac{2-0}{-1-0}=-2$.",
+      "It is perpendicular to $y=mx+c$, whose slope is $m$, so $(-2)(m)=-1$ and $m=\\dfrac12$.",
+      "The foot $(-1,2)$ lies on the line: $2=\\dfrac12(-1)+c$, so $c=2+\\dfrac12=\\dfrac52$.",
+      "Verify: the line $y=\\dfrac12x+\\dfrac52$ passes through $(-1,2)$, and its slope $\\dfrac12$ is perpendicular to the slope $-2$ of the line from the origin to $(-1,2)$."
+    ],
+    "answer": "$m=\\dfrac12$, $c=\\dfrac52$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.48",
+    "tags": [
+      "Foot of perpendicular",
+      "Perpendicular slopes",
+      "Slope-intercept form"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-044",
+    "chapter": "Straight Lines",
+    "topic": "Distance of a point from a line",
+    "level": "Medium",
+    "prompt": "If $p$ is the length of the perpendicular from the origin to the line whose intercepts on the axes are $a$ and $b$, then show that $\\dfrac{1}{p^2}=\\dfrac{1}{a^2}+\\dfrac{1}{b^2}$.",
+    "steps": [
+      "Ushank Sir's method: write the line in intercept form $\\dfrac{x}{a}+\\dfrac{y}{b}=1$ ($a,b\\ne0$), i.e. $\\dfrac{x}{a}+\\dfrac{y}{b}-1=0$, and apply the perpendicular-distance formula from the origin.",
+      "Distance from $(0,0)$: || $p=\\dfrac{\\left|\\frac{0}{a}+\\frac{0}{b}-1\\right|}{\\sqrt{\\frac{1}{a^2}+\\frac{1}{b^2}}}=\\dfrac{1}{\\sqrt{\\frac{1}{a^2}+\\frac{1}{b^2}}}$",
+      "Squaring and inverting: || $p^2=\\dfrac{1}{\\frac{1}{a^2}+\\frac{1}{b^2}}\\ \\Longrightarrow\\ \\dfrac{1}{p^2}=\\dfrac{1}{a^2}+\\dfrac{1}{b^2}$",
+      "Verify with $a=b=1$: the line is $x+y=1$, whose distance from the origin is $\\dfrac{1}{\\sqrt2}$, and $\\dfrac{1}{p^2}=2=1+1$. Correct."
+    ],
+    "answer": "$\\dfrac{1}{p^2}=\\dfrac{1}{a^2}+\\dfrac{1}{b^2}$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.50",
+    "tags": [
+      "Intercept form",
+      "Perpendicular distance",
+      "Proving"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-045",
+    "chapter": "Straight Lines",
+    "topic": "Area of a triangle",
+    "level": "Medium",
+    "prompt": "Find the area of the triangle formed by the lines $y-x=0$, $x+y=0$ and $x-k=0$.",
+    "steps": [
+      "Ushank Sir's method: find the three vertices as pairwise intersections of the lines. Solving $y-x=0$ with $x+y=0$ gives $A(0,0)$.",
+      "Solving $y-x=0$ with $x-k=0$ gives $B(k,k)$, and solving $x+y=0$ with $x-k=0$ gives $C(k,-k)$.",
+      "Area by the coordinate formula: || $\\dfrac12\\left|0(k+k)+k(-k-0)+k(0-k)\\right|=\\dfrac12\\left|-2k^2\\right|=k^2$ sq. units.",
+      "Verify geometrically: base $BC$ is vertical with length $|2k|$, and the horizontal distance from $A(0,0)$ to the line $x=k$ is $|k|$, so area $=\\dfrac12\\times|2k|\\times|k|=k^2$. Correct (for $k=0$ the triangle degenerates and the area is $0$)."
+    ],
+    "answer": "$k^2$ sq. units",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.52 (also NCERT Miscellaneous Exercise Q7)",
+    "tags": [
+      "Intersection of lines",
+      "Area formula"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-straight-lines-046",
+    "chapter": "Straight Lines",
+    "topic": "Concurrent lines",
+    "level": "Medium",
+    "prompt": "Find the value of $p$ so that the three lines $3x+y-2=0$, $px+2y-3=0$ and $2x-y-3=0$ may intersect at one point.",
+    "steps": [
+      "Ushank Sir's method for concurrent lines: solve two of the lines, then force the third through that point. Solve $3x+y-2=0$ and $2x-y-3=0$ together: adding gives $5x=5$, so $x=1$, and then $y=2-3x=-1$.",
+      "The first and third lines meet at $(1,-1)$. For all three to intersect at one point, $(1,-1)$ must also satisfy $px+2y-3=0$.",
+      "Substituting: $p(1)+2(-1)-3=0$, so $p=5$.",
+      "Verify: with $p=5$, the second line is $5x+2y-3=0$ and $5-2-3=0$ at $(1,-1)$. Correct."
+    ],
+    "answer": "$p=5$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.53 (also NCERT Miscellaneous Exercise Q8)",
+    "tags": [
+      "Concurrent lines",
+      "Intersection of lines"
     ],
     "subject": "Mathematics"
   },
@@ -7377,6 +9411,314 @@ const bank=[
       "Compound angle",
       "Squaring",
       "Double angle"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-035",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "If $\\cos\\alpha=\\dfrac{13}{14}$ and $\\cos\\beta=\\dfrac17$, where $\\alpha$ and $\\beta$ are acute angles, show that $\\beta-\\alpha=\\dfrac{\\pi}{3}$.",
+    "steps": [
+      "$P$-$B$-$H$ triangles: $\\sin\\alpha=\\dfrac{\\sqrt{14^2-13^2}}{14}=\\dfrac{3\\sqrt3}{14}$ and $\\sin\\beta=\\dfrac{\\sqrt{7^2-1^2}}{7}=\\dfrac{\\sqrt{48}}{7}=\\dfrac{4\\sqrt3}{7}$.",
+      "$\\cos(\\beta-\\alpha)=\\cos\\beta\\cos\\alpha+\\sin\\beta\\sin\\alpha=\\dfrac17\\cdot\\dfrac{13}{14}+\\dfrac{4\\sqrt3}{7}\\cdot\\dfrac{3\\sqrt3}{14}=\\dfrac{13+36}{98}=\\dfrac12$.",
+      "$\\alpha,\\beta$ acute with $\\cos\\beta\u003c\\cos\\alpha$ gives $\\beta>\\alpha$, so $0\u003c\\beta-\\alpha\u003c\\dfrac{\\pi}{2}$ and therefore $\\beta-\\alpha=\\dfrac{\\pi}{3}$."
+    ],
+    "answer": "$\\beta-\\alpha=\\dfrac{\\pi}{3}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.32 (slide states alpha-beta=pi/3, false since beta>alpha; corrected to beta-alpha)",
+    "tags": [
+      "Compound angles",
+      "P-B-H triangle"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-036",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $(\\cos x-\\cos y)^2+(\\sin x-\\sin y)^2=4\\sin^2\\dfrac{x-y}{2}$.",
+    "steps": [
+      "Sum to product: $\\cos x-\\cos y=-2\\sin\\dfrac{x+y}{2}\\sin\\dfrac{x-y}{2}$ and $\\sin x-\\sin y=2\\cos\\dfrac{x+y}{2}\\sin\\dfrac{x-y}{2}$.",
+      "L.H.S. $=4\\sin^2\\dfrac{x+y}{2}\\sin^2\\dfrac{x-y}{2}+4\\cos^2\\dfrac{x+y}{2}\\sin^2\\dfrac{x-y}{2}$.",
+      "Factor $4\\sin^2\\dfrac{x-y}{2}$: L.H.S. $=4\\sin^2\\dfrac{x-y}{2}\\left(\\sin^2\\dfrac{x+y}{2}+\\cos^2\\dfrac{x+y}{2}\\right)=4\\sin^2\\dfrac{x-y}{2}=$ R.H.S."
+    ],
+    "answer": "$4\\sin^2\\dfrac{x-y}{2}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.37; also NCERT Miscellaneous Exercise Q4 (board final line corrected)",
+    "tags": [
+      "Sum to product"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-037",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $\\sin^26x-\\sin^24x=\\sin2x\\sin10x$.",
+    "steps": [
+      "Factorise: $\\sin^26x-\\sin^24x=(\\sin6x-\\sin4x)(\\sin6x+\\sin4x)$.",
+      "Sum to product gives $(2\\cos5x\\sin x)(2\\sin5x\\cos x)=4(\\sin x\\cos x)(\\sin5x\\cos5x)$.",
+      "Using $\\sin2\\theta=2\\sin\\theta\\cos\\theta$ twice: $=(2\\sin x\\cos x)(2\\sin5x\\cos5x)=\\sin2x\\sin10x=$ R.H.S."
+    ],
+    "answer": "$\\sin2x\\sin10x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.40",
+    "tags": [
+      "Sum to product",
+      "Double angle"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-038",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $\\sin2x+2\\sin4x+\\sin6x=4\\cos^2x\\sin4x$.",
+    "steps": [
+      "Pair the outer terms around the middle angle: $(\\sin6x+\\sin2x)+2\\sin4x$.",
+      "$\\sin6x+\\sin2x=2\\sin4x\\cos2x$, so L.H.S. $=2\\sin4x\\cos2x+2\\sin4x=2\\sin4x(\\cos2x+1)$.",
+      "$\\cos2x+1=2\\cos^2x$, hence L.H.S. $=4\\cos^2x\\sin4x=$ R.H.S."
+    ],
+    "answer": "$4\\cos^2x\\sin4x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.43",
+    "tags": [
+      "Sum to product"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-039",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $\\cos^22x-\\cos^26x=\\sin4x\\sin8x$.",
+    "steps": [
+      "$\\cos^22x-\\cos^26x=(1-\\sin^22x)-(1-\\sin^26x)=\\sin^26x-\\sin^22x=(\\sin6x-\\sin2x)(\\sin6x+\\sin2x)=(2\\cos4x\\sin2x)(2\\sin4x\\cos2x)=4\\sin2x\\cos2x\\sin4x\\cos4x=\\sin4x\\sin8x=$ R.H.S."
+    ],
+    "answer": "$\\sin4x\\sin8x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.44 (marked H.W.)",
+    "tags": [
+      "Sum to product",
+      "Double angle"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-040",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\dfrac{\\cos11^\\circ+\\sin11^\\circ}{\\cos11^\\circ-\\sin11^\\circ}=\\tan56^\\circ$.",
+    "steps": [
+      "Ushank starts from the R.H.S.: $\\tan56^\\circ=\\tan(45^\\circ+11^\\circ)=\\dfrac{\\tan45^\\circ+\\tan11^\\circ}{1-\\tan45^\\circ\\tan11^\\circ}$.",
+      "$=\\dfrac{1+\\dfrac{\\sin11^\\circ}{\\cos11^\\circ}}{1-\\dfrac{\\sin11^\\circ}{\\cos11^\\circ}}=\\dfrac{\\cos11^\\circ+\\sin11^\\circ}{\\cos11^\\circ-\\sin11^\\circ}=$ L.H.S."
+    ],
+    "answer": "$\\tan56^\\circ$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.50",
+    "tags": [
+      "Compound angles"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-041",
+    "chapter": "Trigonometric Functions",
+    "topic": "Multiple angles",
+    "level": "Hard",
+    "prompt": "Prove that $\\cos5A=16\\cos^5A-20\\cos^3A+5\\cos A$.",
+    "steps": [
+      "Split $5A=3A+2A$: $\\cos5A=\\cos3A\\cos2A-\\sin3A\\sin2A$.",
+      "Use $\\cos3A=4\\cos^3A-3\\cos A$, $\\cos2A=2\\cos^2A-1$, $\\sin3A=3\\sin A-4\\sin^3A$, $\\sin2A=2\\sin A\\cos A$.",
+      "$\\cos5A=(4\\cos^3A-3\\cos A)(2\\cos^2A-1)-(3\\sin A-4\\sin^3A)(2\\sin A\\cos A)=8\\cos^5A-10\\cos^3A+3\\cos A-6\\sin^2A\\cos A+8\\sin^4A\\cos A$.",
+      "Replace $\\sin^2A=1-\\cos^2A$: $-6(1-\\cos^2A)\\cos A+8(1-\\cos^2A)^2\\cos A=8\\cos^5A-10\\cos^3A+2\\cos A$, and adding gives $16\\cos^5A-20\\cos^3A+5\\cos A=$ R.H.S."
+    ],
+    "answer": "$16\\cos^5A-20\\cos^3A+5\\cos A$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.55",
+    "tags": [
+      "Multiple angles",
+      "Triple angle"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-042",
+    "chapter": "Trigonometric Functions",
+    "topic": "Half angles",
+    "level": "Medium",
+    "prompt": "If $\\tan x=-\\dfrac43$ and $x$ lies in quadrant II, find $\\sin\\dfrac{x}{2}$, $\\cos\\dfrac{x}{2}$ and $\\tan\\dfrac{x}{2}$.",
+    "steps": [
+      "$P$-$B$-$H$ triangle: $\\dfrac{P}{B}=\\dfrac43$ gives $P=4$, $B=3$, $H=5$, and quadrant II gives $\\cos x=-\\dfrac35$. || $\\dfrac{\\pi}{2}\u003cx\u003c\\pi$ gives $\\dfrac{\\pi}{4}\u003c\\dfrac{x}{2}\u003c\\dfrac{\\pi}{2}$, so all three half-angle values are positive.",
+      "$\\sin\\dfrac{x}{2}=+\\sqrt{\\dfrac{1-\\cos x}{2}}=\\sqrt{\\dfrac{1+\\frac35}{2}}=\\sqrt{\\dfrac45}=\\dfrac2{\\sqrt5}$.",
+      "$\\cos\\dfrac{x}{2}=+\\sqrt{\\dfrac{1+\\cos x}{2}}=\\sqrt{\\dfrac{1-\\frac35}{2}}=\\dfrac1{\\sqrt5}$, and $\\tan\\dfrac{x}{2}=\\dfrac{2/\\sqrt5}{1/\\sqrt5}=2$."
+    ],
+    "answer": "$\\sin\\dfrac{x}{2}=\\dfrac2{\\sqrt5},\\ \\cos\\dfrac{x}{2}=\\dfrac1{\\sqrt5},\\ \\tan\\dfrac{x}{2}=2$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.57",
+    "tags": [
+      "Half angle",
+      "Quadrant sign"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-043",
+    "chapter": "Trigonometric Functions",
+    "topic": "Product of cosines",
+    "level": "Medium",
+    "prompt": "Prove that $\\cos20^\\circ\\cos40^\\circ\\cos60^\\circ\\cos80^\\circ=\\dfrac1{16}$.",
+    "steps": [
+      "$\\cos60^\\circ=\\dfrac12$. Multiply and divide the rest by $2\\sin20^\\circ$ and repeatedly use $2\\sin\\theta\\cos\\theta=\\sin2\\theta$.",
+      "$\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ=\\dfrac{2\\sin20^\\circ\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ}{2\\sin20^\\circ}=\\dfrac{\\sin40^\\circ\\cos40^\\circ\\cos80^\\circ}{2\\sin20^\\circ}=\\dfrac{\\sin80^\\circ\\cos80^\\circ}{4\\sin20^\\circ}=\\dfrac{\\sin160^\\circ}{8\\sin20^\\circ}=\\dfrac18$, since $\\sin160^\\circ=\\sin20^\\circ$.",
+      "Multiplying by $\\cos60^\\circ=\\dfrac12$ gives $\\dfrac1{16}$."
+    ],
+    "answer": "$\\dfrac1{16}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.66 (statement-only slide; route from Ushank formula slides pp.24-26)",
+    "tags": [
+      "Product doubling"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-044",
+    "chapter": "Trigonometric Functions",
+    "topic": "Product of sines",
+    "level": "Medium",
+    "prompt": "Prove that $\\sin10^\\circ\\sin30^\\circ\\sin50^\\circ\\sin70^\\circ=\\dfrac1{16}$.",
+    "steps": [
+      "$\\sin30^\\circ=\\dfrac12$, and $\\sin50^\\circ=\\cos40^\\circ$, $\\sin70^\\circ=\\cos20^\\circ$, so it is enough to evaluate $\\sin10^\\circ\\cos20^\\circ\\cos40^\\circ$.",
+      "Multiply and divide by $2\\cos10^\\circ$: $\\sin10^\\circ\\cos20^\\circ\\cos40^\\circ=\\dfrac{2\\sin10^\\circ\\cos10^\\circ\\cos20^\\circ\\cos40^\\circ}{2\\cos10^\\circ}=\\dfrac{\\sin20^\\circ\\cos20^\\circ\\cos40^\\circ}{2\\cos10^\\circ}=\\dfrac{\\sin40^\\circ\\cos40^\\circ}{4\\cos10^\\circ}=\\dfrac{\\sin80^\\circ}{8\\cos10^\\circ}=\\dfrac18$, since $\\sin80^\\circ=\\cos10^\\circ$.",
+      "Multiplying by $\\sin30^\\circ=\\dfrac12$ gives $\\dfrac1{16}$."
+    ],
+    "answer": "$\\dfrac1{16}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.67 (statement-only slide; route from Ushank formula slides pp.24-26)",
+    "tags": [
+      "Product doubling",
+      "Allied angles"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-045",
+    "chapter": "Trigonometric Functions",
+    "topic": "Product of tangents",
+    "level": "Hard",
+    "prompt": "Prove that $\\tan20^\\circ\\tan40^\\circ\\tan80^\\circ=\\tan60^\\circ$.",
+    "steps": [
+      "Write the product as $\\dfrac{\\sin20^\\circ\\sin40^\\circ\\sin80^\\circ}{\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ}$ and evaluate top and bottom by Ushank's doubling trick $2\\sin\\theta\\cos\\theta=\\sin2\\theta$.",
+      "Denominator: $\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ=\\dfrac{2\\sin20^\\circ\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ}{2\\sin20^\\circ}=\\dfrac{\\sin160^\\circ}{8\\sin20^\\circ}=\\dfrac18$.",
+      "Numerator: from Ushank slide p.61, $\\sin20^\\circ\\sin40^\\circ\\sin60^\\circ\\sin80^\\circ=\\dfrac3{16}$ and $\\sin60^\\circ=\\dfrac{\\sqrt3}{2}$, so $\\sin20^\\circ\\sin40^\\circ\\sin80^\\circ=\\dfrac{3/16}{\\sqrt3/2}=\\dfrac{\\sqrt3}{8}$.",
+      "Hence $\\tan20^\\circ\\tan40^\\circ\\tan80^\\circ=\\dfrac{\\sqrt3/8}{1/8}=\\sqrt3=\\tan60^\\circ$."
+    ],
+    "answer": "$\\tan60^\\circ=\\sqrt3$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.68 (statement-only slide; route from Ushank formula slides pp.24-26 and p.61)",
+    "tags": [
+      "Product doubling"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-046",
+    "chapter": "Trigonometric Functions",
+    "topic": "Trigonometric functions",
+    "level": "Medium",
+    "prompt": "If $\\cos x=-\\dfrac12$ and $x$ lies in quadrant III, find the values of the other five trigonometric functions.",
+    "steps": [
+      "Ushank's $P$-$B$-$H$ method: $\\dfrac{B}{H}=\\dfrac12$, so $B=k$, $H=2k$ and $P=\\sqrt{H^2-B^2}=\\sqrt{3}k$. || Quadrant III: only $\\tan x$ and $\\cot x$ are positive.",
+      "$\\sin x=-\\dfrac{\\sqrt3}{2}$, $\\tan x=\\sqrt3$, $\\cot x=\\dfrac1{\\sqrt3}$.",
+      "$\\operatorname{cosec}x=-\\dfrac2{\\sqrt3}$, $\\sec x=-2$."
+    ],
+    "answer": "$\\sin x=-\\dfrac{\\sqrt3}{2},\\ \\tan x=\\sqrt3,\\ \\cot x=\\dfrac1{\\sqrt3},\\ \\operatorname{cosec}x=-\\dfrac2{\\sqrt3},\\ \\sec x=-2$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.14 (board signs of sec x,cot x corrected)",
+    "tags": [
+      "Other five functions",
+      "Quadrant sign"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-047",
+    "chapter": "Trigonometric Functions",
+    "topic": "Trigonometric functions",
+    "level": "Medium",
+    "prompt": "If $\\cot x=-\\dfrac43$ and $x$ lies in quadrant IV, find the values of the other five trigonometric functions.",
+    "steps": [
+      "$\\dfrac{B}{P}=\\dfrac43$, so $B=4k$, $P=3k$ and $H=5k$. || Quadrant IV: only $\\cos x$ and $\\sec x$ are positive.",
+      "$\\sin x=-\\dfrac35$, $\\cos x=\\dfrac45$, $\\tan x=-\\dfrac34$.",
+      "$\\operatorname{cosec}x=-\\dfrac53$, $\\sec x=\\dfrac54$."
+    ],
+    "answer": "$\\sin x=-\\dfrac35,\\ \\cos x=\\dfrac45,\\ \\tan x=-\\dfrac34,\\ \\operatorname{cosec}x=-\\dfrac53,\\ \\sec x=\\dfrac54$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.15 (board quadrant signs corrected)",
+    "tags": [
+      "Other five functions",
+      "Quadrant sign"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-048",
+    "chapter": "Trigonometric Functions",
+    "topic": "Allied angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\dfrac{\\cos(\\pi+x)\\cos(-x)}{\\sin(\\pi-x)\\cos\\left(\\dfrac{\\pi}{2}+x\\right)}=\\cot^2x$.",
+    "steps": [
+      "Allied angles: $\\cos(\\pi+x)=-\\cos x$, $\\cos(-x)=\\cos x$, $\\sin(\\pi-x)=\\sin x$, $\\cos\\left(\\dfrac{\\pi}{2}+x\\right)=-\\sin x$.",
+      "L.H.S. $=\\dfrac{(-\\cos x)(\\cos x)}{(\\sin x)(-\\sin x)}=\\dfrac{\\cos^2x}{\\sin^2x}=\\cot^2x=$ R.H.S."
+    ],
+    "answer": "$\\cot^2x$ (where $\\sin x\\ne0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.22",
+    "tags": [
+      "Allied angles"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-049",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $\\dfrac{\\sin5x+\\sin3x}{\\cos5x+\\cos3x}=\\tan4x$.",
+    "steps": [
+      "Sum to product: $\\sin5x+\\sin3x=2\\sin4x\\cos x$ and $\\cos5x+\\cos3x=2\\cos4x\\cos x$.",
+      "L.H.S. $=\\dfrac{2\\sin4x\\cos x}{2\\cos4x\\cos x}=\\tan4x=$ R.H.S."
+    ],
+    "answer": "$\\tan4x$ (where $\\cos x\\cos4x\\ne0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.35",
+    "tags": [
+      "Sum to product"
+    ],
+    "subject": "Mathematics"
+  },
+  {
+    "id": "math-trigonometric-functions-050",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\tan15^\\circ+\\tan30^\\circ+\\tan15^\\circ\\tan30^\\circ=1$.",
+    "steps": [
+      "$\\tan45^\\circ=\\tan(30^\\circ+15^\\circ)=\\dfrac{\\tan30^\\circ+\\tan15^\\circ}{1-\\tan30^\\circ\\tan15^\\circ}$.",
+      "Since $\\tan45^\\circ=1$, $\\tan15^\\circ+\\tan30^\\circ=1-\\tan15^\\circ\\tan30^\\circ$, i.e. $\\tan15^\\circ+\\tan30^\\circ+\\tan15^\\circ\\tan30^\\circ=1$."
+    ],
+    "answer": "$1$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.51",
+    "tags": [
+      "Compound angles"
     ],
     "subject": "Mathematics"
   }

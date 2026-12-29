@@ -735,5 +735,215 @@
       "Power rule",
       "Pairing terms"
     ]
+  },
+  {
+    "id": "math-limits-and-derivatives-038",
+    "chapter": "Limits and Derivatives",
+    "topic": "Chain rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\left(4x^3-\\frac{2}{3}x^2-14x+5\\right)^9$ with respect to $x$.",
+    "steps": [
+      "$\\frac{dy}{dx}=9\\left(4x^3-\\frac{2}{3}x^2-14x+5\\right)^8\\left[4(3x^2)-\\frac{2}{3}(2x)-14\\right]$."
+    ],
+    "answer": "$\\frac{dy}{dx}=9\\left(4x^3-\\frac{2}{3}x^2-14x+5\\right)^8\\left(12x^2-\\frac{4}{3}x-14\\right)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.8, direct-formula example (numbered 10 again on board; board slip $-5$ for $+5$ in derivative lines corrected)",
+    "tags": [
+      "Chain rule",
+      "Power rule"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-039",
+    "chapter": "Limits and Derivatives",
+    "topic": "Trigonometric derivatives",
+    "level": "Medium",
+    "prompt": "Differentiate $y=3\\tan x-4\\cos^2x$ with respect to $x$. State where it is valid.",
+    "steps": [
+      "$\\frac{dy}{dx}=3\\sec^2x-4[2\\cos x(-\\sin x)]$||valid where $\\cos x\\ne0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=3\\sec^2x+8\\sin x\\cos x\\ (\\cos x\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.9, direct-formula example 12",
+    "tags": [
+      "Chain rule",
+      "Trigonometric derivative"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-040",
+    "chapter": "Limits and Derivatives",
+    "topic": "Expand then differentiate",
+    "level": "Medium",
+    "prompt": "Differentiate $y=x^{3/2}[2x^2-6x+5]$ with respect to $x$. State where the derivative exists.",
+    "steps": [
+      "Expand first: $y=2x^{7/2}-6x^{5/2}+5x^{3/2}$.||$\\frac{dy}{dx}=2\\left[\\frac{7}{2}x^{5/2}\\right]-6\\left[\\frac{5}{2}x^{3/2}\\right]+5\\left[\\frac{3}{2}x^{1/2}\\right]$, for $x>0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=7x^{5/2}-15x^{3/2}+\\frac{15}{2}x^{1/2}\\ (x>0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.12, direct-formula example 20",
+    "tags": [
+      "Expand first",
+      "Fractional power"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-041",
+    "chapter": "Limits and Derivatives",
+    "topic": "Product rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\sqrt{x}\\operatorname{cosec}x$ with respect to $x$. State where the derivative exists.",
+    "steps": [
+      "Product rule: $\\frac{dy}{dx}=\\sqrt{x}(-\\operatorname{cosec}x\\cot x)+\\operatorname{cosec}x\\cdot\\frac{1}{2\\sqrt{x}}$||exists for $x>0$ with $\\sin x\\ne0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=-\\sqrt{x}\\operatorname{cosec}x\\cot x+\\frac{\\operatorname{cosec}x}{2\\sqrt{x}}\\ (x>0,\\ \\sin x\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.14, direct-formula example 25",
+    "tags": [
+      "Product rule",
+      "Root rule"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-042",
+    "chapter": "Limits and Derivatives",
+    "topic": "Product and chain rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=(ax+b)^m(cx+d)^n$ with respect to $x$, where $a,b,c,d$ are constants and $m,n$ are integers. Give the answer in factorised form where defined.",
+    "steps": [
+      "Product rule: $\\frac{dy}{dx}=(ax+b)^m[n(cx+d)^{n-1}(c)]+(cx+d)^n[m(ax+b)^{m-1}(a)]$.",
+      "Factorise common powers: $\\frac{dy}{dx}=(ax+b)^{m-1}(cx+d)^{n-1}[cn(ax+b)+am(cx+d)]$||where the original is defined (if $m\\le0$, $ax+b\\ne0$; if $n\\le0$, $cx+d\\ne0$)."
+    ],
+    "answer": "$\\frac{dy}{dx}=(ax+b)^{m-1}(cx+d)^{n-1}[cn(ax+b)+am(cx+d)]$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.15, direct-formula example below example 26 (number and left edge hidden by teacher; function recovered from visible working)",
+    "tags": [
+      "Product rule",
+      "Chain rule",
+      "Factorise"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-043",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\frac{3x-5}{6x^2-2}$ with respect to $x$. and simplify. State where it is valid.",
+    "steps": [
+      "$\\frac{dy}{dx}=\\frac{(6x^2-2)\\frac{d}{dx}(3x-5)-(3x-5)\\frac{d}{dx}(6x^2-2)}{(6x^2-2)^2}=\\frac{(6x^2-2)(3)-(3x-5)(12x)}{(6x^2-2)^2}$",
+      "Numerator $=18x^2-6-36x^2+60x=-18x^2+60x-6$||valid for $x\\ne\\pm\\frac{1}{\\sqrt{3}}$."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{-18x^2+60x-6}{(6x^2-2)^2}\\ \\left(x\\ne\\pm\\frac{1}{\\sqrt{3}}\\right)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.17, direct-formula example 30",
+    "tags": [
+      "Quotient rule"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-044",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\frac{px^2+qx+r}{ax+b}$ with respect to $x$, where $a,b,p,q,r$ are constants, and simplify. State where it is valid.",
+    "steps": [
+      "Quotient rule: $\\frac{dy}{dx}=\\frac{(ax+b)[p(2x)+q(1)+0]-(px^2+qx+r)(a)}{(ax+b)^2}$.",
+      "Expand numerator: $(ax+b)(2px+q)-a(px^2+qx+r)=apx^2+2bpx+bq-ar$||valid where $ax+b\\ne0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{apx^2+2bpx+bq-ar}{(ax+b)^2}\\ (ax+b\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.20, direct-formula example 33",
+    "tags": [
+      "Quotient rule",
+      "Parameters"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-045",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\frac{ax+b}{cx+d}$ with respect to $x$, where $a,b,c,d$ are constants, and simplify. State where it is valid.",
+    "steps": [
+      "Quotient rule: $\\frac{dy}{dx}=\\frac{(cx+d)(a)-(ax+b)(c)}{(cx+d)^2}$||numerator $=acx+ad-acx-bc=ad-bc$, valid where $cx+d\\ne0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{ad-bc}{(cx+d)^2}\\ (cx+d\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.21, direct-formula example 34",
+    "tags": [
+      "Quotient rule",
+      "Parameters"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-046",
+    "chapter": "Limits and Derivatives",
+    "topic": "Derivatives of polynomials",
+    "level": "Medium",
+    "prompt": "Find $f'(x)$ for $f(x)=x^n+ax^{n-1}+a^2x^{n-2}+a^3x^{n-3}+\\cdots+a^{n-1}x+a^n$, where $a$ is a constant and $n$ is a positive integer.",
+    "steps": [
+      "Differentiate term by term, treating $a$ as constant: $f'(x)=nx^{n-1}+a(n-1)x^{n-2}+a^2(n-2)x^{n-3}+a^3(n-3)x^{n-4}+\\cdots+a^{n-1}+0$."
+    ],
+    "answer": "$f'(x)=nx^{n-1}+a(n-1)x^{n-2}+a^2(n-2)x^{n-3}+\\cdots+a^{n-1}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.23, common doubts Q6; NCERT Exercise 12.2, Q6",
+    "tags": [
+      "Polynomial",
+      "Parameters"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-047",
+    "chapter": "Limits and Derivatives",
+    "topic": "Quotient rule",
+    "level": "Medium",
+    "prompt": "Differentiate $y=\\frac{\\sin(x+a)}{\\cos x}$ with respect to $x$, where $a$ is a constant, and simplify. State where it is valid.",
+    "steps": [
+      "Quotient rule: $\\frac{dy}{dx}=\\frac{\\cos x\\cos(x+a)-\\sin(x+a)(-\\sin x)}{\\cos^2x}=\\frac{\\cos x\\cos(x+a)+\\sin(x+a)\\sin x}{\\cos^2x}$.",
+      "Numerator is $\\cos((x+a)-x)=\\cos a$||valid where $\\cos x\\ne0$."
+    ],
+    "answer": "$\\frac{dy}{dx}=\\frac{\\cos a}{\\cos^2x}\\ (\\cos x\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.24, common doubts (boxed, unnumbered)",
+    "tags": [
+      "Quotient rule",
+      "Trig identity"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-048",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Medium",
+    "prompt": "Find the derivative of $f(x)=\\frac{1}{x}$ from first principle, stating where it is defined.",
+    "steps": [
+      "$f'(x)=\\lim_{h\\to0}\\frac{\\frac{1}{x+h}-\\frac{1}{x}}{h}=\\lim_{h\\to0}\\frac{\\frac{x-(x+h)}{x(x+h)}}{h}$",
+      "$=\\lim_{h\\to0}\\frac{-h}{hx(x+h)}=\\lim_{h\\to0}\\frac{-1}{x(x+h)}$||for $x\\ne0$."
+    ],
+    "answer": "$f'(x)=-\\frac{1}{x^2}\\ (x\\ne0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.28, first principle example 6",
+    "tags": [
+      "First principle"
+    ]
+  },
+  {
+    "id": "math-limits-and-derivatives-049",
+    "chapter": "Limits and Derivatives",
+    "topic": "First principle",
+    "level": "Medium",
+    "prompt": "Find the derivative of $f(x)=\\sin x$ from first principle.",
+    "steps": [
+      "$f'(x)=\\lim_{h\\to0}\\frac{\\sin(x+h)-\\sin x}{h}$||use $\\sin C-\\sin D=2\\cos\\frac{C+D}{2}\\sin\\frac{C-D}{2}$.",
+      "Numerator $=2\\cos\\frac{x+h+x}{2}\\sin\\frac{x+h-x}{2}=2\\cos\\frac{2x+h}{2}\\sin\\frac{h}{2}$||so $f'(x)=\\lim_{h\\to0}\\cos\\frac{2x+h}{2}\\cdot\\frac{\\sin(h/2)}{h/2}$.",
+      "$\\frac{\\sin(h/2)}{h/2}\\to1$ and $\\cos\\frac{2x+h}{2}\\to\\cos x$."
+    ],
+    "answer": "$f'(x)=\\cos x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.30, first principle example 9",
+    "tags": [
+      "First principle",
+      "Standard trig limits"
+    ]
   }
 ]

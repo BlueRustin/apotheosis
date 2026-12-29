@@ -613,5 +613,109 @@
       "Must occur",
       "Must not occur"
     ]
+  },
+  {
+    "id": "math-permutations-and-combinations-034",
+    "chapter": "Permutations and Combinations",
+    "topic": "Select then arrange",
+    "level": "Medium",
+    "prompt": "The English alphabet has 5 vowels and 21 consonants. How many words with two different vowels and two different consonants can be formed from the alphabet?",
+    "steps": [
+      "Mix of P and C: first select, then arrange. Choose $2$ vowels from $5$ and $2$ consonants from $21$.||Then arrange the $4$ chosen letters in $4!$ ways: ${}^{5}C_{2}\\times{}^{21}C_{2}\\times4!=10\\times210\\times24=50400$."
+    ],
+    "answer": "$50400$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.51; NCERT Miscellaneous Exercise Q8",
+    "tags": [
+      "Select then arrange"
+    ]
+  },
+  {
+    "id": "math-permutations-and-combinations-035",
+    "chapter": "Permutations and Combinations",
+    "topic": "Select then arrange",
+    "level": "Medium",
+    "prompt": "How many words, with or without meaning, each of 3 vowels and 2 consonants can be formed from the letters of the word INVOLUTE?",
+    "steps": [
+      "INVOLUTE has $4$ vowels (I, O, U, E) and $4$ consonants (N, V, L, T). Select first: ${}^{4}C_{3}$ ways for the vowels and ${}^{4}C_{2}$ for the consonants.||Then arrange the $5$ chosen letters in $5!$ ways: ${}^{4}C_{3}\\times{}^{4}C_{2}\\times5!=4\\times6\\times120=2880$."
+    ],
+    "answer": "$2880$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.57",
+    "tags": [
+      "Select then arrange"
+    ]
+  },
+  {
+    "id": "math-permutations-and-combinations-036",
+    "chapter": "Permutations and Combinations",
+    "topic": "Casework in selections",
+    "level": "Medium",
+    "prompt": "A group consists of 4 girls and 7 boys. In how many ways can a team of 5 members be selected if the team has (i) no girl, (ii) at least one boy and one girl, (iii) at least 3 girls?",
+    "steps": [
+      "(i) No girl means all $5$ are boys: ${}^{7}C_{5}=21$.",
+      "(ii) Total teams ${}^{11}C_{5}=462$, minus the $21$ all-boy teams (an all-girl team is impossible, as there are only $4$ girls): $462-21=441$.",
+      "(iii) Split into cases: $3$ girls and $2$ boys, or $4$ girls and $1$ boy.||${}^{4}C_{3}\\times{}^{7}C_{2}+{}^{4}C_{4}\\times{}^{7}C_{1}=84+7=91$."
+    ],
+    "answer": "(i) $21$  (ii) $441$  (iii) $91$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.58",
+    "tags": [
+      "Casework",
+      "Combinations",
+      "Complement"
+    ]
+  },
+  {
+    "id": "math-permutations-and-combinations-037",
+    "chapter": "Permutations and Combinations",
+    "topic": "Casework in selections",
+    "level": "Medium",
+    "prompt": "In a village, there are 87 families, of which 52 families have at most 2 children. In a rural development programme, 20 families are to be chosen for assistance, of which at least 18 families must have at most 2 children. In how many ways can the choice be made?",
+    "steps": [
+      "Split the $87$ families into $52$ with at most $2$ children and $35$ others. At least $18$ of the $20$ chosen must come from the first group, so split into cases.||$18$ from the first group and $2$ from the second: ${}^{52}C_{18}\\times{}^{35}C_{2}$; $19$ and $1$: ${}^{52}C_{19}\\times{}^{35}C_{1}$; $20$ and $0$: ${}^{52}C_{20}\\times{}^{35}C_{0}$.",
+      "Add the disjoint cases: ${}^{52}C_{18}\\times{}^{35}C_{2}+{}^{52}C_{19}\\times{}^{35}C_{1}+{}^{52}C_{20}$."
+    ],
+    "answer": "${}^{52}C_{18}\\times{}^{35}C_{2}+{}^{52}C_{19}\\times{}^{35}C_{1}+{}^{52}C_{20}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.65",
+    "tags": [
+      "Casework",
+      "Combinations"
+    ]
+  },
+  {
+    "id": "math-permutations-and-combinations-038",
+    "chapter": "Permutations and Combinations",
+    "topic": "Dictionary rank",
+    "level": "Medium",
+    "prompt": "The letters of the word MOTAR are written in all possible orders and listed as in a dictionary. Find the rank of the word MOTAR.",
+    "steps": [
+      "Alphabetical order of the letters: A, M, O, R, T. Count complete blocks before MOTAR, as on the slide.||Words starting with A: $4!=24$. Words starting with MA: $3!=6$. Words starting with MOA: $2!=2$. Words starting with MOR: $2!=2$.",
+      "These give $24+6+2+2=34$ words before MOTAR, so MOTAR is the $35$th word."
+    ],
+    "answer": "Rank $35$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.68",
+    "tags": [
+      "Dictionary rank"
+    ]
+  },
+  {
+    "id": "math-permutations-and-combinations-039",
+    "chapter": "Permutations and Combinations",
+    "topic": "Dictionary rank",
+    "level": "Medium",
+    "prompt": "The letters of the word RANDOM are written in all possible orders and listed as in a dictionary. Find the rank of the word RANDOM.",
+    "steps": [
+      "Alphabetical order of the letters: A, D, M, N, O, R. Count complete blocks before RANDOM.||Words starting with A, D, M, N or O: $5\\times5!=600$. Words starting with RAD: $3!=6$. Words starting with RAM: $3!=6$.",
+      "That is $612$ words before RANDMO, so RANDMO is $613$th and RANDOM is $614$th."
+    ],
+    "answer": "Rank $614$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.69",
+    "tags": [
+      "Dictionary rank"
+    ]
   }
 ]

@@ -552,5 +552,47 @@
       "Quadratic",
       "Two circles"
     ]
+  },
+  {
+    "answer": "The focus is $5$ cm from the vertex of the reflector",
+    "chapter": "Conic Sections",
+    "id": "math-conic-sections-028",
+    "level": "Medium",
+    "prompt": "If a parabolic reflector is $20$ cm in diameter and $5$ cm deep, find the focus.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.42 (also NCERT Miscellaneous Exercise Q1)",
+    "steps": [
+      "Put the vertex at the origin and the axis of the reflector on the $x$-axis, as Ushank Sir does: $y^2=4ax$.",
+      "The rim is $5$ cm from the vertex (the depth) and its half-diameter is $\\frac{20}{2}=10$ cm, so the rim point $(5,10)$ lies on the parabola.",
+      "Substitute: $10^2=4a(5)$, i.e. $100=20a$, so $a=5$.",
+      "The focus of $y^2=4ax$ is $(a,0)=(5,0)$: it is $5$ cm from the vertex, in the plane of the rim."
+    ],
+    "tags": [
+      "Parabola modelling",
+      "Standard form",
+      "Rim point"
+    ],
+    "topic": "Parabola"
+  },
+  {
+    "answer": "$18$ square units",
+    "chapter": "Conic Sections",
+    "id": "math-conic-sections-029",
+    "level": "Medium",
+    "prompt": "Find the area of the triangle formed by the lines joining the vertex of the parabola $x^2=12y$ to the ends of its latus rectum.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.45 (also NCERT Miscellaneous Exercise Q6)",
+    "steps": [
+      "Compare with $x^2=4ay$: $4a=12$, so $a=3$, as on Ushank Sir's slide.",
+      "The latus rectum has length $4a=12$ and is the base of the triangle; its ends are $(\\pm6,3)$.",
+      "The vertex is $(0,0)$, so the altitude from the vertex to the latus rectum (the line $y=3$) is $a=3$.",
+      "Area $=\\frac12\\times\\text{base}\\times\\text{altitude}=\\frac12\\times12\\times3=18$ square units."
+    ],
+    "tags": [
+      "Latus rectum",
+      "Area of triangle",
+      "Standard form"
+    ],
+    "topic": "Parabola"
   }
 ]

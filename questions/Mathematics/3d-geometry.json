@@ -222,5 +222,47 @@
       "Simultaneous equations",
       "Centroid"
     ]
+  },
+  {
+    "id": "math-3d-geometry-011",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Isosceles triangle by distance",
+    "level": "Medium",
+    "prompt": "Verify that $(0,7,-10)$, $(1,6,-6)$ and $(4,9,-6)$ are the vertices of an isosceles triangle.",
+    "steps": [
+      "Recognise: compute the three side lengths; the triangle is isosceles when two of them are equal. || Let $A(0,7,-10)$, $B(1,6,-6)$ and $C(4,9,-6)$.",
+      "Derive: $AB=\\sqrt{(1-0)^2+(6-7)^2+(-6+10)^2}=\\sqrt{1+1+16}=\\sqrt{18}$ units.",
+      "$BC=\\sqrt{(4-1)^2+(9-6)^2+(-6+6)^2}=\\sqrt{9+9+0}=\\sqrt{18}$ units.",
+      "$AC=\\sqrt{(4-0)^2+(9-7)^2+(-6+10)^2}=\\sqrt{16+4+16}=\\sqrt{36}=6$ units.",
+      "Verify: since $AB=BC=\\sqrt{18}$, two sides are equal. || Hence $ABC$ is an isosceles triangle."
+    ],
+    "answer": "Isosceles, with $AB=BC=\\sqrt{18}$ units and $AC=6$ units",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.11 (also NCERT Class 11, Exercise 11.2 Q3(i), with the signs of the second and third points printed without minus signs on the slide)",
+    "tags": [
+      "Distance formula",
+      "Isosceles triangle",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-3d-geometry-012",
+    "chapter": "Introduction to 3D Geometry",
+    "topic": "Centroid at the origin",
+    "level": "Medium",
+    "prompt": "If the origin is the centroid of the triangle $PQR$ with vertices $P(2a,2,6)$, $Q(-4,3b,-10)$ and $R(8,14,2c)$, find the values of $a$, $b$ and $c$.",
+    "steps": [
+      "Recognise: the centroid is the average of the three vertices, and here it is the origin $(0,0,0)$.",
+      "Derive: $(0,0,0)=\\left(\\frac{2a-4+8}{3},\\frac{2+3b+14}{3},\\frac{6-10+2c}{3}\\right)$. || Equate each coordinate to $0$.",
+      "From $\\frac{2a+4}{3}=0$, $a=-2$. From $\\frac{3b+16}{3}=0$, $b=-\\frac{16}{3}$. From $\\frac{2c-4}{3}=0$, $c=2$.",
+      "Verify: with these values the coordinate sums are $-4-4+8=0$, $2-16+14=0$ and $6-10+4=0$, so the centroid is the origin."
+    ],
+    "answer": "$a=-2$, $b=-\\frac{16}{3}$ and $c=2$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.19 (also NCERT Class 11, Miscellaneous Exercise Q3)",
+    "tags": [
+      "Centroid",
+      "Equating coordinates"
+    ]
   }
 ]

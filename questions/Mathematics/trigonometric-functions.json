@@ -651,5 +651,297 @@
       "Squaring",
       "Double angle"
     ]
+  },
+  {
+    "id": "math-trigonometric-functions-035",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "If $\\cos\\alpha=\\dfrac{13}{14}$ and $\\cos\\beta=\\dfrac17$, where $\\alpha$ and $\\beta$ are acute angles, show that $\\beta-\\alpha=\\dfrac{\\pi}{3}$.",
+    "steps": [
+      "$P$-$B$-$H$ triangles: $\\sin\\alpha=\\dfrac{\\sqrt{14^2-13^2}}{14}=\\dfrac{3\\sqrt3}{14}$ and $\\sin\\beta=\\dfrac{\\sqrt{7^2-1^2}}{7}=\\dfrac{\\sqrt{48}}{7}=\\dfrac{4\\sqrt3}{7}$.",
+      "$\\cos(\\beta-\\alpha)=\\cos\\beta\\cos\\alpha+\\sin\\beta\\sin\\alpha=\\dfrac17\\cdot\\dfrac{13}{14}+\\dfrac{4\\sqrt3}{7}\\cdot\\dfrac{3\\sqrt3}{14}=\\dfrac{13+36}{98}=\\dfrac12$.",
+      "$\\alpha,\\beta$ acute with $\\cos\\beta<\\cos\\alpha$ gives $\\beta>\\alpha$, so $0<\\beta-\\alpha<\\dfrac{\\pi}{2}$ and therefore $\\beta-\\alpha=\\dfrac{\\pi}{3}$."
+    ],
+    "answer": "$\\beta-\\alpha=\\dfrac{\\pi}{3}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.32 (slide states alpha-beta=pi/3, false since beta>alpha; corrected to beta-alpha)",
+    "tags": [
+      "Compound angles",
+      "P-B-H triangle"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-036",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $(\\cos x-\\cos y)^2+(\\sin x-\\sin y)^2=4\\sin^2\\dfrac{x-y}{2}$.",
+    "steps": [
+      "Sum to product: $\\cos x-\\cos y=-2\\sin\\dfrac{x+y}{2}\\sin\\dfrac{x-y}{2}$ and $\\sin x-\\sin y=2\\cos\\dfrac{x+y}{2}\\sin\\dfrac{x-y}{2}$.",
+      "L.H.S. $=4\\sin^2\\dfrac{x+y}{2}\\sin^2\\dfrac{x-y}{2}+4\\cos^2\\dfrac{x+y}{2}\\sin^2\\dfrac{x-y}{2}$.",
+      "Factor $4\\sin^2\\dfrac{x-y}{2}$: L.H.S. $=4\\sin^2\\dfrac{x-y}{2}\\left(\\sin^2\\dfrac{x+y}{2}+\\cos^2\\dfrac{x+y}{2}\\right)=4\\sin^2\\dfrac{x-y}{2}=$ R.H.S."
+    ],
+    "answer": "$4\\sin^2\\dfrac{x-y}{2}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.37; also NCERT Miscellaneous Exercise Q4 (board final line corrected)",
+    "tags": [
+      "Sum to product"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-037",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $\\sin^26x-\\sin^24x=\\sin2x\\sin10x$.",
+    "steps": [
+      "Factorise: $\\sin^26x-\\sin^24x=(\\sin6x-\\sin4x)(\\sin6x+\\sin4x)$.",
+      "Sum to product gives $(2\\cos5x\\sin x)(2\\sin5x\\cos x)=4(\\sin x\\cos x)(\\sin5x\\cos5x)$.",
+      "Using $\\sin2\\theta=2\\sin\\theta\\cos\\theta$ twice: $=(2\\sin x\\cos x)(2\\sin5x\\cos5x)=\\sin2x\\sin10x=$ R.H.S."
+    ],
+    "answer": "$\\sin2x\\sin10x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.40",
+    "tags": [
+      "Sum to product",
+      "Double angle"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-038",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $\\sin2x+2\\sin4x+\\sin6x=4\\cos^2x\\sin4x$.",
+    "steps": [
+      "Pair the outer terms around the middle angle: $(\\sin6x+\\sin2x)+2\\sin4x$.",
+      "$\\sin6x+\\sin2x=2\\sin4x\\cos2x$, so L.H.S. $=2\\sin4x\\cos2x+2\\sin4x=2\\sin4x(\\cos2x+1)$.",
+      "$\\cos2x+1=2\\cos^2x$, hence L.H.S. $=4\\cos^2x\\sin4x=$ R.H.S."
+    ],
+    "answer": "$4\\cos^2x\\sin4x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.43",
+    "tags": [
+      "Sum to product"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-039",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $\\cos^22x-\\cos^26x=\\sin4x\\sin8x$.",
+    "steps": [
+      "$\\cos^22x-\\cos^26x=(1-\\sin^22x)-(1-\\sin^26x)=\\sin^26x-\\sin^22x=(\\sin6x-\\sin2x)(\\sin6x+\\sin2x)=(2\\cos4x\\sin2x)(2\\sin4x\\cos2x)=4\\sin2x\\cos2x\\sin4x\\cos4x=\\sin4x\\sin8x=$ R.H.S."
+    ],
+    "answer": "$\\sin4x\\sin8x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.44 (marked H.W.)",
+    "tags": [
+      "Sum to product",
+      "Double angle"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-040",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\dfrac{\\cos11^\\circ+\\sin11^\\circ}{\\cos11^\\circ-\\sin11^\\circ}=\\tan56^\\circ$.",
+    "steps": [
+      "Ushank starts from the R.H.S.: $\\tan56^\\circ=\\tan(45^\\circ+11^\\circ)=\\dfrac{\\tan45^\\circ+\\tan11^\\circ}{1-\\tan45^\\circ\\tan11^\\circ}$.",
+      "$=\\dfrac{1+\\dfrac{\\sin11^\\circ}{\\cos11^\\circ}}{1-\\dfrac{\\sin11^\\circ}{\\cos11^\\circ}}=\\dfrac{\\cos11^\\circ+\\sin11^\\circ}{\\cos11^\\circ-\\sin11^\\circ}=$ L.H.S."
+    ],
+    "answer": "$\\tan56^\\circ$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.50",
+    "tags": [
+      "Compound angles"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-041",
+    "chapter": "Trigonometric Functions",
+    "topic": "Multiple angles",
+    "level": "Hard",
+    "prompt": "Prove that $\\cos5A=16\\cos^5A-20\\cos^3A+5\\cos A$.",
+    "steps": [
+      "Split $5A=3A+2A$: $\\cos5A=\\cos3A\\cos2A-\\sin3A\\sin2A$.",
+      "Use $\\cos3A=4\\cos^3A-3\\cos A$, $\\cos2A=2\\cos^2A-1$, $\\sin3A=3\\sin A-4\\sin^3A$, $\\sin2A=2\\sin A\\cos A$.",
+      "$\\cos5A=(4\\cos^3A-3\\cos A)(2\\cos^2A-1)-(3\\sin A-4\\sin^3A)(2\\sin A\\cos A)=8\\cos^5A-10\\cos^3A+3\\cos A-6\\sin^2A\\cos A+8\\sin^4A\\cos A$.",
+      "Replace $\\sin^2A=1-\\cos^2A$: $-6(1-\\cos^2A)\\cos A+8(1-\\cos^2A)^2\\cos A=8\\cos^5A-10\\cos^3A+2\\cos A$, and adding gives $16\\cos^5A-20\\cos^3A+5\\cos A=$ R.H.S."
+    ],
+    "answer": "$16\\cos^5A-20\\cos^3A+5\\cos A$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.55",
+    "tags": [
+      "Multiple angles",
+      "Triple angle"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-042",
+    "chapter": "Trigonometric Functions",
+    "topic": "Half angles",
+    "level": "Medium",
+    "prompt": "If $\\tan x=-\\dfrac43$ and $x$ lies in quadrant II, find $\\sin\\dfrac{x}{2}$, $\\cos\\dfrac{x}{2}$ and $\\tan\\dfrac{x}{2}$.",
+    "steps": [
+      "$P$-$B$-$H$ triangle: $\\dfrac{P}{B}=\\dfrac43$ gives $P=4$, $B=3$, $H=5$, and quadrant II gives $\\cos x=-\\dfrac35$. || $\\dfrac{\\pi}{2}<x<\\pi$ gives $\\dfrac{\\pi}{4}<\\dfrac{x}{2}<\\dfrac{\\pi}{2}$, so all three half-angle values are positive.",
+      "$\\sin\\dfrac{x}{2}=+\\sqrt{\\dfrac{1-\\cos x}{2}}=\\sqrt{\\dfrac{1+\\frac35}{2}}=\\sqrt{\\dfrac45}=\\dfrac2{\\sqrt5}$.",
+      "$\\cos\\dfrac{x}{2}=+\\sqrt{\\dfrac{1+\\cos x}{2}}=\\sqrt{\\dfrac{1-\\frac35}{2}}=\\dfrac1{\\sqrt5}$, and $\\tan\\dfrac{x}{2}=\\dfrac{2/\\sqrt5}{1/\\sqrt5}=2$."
+    ],
+    "answer": "$\\sin\\dfrac{x}{2}=\\dfrac2{\\sqrt5},\\ \\cos\\dfrac{x}{2}=\\dfrac1{\\sqrt5},\\ \\tan\\dfrac{x}{2}=2$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.57",
+    "tags": [
+      "Half angle",
+      "Quadrant sign"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-043",
+    "chapter": "Trigonometric Functions",
+    "topic": "Product of cosines",
+    "level": "Medium",
+    "prompt": "Prove that $\\cos20^\\circ\\cos40^\\circ\\cos60^\\circ\\cos80^\\circ=\\dfrac1{16}$.",
+    "steps": [
+      "$\\cos60^\\circ=\\dfrac12$. Multiply and divide the rest by $2\\sin20^\\circ$ and repeatedly use $2\\sin\\theta\\cos\\theta=\\sin2\\theta$.",
+      "$\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ=\\dfrac{2\\sin20^\\circ\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ}{2\\sin20^\\circ}=\\dfrac{\\sin40^\\circ\\cos40^\\circ\\cos80^\\circ}{2\\sin20^\\circ}=\\dfrac{\\sin80^\\circ\\cos80^\\circ}{4\\sin20^\\circ}=\\dfrac{\\sin160^\\circ}{8\\sin20^\\circ}=\\dfrac18$, since $\\sin160^\\circ=\\sin20^\\circ$.",
+      "Multiplying by $\\cos60^\\circ=\\dfrac12$ gives $\\dfrac1{16}$."
+    ],
+    "answer": "$\\dfrac1{16}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.66 (statement-only slide; route from Ushank formula slides pp.24-26)",
+    "tags": [
+      "Product doubling"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-044",
+    "chapter": "Trigonometric Functions",
+    "topic": "Product of sines",
+    "level": "Medium",
+    "prompt": "Prove that $\\sin10^\\circ\\sin30^\\circ\\sin50^\\circ\\sin70^\\circ=\\dfrac1{16}$.",
+    "steps": [
+      "$\\sin30^\\circ=\\dfrac12$, and $\\sin50^\\circ=\\cos40^\\circ$, $\\sin70^\\circ=\\cos20^\\circ$, so it is enough to evaluate $\\sin10^\\circ\\cos20^\\circ\\cos40^\\circ$.",
+      "Multiply and divide by $2\\cos10^\\circ$: $\\sin10^\\circ\\cos20^\\circ\\cos40^\\circ=\\dfrac{2\\sin10^\\circ\\cos10^\\circ\\cos20^\\circ\\cos40^\\circ}{2\\cos10^\\circ}=\\dfrac{\\sin20^\\circ\\cos20^\\circ\\cos40^\\circ}{2\\cos10^\\circ}=\\dfrac{\\sin40^\\circ\\cos40^\\circ}{4\\cos10^\\circ}=\\dfrac{\\sin80^\\circ}{8\\cos10^\\circ}=\\dfrac18$, since $\\sin80^\\circ=\\cos10^\\circ$.",
+      "Multiplying by $\\sin30^\\circ=\\dfrac12$ gives $\\dfrac1{16}$."
+    ],
+    "answer": "$\\dfrac1{16}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.67 (statement-only slide; route from Ushank formula slides pp.24-26)",
+    "tags": [
+      "Product doubling",
+      "Allied angles"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-045",
+    "chapter": "Trigonometric Functions",
+    "topic": "Product of tangents",
+    "level": "Hard",
+    "prompt": "Prove that $\\tan20^\\circ\\tan40^\\circ\\tan80^\\circ=\\tan60^\\circ$.",
+    "steps": [
+      "Write the product as $\\dfrac{\\sin20^\\circ\\sin40^\\circ\\sin80^\\circ}{\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ}$ and evaluate top and bottom by Ushank's doubling trick $2\\sin\\theta\\cos\\theta=\\sin2\\theta$.",
+      "Denominator: $\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ=\\dfrac{2\\sin20^\\circ\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ}{2\\sin20^\\circ}=\\dfrac{\\sin160^\\circ}{8\\sin20^\\circ}=\\dfrac18$.",
+      "Numerator: from Ushank slide p.61, $\\sin20^\\circ\\sin40^\\circ\\sin60^\\circ\\sin80^\\circ=\\dfrac3{16}$ and $\\sin60^\\circ=\\dfrac{\\sqrt3}{2}$, so $\\sin20^\\circ\\sin40^\\circ\\sin80^\\circ=\\dfrac{3/16}{\\sqrt3/2}=\\dfrac{\\sqrt3}{8}$.",
+      "Hence $\\tan20^\\circ\\tan40^\\circ\\tan80^\\circ=\\dfrac{\\sqrt3/8}{1/8}=\\sqrt3=\\tan60^\\circ$."
+    ],
+    "answer": "$\\tan60^\\circ=\\sqrt3$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.68 (statement-only slide; route from Ushank formula slides pp.24-26 and p.61)",
+    "tags": [
+      "Product doubling"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-046",
+    "chapter": "Trigonometric Functions",
+    "topic": "Trigonometric functions",
+    "level": "Medium",
+    "prompt": "If $\\cos x=-\\dfrac12$ and $x$ lies in quadrant III, find the values of the other five trigonometric functions.",
+    "steps": [
+      "Ushank's $P$-$B$-$H$ method: $\\dfrac{B}{H}=\\dfrac12$, so $B=k$, $H=2k$ and $P=\\sqrt{H^2-B^2}=\\sqrt{3}k$. || Quadrant III: only $\\tan x$ and $\\cot x$ are positive.",
+      "$\\sin x=-\\dfrac{\\sqrt3}{2}$, $\\tan x=\\sqrt3$, $\\cot x=\\dfrac1{\\sqrt3}$.",
+      "$\\operatorname{cosec}x=-\\dfrac2{\\sqrt3}$, $\\sec x=-2$."
+    ],
+    "answer": "$\\sin x=-\\dfrac{\\sqrt3}{2},\\ \\tan x=\\sqrt3,\\ \\cot x=\\dfrac1{\\sqrt3},\\ \\operatorname{cosec}x=-\\dfrac2{\\sqrt3},\\ \\sec x=-2$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.14 (board signs of sec x,cot x corrected)",
+    "tags": [
+      "Other five functions",
+      "Quadrant sign"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-047",
+    "chapter": "Trigonometric Functions",
+    "topic": "Trigonometric functions",
+    "level": "Medium",
+    "prompt": "If $\\cot x=-\\dfrac43$ and $x$ lies in quadrant IV, find the values of the other five trigonometric functions.",
+    "steps": [
+      "$\\dfrac{B}{P}=\\dfrac43$, so $B=4k$, $P=3k$ and $H=5k$. || Quadrant IV: only $\\cos x$ and $\\sec x$ are positive.",
+      "$\\sin x=-\\dfrac35$, $\\cos x=\\dfrac45$, $\\tan x=-\\dfrac34$.",
+      "$\\operatorname{cosec}x=-\\dfrac53$, $\\sec x=\\dfrac54$."
+    ],
+    "answer": "$\\sin x=-\\dfrac35,\\ \\cos x=\\dfrac45,\\ \\tan x=-\\dfrac34,\\ \\operatorname{cosec}x=-\\dfrac53,\\ \\sec x=\\dfrac54$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.15 (board quadrant signs corrected)",
+    "tags": [
+      "Other five functions",
+      "Quadrant sign"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-048",
+    "chapter": "Trigonometric Functions",
+    "topic": "Allied angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\dfrac{\\cos(\\pi+x)\\cos(-x)}{\\sin(\\pi-x)\\cos\\left(\\dfrac{\\pi}{2}+x\\right)}=\\cot^2x$.",
+    "steps": [
+      "Allied angles: $\\cos(\\pi+x)=-\\cos x$, $\\cos(-x)=\\cos x$, $\\sin(\\pi-x)=\\sin x$, $\\cos\\left(\\dfrac{\\pi}{2}+x\\right)=-\\sin x$.",
+      "L.H.S. $=\\dfrac{(-\\cos x)(\\cos x)}{(\\sin x)(-\\sin x)}=\\dfrac{\\cos^2x}{\\sin^2x}=\\cot^2x=$ R.H.S."
+    ],
+    "answer": "$\\cot^2x$ (where $\\sin x\\ne0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.22",
+    "tags": [
+      "Allied angles"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-049",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $\\dfrac{\\sin5x+\\sin3x}{\\cos5x+\\cos3x}=\\tan4x$.",
+    "steps": [
+      "Sum to product: $\\sin5x+\\sin3x=2\\sin4x\\cos x$ and $\\cos5x+\\cos3x=2\\cos4x\\cos x$.",
+      "L.H.S. $=\\dfrac{2\\sin4x\\cos x}{2\\cos4x\\cos x}=\\tan4x=$ R.H.S."
+    ],
+    "answer": "$\\tan4x$ (where $\\cos x\\cos4x\\ne0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.35",
+    "tags": [
+      "Sum to product"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-050",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\tan15^\\circ+\\tan30^\\circ+\\tan15^\\circ\\tan30^\\circ=1$.",
+    "steps": [
+      "$\\tan45^\\circ=\\tan(30^\\circ+15^\\circ)=\\dfrac{\\tan30^\\circ+\\tan15^\\circ}{1-\\tan30^\\circ\\tan15^\\circ}$.",
+      "Since $\\tan45^\\circ=1$, $\\tan15^\\circ+\\tan30^\\circ=1-\\tan15^\\circ\\tan30^\\circ$, i.e. $\\tan15^\\circ+\\tan30^\\circ+\\tan15^\\circ\\tan30^\\circ=1$."
+    ],
+    "answer": "$1$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.51",
+    "tags": [
+      "Compound angles"
+    ]
   }
 ]

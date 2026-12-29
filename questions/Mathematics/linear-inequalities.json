@@ -350,5 +350,158 @@
       "Empty set",
       "No cross-multiplication"
     ]
+  },
+  {
+    "id": "math-linear-inequalities-018",
+    "chapter": "Linear Inequalities",
+    "topic": "Mixture problems",
+    "level": "Medium",
+    "prompt": "A manufacturer has $600$ litres of a $12\\%$ solution of acid. How many litres of a $30\\%$ acid solution must be added to it so that the acid content in the resulting mixture will be more than $15\\%$ but less than $18\\%$?",
+    "steps": [
+      "Let $x$ litres of the $30\\%$ solution be added. The acid in the mixture is $\\dfrac{12}{100}(600)+\\dfrac{30}{100}x$ litres, in a total of $(600+x)$ litres.",
+      "More than $15\\%$ but less than $18\\%$ gives $\\dfrac{15}{100}(600+x)<\\dfrac{12(600)+30x}{100}<\\dfrac{18}{100}(600+x)$, i.e. $15(600+x)<7200+30x<18(600+x)$.",
+      "Left part: $9000+15x<7200+30x\\Rightarrow1800<15x\\Rightarrow x>120$.||Right part: $7200+30x<10800+18x\\Rightarrow12x<3600\\Rightarrow x<300$. Both bounds are strict."
+    ],
+    "answer": "More than $120$ litres but less than $300$ litres, i.e. $x\\in(120,300)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.30",
+    "tags": [
+      "Mixture",
+      "Double inequality",
+      "Word problem"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-019",
+    "chapter": "Linear Inequalities",
+    "topic": "System of inequalities in one variable",
+    "level": "Medium",
+    "prompt": "Solve the inequalities and represent the solution graphically on the number line: $5x+1>-24$ and $5x-1<24$.",
+    "steps": [
+      "First inequality: $5x>-25$, so $x>-5$.||Second inequality: $5x<25$, so $x<5$.",
+      "Both must hold together, so take the common part: open circles at $-5$ and $5$ with the segment between them shaded."
+    ],
+    "answer": "$x\\in(-5,5)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.13",
+    "tags": [
+      "Intersection",
+      "Number line",
+      "System"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-020",
+    "chapter": "Linear Inequalities",
+    "topic": "Modulus inequalities",
+    "level": "Medium",
+    "prompt": "Solve for real $x$: $|3-4x|\\ge9$.",
+    "steps": [
+      "For $a>0$, $|u|\\ge a$ means $u\\le-a$ or $u\\ge a$. So $3-4x\\le-9$ or $3-4x\\ge9$.",
+      "First case: $-4x\\le-12$; dividing by $-4$ reverses the sign, giving $x\\ge3$.||Second case: $-4x\\ge6$; dividing by $-4$ reverses the sign, giving $x\\le-\\dfrac32$.",
+      "Combine the two cases; both endpoints give $|3-4x|=9$, so both are included."
+    ],
+    "answer": "$x\\in\\left(-\\infty,-\\dfrac32\\right]\\cup[3,\\infty)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.18",
+    "tags": [
+      "Modulus cases",
+      "Sign reversal"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-021",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "Find all pairs of consecutive even positive integers, both of which are larger than $5$, such that their sum is less than $23$.",
+    "steps": [
+      "Let the smaller even integer be $x$; the next consecutive even integer is $x+2$. Both are larger than $5$, so $x>5$.",
+      "The sum is less than $23$: $x+(x+2)<23\\Rightarrow2x<21\\Rightarrow x<10.5$.",
+      "So $5<x<10.5$ with $x$ even, giving $x=6$, $8$ or $10$."
+    ],
+    "answer": "$(6,8)$, $(8,10)$ and $(10,12)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.23",
+    "tags": [
+      "Integer domain",
+      "Word problem",
+      "Two conditions"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-022",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "The longest side of a triangle is $3$ times the shortest side and the third side is $2$ cm shorter than the longest side. If the perimeter of the triangle is at least $61$ cm, find the minimum length of the shortest side.",
+    "steps": [
+      "Let the shortest side be $x$ cm. Then the longest side is $3x$ cm and the third side is $(3x-2)$ cm.",
+      "Perimeter at least $61$ cm: $x+3x+(3x-2)\\ge61\\Rightarrow7x\\ge63\\Rightarrow x\\ge9$.",
+      "The bound is attained at $x=9$ cm, where the perimeter is exactly $61$ cm."
+    ],
+    "answer": "Minimum length $9$ cm",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.24",
+    "tags": [
+      "Word problem",
+      "Endpoint check"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-023",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "A solution is to be kept between $68^\\circ\\mathrm{F}$ and $77^\\circ\\mathrm{F}$. What is the range of temperature in degrees Celsius ($C$) if the Celsius/Fahrenheit ($F$) conversion formula is given by $F=\\dfrac95C+32$?",
+    "steps": [
+      "Between $68^\\circ\\mathrm{F}$ and $77^\\circ\\mathrm{F}$ means $68<F<77$, i.e. $68<\\dfrac95C+32<77$.",
+      "Subtracting $32$ from all three parts: $36<\\dfrac95C<45$. Multiplying all three parts by $\\dfrac59$ (positive, signs unchanged): $20<C<25$."
+    ],
+    "answer": "$20^\\circ\\mathrm{C}<C<25^\\circ\\mathrm{C}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.26",
+    "tags": [
+      "Double inequality",
+      "Word problem"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-024",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "The IQ of a person is given by the formula $\\mathrm{IQ}=\\dfrac{\\mathrm{MA}}{\\mathrm{CA}}\\times100$, where $\\mathrm{MA}$ is mental age and $\\mathrm{CA}$ is chronological age. If $80\\le\\mathrm{IQ}\\le140$ for a group of $12$-year-old children, find the range of their mental age.",
+    "steps": [
+      "Here $\\mathrm{CA}=12$, so $80\\le\\dfrac{\\mathrm{MA}}{12}\\times100\\le140$.",
+      "Multiplying all three parts by $\\dfrac{12}{100}$ (positive, signs unchanged): $\\dfrac{80\\times12}{100}\\le\\mathrm{MA}\\le\\dfrac{140\\times12}{100}$, i.e. $9.6\\le\\mathrm{MA}\\le16.8$."
+    ],
+    "answer": "Mental age between $9.6$ years and $16.8$ years, i.e. $9.6\\le\\mathrm{MA}\\le16.8$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.27",
+    "tags": [
+      "Double inequality",
+      "Word problem"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-025",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "A company manufactures cassettes. Its cost and revenue functions are $C(x)=26000+30x$ and $R(x)=43x$, respectively, where $x$ is the number of cassettes produced and sold in a week. How many cassettes must be sold by the company to realise some profit?",
+    "steps": [
+      "Profit is $P(x)=R(x)-C(x)=43x-(26000+30x)=13x-26000$. Some profit means $P(x)>0$.",
+      "So $13x-26000>0\\Rightarrow13x>26000\\Rightarrow x>2000$.",
+      "Since $x$ counts cassettes it is a whole number, so at least $2001$ cassettes must be sold; $2000$ gives exactly zero profit."
+    ],
+    "answer": "$x>2000$, i.e. at least $2001$ cassettes",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.31",
+    "tags": [
+      "Profit",
+      "Word problem",
+      "Integer domain"
+    ]
   }
 ]

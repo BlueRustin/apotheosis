@@ -597,5 +597,381 @@
       "Fixed point",
       "Arithmetic progression"
     ]
+  },
+  {
+    "id": "math-straight-lines-029",
+    "chapter": "Straight Lines",
+    "topic": "Area of a quadrilateral",
+    "level": "Medium",
+    "prompt": "Draw a quadrilateral in the Cartesian plane, whose vertices are $(-4,5)$, $(0,7)$, $(5,-5)$ and $(-4,-2)$. Also, find its area.",
+    "steps": [
+      "Ushank Sir's method: join a diagonal and split the quadrilateral into two triangles. Let the vertices in order be $A(-4,5)$, $B(0,7)$, $C(5,-5)$ and $D(-4,-2)$, and split along diagonal $AC$.",
+      "Area of triangle $ABC$ by the coordinate area formula: || $\\dfrac12\\left|-4(7+5)+0(-5-5)+5(5-7)\\right|=\\dfrac12|-48-10|=29$ sq. units.",
+      "Area of triangle $CDA$: || $\\dfrac12\\left|5(-2-5)+(-4)(5+5)+(-4)(-5+2)\\right|=\\dfrac12|-35-40+12|=\\dfrac{63}{2}$ sq. units.",
+      "Adding the two parts: || $29+\\dfrac{63}{2}=\\dfrac{121}{2}=60.5$ sq. units."
+    ],
+    "answer": "$\\dfrac{121}{2}$ sq. units",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.7",
+    "tags": [
+      "Area formula",
+      "Splitting into triangles"
+    ]
+  },
+  {
+    "id": "math-straight-lines-030",
+    "chapter": "Straight Lines",
+    "topic": "Distance formula",
+    "level": "Medium",
+    "prompt": "The base of an equilateral triangle with side $2a$ lies along the $y$-axis such that the mid-point of the base is at the origin. Find the vertices of the triangle.",
+    "steps": [
+      "Ushank Sir's method: the base has length $2a$ on the $y$-axis with mid-point at the origin, so its endpoints are $B(0,a)$ and $C(0,-a)$ (taking $a>0$). Let the third vertex be $A(x,0)$; it must lie on the $x$-axis, the perpendicular bisector of the base.",
+      "In triangle $AOB$, where $O$ is the origin, Pythagoras gives $AB^2=BO^2+AO^2$, i.e. || $(2a)^2=a^2+AO^2\\ \\Longrightarrow\\ AO^2=3a^2\\ \\Longrightarrow\\ AO=\\sqrt3\\,a$",
+      "$A$ can lie on either side of the $y$-axis, so $A=(\\sqrt3\\,a,0)$ or $A=(-\\sqrt3\\,a,0)$. Both cases are kept.",
+      "Verify: distance from $(\\pm\\sqrt3\\,a,0)$ to each of $(0,a)$ and $(0,-a)$ is $\\sqrt{3a^2+a^2}=2a$, and $BC=2a$, so the triangle is equilateral."
+    ],
+    "answer": "$(\\sqrt3\\,a,0)$ or $(-\\sqrt3\\,a,0)$, together with $(0,a)$ and $(0,-a)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.8 (also NCERT Ex 9.1 Q2)",
+    "tags": [
+      "Distance formula",
+      "Pythagoras theorem",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-031",
+    "chapter": "Straight Lines",
+    "topic": "Distance formula",
+    "level": "Medium",
+    "prompt": "Find a point on the $x$-axis, which is equidistant from the points $(7,6)$ and $(3,4)$.",
+    "steps": [
+      "Ushank Sir's method: let the point on the $x$-axis be $P(a,0)$, and equate its distances from $A(7,6)$ and $B(3,4)$: $PA=PB$.",
+      "Squaring both sides: || $(a-7)^2+(0-6)^2=(a-3)^2+(0-4)^2$",
+      "Expanding, $a^2-14a+49+36=a^2-6a+9+16$, so $-8a=-60$ and $a=\\dfrac{15}{2}$.",
+      "Verify: $PA^2=\\left(\\dfrac12\\right)^2+36=\\dfrac{145}{4}$ and $PB^2=\\left(\\dfrac92\\right)^2+16=\\dfrac{145}{4}$. Equal, as required."
+    ],
+    "answer": "$\\left(\\dfrac{15}{2},0\\right)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.10",
+    "tags": [
+      "Distance formula",
+      "Equidistant point"
+    ]
+  },
+  {
+    "id": "math-straight-lines-032",
+    "chapter": "Straight Lines",
+    "topic": "Perpendicular lines",
+    "level": "Medium",
+    "prompt": "Without using the Pythagoras theorem, show that the points $(4,4)$, $(3,5)$ and $(-1,-1)$ are the vertices of a right angled triangle.",
+    "steps": [
+      "Ushank Sir's method: without Pythagoras, use slopes — two sides are perpendicular exactly when the product of their slopes is $-1$. Let $A(4,4)$, $B(3,5)$ and $C(-1,-1)$.",
+      "Slope of $AB$ is $\\dfrac{5-4}{3-4}=-1$. Slope of $AC$ is $\\dfrac{-1-4}{-1-4}=1$. (Slope of $BC$ is $\\dfrac{-1-5}{-1-3}=\\dfrac32$, not needed for the right angle.)",
+      "Product of the slopes of $AB$ and $AC$ is $(-1)(1)=-1$, so $AB$ is perpendicular to $AC$.",
+      "Hence the angle at $A$ is a right angle, and $ABC$ is a right angled triangle."
+    ],
+    "answer": "Right angled at $(4,4)$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.12",
+    "tags": [
+      "Slope",
+      "Perpendicular slopes",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-straight-lines-033",
+    "chapter": "Straight Lines",
+    "topic": "Collinear points",
+    "level": "Medium",
+    "prompt": "If three points $(h,0)$, $(a,b)$ and $(0,k)$ lie on a line, show that $\\dfrac{a}{h}+\\dfrac{b}{k}=1$.",
+    "steps": [
+      "Ushank Sir's method: three points on one line give equal slopes for the two segments. Let $A(h,0)$, $B(a,b)$ and $C(0,k)$, with $h\\ne0$ and $k\\ne0$ so that the required expression is defined.",
+      "Slope of $AB$ equals slope of $BC$: || $\\dfrac{b-0}{a-h}=\\dfrac{k-b}{0-a}$",
+      "Cross-multiplying: $-ab=(a-h)(k-b)=ak-ab-hk+bh$, so the $-ab$ terms cancel and $hk=ak+bh$.",
+      "Dividing by $hk$: || $1=\\dfrac{a}{h}+\\dfrac{b}{k}$",
+      "This is exactly the intercept form of the line through $(h,0)$ and $(0,k)$ satisfied by $(a,b)$."
+    ],
+    "answer": "$\\dfrac{a}{h}+\\dfrac{b}{k}=1$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.18",
+    "tags": [
+      "Slope",
+      "Collinear points",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-straight-lines-034",
+    "chapter": "Straight Lines",
+    "topic": "Point-slope form",
+    "level": "Medium",
+    "prompt": "Find the equation of the line passing through $(2,2\\sqrt3)$ and inclined with the $x$-axis at an angle of $75^\\circ$.",
+    "steps": [
+      "Ushank Sir's method: first get the slope from the inclination, $m=\\tan75^\\circ=\\tan(45^\\circ+30^\\circ)$.",
+      "Using the tangent addition formula: || $m=\\dfrac{\\tan45^\\circ+\\tan30^\\circ}{1-\\tan45^\\circ\\tan30^\\circ}=\\dfrac{1+\\frac{1}{\\sqrt3}}{1-\\frac{1}{\\sqrt3}}=\\dfrac{\\sqrt3+1}{\\sqrt3-1}$",
+      "Point-slope form through $(2,2\\sqrt3)$: || $y-2\\sqrt3=\\dfrac{\\sqrt3+1}{\\sqrt3-1}(x-2)$",
+      "Clearing fractions and simplifying: || $(\\sqrt3+1)x-(\\sqrt3-1)y+4-4\\sqrt3=0$",
+      "Verify: substituting $(2,2\\sqrt3)$ gives $2\\sqrt3+2-(6-2\\sqrt3)+4-4\\sqrt3=0$. Correct."
+    ],
+    "answer": "$(\\sqrt3+1)x-(\\sqrt3-1)y+4-4\\sqrt3=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.24",
+    "tags": [
+      "Inclination",
+      "Point-slope form",
+      "Tangent addition formula"
+    ]
+  },
+  {
+    "id": "math-straight-lines-035",
+    "chapter": "Straight Lines",
+    "topic": "Median of a triangle",
+    "level": "Medium",
+    "prompt": "The vertices of triangle $PQR$ are $P(2,1)$, $Q(-2,3)$ and $R(4,5)$. Find the equation of the median through the vertex $R$.",
+    "steps": [
+      "Ushank Sir's method: a median joins a vertex to the mid-point of the opposite side. The median through $R$ meets $PQ$ at its mid-point $M$.",
+      "$M=\\left(\\dfrac{2+(-2)}{2},\\dfrac{1+3}{2}\\right)=(0,2)$.",
+      "Two-point form for the line through $R(4,5)$ and $M(0,2)$: || $y-5=\\dfrac{2-5}{0-4}(x-4)=\\dfrac34(x-4)$",
+      "Simplifying: || $3x-4y+8=0$",
+      "Verify: $R$ gives $12-20+8=0$ and $M$ gives $0-8+8=0$. Correct."
+    ],
+    "answer": "$3x-4y+8=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.26",
+    "tags": [
+      "Mid-point formula",
+      "Median",
+      "Two-point form"
+    ]
+  },
+  {
+    "id": "math-straight-lines-036",
+    "chapter": "Straight Lines",
+    "topic": "Perpendicular lines",
+    "level": "Medium",
+    "prompt": "Find the equation of the line passing through $(-3,5)$ and perpendicular to the line through the points $(2,5)$ and $(-3,6)$.",
+    "steps": [
+      "Ushank Sir's method: name the two lines and their slopes first. The given line through $(2,5)$ and $(-3,6)$ has slope $m_1=\\dfrac{6-5}{-3-2}=-\\dfrac15$.",
+      "For perpendicular lines $m_1m_2=-1$, so the required slope is $m_2=5$.",
+      "Point-slope form through $(-3,5)$: || $y-5=5(x+3)$",
+      "Simplifying: || $5x-y+20=0$",
+      "Verify: $(-3,5)$ gives $-15-5+20=0$, and the slopes $-\\dfrac15$ and $5$ multiply to $-1$."
+    ],
+    "answer": "$5x-y+20=0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.27",
+    "tags": [
+      "Perpendicular slopes",
+      "Point-slope form"
+    ]
+  },
+  {
+    "id": "math-straight-lines-037",
+    "chapter": "Straight Lines",
+    "topic": "Intercept form",
+    "level": "Medium",
+    "prompt": "Find the equation of the line passing through the point $(2,2)$ and cutting off intercepts on the axes whose sum is $9$.",
+    "steps": [
+      "Ushank Sir's method: let the intercepts be $a$ and $b$, so the line is $\\dfrac{x}{a}+\\dfrac{y}{b}=1$ with $a+b=9$, i.e. $b=9-a$ ($a\\ne0$, $a\\ne9$).",
+      "The line passes through $(2,2)$: || $\\dfrac{2}{a}+\\dfrac{2}{9-a}=1\\ \\Longrightarrow\\ 18=a(9-a)$",
+      "So $a^2-9a+18=0=(a-3)(a-6)$, giving $a=3$ or $a=6$. If $a=3$ then $b=6$; if $a=6$ then $b=3$. Both cases are kept.",
+      "The two lines are $\\dfrac{x}{3}+\\dfrac{y}{6}=1$ and $\\dfrac{x}{6}+\\dfrac{y}{3}=1$, i.e. || $2x+y=6$ and $x+2y=6$.",
+      "Verify: $(2,2)$ satisfies both, and the intercepts $(3,6)$ and $(6,3)$ each sum to $9$."
+    ],
+    "answer": "$2x+y=6$ and $x+2y=6$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.30",
+    "tags": [
+      "Intercept form",
+      "Quadratic",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-038",
+    "chapter": "Straight Lines",
+    "topic": "Intercept form",
+    "level": "Medium",
+    "prompt": "$P(a,b)$ is the mid-point of a line segment between the axes. Show that the equation of the line is $\\dfrac{x}{a}+\\dfrac{y}{b}=2$.",
+    "steps": [
+      "Ushank Sir's method: call the axis points $(h,0)$ and $(0,k)$, so the line is $\\dfrac{x}{h}+\\dfrac{y}{k}=1$ in intercept form ($a,b\\ne0$).",
+      "$P(a,b)$ is the mid-point of the segment joining them: || $(a,b)=\\left(\\dfrac{h+0}{2},\\dfrac{0+k}{2}\\right)$, so $h=2a$ and $k=2b$.",
+      "Substituting in the intercept form: $\\dfrac{x}{2a}+\\dfrac{y}{2b}=1$, i.e. || $\\dfrac{x}{a}+\\dfrac{y}{b}=2$",
+      "Verify: $P(a,b)$ itself gives $1+1=2$, and the intercepts read off are $2a$ and $2b$, whose segment indeed has mid-point $(a,b)$."
+    ],
+    "answer": "$\\dfrac{x}{a}+\\dfrac{y}{b}=2$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.32",
+    "tags": [
+      "Intercept form",
+      "Mid-point formula",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-straight-lines-039",
+    "chapter": "Straight Lines",
+    "topic": "Intercept form",
+    "level": "Medium",
+    "prompt": "Point $R(h,k)$ divides a line segment between the axes in the ratio $1:2$. Find the equation of the line.",
+    "steps": [
+      "Ushank Sir's method: call the axis points $A(a,0)$ and $B(0,b)$, so the line is $\\dfrac{x}{a}+\\dfrac{y}{b}=1$. As drawn on the slide, $R$ divides $AB$ in the ratio $AR:RB=1:2$ (the part towards the $y$-intercept is the longer part).",
+      "Section formula: || $R=\\left(\\dfrac{1\\cdot0+2a}{1+2},\\dfrac{1\\cdot b+2\\cdot0}{1+2}\\right)=\\left(\\dfrac{2a}{3},\\dfrac{b}{3}\\right)$",
+      "So $h=\\dfrac{2a}{3}$ and $k=\\dfrac{b}{3}$, giving $a=\\dfrac{3h}{2}$ and $b=3k$ ($h,k\\ne0$).",
+      "Substituting in the intercept form: $\\dfrac{x}{3h/2}+\\dfrac{y}{3k}=1$, i.e. || $2kx+hy=3hk$",
+      "Verify: $R(h,k)$ gives $2kh+hk=3hk$, and the intercepts are $\\dfrac{3h}{2}$ and $3k$, as required."
+    ],
+    "answer": "$2kx+hy=3hk$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.33 (also NCERT Ex 9.2 Q18)",
+    "tags": [
+      "Intercept form",
+      "Section formula"
+    ]
+  },
+  {
+    "id": "math-straight-lines-040",
+    "chapter": "Straight Lines",
+    "topic": "Distance of a point from a line",
+    "level": "Medium",
+    "prompt": "Find the points on the $x$-axis, whose distances from the line $\\dfrac{x}{3}+\\dfrac{y}{4}=1$ are $4$ units.",
+    "steps": [
+      "Ushank Sir's method: let the point on the $x$-axis be $P(a,0)$, and first rewrite the line in general form: $4x+3y-12=0$.",
+      "Distance from $P$ to the line is $4$: || $\\dfrac{|4a+3(0)-12|}{\\sqrt{4^2+3^2}}=4\\ \\Longrightarrow\\ |4a-12|=20$",
+      "Removing the modulus gives two cases. Case 1: $4a-12=20$, so $a=8$. Case 2: $4a-12=-20$, so $a=-2$. Both cases are kept.",
+      "Verify: for $(8,0)$, distance $=\\dfrac{|32-12|}{5}=4$; for $(-2,0)$, distance $=\\dfrac{|-8-12|}{5}=4$. Correct."
+    ],
+    "answer": "$(8,0)$ and $(-2,0)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.39",
+    "tags": [
+      "Perpendicular distance",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-straight-lines-041",
+    "chapter": "Straight Lines",
+    "topic": "Angle between two lines",
+    "level": "Medium",
+    "prompt": "Find the angles between the lines $\\sqrt3\\,x+y=1$ and $x+\\sqrt3\\,y=1$.",
+    "steps": [
+      "Ushank Sir's method: read off the two slopes first. The first line has slope $m_1=-\\sqrt3$ and the second has slope $m_2=-\\dfrac{1}{\\sqrt3}$.",
+      "Angle formula: || $\\tan\\theta=\\left|\\dfrac{m_2-m_1}{1+m_1m_2}\\right|=\\left|\\dfrac{-\\frac{1}{\\sqrt3}+\\sqrt3}{1+(-\\sqrt3)\\left(-\\frac{1}{\\sqrt3}\\right)}\\right|=\\left|\\dfrac{2/\\sqrt3}{2}\\right|=\\dfrac{1}{\\sqrt3}$",
+      "So the acute angle is $\\theta=30^\\circ$, and the obtuse angle between the lines is $180^\\circ-30^\\circ=150^\\circ$.",
+      "Verify from inclinations: the slopes $-\\sqrt3$ and $-\\dfrac{1}{\\sqrt3}$ give inclinations $120^\\circ$ and $150^\\circ$, differing by $30^\\circ$. Correct."
+    ],
+    "answer": "$30^\\circ$ and $150^\\circ$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.44",
+    "tags": [
+      "Angle between lines",
+      "Slope"
+    ]
+  },
+  {
+    "id": "math-straight-lines-042",
+    "chapter": "Straight Lines",
+    "topic": "Perpendicular lines",
+    "level": "Medium",
+    "prompt": "The line through the points $(h,3)$ and $(4,1)$ intersects the line $7x-9y-19=0$ at right angle. Find the value of $h$.",
+    "steps": [
+      "Ushank Sir's method: name the two slopes and use the perpendicular condition $m_1m_2=-1$. The line through $(h,3)$ and $(4,1)$ has slope $m_1=\\dfrac{1-3}{4-h}=-\\dfrac{2}{4-h}$ (so $h\\ne4$; a vertical line would not be perpendicular to the given line, whose slope is not $0$).",
+      "The given line $7x-9y-19=0$ has slope $m_2=\\dfrac79$.",
+      "Perpendicular condition: || $-\\dfrac{2}{4-h}\\times\\dfrac79=-1\\ \\Longrightarrow\\ 14=9(4-h)=36-9h$",
+      "Hence $9h=22$, i.e. $h=\\dfrac{22}{9}$.",
+      "Verify: then $m_1=-\\dfrac{2}{4-22/9}=-\\dfrac{9}{7}$, and $\\left(-\\dfrac97\\right)\\left(\\dfrac79\\right)=-1$. Correct."
+    ],
+    "answer": "$h=\\dfrac{22}{9}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.45",
+    "tags": [
+      "Perpendicular slopes",
+      "Slope"
+    ]
+  },
+  {
+    "id": "math-straight-lines-043",
+    "chapter": "Straight Lines",
+    "topic": "Foot of perpendicular",
+    "level": "Medium",
+    "prompt": "The perpendicular from the origin to the line $y=mx+c$ meets it at the point $(-1,2)$. Find the values of $m$ and $c$.",
+    "steps": [
+      "Ushank Sir's method: the perpendicular from the origin to the foot $(-1,2)$ has slope $\\dfrac{2-0}{-1-0}=-2$.",
+      "It is perpendicular to $y=mx+c$, whose slope is $m$, so $(-2)(m)=-1$ and $m=\\dfrac12$.",
+      "The foot $(-1,2)$ lies on the line: $2=\\dfrac12(-1)+c$, so $c=2+\\dfrac12=\\dfrac52$.",
+      "Verify: the line $y=\\dfrac12x+\\dfrac52$ passes through $(-1,2)$, and its slope $\\dfrac12$ is perpendicular to the slope $-2$ of the line from the origin to $(-1,2)$."
+    ],
+    "answer": "$m=\\dfrac12$, $c=\\dfrac52$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.48",
+    "tags": [
+      "Foot of perpendicular",
+      "Perpendicular slopes",
+      "Slope-intercept form"
+    ]
+  },
+  {
+    "id": "math-straight-lines-044",
+    "chapter": "Straight Lines",
+    "topic": "Distance of a point from a line",
+    "level": "Medium",
+    "prompt": "If $p$ is the length of the perpendicular from the origin to the line whose intercepts on the axes are $a$ and $b$, then show that $\\dfrac{1}{p^2}=\\dfrac{1}{a^2}+\\dfrac{1}{b^2}$.",
+    "steps": [
+      "Ushank Sir's method: write the line in intercept form $\\dfrac{x}{a}+\\dfrac{y}{b}=1$ ($a,b\\ne0$), i.e. $\\dfrac{x}{a}+\\dfrac{y}{b}-1=0$, and apply the perpendicular-distance formula from the origin.",
+      "Distance from $(0,0)$: || $p=\\dfrac{\\left|\\frac{0}{a}+\\frac{0}{b}-1\\right|}{\\sqrt{\\frac{1}{a^2}+\\frac{1}{b^2}}}=\\dfrac{1}{\\sqrt{\\frac{1}{a^2}+\\frac{1}{b^2}}}$",
+      "Squaring and inverting: || $p^2=\\dfrac{1}{\\frac{1}{a^2}+\\frac{1}{b^2}}\\ \\Longrightarrow\\ \\dfrac{1}{p^2}=\\dfrac{1}{a^2}+\\dfrac{1}{b^2}$",
+      "Verify with $a=b=1$: the line is $x+y=1$, whose distance from the origin is $\\dfrac{1}{\\sqrt2}$, and $\\dfrac{1}{p^2}=2=1+1$. Correct."
+    ],
+    "answer": "$\\dfrac{1}{p^2}=\\dfrac{1}{a^2}+\\dfrac{1}{b^2}$ (proved)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.50",
+    "tags": [
+      "Intercept form",
+      "Perpendicular distance",
+      "Proving"
+    ]
+  },
+  {
+    "id": "math-straight-lines-045",
+    "chapter": "Straight Lines",
+    "topic": "Area of a triangle",
+    "level": "Medium",
+    "prompt": "Find the area of the triangle formed by the lines $y-x=0$, $x+y=0$ and $x-k=0$.",
+    "steps": [
+      "Ushank Sir's method: find the three vertices as pairwise intersections of the lines. Solving $y-x=0$ with $x+y=0$ gives $A(0,0)$.",
+      "Solving $y-x=0$ with $x-k=0$ gives $B(k,k)$, and solving $x+y=0$ with $x-k=0$ gives $C(k,-k)$.",
+      "Area by the coordinate formula: || $\\dfrac12\\left|0(k+k)+k(-k-0)+k(0-k)\\right|=\\dfrac12\\left|-2k^2\\right|=k^2$ sq. units.",
+      "Verify geometrically: base $BC$ is vertical with length $|2k|$, and the horizontal distance from $A(0,0)$ to the line $x=k$ is $|k|$, so area $=\\dfrac12\\times|2k|\\times|k|=k^2$. Correct (for $k=0$ the triangle degenerates and the area is $0$)."
+    ],
+    "answer": "$k^2$ sq. units",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.52 (also NCERT Miscellaneous Exercise Q7)",
+    "tags": [
+      "Intersection of lines",
+      "Area formula"
+    ]
+  },
+  {
+    "id": "math-straight-lines-046",
+    "chapter": "Straight Lines",
+    "topic": "Concurrent lines",
+    "level": "Medium",
+    "prompt": "Find the value of $p$ so that the three lines $3x+y-2=0$, $px+2y-3=0$ and $2x-y-3=0$ may intersect at one point.",
+    "steps": [
+      "Ushank Sir's method for concurrent lines: solve two of the lines, then force the third through that point. Solve $3x+y-2=0$ and $2x-y-3=0$ together: adding gives $5x=5$, so $x=1$, and then $y=2-3x=-1$.",
+      "The first and third lines meet at $(1,-1)$. For all three to intersect at one point, $(1,-1)$ must also satisfy $px+2y-3=0$.",
+      "Substituting: $p(1)+2(-1)-3=0$, so $p=5$.",
+      "Verify: with $p=5$, the second line is $5x+2y-3=0$ and $5-2-3=0$ at $(1,-1)$. Correct."
+    ],
+    "answer": "$p=5$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.53 (also NCERT Miscellaneous Exercise Q8)",
+    "tags": [
+      "Concurrent lines",
+      "Intersection of lines"
+    ]
   }
 ]

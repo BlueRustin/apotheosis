@@ -462,5 +462,170 @@
       "Proof",
       "Properties of mean"
     ]
+  },
+  {
+    "id": "math-statistics-024",
+    "chapter": "Statistics",
+    "topic": "Mean deviation about mean: grouped data, assumed mean",
+    "level": "Medium",
+    "prompt": "Find the mean deviation about the mean for the daily income data: $\\begin{array}{c|cccccccc}\\text{Income per day} & 0\\text{-}100 & 100\\text{-}200 & 200\\text{-}300 & 300\\text{-}400 & 400\\text{-}500 & 500\\text{-}600 & 600\\text{-}700 & 700\\text{-}800\\\\ \\hline \\text{Number of persons} & 4 & 8 & 9 & 10 & 7 & 5 & 4 & 3\\end{array}$",
+    "steps": [
+      "Class marks $x$ are $50,150,250,350,450,550,650,750$ with frequencies $4,8,9,10,7,5,4,3$, so $\\sum f=50$. Take assumed mean $A=350$ and $d=x-A$: $d=-300,-200,-100,0,100,200,300,400$.",
+      "$\\sum fd=4(-300)+8(-200)+9(-100)+10(0)+7(100)+5(200)+4(300)+3(400)=400$, so $\\bar x=A+\\dfrac{\\sum fd}{\\sum f}=350+\\dfrac{400}{50}=358$.",
+      "$|x-\\bar x|$ values are $308,208,108,8,92,192,292,392$, giving $\\sum f|x-\\bar x|=1232+1664+972+80+644+960+1168+1176=7896$.",
+      "M.D. about mean $=\\dfrac{\\sum f|x-\\bar x|}{\\sum f}=\\dfrac{7896}{50}=157.92$."
+    ],
+    "answer": "Mean $=358$; mean deviation about the mean $=157.92$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.4",
+    "tags": [
+      "Mean deviation",
+      "Grouped data",
+      "Assumed mean",
+      "Class marks"
+    ]
+  },
+  {
+    "id": "math-statistics-025",
+    "chapter": "Statistics",
+    "topic": "Mean deviation about median: discrete data",
+    "level": "Medium",
+    "prompt": "Find the mean deviation about the median for the data: $\\begin{array}{c|cccccc}x_i & 5 & 7 & 9 & 10 & 12 & 15\\\\ \\hline f_i & 8 & 6 & 2 & 2 & 2 & 6\\end{array}$",
+    "steps": [
+      "Cumulative frequencies are $8,14,16,18,20,26$, so $N=26$ and $N/2=13$. The $13$th and $14$th observations both lie in the cumulative frequency $14$, i.e. both equal $7$, so median $=7$.",
+      "$|x-\\text{Med}|$ values are $2,0,2,3,5,8$, so $\\sum f|x-\\text{Med}|=8(2)+6(0)+2(2)+2(3)+2(5)+6(8)=84$.",
+      "M.D. about median $=\\dfrac{\\sum f|x-\\text{Med}|}{\\sum f}=\\dfrac{84}{26}\\approx3.23$."
+    ],
+    "answer": "Median $=7$; mean deviation about the median $\\approx3.23$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.7",
+    "tags": [
+      "Mean deviation",
+      "Median",
+      "Cumulative frequency"
+    ]
+  },
+  {
+    "id": "math-statistics-026",
+    "chapter": "Statistics",
+    "topic": "Mean deviation about median: grouped data",
+    "level": "Medium",
+    "prompt": "Find the mean deviation about the median for the marks data: $\\begin{array}{c|cccccc}\\text{Marks} & 0\\text{-}10 & 10\\text{-}20 & 20\\text{-}30 & 30\\text{-}40 & 40\\text{-}50 & 50\\text{-}60\\\\ \\hline \\text{Number of girls} & 6 & 8 & 14 & 16 & 4 & 2\\end{array}$",
+    "steps": [
+      "$N=50$, cumulative frequencies are $6,14,28,44,48,50$. Since $N/2=25$, the median class is $20\\text{-}30$.",
+      "Median $=l+\\dfrac{N/2-cf}{f}\\times h=20+\\dfrac{25-14}{14}\\times10=20+\\dfrac{110}{14}\\approx27.86$. Class marks are $5,15,25,35,45,55$.",
+      "$\\sum f|x_i-\\text{Med}|\\approx6(22.86)+8(12.86)+14(2.86)+16(7.14)+4(17.14)+2(27.14)\\approx517.14$.",
+      "M.D. about median $=\\dfrac{517.14}{50}\\approx10.34$ marks."
+    ],
+    "answer": "Median $\\approx27.86$ marks; mean deviation about the median $\\approx10.34$ marks.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.8",
+    "tags": [
+      "Mean deviation",
+      "Median class",
+      "Grouped data",
+      "Class marks"
+    ]
+  },
+  {
+    "id": "math-statistics-027",
+    "chapter": "Statistics",
+    "topic": "Mean and standard deviation: discrete data",
+    "level": "Medium",
+    "prompt": "Find the mean and standard deviation for the data: $\\begin{array}{c|ccccccccc}x_i & 60 & 61 & 62 & 63 & 64 & 65 & 66 & 67 & 68\\\\ \\hline f_i & 2 & 1 & 12 & 29 & 25 & 12 & 10 & 4 & 5\\end{array}$",
+    "steps": [
+      "$\\sum f=100$ and $\\sum fx=120+61+744+1827+1600+780+660+268+340=6400$, so $\\bar x=\\dfrac{6400}{100}=64$.",
+      "Deviations $x-\\bar x$ are $-4,-3,-2,-1,0,1,2,3,4$, so $\\sum f(x-\\bar x)^2=32+9+48+29+0+12+40+36+80=286$.",
+      "Variance $=\\dfrac{286}{100}=2.86$, so S.D. $=\\sqrt{2.86}\\approx1.69$."
+    ],
+    "answer": "Mean $=64$; standard deviation $\\approx1.69$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.11",
+    "tags": [
+      "Standard deviation",
+      "Discrete data"
+    ]
+  },
+  {
+    "id": "math-statistics-028",
+    "chapter": "Statistics",
+    "topic": "Mean and standard deviation: shortcut formula",
+    "level": "Medium",
+    "prompt": "Find the mean and standard deviation using the shortcut method for the data: $\\begin{array}{c|ccccccccc}x_i & 60 & 61 & 62 & 63 & 64 & 65 & 66 & 67 & 68\\\\ \\hline f_i & 2 & 1 & 12 & 29 & 25 & 12 & 10 & 4 & 5\\end{array}$",
+    "steps": [
+      "$\\sum f=100$ and $\\sum fx=6400$, so $\\bar x=\\dfrac{6400}{100}=64$.",
+      "$\\sum fx^2=2(60^2)+1(61^2)+12(62^2)+29(63^2)+25(64^2)+12(65^2)+10(66^2)+4(67^2)+5(68^2)=409886$.",
+      "By the shortcut formula, variance $=\\dfrac{\\sum fx^2}{\\sum f}-\\bar x^2=\\dfrac{409886}{100}-64^2=4098.86-4096=2.86$.",
+      "S.D. $=\\sqrt{2.86}\\approx1.69$."
+    ],
+    "answer": "Mean $=64$; standard deviation $\\approx1.69$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.12",
+    "tags": [
+      "Standard deviation",
+      "Shortcut method"
+    ]
+  },
+  {
+    "id": "math-statistics-029",
+    "chapter": "Statistics",
+    "topic": "Mean and standard deviation: assumed-mean method",
+    "level": "Medium",
+    "prompt": "Find the mean and standard deviation using the shortcut (assumed-mean) method for the data: $\\begin{array}{c|ccccccccc}x_i & 60 & 61 & 62 & 63 & 64 & 65 & 66 & 67 & 68\\\\ \\hline f_i & 2 & 1 & 12 & 29 & 25 & 12 & 10 & 4 & 5\\end{array}$",
+    "steps": [
+      "Take assumed mean $A=63$ and $d=x-A$, giving $d=-3,-2,-1,0,1,2,3,4,5$ with $\\sum f=100$.",
+      "$\\sum fd=-6-2-12+0+25+24+30+16+25=100$, so $\\bar x=A+\\dfrac{\\sum fd}{\\sum f}=63+\\dfrac{100}{100}=64$.",
+      "$\\sum fd^2=18+4+12+0+25+48+90+64+125=386$. Variance $=\\dfrac{\\sum fd^2}{\\sum f}-\\left(\\dfrac{\\sum fd}{\\sum f}\\right)^2=\\dfrac{386}{100}-\\left(\\dfrac{100}{100}\\right)^2=3.86-1=2.86$.",
+      "S.D. $=\\sqrt{2.86}\\approx1.69$."
+    ],
+    "answer": "Mean $=64$; standard deviation $\\approx1.69$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.13",
+    "tags": [
+      "Standard deviation",
+      "Assumed mean",
+      "Shortcut method"
+    ]
+  },
+  {
+    "id": "math-statistics-030",
+    "chapter": "Statistics",
+    "topic": "Mean and variance: grouped data",
+    "level": "Medium",
+    "prompt": "Find the mean and variance for the frequency distribution: $\\begin{array}{c|ccccccc}\\text{Class} & 0\\text{-}30 & 30\\text{-}60 & 60\\text{-}90 & 90\\text{-}120 & 120\\text{-}150 & 150\\text{-}180 & 180\\text{-}210\\\\ \\hline \\text{Frequency} & 2 & 3 & 5 & 10 & 3 & 5 & 2\\end{array}$",
+    "steps": [
+      "Class marks $x$ are $15,45,75,105,135,165,195$ with frequencies $2,3,5,10,3,5,2$, so $\\sum f=30$.",
+      "$\\sum fx=30+135+375+1050+405+825+390=3210$, so $\\bar x=\\dfrac{3210}{30}=107$.",
+      "Deviations $x-\\bar x$ are $-92,-62,-32,-2,28,58,88$, so $\\sum f(x-\\bar x)^2=16928+11532+5120+40+2352+16820+15488=68280$.",
+      "Variance $=\\dfrac{68280}{30}=2276$."
+    ],
+    "answer": "Mean $=107$; variance $=2276$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.14",
+    "tags": [
+      "Variance",
+      "Grouped data",
+      "Class marks"
+    ]
+  },
+  {
+    "id": "math-statistics-031",
+    "chapter": "Statistics",
+    "topic": "Mean and variance: step-deviation method",
+    "level": "Medium",
+    "prompt": "Find the mean and variance using the shortcut (step-deviation) method for the frequency distribution: $\\begin{array}{c|ccccccc}\\text{Class} & 0\\text{-}30 & 30\\text{-}60 & 60\\text{-}90 & 90\\text{-}120 & 120\\text{-}150 & 150\\text{-}180 & 180\\text{-}210\\\\ \\hline \\text{Frequency} & 2 & 3 & 5 & 10 & 3 & 5 & 2\\end{array}$",
+    "steps": [
+      "Class marks are $15,45,75,105,135,165,195$. Take assumed mean $A=105$ and class width $h=30$, so $d=\\dfrac{x-A}{h}$ takes values $-3,-2,-1,0,1,2,3$ with $\\sum f=30$.",
+      "$\\sum fd=-6-6-5+0+3+10+6=2$, so $\\bar x=A+h\\dfrac{\\sum fd}{\\sum f}=105+30\\times\\dfrac{2}{30}=107$.",
+      "$\\sum fd^2=18+12+5+0+3+20+18=76$. Variance $=h^2\\left[\\dfrac{\\sum fd^2}{\\sum f}-\\left(\\dfrac{\\sum fd}{\\sum f}\\right)^2\\right]=900\\left[\\dfrac{76}{30}-\\left(\\dfrac{2}{30}\\right)^2\\right]=2276$."
+    ],
+    "answer": "Mean $=107$; variance $=2276$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Ushank slide p.15",
+    "tags": [
+      "Variance",
+      "Step-deviation method",
+      "Assumed mean"
+    ]
   }
 ]
