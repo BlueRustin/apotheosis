@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apotheosis</title><link rel="stylesheet" href="math/katex.min.css"><link rel="stylesheet" href="style.css"><script src="math/katex.min.js"></script></head>
+<body><canvas aria-hidden="true"></canvas>
+<header><button id="brand" title="Return to practice"><svg viewBox="0 0 40 36" aria-hidden="true"><path fill="currentColor" stroke="none" d="M1 32 18 2h5L7 32zm10 0 14-25 3 5-11 20zm10 0 9-16 9 16h-6l-3-6-3 6z"/></svg>Apotheosis</button>
+<nav><button id="library" data-i="folder">Library</button><button id="search" data-i="search" aria-label="Search" title="Search (/)"></button><button id="focusMode" data-i="focus" aria-label="Focus mode" title="Focus mode"></button></nav></header>
+<main id="main"></main>
+<dialog id="lookup"><div class="row"><input type="search" placeholder="Search topics or questions" aria-label="Search"><button data-i="x" aria-label="Close" onclick="this.closest('dialog').close()"></button></div><div id="results"></div></dialog>
+<dialog id="editor"><form><div class="row"><h2>New question</h2><button type="button" data-i="x" aria-label="Close" onclick="this.closest('dialog').close()"></button></div>
+<div class="fields"><label>Subject<input required name="subject" list="subjects"></label><datalist id="subjects"></datalist><label>Chapter<input required name="chapter" list="chapters"></label><datalist id="chapters"></datalist><label>Topic<input required name="topic"></label><label>Difficulty<select name="level"><option>Easy</option><option>Medium</option><option>Hard</option></select></label></div>
+<label>Question<textarea required name="prompt"></textarea></label><label>Equation (optional)<input name="formula" placeholder="$x^2 + y^2 = 1$"></label>
+<label>Steps · one per line<textarea required rows="4" name="steps"></textarea></label>
+<label>Hidden answer<input name="answer" required></label>
+<details id="metaFields"><summary>Source & tags</summary>
+<div class="fields"><label>Source<input name="source" list="sourceHints" maxlength="160" placeholder="Book, worksheet or test"></label><label>Reference<input name="sourceRef" maxlength="160" placeholder="Page, exercise, question"></label></div>
+<datalist id="sourceHints"></datalist>
+<label>Source link<input name="sourceUrl" type="url" placeholder="https://…" maxlength="2048"></label>
+<label>Tags<input name="tags" placeholder="Comma-separated tags"></label><div id="tagHints"></div>
+<label class="check"><input type="checkbox" name="hideLabels">Always hide these labels on this question</label>
+</details><p role="alert"></p><button class="primary">Save question</button></form></dialog>
+<input hidden type="file" id="importFile" accept=".json">
+<dialog id="examSetup"><div class="row"><h2>Practice exam</h2><button data-i="x" aria-label="Close" onclick="this.closest('dialog').close()"></button></div>
+<p>Use selected questions or the full filtered list. Solutions stay hidden until you finish. Grade your own work afterwards.</p>
+<label>Time in minutes<input type="number" id="minutes" value="30" required min="1" max="300"></label>
+<label class="check"><input type="checkbox" id="randomize" checked>Shuffle questions</label>
+<button class="primary" id="begin">Start exam</button></dialog>
+<dialog id="labels"></dialog>
+<dialog id="bulkTags"><div class="row"><h2>Edit tags</h2><button data-i="x" aria-label="Close" onclick="this.closest('dialog').close()"></button></div>
+<label>Action<select id="tagMode"><option value="add">Add tags</option><option value="remove">Remove tags</option></select></label>
+<label>Tags<input id="batchTags" placeholder="Comma-separated tags"></label><p id="tagError" role="alert"></p><button class="primary" id="applyTags">Apply</button></dialog>
+<div role="status" id="sync" hidden></div>
+<script src="bank.js"></script><script src="sync.js"></script><script src="scene.js"></script><script src="app.js"></script><script src="metadata.js"></script><script src="labels.js"></script><script src="library.js"></script></body></html>

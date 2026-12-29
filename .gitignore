@@ -1,0 +1,11 @@
+*.sqlite
+*.sqlite-*
+*.sqlite.*
+.env
+.env.*
+backups/
+node_modules/
+Apotheosis-backup*.json
+Apotheosis-questions*.json
+HANDOFF.md
+dist/math/fonts/*.woff2
