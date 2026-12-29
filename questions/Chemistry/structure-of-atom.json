@@ -1,0 +1,1203 @@
+[
+  {
+    "id": "chem-structure-of-atom-001",
+    "chapter": "Structure of Atom",
+    "topic": "Rutherford model",
+    "level": "Medium",
+    "prompt": "Describe Rutherford's alpha-particle scattering experiment and the conclusions drawn from it.",
+    "steps": [
+      "Alpha particles from a radioactive source were directed at a very thin gold foil and their deflections were recorded on a fluorescent screen.||Most alpha particles passed straight through, a few were deflected through small angles, and about one in $20000$ was deflected back.",
+      "Mostly straight passage shows the atom is largely empty space.||The rare large-angle deflection requires a very small, dense, positively charged centre: the nucleus, containing nearly all the mass.",
+      "For a neutral atom the number of electrons equals the nuclear positive charge; electrons occupy the space around the nucleus."
+    ],
+    "answer": "Atom mostly empty; mass and positive charge concentrated in a tiny nucleus; electrons around it.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 3",
+    "tags": [
+      "Rutherford scattering",
+      "Nuclear model"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-002",
+    "chapter": "Structure of Atom",
+    "topic": "Rutherford model",
+    "level": "Medium",
+    "prompt": "Give the drawbacks of Rutherford's atomic model. Why could it not explain atomic stability and line spectra?",
+    "steps": [
+      "A revolving electron is continually accelerated because its direction of velocity changes.||By classical electrodynamics it should radiate energy continuously.",
+      "Losing energy, it would spiral into the nucleus, so the atom would collapse; this does not happen.||Continuous radiation would also give a continuous spectrum, whereas atoms emit line spectra of fixed wavelengths."
+    ],
+    "answer": "Classical orbiting electron should radiate, spiral in and give continuous spectrum — contrary to stable atoms and line spectra.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 4",
+    "tags": [
+      "Rutherford drawbacks",
+      "Stability",
+      "Line spectrum"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-003",
+    "chapter": "Structure of Atom",
+    "topic": "Electronic configuration",
+    "level": "Medium",
+    "prompt": "Chromium $(Z=24)$ and copper $(Z=29)$ do not follow the simple Aufbau filling $3d^44s^2$ and $3d^94s^2$. Write their ground-state configurations and explain the exception.",
+    "steps": [
+      "Simple filling gives Cr $[Ar]\\,3d^44s^2$ and Cu $[Ar]\\,3d^94s^2$.||One $4s$ electron shifts to $3d$ in each case.",
+      "Cr becomes $[Ar]\\,3d^54s^1$: a half-filled $3d$ subshell.||Cu becomes $[Ar]\\,3d^{10}4s^1$: a completely filled $3d$ subshell.",
+      "Half-filled and completely filled subshells have extra stability (symmetrical distribution and exchange energy), enough to outweigh the small $4s$–$3d$ energy gap."
+    ],
+    "answer": "Cr: $[Ar]\\,3d^54s^1$; Cu: $[Ar]\\,3d^{10}4s^1$, due to extra stability of half-filled and filled $d$ subshells.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp. 9-10 (exceptions); also NCERT Exemplar Short Answer Q10",
+    "tags": [
+      "Aufbau exception",
+      "Half-filled stability",
+      "Chromium",
+      "Copper"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-004",
+    "chapter": "Structure of Atom",
+    "topic": "Nodes",
+    "level": "Medium",
+    "prompt": "Calculate the numbers of angular nodes, radial nodes and total nodes in a $3p$ orbital.",
+    "steps": [
+      "For $3p$, $n=3$ and $l=1$.||Angular nodes $=l=1$.",
+      "Radial nodes $=n-l-1=3-1-1=1$.||Total nodes $=n-1=2$, which checks as $1+1$."
+    ],
+    "answer": "Angular nodes $1$, radial nodes $1$, total nodes $2$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 15; also NCERT Exemplar Short Answer Q5",
+    "tags": [
+      "Radial nodes",
+      "Angular nodes"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-005",
+    "chapter": "Structure of Atom",
+    "topic": "Quantum numbers",
+    "level": "Medium",
+    "prompt": "(a) How many subshells are associated with $n=4$? (b) How many electrons in this shell can have $m_s=-\\frac12$?",
+    "steps": [
+      "$l$ takes $0,1,2,3$ for $n=4$, giving $4s,4p,4d,4f$: four subshells.||The shell holds $2n^2=2(4)^2=32$ electrons in $n^2=16$ orbitals.",
+      "Each orbital holds one electron with $m_s=-\\frac12$ (the other has $+\\frac12$).||Hence $16$ electrons have $m_s=-\\frac12$."
+    ],
+    "answer": "(a) $4$ subshells. (b) $16$ electrons.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 16; also NCERT Exercise 2.67",
+    "tags": [
+      "Subshells",
+      "Spin quantum number",
+      "Shell capacity"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-006",
+    "chapter": "Structure of Atom",
+    "topic": "Quantum numbers",
+    "level": "Medium",
+    "prompt": "What is the total number of orbitals associated with the principal quantum number $n=3$? Show the counting subshell by subshell.",
+    "steps": [
+      "For $n=3$, $l=0,1,2$, i.e. $3s,3p,3d$.||Orbitals per subshell are $2l+1$: $1$, $3$ and $5$.",
+      "Total $=1+3+5=9=n^2$."
+    ],
+    "answer": "$9$ orbitals.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 17; also NCERT Problem 2.17",
+    "tags": [
+      "Orbitals in shell",
+      "Magnetic quantum number"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-007",
+    "chapter": "Structure of Atom",
+    "topic": "Quantum numbers",
+    "level": "Medium",
+    "prompt": "How many electrons in an atom may have the following quantum numbers? (a) $n=4,\\ m_s=-\\frac12$ (b) $n=3,\\ l=0$",
+    "steps": [
+      "(a) The $n=4$ shell holds $2n^2=32$ electrons, half with each spin.||So $16$ electrons have $m_s=-\\frac12$.",
+      "(b) $n=3,l=0$ is the single $3s$ orbital.||It holds at most $2$ electrons."
+    ],
+    "answer": "(a) $16$ electrons. (b) $2$ electrons.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 20; also NCERT Exercise 2.31",
+    "tags": [
+      "Electron counting",
+      "Spin",
+      "Subshell capacity"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-008",
+    "chapter": "Structure of Atom",
+    "topic": "de Broglie wavelength",
+    "level": "Medium",
+    "prompt": "The mass of a particle is $9\\times10^{-31}\\ \\mathrm{kg}$. If its kinetic energy is $4.0\\times10^{-25}\\ \\mathrm{J}$, calculate its de Broglie wavelength. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$.",
+    "steps": [
+      "From $KE=\\frac12mv^2$, momentum $p=mv=\\sqrt{2m\\,KE}$.||Hence $\\lambda=\\dfrac{h}{\\sqrt{2m\\,KE}}$.",
+      "$\\lambda=\\dfrac{6.626\\times10^{-34}}{\\sqrt{2(9\\times10^{-31})(4.0\\times10^{-25})}}=\\dfrac{6.626\\times10^{-34}}{8.49\\times10^{-28}}\\approx7.8\\times10^{-7}\\ \\mathrm{m}$."
+    ],
+    "answer": "$\\lambda\\approx7.8\\times10^{-7}\\ \\mathrm{m}$ (about $780\\ \\mathrm{nm}$).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 34",
+    "tags": [
+      "de Broglie",
+      "Kinetic energy to momentum"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-009",
+    "chapter": "Structure of Atom",
+    "topic": "Photon energy",
+    "level": "Medium",
+    "prompt": "Calculate the energy of one mole of photons of radiation whose frequency is $5\\times10^{14}\\ \\mathrm{Hz}$. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$ and $N_A=6.022\\times10^{23}\\ \\mathrm{mol^{-1}}$.",
+    "steps": [
+      "One photon: $E=h\\nu=(6.626\\times10^{-34})(5\\times10^{14})=3.313\\times10^{-19}\\ \\mathrm{J}$.||One mole contains $N_A$ photons.",
+      "$E_{\\text{mol}}=N_Ah\\nu=(6.022\\times10^{23})(3.313\\times10^{-19})\\approx1.995\\times10^{5}\\ \\mathrm{J\\,mol^{-1}}$."
+    ],
+    "answer": "About $2.00\\times10^{5}\\ \\mathrm{J\\,mol^{-1}}$ ($199.5\\ \\mathrm{kJ\\,mol^{-1}}$).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 36; also NCERT Problem 2.6",
+    "tags": [
+      "Mole of photons",
+      "Planck relation"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-010",
+    "chapter": "Structure of Atom",
+    "topic": "Photoelectric effect",
+    "level": "Hard",
+    "prompt": "When electromagnetic radiation of wavelength $300\\ \\mathrm{nm}$ falls on sodium, electrons are emitted with kinetic energy $2\\times10^{5}\\ \\mathrm{J\\,mol^{-1}}$. What is the minimum energy needed to remove an electron from sodium, and what is the maximum wavelength that will cause a photoelectron to be emitted? Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$, $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$, $N_A=6.022\\times10^{23}\\ \\mathrm{mol^{-1}}$.",
+    "steps": [
+      "Energy of one mole of $300\\ \\mathrm{nm}$ photons: $E=\\dfrac{N_Ahc}{\\lambda}=\\dfrac{(6.022\\times10^{23})(6.626\\times10^{-34})(3.0\\times10^{8})}{300\\times10^{-9}}\\approx3.99\\times10^{5}\\ \\mathrm{J\\,mol^{-1}}$.",
+      "Einstein equation per mole: $E=W_0+KE$, so $W_0\\approx3.99\\times10^{5}-2.0\\times10^{5}\\approx2.0\\times10^{5}\\ \\mathrm{J\\,mol^{-1}}$.||Per electron this is $W_0/N_A\\approx3.3\\times10^{-19}\\ \\mathrm{J}$.",
+      "At maximum wavelength $KE=0$: $\\lambda_{\\max}=\\dfrac{N_Ahc}{W_0}\\approx\\dfrac{0.1197}{2.0\\times10^{5}}\\approx6.0\\times10^{-7}\\ \\mathrm{m}$."
+    ],
+    "answer": "Minimum energy about $2.0\\times10^{5}\\ \\mathrm{J\\,mol^{-1}}$; maximum wavelength about $600\\ \\mathrm{nm}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 39 (kinetic energy rounded to $2\\times10^{5}$ on slide; NCERT Problem 2.8 uses $1.68\\times10^{5}$)",
+    "tags": [
+      "Photoelectric effect",
+      "Work function",
+      "Threshold wavelength"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-011",
+    "chapter": "Structure of Atom",
+    "topic": "Uncertainty principle",
+    "level": "Medium",
+    "prompt": "A microscope using suitable photons is employed to locate an electron in an atom within a distance of $0.1\\ \\text{\\AA}$. What is the uncertainty involved in the measurement of its velocity? Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$ and $m_e=9.11\\times10^{-31}\\ \\mathrm{kg}$.",
+    "steps": [
+      "$\\Delta x=0.1\\ \\text{\\AA}=1.0\\times10^{-11}\\ \\mathrm{m}$.||Heisenberg: $\\Delta x\\,\\Delta p\\ge\\dfrac{h}{4\\pi}$ with $\\Delta p=m_e\\Delta v$.",
+      "$\\Delta v\\ge\\dfrac{h}{4\\pi m_e\\Delta x}=\\dfrac{6.626\\times10^{-34}}{4\\pi(9.11\\times10^{-31})(1.0\\times10^{-11})}\\approx5.8\\times10^{6}\\ \\mathrm{m\\,s^{-1}}$.",
+      "This is comparable to the electron's orbital speed, so a definite orbit cannot be defined."
+    ],
+    "answer": "$\\Delta v\\approx5.8\\times10^{6}\\ \\mathrm{m\\,s^{-1}}$ or more.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 41; also NCERT Problem 2.15",
+    "tags": [
+      "Heisenberg uncertainty",
+      "Velocity uncertainty"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-012",
+    "chapter": "Structure of Atom",
+    "topic": "Uncertainty principle",
+    "level": "Medium",
+    "prompt": "A golf ball has mass $40\\ \\mathrm{g}$ and speed $45\\ \\mathrm{m\\,s^{-1}}$. If the speed can be measured within an accuracy of $2\\%$, calculate the uncertainty in position and comment on its significance. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$.",
+    "steps": [
+      "$\\Delta v=0.02\\times45=0.90\\ \\mathrm{m\\,s^{-1}}$ and $m=0.040\\ \\mathrm{kg}$.||$\\Delta x\\ge\\dfrac{h}{4\\pi m\\Delta v}$.",
+      "$\\Delta x\\ge\\dfrac{6.626\\times10^{-34}}{4\\pi(0.040)(0.90)}\\approx1.5\\times10^{-33}\\ \\mathrm{m}$.",
+      "This is utterly negligible beside any measurable length, so uncertainty does not limit macroscopic motion."
+    ],
+    "answer": "$\\Delta x\\approx1.5\\times10^{-33}\\ \\mathrm{m}$, negligible for a macroscopic object.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 42; also NCERT Problem 2.16",
+    "tags": [
+      "Heisenberg uncertainty",
+      "Macroscopic object"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-013",
+    "chapter": "Structure of Atom",
+    "topic": "Atomic number and mass number",
+    "level": "Medium",
+    "prompt": "The numbers of electrons, protons and neutrons in a species are $18$, $16$ and $16$ respectively. Assign the proper symbol to the species.",
+    "steps": [
+      "Protons give $Z=16$, so the element is sulphur.||Mass number $A=16+16=32$.",
+      "Electrons exceed protons by $2$, so the species carries charge $2-$."
+    ],
+    "answer": "${}^{32}_{16}\\mathrm{S}^{2-}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 68; also NCERT Problem 2.2",
+    "tags": [
+      "Species symbol",
+      "Ion charge"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-014",
+    "chapter": "Structure of Atom",
+    "topic": "Hydrogen spectrum",
+    "level": "Medium",
+    "prompt": "What are the frequency and wavelength of a photon emitted during a transition from $n=5$ to $n=2$ in the hydrogen atom? Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$ and $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$.",
+    "steps": [
+      "Emitted energy $\\Delta E=2.18\\times10^{-18}\\left(\\dfrac{1}{2^2}-\\dfrac{1}{5^2}\\right)=2.18\\times10^{-18}\\times0.21=4.58\\times10^{-19}\\ \\mathrm{J}$.",
+      "$\\nu=\\dfrac{\\Delta E}{h}=\\dfrac{4.58\\times10^{-19}}{6.626\\times10^{-34}}\\approx6.91\\times10^{14}\\ \\mathrm{Hz}$.||$\\lambda=\\dfrac{c}{\\nu}\\approx4.34\\times10^{-7}\\ \\mathrm{m}$.",
+      "Ending at $n=2$, this is a Balmer line in the visible region."
+    ],
+    "answer": "$\\nu\\approx6.91\\times10^{14}\\ \\mathrm{Hz}$, $\\lambda\\approx434\\ \\mathrm{nm}$ (Balmer, visible).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 69; also NCERT Problem 2.10",
+    "tags": [
+      "Bohr transition",
+      "Balmer series"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-015",
+    "chapter": "Structure of Atom",
+    "topic": "Bohr model",
+    "level": "Medium",
+    "prompt": "Calculate the energy associated with the first orbit of $\\mathrm{He}^{+}$. What is the radius of this orbit?",
+    "steps": [
+      "For a hydrogen-like species $E_n=-2.18\\times10^{-18}\\dfrac{Z^2}{n^2}\\ \\mathrm{J}$.||For $\\mathrm{He}^{+}$, $Z=2$ and $n=1$: $E_1=-2.18\\times10^{-18}\\times4=-8.72\\times10^{-18}\\ \\mathrm{J}$.",
+      "Radius $r_n=52.9\\dfrac{n^2}{Z}\\ \\mathrm{pm}=52.9\\times\\dfrac{1}{2}=26.45\\ \\mathrm{pm}$."
+    ],
+    "answer": "$E_1=-8.72\\times10^{-18}\\ \\mathrm{J}$ per atom; $r_1=26.45\\ \\mathrm{pm}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 71; also NCERT Problem 2.11",
+    "tags": [
+      "Hydrogen-like species",
+      "Bohr radius",
+      "Bohr energy"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-016",
+    "chapter": "Structure of Atom",
+    "topic": "Atomic number and mass number",
+    "level": "Hard",
+    "prompt": "An ion with mass number $37$ possesses one unit of negative charge. If the ion contains $11.1\\%$ more neutrons than electrons, find the symbol of the ion.",
+    "steps": [
+      "Let protons $=x$. Negative charge one means electrons $=x+1$.||Neutrons $=1.111(x+1)$.",
+      "Mass number: $x+1.111(x+1)=37$, so $2.111x=35.889$ and $x\\approx17$.||$Z=17$ is chlorine, with $18$ electrons and $20$ neutrons.",
+      "Check: $20$ is $11.1\\%$ more than $18$, and $17+20=37$."
+    ],
+    "answer": "${}^{37}_{17}\\mathrm{Cl}^{-}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 72; also NCERT Exercise 2.43",
+    "tags": [
+      "Percentage neutrons",
+      "Ion symbol"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-017",
+    "chapter": "Structure of Atom",
+    "topic": "Atomic number and mass number",
+    "level": "Medium",
+    "prompt": "An element with mass number $81$ contains $31.7\\%$ more neutrons than protons. Assign the atomic symbol.",
+    "steps": [
+      "Let protons $=x$; neutrons $=1.317x$.||$A=x+1.317x=2.317x=81$.",
+      "$x=81/2.317\\approx35$.||$Z=35$ is bromine, with $46$ neutrons; check $46/35\\approx1.314$, consistent with the rounded percentage."
+    ],
+    "answer": "${}^{81}_{35}\\mathrm{Br}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 73; also NCERT Exercise 2.42",
+    "tags": [
+      "Percentage neutrons",
+      "Atomic symbol"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-018",
+    "chapter": "Structure of Atom",
+    "topic": "Sub-atomic particles",
+    "level": "Medium",
+    "prompt": "(i) Calculate the number of electrons which will together weigh one gram. (ii) Calculate the mass and charge of one mole of electrons. Use $m_e=9.109\\times10^{-31}\\ \\mathrm{kg}$, $e=1.602\\times10^{-19}\\ \\mathrm{C}$, $N_A=6.022\\times10^{23}\\ \\mathrm{mol^{-1}}$.",
+    "steps": [
+      "(i) Number $=\\dfrac{1.0\\times10^{-3}\\ \\mathrm{kg}}{9.109\\times10^{-31}\\ \\mathrm{kg}}\\approx1.10\\times10^{27}$ electrons.",
+      "(ii) Mass of one mole $=N_Am_e=(6.022\\times10^{23})(9.109\\times10^{-31})\\approx5.49\\times10^{-7}\\ \\mathrm{kg}$.||Charge magnitude $=N_Ae\\approx9.65\\times10^{4}\\ \\mathrm{C}$, negative in sign."
+    ],
+    "answer": "(i) $1.10\\times10^{27}$ electrons. (ii) Mass $5.49\\times10^{-7}\\ \\mathrm{kg}$; charge $-9.65\\times10^{4}\\ \\mathrm{C}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.1",
+    "tags": [
+      "Mole of electrons",
+      "Electron mass and charge"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-019",
+    "chapter": "Structure of Atom",
+    "topic": "Sub-atomic particles",
+    "level": "Hard",
+    "prompt": "(i) Calculate the total number of electrons in one mole of methane. (ii) Find the total number and total mass of neutrons in $7\\ \\mathrm{mg}$ of ${}^{14}\\mathrm{C}$ (neutron mass $1.675\\times10^{-27}\\ \\mathrm{kg}$). (iii) Find the total number and total mass of protons in $34\\ \\mathrm{mg}$ of $\\mathrm{NH_3}$ at STP (proton mass $1.673\\times10^{-27}\\ \\mathrm{kg}$). Will the answer to (iii) change if temperature and pressure change?",
+    "steps": [
+      "(i) One $\\mathrm{CH_4}$ molecule has $6+4=10$ electrons.||One mole has $10N_A=6.022\\times10^{24}$ electrons.",
+      "(ii) $7\\ \\mathrm{mg}$ of ${}^{14}\\mathrm{C}$ is $5.0\\times10^{-4}\\ \\mathrm{mol}$, i.e. $3.011\\times10^{20}$ atoms, each with $8$ neutrons.||Neutrons $=2.41\\times10^{21}$; mass $=(2.41\\times10^{21})(1.675\\times10^{-27})\\approx4.04\\times10^{-6}\\ \\mathrm{kg}$.",
+      "(iii) $34\\ \\mathrm{mg}$ of $\\mathrm{NH_3}$ is $2.0\\times10^{-3}\\ \\mathrm{mol}$; each molecule has $7+3=10$ protons.||Protons $=10(2.0\\times10^{-3})N_A\\approx1.20\\times10^{22}$; mass $\\approx(1.20\\times10^{22})(1.673\\times10^{-27})\\approx2.01\\times10^{-5}\\ \\mathrm{kg}$.",
+      "Temperature and pressure change volume, not the mass taken, so the particle count is unchanged."
+    ],
+    "answer": "(i) $6.022\\times10^{24}$ electrons. (ii) $2.41\\times10^{21}$ neutrons, $4.04\\times10^{-6}\\ \\mathrm{kg}$. (iii) $1.20\\times10^{22}$ protons, $2.01\\times10^{-5}\\ \\mathrm{kg}$; no change with temperature or pressure.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.2",
+    "tags": [
+      "Counting particles",
+      "Mole conversions"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-020",
+    "chapter": "Structure of Atom",
+    "topic": "Photoelectric effect",
+    "level": "Medium",
+    "prompt": "A photon of wavelength $4\\times10^{-7}\\ \\mathrm{m}$ strikes a metal surface whose work function is $2.13\\ \\mathrm{eV}$. Calculate (i) the energy of the photon in $\\mathrm{eV}$, (ii) the kinetic energy of emission, and (iii) the velocity of the photoelectron. Use $1\\ \\mathrm{eV}=1.602\\times10^{-19}\\ \\mathrm{J}$, $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$, $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$, $m_e=9.11\\times10^{-31}\\ \\mathrm{kg}$.",
+    "steps": [
+      "(i) $E=\\dfrac{hc}{\\lambda}=\\dfrac{(6.626\\times10^{-34})(3.0\\times10^{8})}{4\\times10^{-7}}=4.97\\times10^{-19}\\ \\mathrm{J}=3.10\\ \\mathrm{eV}$.",
+      "(ii) $KE=E-W_0=3.10-2.13=0.97\\ \\mathrm{eV}=1.55\\times10^{-19}\\ \\mathrm{J}$.",
+      "(iii) $v=\\sqrt{\\dfrac{2KE}{m_e}}=\\sqrt{\\dfrac{2(1.55\\times10^{-19})}{9.11\\times10^{-31}}}\\approx5.8\\times10^{5}\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "(i) $3.10\\ \\mathrm{eV}$. (ii) $0.97\\ \\mathrm{eV}$. (iii) $5.8\\times10^{5}\\ \\mathrm{m\\,s^{-1}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.9",
+    "tags": [
+      "Photoelectric effect",
+      "Electron velocity"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-021",
+    "chapter": "Structure of Atom",
+    "topic": "Photon energy",
+    "level": "Medium",
+    "prompt": "Electromagnetic radiation of wavelength $242\\ \\mathrm{nm}$ is just sufficient to ionise a sodium atom. Calculate the ionisation energy of sodium in $\\mathrm{kJ\\,mol^{-1}}$. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$, $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$, $N_A=6.022\\times10^{23}\\ \\mathrm{mol^{-1}}$.",
+    "steps": [
+      "Just sufficient means photon energy equals ionisation energy per atom.||$E=\\dfrac{hc}{\\lambda}=\\dfrac{(6.626\\times10^{-34})(3.0\\times10^{8})}{242\\times10^{-9}}\\approx8.21\\times10^{-19}\\ \\mathrm{J}$.",
+      "Per mole: $EN_A\\approx(8.21\\times10^{-19})(6.022\\times10^{23})\\approx4.95\\times10^{5}\\ \\mathrm{J\\,mol^{-1}}$."
+    ],
+    "answer": "About $495\\ \\mathrm{kJ\\,mol^{-1}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.10",
+    "tags": [
+      "Ionisation energy",
+      "Mole of photons"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-022",
+    "chapter": "Structure of Atom",
+    "topic": "Photon energy",
+    "level": "Medium",
+    "prompt": "A $25\\ \\mathrm{W}$ bulb emits monochromatic yellow light of wavelength $0.57\\ \\mu\\mathrm{m}$. Calculate the rate of emission of quanta per second. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$ and $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$.",
+    "steps": [
+      "Energy of one quantum $E=\\dfrac{hc}{\\lambda}=\\dfrac{(6.626\\times10^{-34})(3.0\\times10^{8})}{0.57\\times10^{-6}}\\approx3.49\\times10^{-19}\\ \\mathrm{J}$.",
+      "Power $25\\ \\mathrm{W}=25\\ \\mathrm{J\\,s^{-1}}$, so rate $=\\dfrac{25}{3.49\\times10^{-19}}\\approx7.2\\times10^{19}\\ \\mathrm{s^{-1}}$."
+    ],
+    "answer": "About $7.2\\times10^{19}$ quanta per second.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.11 (same method as Problem 2.7)",
+    "tags": [
+      "Photon rate",
+      "Power"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-023",
+    "chapter": "Structure of Atom",
+    "topic": "Bohr model",
+    "level": "Medium",
+    "prompt": "The energy of the first orbit of hydrogen is $-2.18\\times10^{-18}\\ \\mathrm{J\\,atom^{-1}}$. (i) What is the energy of the fifth orbit, and how much energy is needed to ionise the atom from $n=5$ compared with from $n=1$? (ii) Calculate the radius of Bohr's fifth orbit.",
+    "steps": [
+      "$E_n=E_1/n^2$, so $E_5=-2.18\\times10^{-18}/25=-8.72\\times10^{-20}\\ \\mathrm{J\\,atom^{-1}}$.||Ionisation from $n=5$ needs $+8.72\\times10^{-20}\\ \\mathrm{J}$, which is $1/25$ of the $2.18\\times10^{-18}\\ \\mathrm{J}$ needed from $n=1$.",
+      "$r_n=52.9n^2\\ \\mathrm{pm}$ for hydrogen, so $r_5=52.9\\times25=1322.5\\ \\mathrm{pm}=1.32\\ \\mathrm{nm}$."
+    ],
+    "answer": "(i) $E_5=-8.72\\times10^{-20}\\ \\mathrm{J\\,atom^{-1}}$; ionisation from $n=5$ needs $25$ times less energy than from $n=1$. (ii) $r_5=1322.5\\ \\mathrm{pm}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercises 2.14 and 2.16 (combined; same fifth-orbit energy)",
+    "tags": [
+      "Bohr energy",
+      "Bohr radius",
+      "Ionisation"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-024",
+    "chapter": "Structure of Atom",
+    "topic": "Hydrogen spectrum",
+    "level": "Medium",
+    "prompt": "What is the maximum number of emission lines when the excited electron of a hydrogen atom in $n=6$ drops to the ground state? Explain the counting.",
+    "steps": [
+      "A line corresponds to a transition between a pair of levels.||From $n=6$ the electron can reach $5$ lower levels, from $n=5$ it can reach $4$, and so on.",
+      "Maximum lines $=5+4+3+2+1=15=\\dfrac{n(n-1)}{2}$ with $n=6$."
+    ],
+    "answer": "$15$ emission lines at most.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.15",
+    "tags": [
+      "Emission lines",
+      "Transition counting"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-025",
+    "chapter": "Structure of Atom",
+    "topic": "Hydrogen spectrum",
+    "level": "Medium",
+    "prompt": "Calculate the wavenumber for the longest-wavelength transition in the Balmer series of atomic hydrogen. Use $R_H=109677\\ \\mathrm{cm^{-1}}$.",
+    "steps": [
+      "Longest wavelength means smallest energy gap in the series.||Balmer transitions end at $n_1=2$, so the smallest gap is $n_2=3\\to2$.",
+      "$\\bar{\\nu}=R_H\\left(\\dfrac{1}{2^2}-\\dfrac{1}{3^2}\\right)=109677\\times\\dfrac{5}{36}\\approx1.52\\times10^{4}\\ \\mathrm{cm^{-1}}$."
+    ],
+    "answer": "$\\bar{\\nu}\\approx1.52\\times10^{4}\\ \\mathrm{cm^{-1}}$ ($1.52\\times10^{6}\\ \\mathrm{m^{-1}}$).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.17",
+    "tags": [
+      "Balmer series",
+      "Longest wavelength",
+      "Rydberg formula"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-026",
+    "chapter": "Structure of Atom",
+    "topic": "Bohr model",
+    "level": "Hard",
+    "prompt": "What energy in joules is required to shift the electron of a hydrogen atom from the first Bohr orbit to the fifth Bohr orbit, and what is the wavelength of light emitted when the electron returns directly to the ground state? The ground-state electron energy is $-2.18\\times10^{-11}\\ \\mathrm{erg}$. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$ and $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$.",
+    "steps": [
+      "Convert units: $-2.18\\times10^{-11}\\ \\mathrm{erg}=-2.18\\times10^{-18}\\ \\mathrm{J}$ since $1\\ \\mathrm{erg}=10^{-7}\\ \\mathrm{J}$.||$E_5=E_1/25=-8.72\\times10^{-20}\\ \\mathrm{J}$.",
+      "Energy required $=E_5-E_1=2.18\\times10^{-18}\\left(1-\\dfrac{1}{25}\\right)\\approx2.09\\times10^{-18}\\ \\mathrm{J}$.",
+      "On direct return the same energy is emitted: $\\lambda=\\dfrac{hc}{\\Delta E}\\approx\\dfrac{1.988\\times10^{-25}}{2.09\\times10^{-18}}\\approx9.5\\times10^{-8}\\ \\mathrm{m}$, in the ultraviolet."
+    ],
+    "answer": "Energy required $2.09\\times10^{-18}\\ \\mathrm{J}$; emitted wavelength about $95\\ \\mathrm{nm}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.18",
+    "tags": [
+      "Bohr transition",
+      "Unit conversion",
+      "Emission wavelength"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-027",
+    "chapter": "Structure of Atom",
+    "topic": "Bohr model",
+    "level": "Medium",
+    "prompt": "The electron energy in hydrogen is $E_n=\\dfrac{-2.18\\times10^{-18}}{n^2}\\ \\mathrm{J}$. Calculate the energy required to remove an electron completely from the $n=2$ orbit. What is the longest wavelength of light, in centimetres, that can cause this transition? Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$ and $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$.",
+    "steps": [
+      "$E_2=-2.18\\times10^{-18}/4=-5.45\\times10^{-19}\\ \\mathrm{J}$.||Removal to $E_\\infty=0$ needs $5.45\\times10^{-19}\\ \\mathrm{J}$.",
+      "Longest wavelength carries exactly this energy: $\\lambda=\\dfrac{hc}{E}\\approx\\dfrac{1.988\\times10^{-25}}{5.45\\times10^{-19}}\\approx3.65\\times10^{-7}\\ \\mathrm{m}=3.65\\times10^{-5}\\ \\mathrm{cm}$."
+    ],
+    "answer": "Energy $5.45\\times10^{-19}\\ \\mathrm{J}$; longest wavelength $3.65\\times10^{-5}\\ \\mathrm{cm}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.19",
+    "tags": [
+      "Ionisation from excited state",
+      "Threshold wavelength"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-028",
+    "chapter": "Structure of Atom",
+    "topic": "Electronic configuration",
+    "level": "Medium",
+    "prompt": "Which of the following are isoelectronic species? $\\mathrm{Na}^{+}$, $\\mathrm{K}^{+}$, $\\mathrm{Mg}^{2+}$, $\\mathrm{Ca}^{2+}$, $\\mathrm{S}^{2-}$, $\\mathrm{Ar}$. Justify by electron count.",
+    "steps": [
+      "Count electrons as $Z$ minus charge for cations and $Z$ plus charge magnitude for anions.||$\\mathrm{Na}^{+}=10$, $\\mathrm{Mg}^{2+}=10$.",
+      "$\\mathrm{K}^{+}=18$, $\\mathrm{Ca}^{2+}=18$, $\\mathrm{S}^{2-}=18$, $\\mathrm{Ar}=18$."
+    ],
+    "answer": "$\\mathrm{Na}^{+}$ and $\\mathrm{Mg}^{2+}$ are isoelectronic ($10$ electrons); $\\mathrm{K}^{+}$, $\\mathrm{Ca}^{2+}$, $\\mathrm{S}^{2-}$ and $\\mathrm{Ar}$ are isoelectronic ($18$ electrons).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.22",
+    "tags": [
+      "Isoelectronic species"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-029",
+    "chapter": "Structure of Atom",
+    "topic": "Electronic configuration",
+    "level": "Hard",
+    "prompt": "(i) Write the electronic configurations of $\\mathrm{H}^{-}$, $\\mathrm{Na}^{+}$, $\\mathrm{O}^{2-}$ and $\\mathrm{F}^{-}$. (ii) What are the atomic numbers of elements whose outermost electrons are represented by (a) $3s^1$, (b) $2p^3$, (c) $3p^5$? (iii) Which atoms are indicated by (a) $[He]\\,2s^1$, (b) $[Ne]\\,3s^23p^3$, (c) $[Ar]\\,4s^23d^1$?",
+    "steps": [
+      "(i) Adjust electron count for charge: $\\mathrm{H}^{-}=1s^2$; $\\mathrm{Na}^{+}$, $\\mathrm{O}^{2-}$ and $\\mathrm{F}^{-}$ each have $10$ electrons, $1s^22s^22p^6$.",
+      "(ii) Fill up to the stated outermost electron and count: (a) $1s^22s^22p^63s^1$, $Z=11$; (b) $1s^22s^22p^3$, $Z=7$; (c) $1s^22s^22p^63s^23p^5$, $Z=17$.",
+      "(iii) Add core electrons: (a) $2+1=3$, lithium; (b) $10+5=15$, phosphorus; (c) $18+3=21$, scandium."
+    ],
+    "answer": "(i) $\\mathrm{H}^{-}:1s^2$; $\\mathrm{Na}^{+},\\mathrm{O}^{2-},\\mathrm{F}^{-}:1s^22s^22p^6$. (ii) $Z=11,7,17$. (iii) Li, P, Sc.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.23",
+    "tags": [
+      "Ion configurations",
+      "Reverse atomic number",
+      "Noble-gas notation"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-030",
+    "chapter": "Structure of Atom",
+    "topic": "Quantum numbers",
+    "level": "Medium",
+    "prompt": "(i) An atomic orbital has $n=3$. What are the possible values of $l$ and $m_l$? (ii) List $l$ and $m_l$ for a $3d$ orbital. (iii) Which of $1p$, $2s$, $2p$, $3f$ are possible? Give reasons.",
+    "steps": [
+      "(i) $l=0,1,2$.||For $l=0$, $m_l=0$; for $l=1$, $m_l=-1,0,+1$; for $l=2$, $m_l=-2,-1,0,+1,+2$.",
+      "(ii) $3d$ means $n=3,l=2$, so $m_l=-2,-1,0,+1,+2$.",
+      "(iii) $2s$ and $2p$ are possible.||$1p$ needs $l=1$ with $n=1$, but $l\\le n-1=0$; $3f$ needs $l=3$ with $n=3$, but $l\\le2$."
+    ],
+    "answer": "(i) $l=0,1,2$ with $m_l$ as listed. (ii) $l=2$, $m_l=-2$ to $+2$. (iii) Only $2s$ and $2p$ are possible.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.28",
+    "tags": [
+      "Allowed quantum numbers",
+      "Orbital existence"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-031",
+    "chapter": "Structure of Atom",
+    "topic": "Quantum numbers",
+    "level": "Medium",
+    "prompt": "Explain, giving reasons, which of these sets of quantum numbers are not possible: (a) $n=0,l=0,m_l=0,m_s=+\\frac12$ (b) $n=1,l=0,m_l=0,m_s=-\\frac12$ (c) $n=1,l=1,m_l=0,m_s=+\\frac12$ (d) $n=2,l=1,m_l=0,m_s=-\\frac12$ (e) $n=3,l=3,m_l=-3,m_s=+\\frac12$ (f) $n=3,l=1,m_l=0,m_s=+\\frac12$.",
+    "steps": [
+      "Rules: $n\\ge1$; $0\\le l\\le n-1$; $-l\\le m_l\\le+l$; $m_s=\\pm\\frac12$.",
+      "(a) fails because $n$ cannot be $0$.||(c) fails because for $n=1$, $l$ can only be $0$.||(e) fails because for $n=3$, $l$ can be at most $2$.",
+      "(b), (d) and (f) satisfy every rule."
+    ],
+    "answer": "Not possible: (a), (c), (e). Possible: (b), (d), (f).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.30",
+    "tags": [
+      "Allowed quantum numbers",
+      "Case checking"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-032",
+    "chapter": "Structure of Atom",
+    "topic": "de Broglie wavelength",
+    "level": "Medium",
+    "prompt": "Show that the circumference of a Bohr orbit for the hydrogen atom is an integral multiple of the de Broglie wavelength associated with the electron revolving in the orbit.",
+    "steps": [
+      "Bohr quantisation: angular momentum $mvr=\\dfrac{nh}{2\\pi}$, where $n$ is a whole number.",
+      "Rearrange: $2\\pi r=n\\dfrac{h}{mv}$.||The de Broglie wavelength is $\\lambda=\\dfrac{h}{mv}$.",
+      "Hence circumference $2\\pi r=n\\lambda$, an integral multiple of $\\lambda$."
+    ],
+    "answer": "$2\\pi r=n\\lambda$, as required.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.32",
+    "tags": [
+      "Bohr quantisation",
+      "de Broglie proof"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-033",
+    "chapter": "Structure of Atom",
+    "topic": "Hydrogen spectrum",
+    "level": "Hard",
+    "prompt": "What transition in the hydrogen spectrum would have the same wavelength as the Balmer transition $n=4\\to n=2$ of the $\\mathrm{He}^{+}$ spectrum?",
+    "steps": [
+      "For hydrogen-like species $\\dfrac{1}{\\lambda}=R_HZ^2\\left(\\dfrac{1}{n_1^2}-\\dfrac{1}{n_2^2}\\right)$.||For $\\mathrm{He}^{+}$, $Z=2$: $\\dfrac{1}{\\lambda}=R_H\\times4\\left(\\dfrac14-\\dfrac1{16}\\right)=\\dfrac34R_H$.",
+      "For hydrogen, $Z=1$, so we need $\\dfrac{1}{n_1^2}-\\dfrac{1}{n_2^2}=\\dfrac34$.||$n_1=1,n_2=2$ gives $1-\\dfrac14=\\dfrac34$."
+    ],
+    "answer": "The hydrogen transition $n=2\\to n=1$ (first Lyman line) has the same wavelength.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.33",
+    "tags": [
+      "Hydrogen-like spectrum",
+      "Equal wavelength"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-034",
+    "chapter": "Structure of Atom",
+    "topic": "Rutherford model",
+    "level": "Medium",
+    "prompt": "In Rutherford's experiment, thin foils of heavy atoms such as gold or platinum are bombarded by alpha particles. If a thin foil of light atoms such as aluminium were used, what difference would be observed?",
+    "steps": [
+      "Light atoms have a nucleus of small mass and small positive charge.||Repulsion of the alpha particles would therefore be much weaker.",
+      "Very few alpha particles would deflect through large angles and almost none would rebound; most would pass with only small deflections, so the heavy charged nucleus would not be revealed clearly."
+    ],
+    "answer": "Large-angle scattering and rebound would almost disappear with a light-atom foil.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.40",
+    "tags": [
+      "Rutherford scattering",
+      "Reasoning"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-035",
+    "chapter": "Structure of Atom",
+    "topic": "Atomic number and mass number",
+    "level": "Medium",
+    "prompt": "Symbols ${}^{79}_{35}\\mathrm{Br}$ and ${}^{79}\\mathrm{Br}$ can be written, whereas ${}^{35}_{79}\\mathrm{Br}$ and ${}^{35}\\mathrm{Br}$ are not acceptable. Explain briefly.",
+    "steps": [
+      "In ${}^{A}_{Z}\\mathrm{X}$, the superscript is mass number and subscript is atomic number.||Bromine always has $Z=35$, already fixed by the symbol Br, so the subscript may be omitted.",
+      "${}^{35}_{79}\\mathrm{Br}$ would claim $Z=79$, which is gold, not bromine.||${}^{35}\\mathrm{Br}$ would claim mass number $35$, not the stated isotope."
+    ],
+    "answer": "Only ${}^{79}_{35}\\mathrm{Br}$ and ${}^{79}\\mathrm{Br}$ correctly state $A=79$ for bromine ($Z=35$).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.41",
+    "tags": [
+      "Nuclide notation"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-036",
+    "chapter": "Structure of Atom",
+    "topic": "Atomic number and mass number",
+    "level": "Hard",
+    "prompt": "An ion with mass number $56$ contains $3$ units of positive charge and $30.4\\%$ more neutrons than electrons. Assign the symbol to this ion.",
+    "steps": [
+      "Let protons $=x$. Charge $3+$ means electrons $=x-3$.||Neutrons $=1.304(x-3)$.",
+      "Mass number: $x+1.304(x-3)=56$, so $2.304x=59.912$ and $x\\approx26$.||$Z=26$ is iron; electrons $23$, neutrons $30$.",
+      "Check: $30$ is about $30.4\\%$ more than $23$, and $26+30=56$."
+    ],
+    "answer": "${}^{56}_{26}\\mathrm{Fe}^{3+}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.44",
+    "tags": [
+      "Percentage neutrons",
+      "Ion symbol"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-037",
+    "chapter": "Structure of Atom",
+    "topic": "Photon energy",
+    "level": "Medium",
+    "prompt": "A nitrogen laser produces radiation at wavelength $337.1\\ \\mathrm{nm}$. If the number of photons emitted per second is $5.6\\times10^{24}$, calculate the power of this laser. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$ and $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$.",
+    "steps": [
+      "One photon: $E=\\dfrac{hc}{\\lambda}=\\dfrac{(6.626\\times10^{-34})(3.0\\times10^{8})}{337.1\\times10^{-9}}\\approx5.90\\times10^{-19}\\ \\mathrm{J}$.",
+      "Power is energy per second: $P=(5.6\\times10^{24})(5.90\\times10^{-19})\\approx3.3\\times10^{6}\\ \\mathrm{W}$."
+    ],
+    "answer": "Power about $3.3\\times10^{6}\\ \\mathrm{W}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.46 (photon count read as per second, as power requires)",
+    "tags": [
+      "Laser power",
+      "Photon counting"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-038",
+    "chapter": "Structure of Atom",
+    "topic": "Photon energy",
+    "level": "Hard",
+    "prompt": "The longest-wavelength doublet absorption transition is observed at $589\\ \\mathrm{nm}$ and $589.6\\ \\mathrm{nm}$. Calculate the frequency of each transition and the energy difference between the two excited states. Use $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$ and $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$.",
+    "steps": [
+      "$\\nu_1=\\dfrac{c}{589\\times10^{-9}}\\approx5.093\\times10^{14}\\ \\mathrm{s^{-1}}$.||$\\nu_2=\\dfrac{c}{589.6\\times10^{-9}}\\approx5.088\\times10^{14}\\ \\mathrm{s^{-1}}$.",
+      "Difference $\\Delta\\nu\\approx5.2\\times10^{11}\\ \\mathrm{s^{-1}}$.||$\\Delta E=h\\Delta\\nu\\approx(6.626\\times10^{-34})(5.2\\times10^{11})\\approx3.4\\times10^{-22}\\ \\mathrm{J}$."
+    ],
+    "answer": "$\\nu_1\\approx5.093\\times10^{14}\\ \\mathrm{s^{-1}}$, $\\nu_2\\approx5.088\\times10^{14}\\ \\mathrm{s^{-1}}$; energy difference about $3.4\\times10^{-22}\\ \\mathrm{J}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.50",
+    "tags": [
+      "Doublet transition",
+      "Energy difference"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-039",
+    "chapter": "Structure of Atom",
+    "topic": "Photoelectric effect",
+    "level": "Hard",
+    "prompt": "The work function for caesium is $1.9\\ \\mathrm{eV}$. Calculate (a) the threshold wavelength and (b) the threshold frequency. If caesium is irradiated with wavelength $500\\ \\mathrm{nm}$, calculate the kinetic energy and velocity of the ejected photoelectron. Use $1\\ \\mathrm{eV}=1.602\\times10^{-19}\\ \\mathrm{J}$, $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$, $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$, $m_e=9.11\\times10^{-31}\\ \\mathrm{kg}$.",
+    "steps": [
+      "$W_0=1.9\\times1.602\\times10^{-19}=3.04\\times10^{-19}\\ \\mathrm{J}$.",
+      "(a) $\\lambda_0=\\dfrac{hc}{W_0}\\approx\\dfrac{1.988\\times10^{-25}}{3.04\\times10^{-19}}\\approx6.53\\times10^{-7}\\ \\mathrm{m}=653\\ \\mathrm{nm}$.||(b) $\\nu_0=\\dfrac{W_0}{h}\\approx4.59\\times10^{14}\\ \\mathrm{s^{-1}}$.",
+      "At $500\\ \\mathrm{nm}$, photon energy $=\\dfrac{hc}{\\lambda}\\approx3.98\\times10^{-19}\\ \\mathrm{J}$, so $KE\\approx3.98\\times10^{-19}-3.04\\times10^{-19}=9.3\\times10^{-20}\\ \\mathrm{J}$.",
+      "$v=\\sqrt{\\dfrac{2KE}{m_e}}\\approx\\sqrt{\\dfrac{2(9.3\\times10^{-20})}{9.11\\times10^{-31}}}\\approx4.5\\times10^{5}\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "(a) $653\\ \\mathrm{nm}$. (b) $4.59\\times10^{14}\\ \\mathrm{s^{-1}}$. At $500\\ \\mathrm{nm}$: $KE\\approx9.3\\times10^{-20}\\ \\mathrm{J}$, $v\\approx4.5\\times10^{5}\\ \\mathrm{m\\,s^{-1}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.51",
+    "tags": [
+      "Work function",
+      "Threshold",
+      "Photoelectron velocity"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-040",
+    "chapter": "Structure of Atom",
+    "topic": "Photoelectric effect",
+    "level": "Hard",
+    "prompt": "Sodium metal is irradiated at wavelengths $500$, $450$ and $400\\ \\mathrm{nm}$, giving photoelectron velocities $2.55\\times10^{5}$, $4.35\\times10^{5}$ and $5.35\\times10^{5}\\ \\mathrm{m\\,s^{-1}}$ respectively. Using the $500\\ \\mathrm{nm}$ and $400\\ \\mathrm{nm}$ results, calculate (a) Planck's constant and (b) the threshold wavelength. Use $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$ and $m_e=9.11\\times10^{-31}\\ \\mathrm{kg}$.",
+    "steps": [
+      "Einstein equation: $\\dfrac{hc}{\\lambda}=W_0+\\frac12m_ev^2$.||Subtracting the two wavelengths removes $W_0$: $hc\\left(\\dfrac{1}{400\\times10^{-9}}-\\dfrac{1}{500\\times10^{-9}}\\right)=\\frac12m_e\\left[(5.35\\times10^{5})^2-(2.55\\times10^{5})^2\\right]$.",
+      "Right side $\\approx1.01\\times10^{-19}\\ \\mathrm{J}$ and the bracket times $c$ is $1.5\\times10^{14}\\ \\mathrm{s^{-1}}$, giving $h\\approx6.7\\times10^{-34}\\ \\mathrm{J\\,s}$, close to the accepted value given the rounded data.",
+      "Then $W_0=\\dfrac{hc}{500\\times10^{-9}}-\\frac12m_e(2.55\\times10^{5})^2\\approx3.73\\times10^{-19}\\ \\mathrm{J}$.||$\\lambda_0=\\dfrac{hc}{W_0}\\approx5.4\\times10^{-7}\\ \\mathrm{m}$."
+    ],
+    "answer": "(a) $h\\approx6.7\\times10^{-34}\\ \\mathrm{J\\,s}$. (b) Threshold wavelength about $540\\ \\mathrm{nm}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.52 (velocities stated in m/s; 450 nm point is inconsistent with the other two at this rounding)",
+    "tags": [
+      "Determining Planck constant",
+      "Threshold wavelength"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-041",
+    "chapter": "Structure of Atom",
+    "topic": "Photoelectric effect",
+    "level": "Medium",
+    "prompt": "Ejection of a photoelectron from silver can be stopped by applying $0.35\\ \\mathrm{V}$ when radiation of $256.7\\ \\mathrm{nm}$ is used. Calculate the work function for silver. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$, $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$, $1\\ \\mathrm{eV}=1.602\\times10^{-19}\\ \\mathrm{J}$.",
+    "steps": [
+      "Photon energy $E=\\dfrac{hc}{\\lambda}=\\dfrac{1.988\\times10^{-25}}{256.7\\times10^{-9}}\\approx7.74\\times10^{-19}\\ \\mathrm{J}=4.83\\ \\mathrm{eV}$.",
+      "Stopping potential $0.35\\ \\mathrm{V}$ means maximum kinetic energy is $0.35\\ \\mathrm{eV}$.||$W_0=E-KE_{\\max}=4.83-0.35=4.48\\ \\mathrm{eV}$."
+    ],
+    "answer": "Work function about $4.48\\ \\mathrm{eV}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.53",
+    "tags": [
+      "Stopping potential",
+      "Work function"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-042",
+    "chapter": "Structure of Atom",
+    "topic": "Photoelectric effect",
+    "level": "Hard",
+    "prompt": "A photon of wavelength $150\\ \\mathrm{pm}$ strikes an atom and an inner bound electron is ejected with velocity $1.5\\times10^{7}\\ \\mathrm{m\\,s^{-1}}$. Calculate the energy with which the electron was bound to the nucleus. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$, $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$, $m_e=9.11\\times10^{-31}\\ \\mathrm{kg}$.",
+    "steps": [
+      "Photon energy $E=\\dfrac{hc}{\\lambda}=\\dfrac{1.988\\times10^{-25}}{150\\times10^{-12}}\\approx1.325\\times10^{-15}\\ \\mathrm{J}$.",
+      "Electron kinetic energy $=\\frac12m_ev^2=\\frac12(9.11\\times10^{-31})(1.5\\times10^{7})^2\\approx1.02\\times10^{-16}\\ \\mathrm{J}$.",
+      "Energy balance: binding energy $=E-KE\\approx1.325\\times10^{-15}-0.102\\times10^{-15}\\approx1.22\\times10^{-15}\\ \\mathrm{J}$."
+    ],
+    "answer": "Binding energy about $1.22\\times10^{-15}\\ \\mathrm{J}$ per electron.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.54",
+    "tags": [
+      "Binding energy",
+      "Energy balance"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-043",
+    "chapter": "Structure of Atom",
+    "topic": "Hydrogen spectrum",
+    "level": "Hard",
+    "prompt": "Emission transitions in the Paschen series end at $n=3$ and start from orbit $n$, with frequency $\\nu=3.29\\times10^{15}\\left(\\dfrac{1}{3^2}-\\dfrac{1}{n^2}\\right)\\ \\mathrm{Hz}$. Calculate $n$ if the transition is observed at $1285\\ \\mathrm{nm}$, and name the spectral region. Use $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$.",
+    "steps": [
+      "Observed frequency $\\nu=\\dfrac{c}{\\lambda}=\\dfrac{3.0\\times10^{8}}{1285\\times10^{-9}}\\approx2.33\\times10^{14}\\ \\mathrm{Hz}$.",
+      "So $\\dfrac19-\\dfrac{1}{n^2}=\\dfrac{2.33\\times10^{14}}{3.29\\times10^{15}}\\approx0.0710$, giving $\\dfrac{1}{n^2}\\approx0.0401$ and $n^2\\approx25$.",
+      "$1285\\ \\mathrm{nm}$ lies in the infrared, as Paschen lines do."
+    ],
+    "answer": "$n=5$; infrared region.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.55",
+    "tags": [
+      "Paschen series",
+      "Finding upper level"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-044",
+    "chapter": "Structure of Atom",
+    "topic": "Hydrogen spectrum",
+    "level": "Hard",
+    "prompt": "Calculate the wavelength of an emission transition that starts from the orbit of radius $1.3225\\ \\mathrm{nm}$ and ends at the orbit of radius $211.6\\ \\mathrm{pm}$ in hydrogen. Name the series and the spectral region. Use $R_H=1.097\\times10^{7}\\ \\mathrm{m^{-1}}$.",
+    "steps": [
+      "Bohr radius $r_n=52.9n^2\\ \\mathrm{pm}$.||Start: $1322.5=52.9n^2$ gives $n=5$. End: $211.6=52.9n^2$ gives $n=2$.",
+      "$\\dfrac1\\lambda=R_H\\left(\\dfrac{1}{2^2}-\\dfrac{1}{5^2}\\right)=1.097\\times10^{7}\\times0.21\\approx2.30\\times10^{6}\\ \\mathrm{m^{-1}}$, so $\\lambda\\approx4.34\\times10^{-7}\\ \\mathrm{m}$.",
+      "Ending at $n=2$ makes it a Balmer line, in the visible region."
+    ],
+    "answer": "$\\lambda\\approx434\\ \\mathrm{nm}$; Balmer series, visible region.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.56",
+    "tags": [
+      "Radius to quantum number",
+      "Balmer series"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-045",
+    "chapter": "Structure of Atom",
+    "topic": "Uncertainty principle",
+    "level": "Hard",
+    "prompt": "If the position of an electron is measured within an accuracy of $\\pm0.002\\ \\mathrm{nm}$, calculate the uncertainty in its momentum. Suppose the momentum of the electron is $\\dfrac{h}{4\\pi\\times0.05\\ \\mathrm{nm}}$; is there any problem in defining this value? Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$.",
+    "steps": [
+      "$\\Delta x=0.002\\ \\mathrm{nm}=2\\times10^{-12}\\ \\mathrm{m}$.||$\\Delta p\\ge\\dfrac{h}{4\\pi\\Delta x}=\\dfrac{6.626\\times10^{-34}}{4\\pi(2\\times10^{-12})}\\approx2.64\\times10^{-23}\\ \\mathrm{kg\\,m\\,s^{-1}}$.",
+      "Stated momentum $p=\\dfrac{h}{4\\pi(0.05\\times10^{-9})}\\approx1.05\\times10^{-24}\\ \\mathrm{kg\\,m\\,s^{-1}}$.",
+      "The uncertainty is about $25$ times larger than the momentum itself, so the momentum value cannot be meaningfully defined."
+    ],
+    "answer": "$\\Delta p\\approx2.64\\times10^{-23}\\ \\mathrm{kg\\,m\\,s^{-1}}$; yes, there is a problem because $\\Delta p$ far exceeds $p\\approx1.05\\times10^{-24}\\ \\mathrm{kg\\,m\\,s^{-1}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.61",
+    "tags": [
+      "Heisenberg uncertainty",
+      "Interpretation"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-046",
+    "chapter": "Structure of Atom",
+    "topic": "Orbital energies",
+    "level": "Hard",
+    "prompt": "Six electrons have quantum numbers: (1) $n=4,l=2,m_l=-2,m_s=-\\frac12$ (2) $n=3,l=2,m_l=1,m_s=+\\frac12$ (3) $n=4,l=1,m_l=0,m_s=+\\frac12$ (4) $n=3,l=2,m_l=-2,m_s=-\\frac12$ (5) $n=3,l=1,m_l=-1,m_s=+\\frac12$ (6) $n=4,l=1,m_l=0,m_s=+\\frac12$. Arrange them in order of increasing energy, noting any equal energies.",
+    "steps": [
+      "Identify orbitals: (1) $4d$, (2) $3d$, (3) $4p$, (4) $3d$, (5) $3p$, (6) $4p$.||$m_l$ and $m_s$ do not change orbital energy in an isolated atom.",
+      "Use $n+l$: $3p$ has $4$; $3d$ and $4p$ have $5$, with lower $n$ ($3d$) lower in energy; $4d$ has $6$.",
+      "Order: (5) $<$ (2) $=$ (4) $<$ (3) $=$ (6) $<$ (1)."
+    ],
+    "answer": "Increasing energy: $5<2=4<3=6<1$; electrons $2,4$ are degenerate and electrons $3,6$ are degenerate.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.62",
+    "tags": [
+      "n+l rule",
+      "Degenerate orbitals",
+      "Quantum number sets"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-047",
+    "chapter": "Structure of Atom",
+    "topic": "Effective nuclear charge",
+    "level": "Medium",
+    "prompt": "(i) Among each pair, which orbital experiences the larger effective nuclear charge: $2s$ and $3s$; $4d$ and $4f$; $3d$ and $3p$? (ii) The unpaired electrons in Al and Si are in $3p$ orbitals; which experiences more effective nuclear charge? Explain.",
+    "steps": [
+      "(i) Closer, more penetrating orbitals feel larger $Z_{\\text{eff}}$: $2s$ over $3s$ (smaller $n$); $4d$ over $4f$ ($d$ penetrates more than $f$); $3p$ over $3d$ ($p$ penetrates more than $d$).",
+      "(ii) Si has $Z=14$ against Al $Z=13$, with similar shielding of the $3p$ electron.||The silicon $3p$ electron feels the larger effective nuclear charge."
+    ],
+    "answer": "(i) $2s$, $4d$ and $3p$ respectively. (ii) The $3p$ electron of silicon.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercises 2.64 and 2.65 (combined)",
+    "tags": [
+      "Effective nuclear charge",
+      "Penetration and shielding"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-048",
+    "chapter": "Structure of Atom",
+    "topic": "Electronic configuration",
+    "level": "Medium",
+    "prompt": "Indicate the number of unpaired electrons in (a) P, (b) Si, (c) Cr, (d) Fe and (e) Kr. Give the relevant configurations.",
+    "steps": [
+      "(a) P: $[Ne]\\,3s^23p^3$ — three singly occupied $3p$ orbitals, $3$ unpaired.||(b) Si: $[Ne]\\,3s^23p^2$ — $2$ unpaired by Hund's rule.",
+      "(c) Cr: $[Ar]\\,3d^54s^1$ — five unpaired $3d$ plus one $4s$, total $6$.||(d) Fe: $[Ar]\\,3d^64s^2$ — one $3d$ pair and four singly occupied, total $4$.",
+      "(e) Kr: $[Ar]\\,3d^{10}4s^24p^6$ — all paired, $0$ unpaired."
+    ],
+    "answer": "P: $3$; Si: $2$; Cr: $6$; Fe: $4$; Kr: $0$ unpaired electrons.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 2.66",
+    "tags": [
+      "Unpaired electrons",
+      "Hund rule",
+      "Aufbau exception"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-049",
+    "chapter": "Structure of Atom",
+    "topic": "de Broglie wavelength",
+    "level": "Medium",
+    "prompt": "Calculate the mass of a photon with wavelength $3.6\\ \\text{\\AA}$. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$ and $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$, and state what this mass means.",
+    "steps": [
+      "A photon has momentum $p=\\dfrac{h}{\\lambda}$ and moves at $c$, so its equivalent mass is $m=\\dfrac{p}{c}=\\dfrac{h}{\\lambda c}$.",
+      "$m=\\dfrac{6.626\\times10^{-34}}{(3.6\\times10^{-10})(3.0\\times10^{8})}\\approx6.14\\times10^{-33}\\ \\mathrm{kg}$.",
+      "This is a momentum-equivalent mass; a photon has zero rest mass."
+    ],
+    "answer": "Equivalent mass about $6.14\\times10^{-33}\\ \\mathrm{kg}$; rest mass is zero.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 2.14 (printed exponent in some editions is a slip; arithmetic gives $10^{-33}$)",
+    "tags": [
+      "Photon momentum",
+      "Equivalent mass"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-050",
+    "chapter": "Structure of Atom",
+    "topic": "Isotopes",
+    "level": "Medium",
+    "prompt": "Chlorine exists as ${}^{35}\\mathrm{Cl}$ and ${}^{37}\\mathrm{Cl}$ but its atomic mass is $35.5$. Find the approximate ratio of ${}^{37}\\mathrm{Cl}$ to ${}^{35}\\mathrm{Cl}$ atoms.",
+    "steps": [
+      "Let fraction of ${}^{37}\\mathrm{Cl}$ be $x$; fraction of ${}^{35}\\mathrm{Cl}$ is $1-x$.||Average mass: $37x+35(1-x)=35.5$.",
+      "$35+2x=35.5$, so $x=0.25$ and $1-x=0.75$."
+    ],
+    "answer": "Ratio ${}^{37}\\mathrm{Cl}:{}^{35}\\mathrm{Cl}\\approx1:3$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Multiple Choice Type-I Q13 (restated without options)",
+    "tags": [
+      "Isotope abundance",
+      "Weighted average"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-051",
+    "chapter": "Structure of Atom",
+    "topic": "Electronic configuration",
+    "level": "Medium",
+    "prompt": "Among the pairs $\\mathrm{Cr}^{3+}$/$\\mathrm{Fe}^{3+}$, $\\mathrm{Fe}^{3+}$/$\\mathrm{Mn}^{2+}$, $\\mathrm{Fe}^{3+}$/$\\mathrm{Co}^{3+}$ and $\\mathrm{Sc}^{3+}$/$\\mathrm{Cr}^{3+}$, which pair of ions has the same electronic configuration? Justify each count.",
+    "steps": [
+      "Count $d$ electrons after removing $4s$ electrons first: $\\mathrm{Cr}^{3+}$ is $3d^3$, $\\mathrm{Fe}^{3+}$ is $3d^5$, $\\mathrm{Mn}^{2+}$ is $3d^5$, $\\mathrm{Co}^{3+}$ is $3d^6$, $\\mathrm{Sc}^{3+}$ is $3d^0$ (argon core).",
+      "Only $\\mathrm{Fe}^{3+}$ and $\\mathrm{Mn}^{2+}$ match, both $[Ar]\\,3d^5$."
+    ],
+    "answer": "$\\mathrm{Fe}^{3+}$ and $\\mathrm{Mn}^{2+}$, both $[Ar]\\,3d^5$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Multiple Choice Type-I Q14 (restated without options)",
+    "tags": [
+      "Ion configurations",
+      "d electrons"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-052",
+    "chapter": "Structure of Atom",
+    "topic": "Quantum numbers",
+    "level": "Hard",
+    "prompt": "Identify which pairs of electrons are in degenerate orbitals: (i) $(n=3,l=2,m_l=-2,m_s=-\\frac12)$ and $(n=3,l=2,m_l=-1,m_s=-\\frac12)$; (ii) $(n=3,l=1,m_l=1,m_s=+\\frac12)$ and $(n=3,l=2,m_l=1,m_s=+\\frac12)$; (iii) $(n=4,l=1,m_l=1,m_s=+\\frac12)$ and $(n=3,l=2,m_l=1,m_s=+\\frac12)$; (iv) $(n=3,l=2,m_l=+2,m_s=-\\frac12)$ and $(n=3,l=2,m_l=+2,m_s=+\\frac12)$. Explain the criterion.",
+    "steps": [
+      "In a multi-electron atom orbital energy depends on $n$ and $l$; degenerate orbitals share the same $n$ and $l$ (same subshell), differing at most in $m_l$.",
+      "(i) Both $3d$ with different $m_l$: degenerate.||(ii) $3p$ versus $3d$: not degenerate.||(iii) $4p$ versus $3d$: not degenerate.",
+      "(iv) Both electrons are in the same $3d$ orbital (same $n,l,m_l$, opposite spins), so they trivially have the same orbital energy."
+    ],
+    "answer": "Pairs (i) and (iv) have the same orbital energy; (ii) and (iii) do not.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Multiple Choice Type-II Q2 (restated without options)",
+    "tags": [
+      "Degenerate orbitals",
+      "Quantum number sets"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-053",
+    "chapter": "Structure of Atom",
+    "topic": "Electronic configuration",
+    "level": "Medium",
+    "prompt": "A nickel atom ($Z=28$) loses two electrons to form $\\mathrm{Ni}^{2+}$. From which orbital are the electrons lost? Explain why the $3d$ electrons are not removed first.",
+    "steps": [
+      "Ni is $[Ar]\\,3d^84s^2$.||On ionisation, electrons are removed from the outermost shell, highest $n$, first.",
+      "Both electrons come from $4s$, giving $\\mathrm{Ni}^{2+}$ as $[Ar]\\,3d^8$, even though $4s$ filled before $3d$."
+    ],
+    "answer": "Both electrons are lost from the $4s$ orbital; $\\mathrm{Ni}^{2+}$ is $[Ar]\\,3d^8$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q3",
+    "tags": [
+      "Ionisation order",
+      "Transition metal ions"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-054",
+    "chapter": "Structure of Atom",
+    "topic": "Orbital energies",
+    "level": "Hard",
+    "prompt": "Using the $(n+l)$ rule, arrange in increasing order of energy: (a) $1s,2s,3s,2p$ (b) $4s,3s,3p,4d$ (c) $5p,4d,5d,4f,6s$ (d) $5f,6d,7s,7p$. Also state which of $4d,4f,5s,5p$ has lowest energy and which of $5p,5d,5f,6s,6p$ has highest energy.",
+    "steps": [
+      "Compute $n+l$; lower sum means lower energy, and for equal sums lower $n$ is lower.||(a) $1s(1)<2s(2)<2p(3)=3s(3)$, with $2p$ before $3s$: $1s<2s<2p<3s$.",
+      "(b) $3s(3)<3p(4)=4s(4)<4d(6)$, with $3p$ before $4s$: $3s<3p<4s<4d$.",
+      "(c) $4d(6)=5p(6)=6s(6)<4f(7)=5d(7)$; within equal sums order by $n$: $4d<5p<6s<4f<5d$.",
+      "(d) $7s(7)<5f(8)=6d(8)=7p(8)$; order by $n$ in the tie: $7s<5f<6d<7p$.",
+      "Lowest among $4d(6),4f(7),5s(5),5p(6)$ is $5s$.||Highest among $5p(6),5d(7),6s(6),5f(8),6p(7)$ is $5f$."
+    ],
+    "answer": "(a) $1s<2s<2p<3s$ (b) $3s<3p<4s<4d$ (c) $4d<5p<6s<4f<5d$ (d) $7s<5f<6d<7p$. Lowest: $5s$; highest: $5f$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q6",
+    "tags": [
+      "n+l rule",
+      "Orbital ordering"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-055",
+    "chapter": "Structure of Atom",
+    "topic": "Electromagnetic radiation",
+    "level": "Medium",
+    "prompt": "Wavelengths of radiations are: A $=300\\ \\mathrm{nm}$, B $=300\\ \\mu\\mathrm{m}$, C $=3\\ \\mathrm{nm}$, D $=30\\ \\text{\\AA}$. Arrange them in increasing order of energy.",
+    "steps": [
+      "Convert to metres: A $=3.0\\times10^{-7}\\ \\mathrm{m}$, B $=3.0\\times10^{-4}\\ \\mathrm{m}$, C $=3.0\\times10^{-9}\\ \\mathrm{m}$, D $=30\\times10^{-10}=3.0\\times10^{-9}\\ \\mathrm{m}$.",
+      "Photon energy $E=hc/\\lambda$ increases as wavelength decreases.||Note C and D have equal wavelength.",
+      "Order: B (longest) $<$ A $<$ C $=$ D (shortest)."
+    ],
+    "answer": "Increasing energy: B $<$ A $<$ C $=$ D.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q9",
+    "tags": [
+      "Photon energy ordering",
+      "Unit conversion"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-056",
+    "chapter": "Structure of Atom",
+    "topic": "de Broglie wavelength",
+    "level": "Medium",
+    "prompt": "A cricket ball of mass $100\\ \\mathrm{g}$ is thrown at $100\\ \\mathrm{km\\,h^{-1}}$. Calculate its de Broglie wavelength and explain why it does not show wave nature. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$.",
+    "steps": [
+      "Convert: $m=0.100\\ \\mathrm{kg}$, $v=100\\times\\dfrac{1000}{3600}\\approx27.8\\ \\mathrm{m\\,s^{-1}}$.",
+      "$\\lambda=\\dfrac{h}{mv}=\\dfrac{6.626\\times10^{-34}}{(0.100)(27.8)}\\approx2.4\\times10^{-34}\\ \\mathrm{m}$.",
+      "This wavelength is far smaller than any slit, obstacle or measuring scale, so diffraction and wave behaviour are unobservable for the ball."
+    ],
+    "answer": "$\\lambda\\approx2.4\\times10^{-34}\\ \\mathrm{m}$; too small to detect, so no observable wave nature.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q12",
+    "tags": [
+      "de Broglie",
+      "Macroscopic object"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-057",
+    "chapter": "Structure of Atom",
+    "topic": "Atomic spectra",
+    "level": "Medium",
+    "prompt": "What is the experimental evidence in support of the idea that electronic energies in an atom are quantised?",
+    "steps": [
+      "Excited hydrogen emits light only at discrete wavelengths, forming a line spectrum rather than a continuous band.||Each line corresponds to a definite photon energy $E=h\\nu$.",
+      "If electron energies were continuous, all photon energies would appear.||Discrete lines therefore imply discrete allowed energy levels, with emission or absorption only for jumps between them."
+    ],
+    "answer": "Discrete line spectra of atoms show only definite energy differences occur, so electronic energies are quantised.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q13",
+    "tags": [
+      "Quantised energy",
+      "Line spectrum evidence"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-058",
+    "chapter": "Structure of Atom",
+    "topic": "de Broglie wavelength",
+    "level": "Medium",
+    "prompt": "Out of an electron and a proton, which must have the higher velocity to produce matter waves of the same wavelength? Explain.",
+    "steps": [
+      "Same wavelength means same momentum, since $\\lambda=\\dfrac{h}{mv}$ gives $mv=\\dfrac{h}{\\lambda}$ for both.",
+      "Velocity is therefore inversely proportional to mass: $v\\propto1/m$.||The electron is about $1836$ times lighter than the proton, so it needs about $1836$ times the velocity."
+    ],
+    "answer": "The electron needs the higher velocity, by roughly the proton-to-electron mass ratio.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q14",
+    "tags": [
+      "de Broglie",
+      "Mass-velocity relation"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-059",
+    "chapter": "Structure of Atom",
+    "topic": "Orbital energies",
+    "level": "Hard",
+    "prompt": "Hydrogen has one electron, so electron-electron repulsion is absent. In multi-electron atoms this repulsion is significant. How does it affect the energy of electrons in orbitals of the same principal quantum number?",
+    "steps": [
+      "In hydrogen, orbital energy depends only on $n$, so $3s,3p,3d$ are degenerate.||In multi-electron atoms, shielding and penetration differ by subshell.",
+      "$s$ orbitals penetrate closest to the nucleus and are shielded least, then $p$, then $d$, then $f$.||Hence for the same $n$, energy increases as $s<p<d<f$, and degeneracy is removed."
+    ],
+    "answer": "Same-$n$ subshells split in energy in multi-electron atoms: $E_{ns}<E_{np}<E_{nd}<E_{nf}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q20",
+    "tags": [
+      "Shielding",
+      "Subshell splitting"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-060",
+    "chapter": "Structure of Atom",
+    "topic": "Photoelectric effect",
+    "level": "Hard",
+    "prompt": "What is the photoelectric effect? State the results of photoelectric experiments that could not be explained by classical physics, and explain the effect using quantum theory of electromagnetic radiation.",
+    "steps": [
+      "Photoelectric effect is ejection of electrons from a metal surface by light of suitable frequency.||Classically, energy depends on intensity, so any frequency should eventually eject electrons given enough intensity or time.",
+      "Observed instead: no emission below a threshold frequency however intense the light; emission is instantaneous above threshold; kinetic energy increases with frequency, not intensity; number of electrons increases with intensity.",
+      "Quantum theory: light arrives as photons of energy $h\\nu$, one photon giving its energy to one electron.||$h\\nu=W_0+KE$ explains threshold ($h\\nu_0=W_0$), instant emission, and $KE$ rising with $\\nu$."
+    ],
+    "answer": "Threshold, instant emission and frequency-dependent kinetic energy are explained by photons with $h\\nu=W_0+KE$, not by classical waves.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q1",
+    "tags": [
+      "Photoelectric effect",
+      "Classical failure",
+      "Quantum theory"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-061",
+    "chapter": "Structure of Atom",
+    "topic": "Photoelectric effect",
+    "level": "Hard",
+    "prompt": "When a photon of frequency $1.0\\times10^{15}\\ \\mathrm{s^{-1}}$ hits a metal surface, an electron with kinetic energy $1.988\\times10^{-19}\\ \\mathrm{J}$ is emitted. Calculate the threshold frequency of the metal. Show that an electron will not be emitted if a photon of wavelength $600\\ \\mathrm{nm}$ hits the surface. Use $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$ and $c=3.0\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$.",
+    "steps": [
+      "$KE=h(\\nu-\\nu_0)$, so $\\nu_0=\\nu-\\dfrac{KE}{h}=1.0\\times10^{15}-\\dfrac{1.988\\times10^{-19}}{6.626\\times10^{-34}}\\approx1.0\\times10^{15}-3.0\\times10^{14}=7.0\\times10^{14}\\ \\mathrm{s^{-1}}$.",
+      "A $600\\ \\mathrm{nm}$ photon has frequency $\\dfrac{c}{\\lambda}=\\dfrac{3.0\\times10^{8}}{600\\times10^{-9}}=5.0\\times10^{14}\\ \\mathrm{s^{-1}}$, below threshold.||Its energy $3.31\\times10^{-19}\\ \\mathrm{J}$ is less than $W_0=h\\nu_0\\approx4.64\\times10^{-19}\\ \\mathrm{J}$."
+    ],
+    "answer": "Threshold frequency $7.0\\times10^{14}\\ \\mathrm{s^{-1}}$; $600\\ \\mathrm{nm}$ light is below threshold, so no electron is emitted.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q2",
+    "tags": [
+      "Threshold frequency",
+      "Photoelectric effect"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-062",
+    "chapter": "Structure of Atom",
+    "topic": "Hydrogen spectrum",
+    "level": "Hard",
+    "prompt": "Excited hydrogen atoms emit radiation of discrete frequencies given by $\\bar{\\nu}=109677\\left(\\dfrac{1}{n_1^2}-\\dfrac{1}{n_2^2}\\right)\\ \\mathrm{cm^{-1}}$ with $n_2>n_1$. Which points of Bohr's model lead to this formula? Derive it, describing each step and term.",
+    "steps": [
+      "Bohr points: electrons occupy stationary orbits of definite energy $E_n=-2.18\\times10^{-18}/n^2\\ \\mathrm{J}$ for hydrogen; radiation is emitted or absorbed only in a jump between orbits, with photon energy equal to the energy difference.",
+      "For emission $n_2\\to n_1$, $\\Delta E=E_{n_2}-E_{n_1}$ in magnitude $=2.18\\times10^{-18}\\left(\\dfrac{1}{n_1^2}-\\dfrac{1}{n_2^2}\\right)\\ \\mathrm{J}$.",
+      "Photon energy $\\Delta E=hc\\bar{\\nu}$, so $\\bar{\\nu}=\\dfrac{2.18\\times10^{-18}}{hc}\\left(\\dfrac{1}{n_1^2}-\\dfrac{1}{n_2^2}\\right)$.||With $h=6.626\\times10^{-34}\\ \\mathrm{J\\,s}$ and $c=3.0\\times10^{10}\\ \\mathrm{cm\\,s^{-1}}$, the constant is about $109677\\ \\mathrm{cm^{-1}}$, the Rydberg constant.",
+      "Here $\\bar{\\nu}$ is wavenumber, $n_1$ the lower level fixing the series, and $n_2$ the upper level."
+    ],
+    "answer": "Stationary states plus jump condition $\\Delta E=hc\\bar{\\nu}$ give the Rydberg formula with constant $109677\\ \\mathrm{cm^{-1}}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q3",
+    "tags": [
+      "Rydberg derivation",
+      "Bohr postulates"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-063",
+    "chapter": "Structure of Atom",
+    "topic": "Quantum mechanical model",
+    "level": "Hard",
+    "prompt": "Why was a change in Bohr's model of the atom required? Due to which developments was the concept of an electron moving in an orbit replaced by the probability of finding an electron in an orbital? Name the changed model.",
+    "steps": [
+      "Bohr's model failed for multi-electron atoms, fine structure of spectral lines, and splitting in magnetic (Zeeman) and electric (Stark) fields, and gave no account of molecular shapes.",
+      "de Broglie's dual nature of matter and Heisenberg's uncertainty principle showed an electron cannot have a definite path with exact position and momentum together.||A fixed circular orbit is therefore untenable.",
+      "Schrodinger's quantum mechanical model replaces orbits with orbitals: wave functions whose square gives probability density of finding the electron."
+    ],
+    "answer": "Failures of Bohr's model plus de Broglie duality and Heisenberg uncertainty led to the quantum mechanical (wave mechanical) model of orbitals.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q5",
+    "tags": [
+      "Bohr limitations",
+      "Quantum mechanical model"
+    ]
+  },
+  {
+    "id": "chem-structure-of-atom-064",
+    "chapter": "Structure of Atom",
+    "topic": "Isotopes",
+    "level": "Medium",
+    "prompt": "All isotopes of an element show the same chemical behaviour. Explain why, and state why their physical properties can still differ slightly.",
+    "steps": [
+      "Isotopes have the same atomic number, hence the same number of electrons and the same electronic configuration in the neutral atom.||Chemical behaviour is governed by electrons, especially valence electrons.",
+      "They differ in neutron number and mass, so mass-dependent physical properties such as density and diffusion rate can differ slightly."
+    ],
+    "answer": "Same electron configuration gives same chemistry; different mass gives slightly different physical properties.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Assertion and Reason Q1 (restated as explanation)",
+    "tags": [
+      "Isotopes",
+      "Chemical behaviour"
+    ]
+  }
+]

@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "phy-waves-001",
+    "chapter": "Waves",
+    "topic": "Speed on a string",
+    "level": "Hard",
+    "prompt": "Derive dimensionally the speed $v$ of a transverse wave on a stretched string in terms of tension $T$ and linear mass density $\\mu$.",
+    "steps": [
+      "Assume $v=kT^{x}\\mu^{y}$ with $k$ dimensionless.||$[v]=[M^{0}LT^{-1}]$, $[T]=[MLT^{-2}]$, $[\\mu]=[ML^{-1}]$.",
+      "$[M^{0}LT^{-1}]=[M^{x+y}L^{x-y}T^{-2x}]$.",
+      "Compare powers: $-2x=-1\\Rightarrow x=\\tfrac12$; $x+y=0\\Rightarrow y=-\\tfrac12$ (the $L$ power then checks: $x-y=1$).",
+      "Hence $v=k\\sqrt{T/\\mu}$; experiment/theory gives $k=1$."
+    ],
+    "answer": "$v=\\sqrt{\\dfrac{T}{\\mu}}\\ \\mathrm{m\\,s^{-1}}$ (with $T$ in $\\mathrm{N}$, $\\mu$ in $\\mathrm{kg\\,m^{-1}}$).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 7 (formula stated p. 6)",
+    "tags": [
+      "derivation",
+      "string",
+      "dimensional analysis"
+    ]
+  },
+  {
+    "id": "phy-waves-002",
+    "chapter": "Waves",
+    "topic": "Speed of longitudinal wave",
+    "level": "Medium",
+    "prompt": "Derive dimensionally the speed $v$ of a longitudinal wave in a fluid of bulk modulus $K$ and density $\\rho$.",
+    "steps": [
+      "Assume $v=kK^{x}\\rho^{y}$.||$[K]=[ML^{-1}T^{-2}]$, $[\\rho]=[ML^{-3}]$, $[v]=[M^{0}LT^{-1}]$.",
+      "$[M^{0}LT^{-1}]=[M^{x+y}L^{-x-3y}T^{-2x}]$.",
+      "$-2x=-1\\Rightarrow x=\\tfrac12$; $x+y=0\\Rightarrow y=-\\tfrac12$.",
+      "So $v=k\\sqrt{K/\\rho}$, and $k=1$."
+    ],
+    "answer": "$v=\\sqrt{\\dfrac{K}{\\rho}}\\ \\mathrm{m\\,s^{-1}}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 8",
+    "tags": [
+      "derivation",
+      "bulk modulus",
+      "dimensional analysis"
+    ]
+  },
+  {
+    "id": "phy-waves-003",
+    "chapter": "Waves",
+    "topic": "Newton-Laplace correction",
+    "level": "Hard",
+    "prompt": "Derive Newton's formula for the speed of sound in a gas, show why it gives about $280\\ \\mathrm{m\\,s^{-1}}$ for air at STP, and derive Laplace's correction.",
+    "steps": [
+      "For a longitudinal wave $v=\\sqrt{K/\\rho}$, where $K=-V\\,dP/dV$ is the bulk modulus.",
+      "Newton: compressions are isothermal, $PV=\\text{constant}$. Differentiating, $V\\,dP+P\\,dV=0$, so $K_{iso}=-V\\,dP/dV=P$.",
+      "Thus $v=\\sqrt{P/\\rho}$. At STP, $P=1.013\\times10^{5}\\ \\mathrm{Pa}$, $\\rho=1.29\\ \\mathrm{kg\\,m^{-3}}$: $v=\\sqrt{1.013\\times10^{5}/1.29}\\approx280\\ \\mathrm{m\\,s^{-1}}$, about $15\\%$ below the measured $331\\ \\mathrm{m\\,s^{-1}}$.",
+      "Laplace: compressions/rarefactions are too rapid for heat flow, hence adiabatic, $PV^{\\gamma}=\\text{constant}$. Differentiating, $V^{\\gamma}dP+\\gamma PV^{\\gamma-1}dV=0$, so $K_{adi}=-V\\,dP/dV=\\gamma P$.",
+      "Hence $v=\\sqrt{\\gamma P/\\rho}=\\sqrt{\\gamma}\\,\\sqrt{P/\\rho}\\approx\\sqrt{1.4}\\times280\\approx331\\ \\mathrm{m\\,s^{-1}}$, agreeing with experiment."
+    ],
+    "answer": "$v_{Newton}=\\sqrt{P/\\rho}\\approx280\\ \\mathrm{m\\,s^{-1}}$; $v_{Laplace}=\\sqrt{\\gamma P/\\rho}\\approx331\\ \\mathrm{m\\,s^{-1}}$ at STP.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp. 9-12",
+    "tags": [
+      "derivation",
+      "speed of sound",
+      "adiabatic"
+    ]
+  },
+  {
+    "id": "phy-waves-004",
+    "chapter": "Waves",
+    "topic": "Factors affecting speed of sound",
+    "level": "Medium",
+    "prompt": "Using $v=\\sqrt{\\gamma P/\\rho}=\\sqrt{\\gamma RT/M}$, explain the effect on the speed of sound in a gas of (a) pressure at constant temperature, (b) density, (c) humidity, and (d) temperature.",
+    "steps": [
+      "From $PV=nRT$ with $\\rho=(\\text{mass})/V$, $P=\\rho RT/M$, so $P/\\rho=RT/M$ and $v=\\sqrt{\\gamma RT/M}$.",
+      "(a) At constant $T$, $P/\\rho$ is constant: raising $P$ raises $\\rho$ in the same ratio, so $v$ is independent of pressure.",
+      "(b) At fixed $P$, $v\\propto1/\\sqrt{\\rho}$: a denser gas carries sound more slowly, a rarer gas faster.",
+      "(c) Water vapour (density $\\approx0.8\\ \\mathrm{kg\\,m^{-3}}$) is lighter than dry air ($1.293\\ \\mathrm{kg\\,m^{-3}}$); humid air is less dense (smaller mean $M$), so $v_{humid}>v_{dry}$.",
+      "(d) $v\\propto\\sqrt{T}$ with $T$ in kelvin: sound travels faster in hotter air."
+    ],
+    "answer": "(a) No pressure effect at constant $T$; (b) $v\\propto\\rho^{-1/2}$; (c) humidity increases $v$; (d) $v\\propto\\sqrt{T}$ ($T$ in $\\mathrm{K}$).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp. 13-16",
+    "tags": [
+      "speed of sound",
+      "humidity",
+      "temperature"
+    ]
+  },
+  {
+    "id": "phy-waves-005",
+    "chapter": "Waves",
+    "topic": "Progressive wave equation",
+    "level": "Medium",
+    "prompt": "Write the displacement relation for a sinusoidal progressive wave and explain $A$, $\\omega$, $k$, $\\phi$ and how the sign between $\\omega t$ and $kx$ fixes the direction of travel.",
+    "steps": [
+      "At a fixed point the particle executes SHM: $y=A\\sin(\\omega t+\\phi)$, where $A$ is amplitude, $\\omega=2\\pi\\nu$ angular frequency and $\\phi$ initial phase.",
+      "A point at distance $x$ lags/leads in phase by $(2\\pi/\\lambda)x=kx$, where $k=2\\pi/\\lambda$ is the angular wave number (unit $\\mathrm{rad\\,m^{-1}}$).",
+      "Hence $y=A\\sin(\\omega t-kx+\\phi)$ travels in the $+x$ direction and $y=A\\sin(\\omega t+kx+\\phi)$ travels in the $-x$ direction (constant phase $\\omega t\\mp kx=\\text{constant}$ gives $dx/dt=\\pm\\omega/k$).",
+      "Wave speed $v=\\omega/k=\\nu\\lambda$."
+    ],
+    "answer": "$y=A\\sin(\\omega t\\mp kx+\\phi)$, $k=2\\pi/\\lambda$, $v=\\omega/k=\\nu\\lambda$; the upper ($-$) sign is $+x$ travel, the lower ($+$) sign is $-x$ travel.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 17",
+    "tags": [
+      "progressive wave",
+      "phase",
+      "wave number"
+    ]
+  },
+  {
+    "id": "phy-waves-006",
+    "chapter": "Waves",
+    "topic": "Reflection at boundaries",
+    "level": "Medium",
+    "prompt": "A pulse on a string meets (a) a rigid boundary, (b) an open (free) boundary, and (c) a junction with a lighter string. State what happens in each case, with the phase change.",
+    "steps": [
+      "(a) Rigid end: the end cannot move (displacement node). The pulse reflects inverted, i.e. with a phase change of $\\pi$.",
+      "(b) Open/free end: the end is a displacement antinode. The pulse reflects without inversion, i.e. no phase change.",
+      "(c) Heavier-to-lighter junction: the transmitted pulse is not inverted and has larger amplitude than the incident pulse ($A_{2}>A_{1}$), because the lighter string is displaced more easily; a smaller reflected pulse also returns."
+    ],
+    "answer": "(a) Inverted, phase change $\\pi$; (b) not inverted, phase change $0$; (c) transmitted pulse upright with $A_{2}>A_{1}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp. 18-20",
+    "tags": [
+      "reflection",
+      "rigid boundary",
+      "phase change"
+    ]
+  },
+  {
+    "id": "phy-waves-007",
+    "chapter": "Waves",
+    "topic": "Superposition and interference",
+    "level": "Medium",
+    "prompt": "Two waves $y_{1}=A\\sin\\omega t$ and $y_{2}=A\\sin(\\omega t+\\phi)$ superpose at a point. Find the resultant wave and its amplitude, and state the conditions for constructive and destructive interference.",
+    "steps": [
+      "By superposition $y=y_{1}+y_{2}=A[\\sin\\omega t+\\sin(\\omega t+\\phi)]$.",
+      "Using $\\sin C+\\sin D=2\\sin\\frac{C+D}{2}\\cos\\frac{C-D}{2}$: $y=2A\\cos(\\phi/2)\\sin(\\omega t+\\phi/2)$.",
+      "Resultant amplitude is $|2A\\cos(\\phi/2)|$.",
+      "Constructive: $\\phi=0,2\\pi,\\dots$, amplitude $2A$ (for unequal amplitudes $A_{1}+A_{2}$). Destructive: $\\phi=\\pi,3\\pi,\\dots$, amplitude $0$ (for unequal amplitudes $|A_{1}-A_{2}|$)."
+    ],
+    "answer": "$y=2A\\cos(\\phi/2)\\sin(\\omega t+\\phi/2)$; amplitude $2A$ at $\\phi=2n\\pi$, zero at $\\phi=(2n+1)\\pi$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp. 21-22",
+    "tags": [
+      "superposition",
+      "interference",
+      "resultant amplitude"
+    ]
+  },
+  {
+    "id": "phy-waves-008",
+    "chapter": "Waves",
+    "topic": "Stationary waves",
+    "level": "Hard",
+    "prompt": "Two identical waves $y_{1}=A\\sin(kx+\\omega t)$ and $y_{2}=A\\sin(kx-\\omega t)$ travel in opposite directions on a string. Derive the stationary wave and the positions of nodes and antinodes.",
+    "steps": [
+      "Superpose: $y=y_{1}+y_{2}=A[\\sin(kx+\\omega t)+\\sin(kx-\\omega t)]=2A\\sin kx\\cos\\omega t$.",
+      "Write $y=A_{n}\\cos\\omega t$ with position-dependent amplitude $A_{n}=2A\\sin kx$: every point does SHM of the same period, but with different amplitude; the pattern does not travel.",
+      "Nodes: $A_{n}=0\\Rightarrow\\sin kx=0\\Rightarrow kx=n\\pi\\Rightarrow x=n\\lambda/2=0,\\lambda/2,\\lambda,3\\lambda/2,\\dots$",
+      "Antinodes: $|A_{n}|$ maximum, $|\\sin kx|=1\\Rightarrow kx=(2n+1)\\pi/2\\Rightarrow x=(2n+1)\\lambda/4=\\lambda/4,3\\lambda/4,5\\lambda/4,\\dots$",
+      "Neighbouring nodes (or antinodes) are $\\lambda/2$ apart; a node and the next antinode are $\\lambda/4$ apart."
+    ],
+    "answer": "$y=2A\\sin kx\\cos\\omega t$; nodes at $x=n\\lambda/2$, antinodes at $x=(2n+1)\\lambda/4$ ($n=0,1,2,\\dots$).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp. 26-31 (definition pp. 23-24, characteristics p. 27, pattern p. 28)",
+    "tags": [
+      "derivation",
+      "stationary wave",
+      "nodes"
+    ]
+  },
+  {
+    "id": "phy-waves-009",
+    "chapter": "Waves",
+    "topic": "Organ pipes",
+    "level": "Hard",
+    "prompt": "Derive the allowed frequencies of (a) a pipe closed at one end and (b) a pipe open at both ends, each of length $L$, with speed of sound $v$. Which harmonics are present in each?",
+    "steps": [
+      "Displacement: a closed end is a node (N), an open end is an antinode (A).",
+      "(a) Closed pipe: N at one end, A at the other, so $L=\\lambda/4,3\\lambda/4,5\\lambda/4,\\dots=(2n-1)\\lambda/4$.",
+      "Hence $\\nu_{n}=(2n-1)v/(4L)$, $n=1,2,3,\\dots$: only odd harmonics $1,3,5,\\dots$; fundamental $v/4L$, first overtone $3v/4L$.",
+      "(b) Open pipe: A at both ends, so $L=\\lambda/2,\\lambda,3\\lambda/2,\\dots=n\\lambda/2$.",
+      "Hence $\\nu_{n}=nv/(2L)$, $n=1,2,3,\\dots$: all harmonics; fundamental $v/2L$, twice that of a closed pipe of the same length."
+    ],
+    "answer": "Closed: $\\nu_{n}=(2n-1)v/4L$ (odd harmonics only). Open: $\\nu_{n}=nv/2L$ (all harmonics).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 32",
+    "tags": [
+      "derivation",
+      "organ pipe",
+      "harmonics"
+    ]
+  },
+  {
+    "id": "phy-waves-010",
+    "chapter": "Waves",
+    "topic": "Beats",
+    "level": "Hard",
+    "prompt": "What are beats? Two sound waves of equal amplitude $A$ and nearly equal frequencies $\\nu_{1}$ and $\\nu_{2}$ superpose. Derive the beat frequency and state the conditions for distinct beats.",
+    "steps": [
+      "Beats are the periodic rise and fall of loudness (intensity $\\propto$ amplitude$^{2}$) when two sounds of slightly different frequency are heard together.",
+      "$y_{1}=A\\sin\\omega_{1}t$, $y_{2}=A\\sin\\omega_{2}t$; superposing, $y=A(\\sin\\omega_{1}t+\\sin\\omega_{2}t)=2A\\cos\\left(\\frac{\\omega_{1}-\\omega_{2}}{2}t\\right)\\sin\\left(\\frac{\\omega_{1}+\\omega_{2}}{2}t\\right)$.",
+      "This is a note of mean frequency $(\\nu_{1}+\\nu_{2})/2$ whose amplitude $2A\\cos[\\pi(\\nu_{1}-\\nu_{2})t]$ varies slowly.",
+      "Loudness is maximum when the amplitude is $\\pm2A$, which happens twice in each period of the cosine factor, so maxima occur $|\\nu_{1}-\\nu_{2}|$ times per second.",
+      "Conditions: frequencies in the audible range ($20$--$20000\\ \\mathrm{Hz}$) and difference not more than about $10\\ \\mathrm{Hz}$ (persistence of hearing $\\approx0.1\\ \\mathrm{s}$)."
+    ],
+    "answer": "Beat frequency $\\nu_{beat}=|\\nu_{1}-\\nu_{2}|\\ \\mathrm{Hz}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp. 33-34",
+    "tags": [
+      "derivation",
+      "beats",
+      "superposition"
+    ]
+  },
+  {
+    "id": "phy-waves-011",
+    "chapter": "Waves",
+    "topic": "Reading a wave equation",
+    "level": "Medium",
+    "prompt": "A wave travelling along a string is $y=0.005\\sin(80.0x-3.0t)$ in SI units. Find the amplitude, wavelength, period and frequency, and the displacement at $x=30.0\\ \\mathrm{cm}$, $t=20\\ \\mathrm{s}$.",
+    "steps": [
+      "Compare with $y=a\\sin(kx-\\omega t)$: $a=0.005\\ \\mathrm{m}$, $k=80.0\\ \\mathrm{rad\\,m^{-1}}$, $\\omega=3.0\\ \\mathrm{rad\\,s^{-1}}$.",
+      "$\\lambda=2\\pi/k=2\\pi/80.0=0.0785\\ \\mathrm{m}$; $T=2\\pi/\\omega=2\\pi/3.0=2.09\\ \\mathrm{s}$; $\\nu=1/T=0.48\\ \\mathrm{Hz}$.",
+      "At $x=0.300\\ \\mathrm{m}$, $t=20\\ \\mathrm{s}$: $y=0.005\\sin(80.0\\times0.300-3.0\\times20)=0.005\\sin(-36)\\ \\mathrm{m}$.",
+      "Reduce $-36\\ \\mathrm{rad}$ by adding $12\\pi$: $-36+12\\pi=1.70\\ \\mathrm{rad}$, $\\sin(1.70)\\approx0.99$, so $y\\approx0.0050\\ \\mathrm{m}$."
+    ],
+    "answer": "$a=5.0\\ \\mathrm{mm}$, $\\lambda=7.85\\ \\mathrm{cm}$, $T=2.09\\ \\mathrm{s}$, $\\nu=0.48\\ \\mathrm{Hz}$; $y\\approx5.0\\ \\mathrm{mm}$ at the given point and instant.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 14.2",
+    "tags": [
+      "wave equation",
+      "phase reduction"
+    ]
+  },
+  {
+    "id": "phy-waves-012",
+    "chapter": "Waves",
+    "topic": "Pipe resonance",
+    "level": "Medium",
+    "prompt": "A pipe $30.0\\ \\mathrm{cm}$ long is open at both ends. Which harmonic mode resonates with a $1.1\\ \\mathrm{kHz}$ source? What happens if one end is closed? (Speed of sound $330\\ \\mathrm{m\\,s^{-1}}$.)",
+    "steps": [
+      "Open pipe fundamental: $\\nu_{1}=v/2L=330/(2\\times0.300)=550\\ \\mathrm{Hz}$.",
+      "$1100\\ \\mathrm{Hz}=2\\times550\\ \\mathrm{Hz}$, so the second harmonic resonates.",
+      "Closed pipe fundamental: $\\nu_{1}=v/4L=330/(4\\times0.300)=275\\ \\mathrm{Hz}$; allowed frequencies are $275,825,1375,\\dots\\ \\mathrm{Hz}$ (odd multiples).",
+      "$1100\\ \\mathrm{Hz}$ is the fourth harmonic of $275\\ \\mathrm{Hz}$, which a closed pipe does not possess: no resonance."
+    ],
+    "answer": "Open: second harmonic ($1100\\ \\mathrm{Hz}$). Closed: no resonance at $1.1\\ \\mathrm{kHz}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 14.5",
+    "tags": [
+      "organ pipe",
+      "resonance",
+      "harmonics"
+    ]
+  },
+  {
+    "id": "phy-waves-013",
+    "chapter": "Waves",
+    "topic": "Wave speed on a string",
+    "level": "Medium",
+    "prompt": "A string of mass $2.50\\ \\mathrm{kg}$ is under a tension of $200\\ \\mathrm{N}$. The length of the stretched string is $20.0\\ \\mathrm{m}$. If a transverse jerk is struck at one end, how long does the disturbance take to reach the other end?",
+    "steps": [
+      "Linear density $\\mu=2.50/20.0=0.125\\ \\mathrm{kg\\,m^{-1}}$.",
+      "Wave speed $v=\\sqrt{T/\\mu}=\\sqrt{200/0.125}=\\sqrt{1600}=40\\ \\mathrm{m\\,s^{-1}}$.",
+      "Time $t=L/v=20.0/40=0.50\\ \\mathrm{s}$."
+    ],
+    "answer": "$0.50\\ \\mathrm{s}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.1",
+    "tags": [
+      "string",
+      "wave speed"
+    ]
+  },
+  {
+    "id": "phy-waves-014",
+    "chapter": "Waves",
+    "topic": "Stone and splash",
+    "level": "Medium",
+    "prompt": "A stone dropped from the top of a tower $300\\ \\mathrm{m}$ high splashes into a pond at its base. When is the splash heard at the top? (Speed of sound $340\\ \\mathrm{m\\,s^{-1}}$, $g=9.8\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Fall time: $h=\\tfrac12gt_{1}^{2}\\Rightarrow t_{1}=\\sqrt{2h/g}=\\sqrt{600/9.8}=7.82\\ \\mathrm{s}$.",
+      "Sound return time: $t_{2}=h/v=300/340=0.88\\ \\mathrm{s}$.",
+      "Total $t=t_{1}+t_{2}=7.82+0.88=8.70\\ \\mathrm{s}$."
+    ],
+    "answer": "About $8.7\\ \\mathrm{s}$ after the stone is dropped.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.2",
+    "tags": [
+      "free fall",
+      "speed of sound"
+    ]
+  },
+  {
+    "id": "phy-waves-015",
+    "chapter": "Waves",
+    "topic": "Tension for sound speed",
+    "level": "Medium",
+    "prompt": "A steel wire has length $12.0\\ \\mathrm{m}$ and mass $2.10\\ \\mathrm{kg}$. What tension makes the speed of a transverse wave on it equal to the speed of sound in dry air at $20^{\\circ}\\mathrm{C}$, $343\\ \\mathrm{m\\,s^{-1}}$?",
+    "steps": [
+      "$\\mu=2.10/12.0=0.175\\ \\mathrm{kg\\,m^{-1}}$.",
+      "$v=\\sqrt{T/\\mu}\\Rightarrow T=\\mu v^{2}=0.175\\times(343)^{2}$.",
+      "$T=2.06\\times10^{4}\\ \\mathrm{N}$."
+    ],
+    "answer": "$T\\approx2.06\\times10^{4}\\ \\mathrm{N}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.3",
+    "tags": [
+      "string",
+      "tension"
+    ]
+  },
+  {
+    "id": "phy-waves-016",
+    "chapter": "Waves",
+    "topic": "Travelling wave functions",
+    "level": "Hard",
+    "prompt": "A travelling wave has the form $y=f(x\\pm vt)$. Is the converse true? Can each of (a) $(x-vt)^{2}$, (b) $\\log[(x+vt)/x_{0}]$, (c) $1/(x+vt)$ represent a travelling wave? Give reasons.",
+    "steps": [
+      "No: being a function of $x\\pm vt$ is necessary but not sufficient; a physical wave must remain finite everywhere at all times.",
+      "(a) $(x-vt)^{2}$ grows without limit for large $|x-vt|$: not acceptable.",
+      "(b) $\\log[(x+vt)/x_{0}]$ is infinite/undefined at $x+vt=0$ (and for $x+vt<0$): not acceptable.",
+      "(c) $1/(x+vt)$ is infinite where $x+vt=0$, so strictly it is also not acceptable as a wave existing everywhere; it can represent a travelling wave only in a region where $x+vt$ never vanishes. (The NCERT answer key accepts (c); state the finiteness condition.)"
+    ],
+    "answer": "Converse is false. (a) No, (b) No, (c) only where $x+vt\\neq0$ (key accepts (c)).",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.5",
+    "tags": [
+      "travelling wave",
+      "finiteness"
+    ]
+  },
+  {
+    "id": "phy-waves-017",
+    "chapter": "Waves",
+    "topic": "Reflection and transmission",
+    "level": "Medium",
+    "prompt": "A bat emits sound of frequency $1000\\ \\mathrm{kHz}$ in air towards water. Find the wavelength of (a) the reflected sound and (b) the transmitted sound. Speeds of sound: $340\\ \\mathrm{m\\,s^{-1}}$ in air, $1486\\ \\mathrm{m\\,s^{-1}}$ in water.",
+    "steps": [
+      "Frequency is fixed by the source and does not change on reflection or transmission: $\\nu=1000\\ \\mathrm{kHz}=10^{6}\\ \\mathrm{Hz}$ in both media.",
+      "(a) Reflected (in air): $\\lambda=v/\\nu=340/10^{6}=3.4\\times10^{-4}\\ \\mathrm{m}$.",
+      "(b) Transmitted (in water): $\\lambda'=1486/10^{6}=1.49\\times10^{-3}\\ \\mathrm{m}$."
+    ],
+    "answer": "(a) $3.4\\times10^{-4}\\ \\mathrm{m}$; (b) $1.49\\times10^{-3}\\ \\mathrm{m}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.6",
+    "tags": [
+      "frequency constant",
+      "wavelength"
+    ]
+  },
+  {
+    "id": "phy-waves-018",
+    "chapter": "Waves",
+    "topic": "Reading a wave equation",
+    "level": "Medium",
+    "prompt": "For $y(x,t)=3.0\\sin(36t+0.018x+\\pi/4)$, with $x,y$ in $\\mathrm{cm}$ and $t$ in $\\mathrm{s}$ ($+x$ to the right), find (a) whether it is travelling or stationary, its speed and direction, (b) amplitude and frequency, (c) initial phase at the origin, (d) least distance between successive crests.",
+    "steps": [
+      "(a) $x$ and $t$ occur together in one sine argument, so it is travelling; the $+$ sign with $x$ means travel from right to left ($-x$ direction).",
+      "$\\omega=36\\ \\mathrm{rad\\,s^{-1}}$, $k=0.018\\ \\mathrm{rad\\,cm^{-1}}$; speed $v=\\omega/k=36/0.018=2000\\ \\mathrm{cm\\,s^{-1}}=20\\ \\mathrm{m\\,s^{-1}}$ towards $-x$.",
+      "(b) Amplitude $3.0\\ \\mathrm{cm}$; $\\nu=\\omega/2\\pi=36/2\\pi=5.7\\ \\mathrm{Hz}$.",
+      "(c) At $x=0,t=0$ the phase is $\\pi/4\\ \\mathrm{rad}$.",
+      "(d) Crest spacing $=\\lambda=2\\pi/k=2\\pi/0.018=349\\ \\mathrm{cm}\\approx3.5\\ \\mathrm{m}$."
+    ],
+    "answer": "Travelling towards $-x$ at $20\\ \\mathrm{m\\,s^{-1}}$; amplitude $3.0\\ \\mathrm{cm}$, $\\nu=5.7\\ \\mathrm{Hz}$, initial phase $\\pi/4$, $\\lambda\\approx3.5\\ \\mathrm{m}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.8",
+    "tags": [
+      "wave equation",
+      "direction"
+    ]
+  },
+  {
+    "id": "phy-waves-019",
+    "chapter": "Waves",
+    "topic": "Wave graphs and phase",
+    "level": "Medium",
+    "prompt": "For the wave of Exercise 14.8, $y=3.0\\sin(36t+0.018x+\\pi/4)$ ($\\mathrm{cm}$, $\\mathrm{s}$), write $y$ as a function of $t$ at $x=0,2,4\\ \\mathrm{cm}$, describe the three $y$-$t$ graphs, and state what is common and what differs.",
+    "steps": [
+      "$x=0$: $y=3.0\\sin(36t+\\pi/4)$; $x=2\\ \\mathrm{cm}$: $y=3.0\\sin(36t+0.036+\\pi/4)$; $x=4\\ \\mathrm{cm}$: $y=3.0\\sin(36t+0.072+\\pi/4)$ (all $y$ in $\\mathrm{cm}$).",
+      "Each graph is a sine curve of amplitude $3.0\\ \\mathrm{cm}$ and period $T=2\\pi/36=0.17\\ \\mathrm{s}$.",
+      "Amplitude and frequency are identical at all three points; only the phase differs, by $0.036\\ \\mathrm{rad}\\approx2^{\\circ}$ between neighbouring points, so the curves are almost coincident, shifted slightly in time."
+    ],
+    "answer": "Three sine curves, same amplitude $3.0\\ \\mathrm{cm}$ and period $0.17\\ \\mathrm{s}$, differing only in phase by $0.036\\ \\mathrm{rad}$ per $2\\ \\mathrm{cm}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.9",
+    "tags": [
+      "graph",
+      "phase difference"
+    ]
+  },
+  {
+    "id": "phy-waves-020",
+    "chapter": "Waves",
+    "topic": "Phase difference",
+    "level": "Medium",
+    "prompt": "A harmonic travelling wave is $y=2.0\\cos2\\pi(10t-0.0080x+0.35)$, with $x,y$ in $\\mathrm{cm}$ and $t$ in $\\mathrm{s}$. Find the phase difference between oscillatory motions at points separated by (a) $4\\ \\mathrm{m}$, (b) $0.5\\ \\mathrm{m}$, (c) $\\lambda/2$, (d) $3\\lambda/4$, at a given instant.",
+    "steps": [
+      "Phase difference $\\Delta\\phi=k\\Delta x$ with $k=2\\pi\\times0.0080\\ \\mathrm{rad\\,cm^{-1}}$ (so $\\lambda=1/0.0080=125\\ \\mathrm{cm}$); $\\Delta x$ must be in $\\mathrm{cm}$.",
+      "(a) $\\Delta x=400\\ \\mathrm{cm}$: $\\Delta\\phi=2\\pi\\times0.0080\\times400=6.4\\pi\\ \\mathrm{rad}$.",
+      "(b) $\\Delta x=50\\ \\mathrm{cm}$: $\\Delta\\phi=2\\pi\\times0.0080\\times50=0.80\\pi\\ \\mathrm{rad}$.",
+      "(c) $\\Delta\\phi=(2\\pi/\\lambda)(\\lambda/2)=\\pi\\ \\mathrm{rad}$; (d) $\\Delta\\phi=(2\\pi/\\lambda)(3\\lambda/4)=3\\pi/2\\ \\mathrm{rad}$ (equivalent to $\\pi/2$ the other way round, as in the key)."
+    ],
+    "answer": "(a) $6.4\\pi\\ \\mathrm{rad}$; (b) $0.80\\pi\\ \\mathrm{rad}$; (c) $\\pi\\ \\mathrm{rad}$; (d) $3\\pi/2\\ \\mathrm{rad}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.10",
+    "tags": [
+      "phase difference",
+      "path difference"
+    ]
+  },
+  {
+    "id": "phy-waves-021",
+    "chapter": "Waves",
+    "topic": "Stationary wave on a string",
+    "level": "Hard",
+    "prompt": "The transverse displacement of a string clamped at both ends is $y(x,t)=0.06\\sin(2\\pi x/3)\\cos(120\\pi t)$, $x,y$ in $\\mathrm{m}$, $t$ in $\\mathrm{s}$. The string is $1.5\\ \\mathrm{m}$ long and has mass $3.0\\times10^{-2}\\ \\mathrm{kg}$. (a) Travelling or stationary? (b) As two opposite travelling waves, find wavelength, frequency and speed. (c) Find the tension.",
+    "steps": [
+      "(a) $x$ and $t$ are in separate factors, so it is a stationary wave.",
+      "(b) $y=0.03\\sin(2\\pi x/3-120\\pi t)+0.03\\sin(2\\pi x/3+120\\pi t)$. For each component $k=2\\pi/3\\Rightarrow\\lambda=3.0\\ \\mathrm{m}$; $\\omega=120\\pi\\Rightarrow\\nu=60\\ \\mathrm{Hz}$; $v=\\nu\\lambda=180\\ \\mathrm{m\\,s^{-1}}$.",
+      "(c) $\\mu=(3.0\\times10^{-2})/1.5=0.020\\ \\mathrm{kg\\,m^{-1}}$; $T=\\mu v^{2}=0.020\\times180^{2}=648\\ \\mathrm{N}$."
+    ],
+    "answer": "Stationary; $\\lambda=3.0\\ \\mathrm{m}$, $\\nu=60\\ \\mathrm{Hz}$, $v=180\\ \\mathrm{m\\,s^{-1}}$; tension $648\\ \\mathrm{N}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.11",
+    "tags": [
+      "stationary wave",
+      "tension"
+    ]
+  },
+  {
+    "id": "phy-waves-022",
+    "chapter": "Waves",
+    "topic": "Stationary wave amplitude",
+    "level": "Medium",
+    "prompt": "For the string of Exercise 14.11, $y=0.06\\sin(2\\pi x/3)\\cos(120\\pi t)$ ($\\mathrm{m}$, $\\mathrm{s}$), length $1.5\\ \\mathrm{m}$: (i) do all points have the same (a) frequency, (b) phase, (c) amplitude? (ii) Find the amplitude of a point $0.375\\ \\mathrm{m}$ from one end.",
+    "steps": [
+      "(i)(a) Yes: every moving point oscillates at $60\\ \\mathrm{Hz}$ (nodes do not move).",
+      "(i)(b) Yes: $L=1.5\\ \\mathrm{m}=\\lambda/2$, so the string is a single loop and all points move in phase together.",
+      "(i)(c) No: amplitude $0.06|\\sin(2\\pi x/3)|\\ \\mathrm{m}$ varies with position, zero at ends, maximum $0.06\\ \\mathrm{m}$ at the centre.",
+      "(ii) At $x=0.375\\ \\mathrm{m}$: amplitude $=0.06\\sin(2\\pi\\times0.375/3)=0.06\\sin(\\pi/4)=0.042\\ \\mathrm{m}$."
+    ],
+    "answer": "Same frequency and phase, different amplitudes; amplitude at $0.375\\ \\mathrm{m}$ is $0.042\\ \\mathrm{m}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.12",
+    "tags": [
+      "stationary wave",
+      "amplitude"
+    ]
+  },
+  {
+    "id": "phy-waves-023",
+    "chapter": "Waves",
+    "topic": "Classifying wave functions",
+    "level": "Hard",
+    "prompt": "State whether each is a travelling wave, a stationary wave, or neither: (a) $y=2\\cos3x\\sin10t$; (b) $y=2\\sqrt{x-vt}$; (c) $y=3\\sin(5x-0.5t)+4\\cos(5x-0.5t)$; (d) $y=\\cos x\\sin t+\\cos2x\\sin2t$.",
+    "steps": [
+      "(a) $x$ and $t$ in separate factors: stationary wave.",
+      "(b) Neither: it is not real for $x<vt$ and grows without limit for large $x-vt$.",
+      "(c) Both terms have the same argument $(5x-0.5t)$; they combine to $5\\sin(5x-0.5t+\\phi)$ with $\\tan\\phi=4/3$: a travelling wave.",
+      "(d) Each term is stationary (separate $x$ and $t$ factors); the sum is a superposition of two stationary waves, not a single travelling wave."
+    ],
+    "answer": "(a) Stationary; (b) neither; (c) travelling; (d) sum of two stationary waves.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.13",
+    "tags": [
+      "classification",
+      "superposition"
+    ]
+  },
+  {
+    "id": "phy-waves-024",
+    "chapter": "Waves",
+    "topic": "Fundamental mode of a wire",
+    "level": "Medium",
+    "prompt": "A wire stretched between two rigid supports vibrates in its fundamental mode with frequency $45\\ \\mathrm{Hz}$. The mass of the wire is $3.5\\times10^{-2}\\ \\mathrm{kg}$ and its linear mass density is $4.0\\times10^{-2}\\ \\mathrm{kg\\,m^{-1}}$. Find (a) the speed of the transverse wave and (b) the tension.",
+    "steps": [
+      "Length $L=m/\\mu=(3.5\\times10^{-2})/(4.0\\times10^{-2})=0.875\\ \\mathrm{m}$.",
+      "(a) Fundamental: $L=\\lambda/2$, so $v=\\nu\\lambda=2L\\nu=2\\times0.875\\times45=79\\ \\mathrm{m\\,s^{-1}}$.",
+      "(b) $T=\\mu v^{2}=4.0\\times10^{-2}\\times(78.75)^{2}=248\\ \\mathrm{N}$."
+    ],
+    "answer": "(a) $v\\approx79\\ \\mathrm{m\\,s^{-1}}$; (b) $T\\approx248\\ \\mathrm{N}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.14",
+    "tags": [
+      "string",
+      "fundamental",
+      "tension"
+    ]
+  },
+  {
+    "id": "phy-waves-025",
+    "chapter": "Waves",
+    "topic": "Resonance tube",
+    "level": "Hard",
+    "prompt": "A tube one metre long, open at one end and closed by a movable piston at the other, resonates with a $340\\ \\mathrm{Hz}$ tuning fork when the air column is $25.5\\ \\mathrm{cm}$ and again when it is $79.3\\ \\mathrm{cm}$. Estimate the speed of sound in air, neglecting end effects, and comment on the two lengths.",
+    "steps": [
+      "First resonance (closed pipe): $L_{1}=\\lambda/4$, so $v=4\\nu L_{1}=4\\times340\\times0.255=347\\ \\mathrm{m\\,s^{-1}}$.",
+      "Second resonance should be $L_{2}=3\\lambda/4=3L_{1}=76.5\\ \\mathrm{cm}$, but $79.3\\ \\mathrm{cm}$ is observed; using $L_{2}$ alone gives $v=4\\nu L_{2}/3=360\\ \\mathrm{m\\,s^{-1}}$.",
+      "The difference method $L_{2}-L_{1}=\\lambda/2$ (which removes end correction) gives $v=2\\nu(L_{2}-L_{1})=2\\times340\\times0.538=366\\ \\mathrm{m\\,s^{-1}}$.",
+      "The three values differ, showing the end effect is not truly negligible in these data; the textbook estimate from the first resonance is $347\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "$v\\approx347\\ \\mathrm{m\\,s^{-1}}$ from the first resonance (key value); the two lengths are mutually inconsistent if end effects are neglected.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.15",
+    "tags": [
+      "resonance tube",
+      "closed pipe",
+      "end correction"
+    ]
+  },
+  {
+    "id": "phy-waves-026",
+    "chapter": "Waves",
+    "topic": "Longitudinal modes of a rod",
+    "level": "Medium",
+    "prompt": "A steel rod $100\\ \\mathrm{cm}$ long is clamped at its middle. The fundamental frequency of longitudinal vibration is $2.53\\ \\mathrm{kHz}$. Find the speed of sound in steel.",
+    "steps": [
+      "Clamped middle is a displacement node; the free ends are antinodes, so $L=\\lambda/2$.",
+      "$\\lambda=2L=2.00\\ \\mathrm{m}$.",
+      "$v=\\nu\\lambda=2.53\\times10^{3}\\times2.00=5.06\\times10^{3}\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "$v=5.06\\ \\mathrm{km\\,s^{-1}}$ in steel.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.16",
+    "tags": [
+      "rod",
+      "longitudinal",
+      "fundamental"
+    ]
+  },
+  {
+    "id": "phy-waves-027",
+    "chapter": "Waves",
+    "topic": "Closed pipe harmonic",
+    "level": "Medium",
+    "prompt": "A pipe $20\\ \\mathrm{cm}$ long is closed at one end. Which harmonic mode is resonantly excited by a $430\\ \\mathrm{Hz}$ source? Will the same source resonate if both ends are open? (Speed of sound $340\\ \\mathrm{m\\,s^{-1}}$.)",
+    "steps": [
+      "Closed pipe fundamental: $\\nu_{1}=v/4L=340/(4\\times0.20)=425\\ \\mathrm{Hz}\\approx430\\ \\mathrm{Hz}$.",
+      "So the first harmonic (fundamental) is excited.",
+      "Open pipe fundamental: $\\nu_{1}=v/2L=340/0.40=850\\ \\mathrm{Hz}$; allowed frequencies are multiples of $850\\ \\mathrm{Hz}$, and $430\\ \\mathrm{Hz}$ is not one: no resonance."
+    ],
+    "answer": "Closed: fundamental ($\\approx425\\ \\mathrm{Hz}$). Open: no resonance at $430\\ \\mathrm{Hz}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.17",
+    "tags": [
+      "organ pipe",
+      "resonance"
+    ]
+  },
+  {
+    "id": "phy-waves-028",
+    "chapter": "Waves",
+    "topic": "Beats and tension",
+    "level": "Medium",
+    "prompt": "Sitar strings A and B produce $6$ beats per second. When the tension of A is reduced slightly, the beat frequency becomes $3$ per second. If the frequency of A was $324\\ \\mathrm{Hz}$, find the frequency of B.",
+    "steps": [
+      "Initially $\\nu_{B}=324\\pm6=330\\ \\mathrm{Hz}$ or $318\\ \\mathrm{Hz}$.",
+      "Reducing tension lowers $\\nu_{A}$. The beats decreased, so A moved closer to B; hence B lies below A.",
+      "Therefore $\\nu_{B}=318\\ \\mathrm{Hz}$."
+    ],
+    "answer": "$\\nu_{B}=318\\ \\mathrm{Hz}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.18",
+    "tags": [
+      "beats",
+      "tension"
+    ]
+  },
+  {
+    "id": "phy-waves-029",
+    "chapter": "Waves",
+    "topic": "Conceptual explanations",
+    "level": "Hard",
+    "prompt": "Explain: (a) a displacement node is a pressure antinode; (b) how bats locate obstacles without eyes; (c) why a violin and a sitar note of the same frequency sound different; (d) why solids support both transverse and longitudinal waves but gases only longitudinal; (e) why a pulse changes shape in a dispersive medium.",
+    "steps": [
+      "(a) At a displacement node, layers on the two sides move towards it together and away together, so compression/rarefaction and hence pressure variation are maximum there; at a displacement antinode neighbouring layers move alike, so pressure is nearly constant (pressure node).",
+      "(b) Bats emit ultrasonic waves and receive echoes; echo delay gives distance, and direction, strength and pattern of the echo give direction, size and nature of the obstacle.",
+      "(c) Same fundamental frequency but different relative strengths of higher harmonics, giving different quality (timbre).",
+      "(d) Transverse waves need shear elasticity, possessed only by solids; longitudinal waves need bulk elasticity, possessed by solids, liquids and gases.",
+      "(e) A pulse contains many wavelengths; in a dispersive medium wave speed depends on wavelength, so components separate and the pulse spreads/changes shape."
+    ],
+    "answer": "(a) Maximum pressure variation at a displacement node; (b) ultrasonic echo location; (c) different harmonic content/timbre; (d) shear vs bulk elasticity; (e) wavelength-dependent speed spreads the pulse.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 14.19",
+    "tags": [
+      "concepts",
+      "pressure node",
+      "timbre"
+    ]
+  },
+  {
+    "id": "phy-waves-030",
+    "chapter": "Waves",
+    "topic": "Wave entering another medium",
+    "level": "Medium",
+    "prompt": "Sound waves of wavelength $\\lambda$ travelling in a medium with speed $v$ enter another medium where the speed is $2v$. Find the new wavelength and state what remains unchanged.",
+    "steps": [
+      "Frequency is fixed by the source and is unchanged across the boundary.",
+      "$\\nu=v/\\lambda=v'/\\lambda'$ with $v'=2v$, so $\\lambda'=(v'/v)\\lambda=2\\lambda$."
+    ],
+    "answer": "$\\lambda'=2\\lambda$; frequency unchanged.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ-I Q2",
+    "tags": [
+      "medium change",
+      "frequency constant"
+    ]
+  },
+  {
+    "id": "phy-waves-031",
+    "chapter": "Waves",
+    "topic": "Adiabatic nature of sound",
+    "level": "Medium",
+    "prompt": "A sound wave passes through air as compressions and rarefactions. Which is correct: density stays constant, Boyle's law is obeyed, bulk modulus oscillates, or there is no transfer of heat? Explain.",
+    "steps": [
+      "Density is maximum in compressions and minimum in rarefactions, so it does not stay constant and Boyle's (isothermal) law is not obeyed.",
+      "The bulk modulus is a property of the medium, not oscillating with the wave.",
+      "Compressions and rarefactions follow so rapidly that heat has no time to flow between them: the process is adiabatic, with no heat transfer. This is Laplace's correction."
+    ],
+    "answer": "No transfer of heat (adiabatic process).",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ-I Q7",
+    "tags": [
+      "adiabatic",
+      "Laplace"
+    ]
+  },
+  {
+    "id": "phy-waves-032",
+    "chapter": "Waves",
+    "topic": "Reflected wave equation",
+    "level": "Hard",
+    "prompt": "The equation of a plane progressive wave is $y=0.6\\sin2\\pi(t-x/2)$. On reflection from a denser medium its amplitude becomes $2/3$ of the incident amplitude. Write the equation of the reflected wave.",
+    "steps": [
+      "Reflected amplitude $=(2/3)\\times0.6=0.4$ (same units as $y$).",
+      "Reflection from a denser (rigid-like) medium adds a phase change of $\\pi$, and the direction of travel reverses, changing $-x/2$ to $+x/2$.",
+      "$y_{r}=0.4\\sin[2\\pi(t+x/2)+\\pi]=-0.4\\sin2\\pi(t+x/2)$."
+    ],
+    "answer": "$y_{r}=-0.4\\sin2\\pi(t+x/2)$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ-I Q8",
+    "tags": [
+      "reflection",
+      "phase change"
+    ]
+  },
+  {
+    "id": "phy-waves-033",
+    "chapter": "Waves",
+    "topic": "Wind and sound",
+    "level": "Medium",
+    "prompt": "A train standing in a station yard blows a whistle of frequency $400\\ \\mathrm{Hz}$ in still air. Wind starts blowing from the yard towards the station at $10\\ \\mathrm{m\\,s^{-1}}$; speed of sound in still air is $340\\ \\mathrm{m\\,s^{-1}}$. What frequency and sound speed does an observer on the platform measure?",
+    "steps": [
+      "Source and observer are both stationary, so there is no change in the rate at which wavefronts arrive: heard frequency stays $400\\ \\mathrm{Hz}$.",
+      "The wind carries the wavefronts, so speed relative to the ground becomes $340+10=350\\ \\mathrm{m\\,s^{-1}}$ (wavelength increases in the same ratio)."
+    ],
+    "answer": "Frequency $400\\ \\mathrm{Hz}$ (unchanged); speed $350\\ \\mathrm{m\\,s^{-1}}$ towards the platform.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ-II Q16",
+    "tags": [
+      "wind",
+      "frequency"
+    ]
+  },
+  {
+    "id": "phy-waves-034",
+    "chapter": "Waves",
+    "topic": "Stationary wave properties",
+    "level": "Medium",
+    "prompt": "Which statements are true for a stationary wave $y=a\\sin kx\\cos\\omega t$? (a) Each particle has a fixed amplitude, different from its neighbour's; (b) all particles cross their mean positions at the same time; (c) all particles oscillate with the same amplitude; (d) no net energy is transferred across any plane; (e) some particles are always at rest.",
+    "steps": [
+      "Amplitude at position $x$ is $|a\\sin kx|$, fixed for that particle but varying with $x$: (a) true, (c) false.",
+      "$y=0$ for all $x$ when $\\cos\\omega t=0$, i.e. at the same instants: (b) true.",
+      "Energy is confined between nodes, oscillating between kinetic and potential forms, with no net transport: (d) true.",
+      "At nodes $\\sin kx=0$, particles never move: (e) true."
+    ],
+    "answer": "(a), (b), (d) and (e) are true; (c) is false.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ-II Q17",
+    "tags": [
+      "stationary wave",
+      "energy"
+    ]
+  },
+  {
+    "id": "phy-waves-035",
+    "chapter": "Waves",
+    "topic": "Sonometer resonance",
+    "level": "Medium",
+    "prompt": "A sonometer wire vibrates in resonance with a tuning fork. Keeping the tension the same, the length of the wire is doubled. Under what condition does the fork still resonate with the wire?",
+    "steps": [
+      "Wire frequency $\\nu=\\dfrac{n}{2L}\\sqrt{T/\\mu}$, where $n$ is the number of loops.",
+      "Doubling $L$ at fixed $n$ halves $\\nu$. To keep $\\nu$ equal to the fork frequency, $n$ must double.",
+      "So a wire resonating in its fundamental at length $L$ resonates again at $2L$ in its second harmonic (two loops)."
+    ],
+    "answer": "Resonance returns when the doubled wire vibrates with twice as many loops (e.g. second harmonic instead of fundamental).",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer Q18",
+    "tags": [
+      "sonometer",
+      "harmonics"
+    ]
+  },
+  {
+    "id": "phy-waves-036",
+    "chapter": "Waves",
+    "topic": "Open vs closed pipe length",
+    "level": "Medium",
+    "prompt": "An organ pipe of length $L$ open at both ends vibrates in its first harmonic with a $480\\ \\mathrm{Hz}$ tuning fork. What length of pipe closed at one end vibrates in its first harmonic with the same fork?",
+    "steps": [
+      "Same fork and same air give the same frequency and wavelength $\\lambda$.",
+      "Open pipe fundamental: $L=\\lambda/2$. Closed pipe fundamental: $L'=\\lambda/4$.",
+      "$L'=\\lambda/4=L/2$ (the $480\\ \\mathrm{Hz}$ value is not needed)."
+    ],
+    "answer": "$L'=L/2$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer Q19",
+    "tags": [
+      "organ pipe",
+      "fundamental"
+    ]
+  },
+  {
+    "id": "phy-waves-037",
+    "chapter": "Waves",
+    "topic": "Beats and wax loading",
+    "level": "Hard",
+    "prompt": "Tuning fork A, marked $512\\ \\mathrm{Hz}$, produces $5$ beats per second with unmarked fork B. When B is loaded with wax, the beats are again $5$ per second. Find the frequency of B before loading.",
+    "steps": [
+      "Initially $\\nu_{B}=512\\pm5=517\\ \\mathrm{Hz}$ or $507\\ \\mathrm{Hz}$.",
+      "Wax loading increases the prong mass and lowers $\\nu_{B}$.",
+      "If $\\nu_{B}=507\\ \\mathrm{Hz}$, lowering it would increase the difference from $512\\ \\mathrm{Hz}$ and beats would exceed $5$.",
+      "If $\\nu_{B}=517\\ \\mathrm{Hz}$, loading can bring it to $507\\ \\mathrm{Hz}$, again giving $5$ beats per second."
+    ],
+    "answer": "$\\nu_{B}=517\\ \\mathrm{Hz}$ before loading.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer Q20",
+    "tags": [
+      "beats",
+      "wax loading"
+    ]
+  },
+  {
+    "id": "phy-waves-038",
+    "chapter": "Waves",
+    "topic": "Resultant amplitude",
+    "level": "Medium",
+    "prompt": "The displacement of an elastic wave is $y=3\\sin\\omega t+4\\cos\\omega t$, with $y$ in $\\mathrm{cm}$. Calculate the resultant amplitude.",
+    "steps": [
+      "Write $y=a\\sin(\\omega t+\\phi)=a\\cos\\phi\\sin\\omega t+a\\sin\\phi\\cos\\omega t$.",
+      "Compare: $a\\cos\\phi=3$, $a\\sin\\phi=4$ (in $\\mathrm{cm}$).",
+      "Square and add: $a^{2}=3^{2}+4^{2}=25$, so $a=5\\ \\mathrm{cm}$."
+    ],
+    "answer": "Resultant amplitude $5\\ \\mathrm{cm}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer Q21",
+    "tags": [
+      "superposition",
+      "amplitude"
+    ]
+  },
+  {
+    "id": "phy-waves-039",
+    "chapter": "Waves",
+    "topic": "String radius and frequency",
+    "level": "Medium",
+    "prompt": "A sitar wire is replaced by another of the same length and material but three times the radius. Tension is unchanged. By what factor does the frequency change?",
+    "steps": [
+      "For a stretched wire $\\nu=\\dfrac{n}{2L}\\sqrt{T/\\mu}$ with $\\mu=\\pi r^{2}\\rho$ for material density $\\rho$.",
+      "So $\\nu\\propto1/r$ at fixed $n,L,T,\\rho$.",
+      "Tripling $r$ makes the new frequency $1/3$ of the original."
+    ],
+    "answer": "Frequency becomes one-third of its original value.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer Q22",
+    "tags": [
+      "string",
+      "linear density"
+    ]
+  },
+  {
+    "id": "phy-waves-040",
+    "chapter": "Waves",
+    "topic": "Temperature and sound speed",
+    "level": "Medium",
+    "prompt": "At what temperature (in $^{\\circ}\\mathrm{C}$) will the speed of sound in air be three times its value at $0^{\\circ}\\mathrm{C}$?",
+    "steps": [
+      "$v\\propto\\sqrt{T}$ with $T$ in kelvin.",
+      "$v_{T}/v_{0}=3=\\sqrt{T/273}\\Rightarrow T=9\\times273=2457\\ \\mathrm{K}$.",
+      "In Celsius: $2457-273=2184^{\\circ}\\mathrm{C}$."
+    ],
+    "answer": "$2184^{\\circ}\\mathrm{C}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer Q23",
+    "tags": [
+      "speed of sound",
+      "temperature"
+    ]
+  },
+  {
+    "id": "phy-waves-041",
+    "chapter": "Waves",
+    "topic": "Closed pipe harmonic",
+    "level": "Medium",
+    "prompt": "A pipe $20\\ \\mathrm{cm}$ long is closed at one end. Which harmonic mode is resonantly excited by a source of $1237.5\\ \\mathrm{Hz}$? (Speed of sound in air $330\\ \\mathrm{m\\,s^{-1}}$.)",
+    "steps": [
+      "Closed pipe fundamental: $\\nu_{1}=v/4L=330/(4\\times0.20)=412.5\\ \\mathrm{Hz}$.",
+      "$1237.5/412.5=3$, an allowed odd multiple.",
+      "Hence the third harmonic (first overtone) is excited."
+    ],
+    "answer": "Third harmonic ($1237.5\\ \\mathrm{Hz}$).",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q26",
+    "tags": [
+      "organ pipe",
+      "overtone"
+    ]
+  },
+  {
+    "id": "phy-waves-042",
+    "chapter": "Waves",
+    "topic": "Nodes from a pattern",
+    "level": "Medium",
+    "prompt": "A wave pattern on a stretched string has points at $x=10,20,30,40\\ \\mathrm{cm}$ that never move, with maximum displacement midway between consecutive such points. What kind of wave is this, and what is its wavelength?",
+    "steps": [
+      "Points that never move are nodes; a pattern with fixed nodes and antinodes is a stationary wave.",
+      "Distance between consecutive nodes $=20-10=10\\ \\mathrm{cm}=\\lambda/2$.",
+      "$\\lambda=20\\ \\mathrm{cm}$."
+    ],
+    "answer": "Stationary wave; $\\lambda=20\\ \\mathrm{cm}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q28",
+    "tags": [
+      "stationary wave",
+      "nodes",
+      "diagram in words"
+    ]
+  },
+  {
+    "id": "phy-waves-043",
+    "chapter": "Waves",
+    "topic": "Standing wave snapshots",
+    "level": "Hard",
+    "prompt": "Standing-wave patterns on a string are plotted at $t=0$ (maximum displacement) and again when the string is momentarily straight. The component waves have speed $360\\ \\mathrm{m\\,s^{-1}}$ and frequency $256\\ \\mathrm{Hz}$. (a) After what time is the second curve plotted? (b) Where are nodes and antinodes? (c) Antinodes $A'$ and $C'$ in the pattern are separated by two loops (one full wavelength); what is the distance $A'C'$?",
+    "steps": [
+      "(a) Period $T=1/\\nu=1/256=3.9\\times10^{-3}\\ \\mathrm{s}$. The string passes through the mean (straight) position after $T/4$.",
+      "$t=T/4=9.8\\times10^{-4}\\ \\mathrm{s}$.",
+      "(b) Nodes are the points of zero displacement at all times; antinodes, midway between nodes, have maximum displacement.",
+      "(c) Two loops make one wavelength: $A'C'=\\lambda=v/\\nu=360/256=1.41\\ \\mathrm{m}$ (consecutive antinodes would be $\\lambda/2$ apart)."
+    ],
+    "answer": "(a) $t\\approx9.8\\times10^{-4}\\ \\mathrm{s}$; (b) nodes fixed at zero displacement, antinodes midway; (c) $A'C'=1.41\\ \\mathrm{m}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q29",
+    "tags": [
+      "stationary wave",
+      "period",
+      "diagram in words"
+    ]
+  },
+  {
+    "id": "phy-waves-044",
+    "chapter": "Waves",
+    "topic": "Resonance tube and temperature",
+    "level": "Hard",
+    "prompt": "A $512\\ \\mathrm{Hz}$ tuning fork is held at the open end of a tube filled with water. As the water level is lowered, maximum intensity is first heard when the level is $17\\ \\mathrm{cm}$ below the open end, at room temperature $20^{\\circ}\\mathrm{C}$. Find (a) speed of sound at room temperature, (b) speed at $0^{\\circ}\\mathrm{C}$, (c) whether replacing water by mercury changes the observation.",
+    "steps": [
+      "The air column is a closed pipe; first maximum at $L=\\lambda/4$, so $\\lambda=4\\times0.17=0.68\\ \\mathrm{m}$.",
+      "(a) $v=\\nu\\lambda=512\\times0.68=348\\ \\mathrm{m\\,s^{-1}}$ at $20^{\\circ}\\mathrm{C}$.",
+      "(b) $v\\propto\\sqrt{T}$: $v_{0}=v_{20}\\sqrt{273/293}=348\\times0.965=336\\ \\mathrm{m\\,s^{-1}}$ at $0^{\\circ}\\mathrm{C}$.",
+      "(c) Resonance still occurs at $17\\ \\mathrm{cm}$ air column; mercury, being denser, reflects more completely, so the sound may be louder, but the resonant length is unchanged."
+    ],
+    "answer": "(a) $348\\ \\mathrm{m\\,s^{-1}}$; (b) $336\\ \\mathrm{m\\,s^{-1}}$; (c) same resonant length, possibly greater intensity.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q30",
+    "tags": [
+      "resonance tube",
+      "temperature"
+    ]
+  },
+  {
+    "id": "phy-waves-045",
+    "chapter": "Waves",
+    "topic": "Loops and frequency ratio",
+    "level": "Medium",
+    "prompt": "Show that when a string fixed at both ends vibrates in $1,2,3$ and $4$ loops, the frequencies are in the ratio $1:2:3:4$.",
+    "steps": [
+      "Each loop has length $\\lambda/2$; for $n$ loops, $L=n\\lambda/2$, so $\\lambda=2L/n$.",
+      "$\\nu=v/\\lambda=nv/(2L)=\\dfrac{n}{2L}\\sqrt{T/\\mu}$.",
+      "At fixed $L,T,\\mu$, $\\nu\\propto n$; hence for $n=1,2,3,4$ the frequencies are in ratio $1:2:3:4$."
+    ],
+    "answer": "$\\nu_{n}\\propto n$, so $\\nu_{1}:\\nu_{2}:\\nu_{3}:\\nu_{4}=1:2:3:4$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q31",
+    "tags": [
+      "string",
+      "harmonics",
+      "loops"
+    ]
+  },
+  {
+    "id": "phy-waves-046",
+    "chapter": "Waves",
+    "topic": "Seismic waves through Earth",
+    "level": "Hard",
+    "prompt": "Earth's radius is $6400\\ \\mathrm{km}$. The inner core (radius $1000\\ \\mathrm{km}$) is solid; from $1000$ to $3500\\ \\mathrm{km}$ radius it is molten; from $3500$ to $6400\\ \\mathrm{km}$ it is solid. Longitudinal (P) waves travel at $8\\ \\mathrm{km\\,s^{-1}}$ in solid and $5\\ \\mathrm{km\\,s^{-1}}$ in liquid. An earthquake occurs near the surface; how long until it is recorded at the diametrically opposite point, for a wave travelling along a diameter?",
+    "steps": [
+      "Along one radius from surface to centre: solid shell $6400-3500=2900\\ \\mathrm{km}$ at $8\\ \\mathrm{km\\,s^{-1}}$: $362.5\\ \\mathrm{s}$.",
+      "Liquid region $3500-1000=2500\\ \\mathrm{km}$ at $5\\ \\mathrm{km\\,s^{-1}}$: $500\\ \\mathrm{s}$; solid core $1000\\ \\mathrm{km}$ at $8\\ \\mathrm{km\\,s^{-1}}$: $125\\ \\mathrm{s}$.",
+      "One radius takes $362.5+500+125=987.5\\ \\mathrm{s}$; the full diameter takes twice this.",
+      "$t=1975\\ \\mathrm{s}\\approx32.9\\ \\mathrm{min}$."
+    ],
+    "answer": "$1975\\ \\mathrm{s}$ (about $33\\ \\mathrm{min}$).",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q32",
+    "tags": [
+      "seismic waves",
+      "longitudinal"
+    ]
+  },
+  {
+    "id": "phy-waves-047",
+    "chapter": "Waves",
+    "topic": "RMS speed vs sound speed",
+    "level": "Hard",
+    "prompt": "If $c$ is the rms speed of molecules in a gas and $v$ is the speed of sound in the gas, show that $c/v$ is constant and independent of temperature for all diatomic gases, and evaluate it.",
+    "steps": [
+      "RMS molecular speed $c=\\sqrt{3RT/M}$.",
+      "Speed of sound $v=\\sqrt{\\gamma RT/M}$.",
+      "Dividing, $c/v=\\sqrt{3/\\gamma}$: $R,T,M$ cancel, so the ratio is temperature-independent.",
+      "For a diatomic gas $\\gamma=7/5=1.40$, so $c/v=\\sqrt{3/1.40}=1.46$."
+    ],
+    "answer": "$c/v=\\sqrt{3/\\gamma}\\approx1.46$ for diatomic gases, independent of temperature.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q33",
+    "tags": [
+      "kinetic theory",
+      "speed of sound"
+    ]
+  },
+  {
+    "id": "phy-waves-048",
+    "chapter": "Waves",
+    "topic": "Classifying wave functions",
+    "level": "Hard",
+    "prompt": "Classify each displacement function: (i) $y=5\\cos4x\\sin20t$; (ii) $y=4\\sin(5x-t/2)+3\\cos(5x-t/2)$; (iii) $y=10\\cos[(252-250)\\pi t]\\cos[(252+250)\\pi t]$; (iv) $y=100\\cos(100\\pi t+0.5x)$. Which is a travelling wave in $+x$, which in $-x$, which stationary, and which represents beats?",
+    "steps": [
+      "(i) $x$ and $t$ in separate factors: stationary wave.",
+      "(ii) Both terms share argument $(5x-t/2)$ and combine into one sine of $(5x-t/2+\\phi)$: travelling wave in $+x$ direction.",
+      "(iii) Product of a slow factor $\\cos2\\pi t$ and a fast factor $\\cos502\\pi t$, from two close frequencies: beats.",
+      "(iv) Argument $(100\\pi t+0.5x)$ with $+$ sign on $x$: travelling wave in $-x$ direction."
+    ],
+    "answer": "(i) Stationary; (ii) travelling $+x$; (iii) beats; (iv) travelling $-x$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q34",
+    "tags": [
+      "classification",
+      "beats",
+      "direction"
+    ]
+  },
+  {
+    "id": "phy-waves-049",
+    "chapter": "Waves",
+    "topic": "Particle velocity amplitude",
+    "level": "Medium",
+    "prompt": "For the progressive wave $y=5\\sin(100\\pi t-0.4\\pi x)$, $y,x$ in $\\mathrm{m}$ and $t$ in $\\mathrm{s}$, find (a) amplitude, (b) wavelength, (c) frequency, (d) wave velocity, (e) particle-velocity amplitude.",
+    "steps": [
+      "Compare with $y=a\\sin(\\omega t-kx)$: $a=5\\ \\mathrm{m}$, $\\omega=100\\pi\\ \\mathrm{rad\\,s^{-1}}$, $k=0.4\\pi\\ \\mathrm{rad\\,m^{-1}}$.",
+      "(b) $\\lambda=2\\pi/k=2\\pi/(0.4\\pi)=5\\ \\mathrm{m}$; (c) $\\nu=\\omega/2\\pi=50\\ \\mathrm{Hz}$.",
+      "(d) Wave velocity $v=\\omega/k=100\\pi/(0.4\\pi)=250\\ \\mathrm{m\\,s^{-1}}$ in $+x$ direction.",
+      "(e) Particle velocity $dy/dt=5(100\\pi)\\cos(100\\pi t-0.4\\pi x)$; amplitude $=500\\pi\\approx1.57\\times10^{3}\\ \\mathrm{m\\,s^{-1}}$ (note: far larger than wave velocity for this idealised data)."
+    ],
+    "answer": "$a=5\\ \\mathrm{m}$, $\\lambda=5\\ \\mathrm{m}$, $\\nu=50\\ \\mathrm{Hz}$, $v=250\\ \\mathrm{m\\,s^{-1}}$, particle-velocity amplitude $500\\pi\\ \\mathrm{m\\,s^{-1}}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q35",
+    "tags": [
+      "progressive wave",
+      "particle velocity"
+    ]
+  },
+  {
+    "id": "phy-waves-050",
+    "chapter": "Waves",
+    "topic": "Phase difference in space and time",
+    "level": "Hard",
+    "prompt": "For $y=2\\cos2\\pi(10t-0.0080x+0.35)$, $x,y$ in $\\mathrm{cm}$, $t$ in $\\mathrm{s}$, find the phase difference (a)-(d) between points separated by $4\\ \\mathrm{m}$, $0.5\\ \\mathrm{m}$, $\\lambda/2$, $3\\lambda/4$ at one instant, and (e) between oscillations of a particle at $x=100\\ \\mathrm{cm}$ at $t=T$ and $t=5\\ \\mathrm{s}$, where $T$ is the period.",
+    "steps": [
+      "$k=2\\pi\\times0.0080\\ \\mathrm{rad\\,cm^{-1}}$, $\\lambda=125\\ \\mathrm{cm}$, $\\omega=20\\pi\\ \\mathrm{rad\\,s^{-1}}$, $T=2\\pi/\\omega=0.10\\ \\mathrm{s}$.",
+      "(a) $\\Delta\\phi=k(400\\ \\mathrm{cm})=6.4\\pi\\ \\mathrm{rad}$; (b) $\\Delta\\phi=k(50\\ \\mathrm{cm})=0.80\\pi\\ \\mathrm{rad}$; (c) $\\pi\\ \\mathrm{rad}$; (d) $3\\pi/2\\ \\mathrm{rad}$.",
+      "(e) At fixed $x$, phase change in time $\\Delta t$ is $\\omega\\Delta t$. Here $\\Delta t=5-T=5-0.10=4.90\\ \\mathrm{s}$, so $\\Delta\\phi=20\\pi\\times4.90=98\\pi\\ \\mathrm{rad}$."
+    ],
+    "answer": "(a) $6.4\\pi$, (b) $0.80\\pi$, (c) $\\pi$, (d) $3\\pi/2$, (e) $98\\pi$, all in $\\mathrm{rad}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q36",
+    "tags": [
+      "phase difference",
+      "period"
+    ]
+  }
+]

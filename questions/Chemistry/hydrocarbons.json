@@ -1,0 +1,931 @@
+[
+  {
+    "id": "chem-hydrocarbons-001",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - Saytzeff rule",
+    "level": "Medium",
+    "prompt": "2-Bromobutane, $\\mathrm{CH_3CH_2CHBrCH_3}$, is heated with alcoholic $\\mathrm{KOH}$. Write the major and minor alkene products and explain the choice using Saytzeff's rule.",
+    "steps": [
+      "Alcoholic $\\mathrm{KOH}$ causes $\\beta$-elimination of $\\mathrm{HBr}$; the $\\beta$-hydrogens are on C-1 and C-3.",
+      "Removing H from C-3 gives $\\mathrm{CH_3CH{=}CHCH_3}$ (but-2-ene), with two alkyl groups on the double bond.||Removing H from C-1 gives $\\mathrm{CH_3CH_2CH{=}CH_2}$ (but-1-ene), with one alkyl group.",
+      "Saytzeff's rule: the more substituted alkene forms in major amount."
+    ],
+    "answer": "Major: but-2-ene, $\\mathrm{CH_3CH{=}CHCH_3}$; minor: but-1-ene, $\\mathrm{CH_3CH_2CH{=}CH_2}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 19 (Saytzeff rule worked example)",
+    "tags": [
+      "Saytzeff",
+      "Beta-elimination",
+      "Major product"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-002",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - ozonolysis",
+    "level": "Medium",
+    "prompt": "Predict the products of reductive ozonolysis ($\\mathrm{O_3}$, then $\\mathrm{Zn/H_2O}$) of 2-methylbut-2-ene, $\\mathrm{CH_3CH{=}C(CH_3)_2}$, and name them.",
+    "steps": [
+      "Ozonolysis cleaves the $\\mathrm{C{=}C}$ bond and puts $=\\mathrm{O}$ on each former double-bond carbon.",
+      "$\\mathrm{CH_3CH{=}}$ becomes $\\mathrm{CH_3CHO}$; $\\mathrm{{=}C(CH_3)_2}$ becomes $\\mathrm{(CH_3)_2C{=}O}$.",
+      "$\\mathrm{CH_3CH{=}C(CH_3)_2 \\xrightarrow{O_3} }$ ozonide $\\xrightarrow{\\mathrm{Zn/H_2O}} \\mathrm{CH_3CHO + (CH_3)_2CO}$."
+    ],
+    "answer": "Ethanal, $\\mathrm{CH_3CHO}$, and propanone, $\\mathrm{(CH_3)_2CO}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 30, ozonolysis example 3",
+    "tags": [
+      "Ozonolysis",
+      "Product prediction"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-003",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkanes - conformations",
+    "level": "Medium",
+    "prompt": "Describe the eclipsed and staggered conformations of ethane in Newman projection. Which is more stable and why? Why is rotation about the $\\mathrm{C-C}$ bond not completely free?",
+    "steps": [
+      "In the eclipsed form the $\\mathrm{C-H}$ bonds on the two carbons lie exactly behind one another (dihedral angle $0^{\\circ}$); in the staggered form they lie midway between one another (dihedral angle $60^{\\circ}$).",
+      "In the staggered form the electron clouds of the $\\mathrm{C-H}$ bonds are farthest apart, so repulsion (torsional strain) is minimum and energy is lowest.",
+      "In the eclipsed form the clouds come closest, repulsion is maximum and energy is highest; this energy difference hinders free rotation, though it is small enough for rotation to occur."
+    ],
+    "answer": "Staggered ethane is more stable; torsional repulsion in the eclipsed form makes rotation hindered, not free.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 1-2 (conformations of ethane; Newman and Sawhorse projections)",
+    "tags": [
+      "Conformations",
+      "Newman projection",
+      "Stability"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-004",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkanes - controlled oxidation",
+    "level": "Medium",
+    "prompt": "Write the products and conditions for the controlled oxidation of methane to (i) methanol, (ii) methanal, and of ethane to ethanoic acid.",
+    "steps": [
+      "(i) $\\mathrm{2CH_4 + O_2 \\xrightarrow{Cu/523\\ K/100\\ atm} 2CH_3OH}$ (methanol).",
+      "(ii) $\\mathrm{CH_4 + O_2 \\xrightarrow{Mo_2O_3,\\ \\Delta} HCHO + H_2O}$ (methanal).",
+      "(iii) $\\mathrm{2CH_3CH_3 + 3O_2 \\xrightarrow{(CH_3COO)_2Mn,\\ \\Delta} 2CH_3COOH + 2H_2O}$ (ethanoic acid).||Regulated oxygen supply and catalyst stop oxidation short of combustion."
+    ],
+    "answer": "(i) Methanol (ii) methanal (iii) ethanoic acid, under the conditions shown.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 11 (controlled oxidation)",
+    "tags": [
+      "Controlled oxidation",
+      "Conditions"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-005",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkanes - pyrolysis",
+    "level": "Medium",
+    "prompt": "What is pyrolysis (cracking)? Write three different decomposition equations for hexane on heating to $773\\ \\mathrm{K}$.",
+    "steps": [
+      "Pyrolysis is thermal decomposition of a higher alkane into lower alkanes, alkenes and hydrogen.",
+      "$\\mathrm{C_6H_{14} \\xrightarrow{773\\ K} C_6H_{12} + H_2}$",
+      "$\\mathrm{C_6H_{14} \\xrightarrow{773\\ K} C_4H_8 + C_2H_6}$||$\\mathrm{C_6H_{14} \\xrightarrow{773\\ K} C_3H_6 + C_2H_4 + CH_4}$",
+      "Each equation balances in C and H; the mixture obtained depends on temperature and catalyst."
+    ],
+    "answer": "Hexane cracks to mixtures such as hexene + hydrogen, butene + ethane, and propene + ethene + methane.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 15 (pyrolysis)",
+    "tags": [
+      "Pyrolysis",
+      "Cracking"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-006",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkynes - partial reduction",
+    "level": "Medium",
+    "prompt": "Propyne is partially reduced with $\\mathrm{H_2}$ over Lindlar's catalyst. Write the product, state what Lindlar's catalyst is, and say whether the product shows geometrical isomerism.",
+    "steps": [
+      "Lindlar's catalyst is palladised charcoal partially deactivated (poisoned) with sulphur compounds or quinoline, so reduction stops at the alkene stage.",
+      "$\\mathrm{CH_3C{\\equiv}CH + H_2 \\xrightarrow{Pd/C\\ (Lindlar)} CH_3CH{=}CH_2}$ (propene).",
+      "Propene has two H atoms on one double-bond carbon ($\\mathrm{{=}CH_2}$), so cis-trans (geometrical) isomerism is impossible."
+    ],
+    "answer": "Propene, $\\mathrm{CH_3CH{=}CH_2}$; no geometrical isomerism.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 17 (preparation of alkenes from alkynes)",
+    "tags": [
+      "Lindlar catalyst",
+      "Partial reduction",
+      "Geometrical isomerism"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-007",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkynes - addition reactions",
+    "level": "Medium",
+    "prompt": "Ethyne reacts with (i) two molecules of $\\mathrm{HBr}$ and (ii) water in presence of $\\mathrm{Hg^{2+}/H^+}$ at $333\\ \\mathrm{K}$. Write the final product in each case with the intermediate.",
+    "steps": [
+      "(i) First $\\mathrm{HBr}$ adds by Markovnikov's rule: $\\mathrm{HC{\\equiv}CH + HBr \\rightarrow CH_2{=}CHBr}$ (bromoethene).",
+      "Second $\\mathrm{HBr}$ again puts Br on the carbon already bearing Br: $\\mathrm{CH_2{=}CHBr + HBr \\rightarrow CH_3CHBr_2}$, 1,1-dibromoethane (gem-dihalide).",
+      "(ii) $\\mathrm{HC{\\equiv}CH + H_2O \\xrightarrow{Hg^{2+}/H^+,\\ 333\\ K} CH_2{=}CHOH}$, which tautomerises (isomerises) to $\\mathrm{CH_3CHO}$, ethanal."
+    ],
+    "answer": "(i) 1,1-Dibromoethane, $\\mathrm{CH_3CHBr_2}$ (ii) ethanal, $\\mathrm{CH_3CHO}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 38 (addition of hydrogen halides and water to ethyne)",
+    "tags": [
+      "Markovnikov addition",
+      "Hydration of alkyne",
+      "Tautomerism"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-008",
+    "chapter": "Hydrocarbons",
+    "topic": "Aromatic hydrocarbons - addition vs substitution",
+    "level": "Hard",
+    "prompt": "Benzene reacts with chlorine in two different ways: (i) excess $\\mathrm{Cl_2}$ with anhydrous $\\mathrm{AlCl_3}$ in dark and cold, (ii) $\\mathrm{Cl_2}$ under ultraviolet light. Write both products and explain why the reaction type differs.",
+    "steps": [
+      "(i) With a Lewis acid in the dark, electrophilic substitution replaces ring hydrogens one by one; with excess chlorine all six are replaced: $\\mathrm{C_6H_6 + 6Cl_2 \\xrightarrow{anhyd.\\ AlCl_3} C_6Cl_6 + 6HCl}$, hexachlorobenzene.",
+      "(ii) Under UV light, free-radical addition occurs across the three double bonds: $\\mathrm{C_6H_6 + 3Cl_2 \\xrightarrow{uv,\\ 500\\ K} C_6H_6Cl_6}$, benzene hexachloride (BHC, gammaxane).",
+      "Substitution preserves the aromatic $\\pi$ system, so it is preferred with an electrophile; only under forcing radical conditions does addition destroy aromaticity."
+    ],
+    "answer": "(i) Hexachlorobenzene, $\\mathrm{C_6Cl_6}$ (substitution) (ii) benzene hexachloride, $\\mathrm{C_6H_6Cl_6}$ (addition).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 50-51 (excess chlorine note; addition of chlorine)",
+    "tags": [
+      "Electrophilic substitution",
+      "Addition",
+      "BHC"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-009",
+    "chapter": "Hydrocarbons",
+    "topic": "Aromatic hydrocarbons - nitration mechanism",
+    "level": "Hard",
+    "prompt": "Write the complete mechanism of nitration of benzene with concentrated $\\mathrm{HNO_3}$ and concentrated $\\mathrm{H_2SO_4}$, naming the three stages and the electrophile.",
+    "steps": [
+      "Stage 1, generation of electrophile: $\\mathrm{HNO_3 + 2H_2SO_4 \\rightarrow NO_2^+ + H_3O^+ + 2HSO_4^-}$; the electrophile is the nitronium ion, $\\mathrm{NO_2^+}$.",
+      "Stage 2, formation of carbocation intermediate: $\\mathrm{NO_2^+}$ attacks the ring $\\pi$ cloud, giving a resonance-stabilised arenium (sigma-complex) ion in which the attacked carbon becomes $sp^3$.",
+      "Stage 3, removal of proton: $\\mathrm{HSO_4^-}$ removes $\\mathrm{H^+}$ from that carbon, restoring aromaticity and giving nitrobenzene, $\\mathrm{C_6H_5NO_2}$, and regenerating $\\mathrm{H_2SO_4}$."
+    ],
+    "answer": "Nitrobenzene via $\\mathrm{NO_2^+}$ electrophile, arenium-ion intermediate and loss of $\\mathrm{H^+}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 54-55 (mechanism of nitration; deck-end slides, see evidence log)",
+    "tags": [
+      "Nitration mechanism",
+      "Electrophile",
+      "Arenium ion"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-010",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkanes - free radical halogenation",
+    "level": "Hard",
+    "prompt": "Write the three stages of the free-radical chlorination of methane in ultraviolet light, and account for the formation of ethane as a by-product.",
+    "steps": [
+      "Initiation: $\\mathrm{Cl_2 \\xrightarrow{h\\nu} 2Cl^{\\bullet}}$ (homolytic fission).",
+      "Propagation: $\\mathrm{CH_4 + Cl^{\\bullet} \\rightarrow CH_3^{\\bullet} + HCl}$ and $\\mathrm{CH_3^{\\bullet} + Cl_2 \\rightarrow CH_3Cl + Cl^{\\bullet}}$; the chain repeats, giving further substitution to $\\mathrm{CH_2Cl_2}$, $\\mathrm{CHCl_3}$ and $\\mathrm{CCl_4}$.",
+      "Termination: radicals combine, e.g. $\\mathrm{Cl^{\\bullet}+Cl^{\\bullet}\\rightarrow Cl_2}$, $\\mathrm{CH_3^{\\bullet}+Cl^{\\bullet}\\rightarrow CH_3Cl}$ and $\\mathrm{CH_3^{\\bullet}+CH_3^{\\bullet}\\rightarrow CH_3CH_3}$.||Combination of two methyl radicals in termination gives ethane."
+    ],
+    "answer": "Chain mechanism as shown; ethane forms by $\\mathrm{2CH_3^{\\bullet} \\rightarrow C_2H_6}$ in termination.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 56 (radical halogenation; deck-end slide, see evidence log) and Slide 9",
+    "tags": [
+      "Free radical mechanism",
+      "Termination",
+      "Ethane by-product"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-011",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkanes - chain isomerism",
+    "level": "Medium",
+    "prompt": "Write structures and IUPAC names of all chain isomers of $\\mathrm{C_6H_{14}}$.",
+    "steps": [
+      "Six-carbon straight chain: $\\mathrm{CH_3CH_2CH_2CH_2CH_2CH_3}$, hexane.",
+      "Five-carbon chain with one methyl: $\\mathrm{CH_3CH(CH_3)CH_2CH_2CH_3}$, 2-methylpentane, and $\\mathrm{CH_3CH_2CH(CH_3)CH_2CH_3}$, 3-methylpentane.",
+      "Four-carbon chain with two methyls: $\\mathrm{CH_3C(CH_3)_2CH_2CH_3}$, 2,2-dimethylbutane, and $\\mathrm{CH_3CH(CH_3)CH(CH_3)CH_3}$, 2,3-dimethylbutane.||Reversed numbering gives no new structures, so there are five isomers."
+    ],
+    "answer": "Hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane, 2,3-dimethylbutane (5 isomers).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Problem 9.1 (in-text)",
+    "tags": [
+      "Chain isomers",
+      "IUPAC naming"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-012",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkanes - incorrect IUPAC names",
+    "level": "Medium",
+    "prompt": "The names 2-ethylpentane and 5-ethyl-3-methylheptane are incorrect. Write the structures implied and give the correct IUPAC names, with reasons.",
+    "steps": [
+      "2-Ethylpentane means $\\mathrm{CH_3CH(C_2H_5)CH_2CH_2CH_3}$; the longest chain through the ethyl group has six carbons, not five.",
+      "Numbering that chain gives a methyl substituent at C-3: 3-methylhexane.",
+      "5-Ethyl-3-methylheptane, $\\mathrm{CH_3CH_2CH(CH_3)CH_2CH(C_2H_5)CH_2CH_3}$, must be numbered from the end giving the first substituent the lower locant; ethyl then gets 3 and methyl 5.||Correct name: 3-ethyl-5-methylheptane."
+    ],
+    "answer": "3-Methylhexane and 3-ethyl-5-methylheptane.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Problem 9.5 (in-text)",
+    "tags": [
+      "IUPAC naming",
+      "Longest chain"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-013",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkanes - decarboxylation",
+    "level": "Medium",
+    "prompt": "Sodium salt of which acid is needed to prepare propane by soda-lime decarboxylation? Write the equation. Why can methane not be prepared by Kolbe's electrolytic method?",
+    "steps": [
+      "Decarboxylation removes the carboxyl carbon, so the acid must have one carbon more than propane: butanoic acid, as sodium butanoate.",
+      "$\\mathrm{CH_3CH_2CH_2COONa + NaOH \\xrightarrow{CaO,\\ \\Delta} CH_3CH_2CH_3 + Na_2CO_3}$.",
+      "Kolbe electrolysis couples two alkyl radicals at the anode, $\\mathrm{2R^{\\bullet}\\rightarrow R-R}$, so the alkane always has an even number of carbons and at least two; methane (one carbon) cannot form."
+    ],
+    "answer": "Sodium butanoate; Kolbe coupling gives even-carbon alkanes only, never methane.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Problem 9.6 (in-text) and in-text question on Kolbe method",
+    "tags": [
+      "Decarboxylation",
+      "Kolbe electrolysis"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-014",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - geometrical isomerism",
+    "level": "Medium",
+    "prompt": "Which of the following show cis-trans isomerism? (i) $\\mathrm{(CH_3)_2C{=}CHC_2H_5}$ (ii) $\\mathrm{CH_2{=}CBr_2}$ (iii) $\\mathrm{C_6H_5CH{=}CHCH_3}$ (iv) $\\mathrm{CH_3CH{=}CClCH_3}$. Give the condition used.",
+    "steps": [
+      "Condition: each carbon of the double bond must carry two different groups, and rotation about $\\mathrm{C{=}C}$ is restricted.",
+      "(i) One carbon has two $\\mathrm{CH_3}$ groups: no. (ii) One carbon has two H and the other two Br: no.",
+      "(iii) Groups are $\\mathrm{C_6H_5}$/H and $\\mathrm{CH_3}$/H: yes. (iv) Groups are $\\mathrm{CH_3}$/H and Cl/$\\mathrm{CH_3}$: yes."
+    ],
+    "answer": "Only (iii) and (iv) show cis-trans isomerism.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Problem 9.11 (in-text)",
+    "tags": [
+      "Cis-trans isomerism",
+      "Condition"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-015",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - structural isomers",
+    "level": "Hard",
+    "prompt": "Write structures and IUPAC names of all structural isomers of the alkene $\\mathrm{C_5H_{10}}$ (one double bond).",
+    "steps": [
+      "Straight chain: $\\mathrm{CH_2{=}CHCH_2CH_2CH_3}$ pent-1-ene; $\\mathrm{CH_3CH{=}CHCH_2CH_3}$ pent-2-ene (cis and trans forms exist).",
+      "Branched chain: $\\mathrm{CH_2{=}C(CH_3)CH_2CH_3}$ 2-methylbut-1-ene; $\\mathrm{CH_3C(CH_3){=}CHCH_3}$ 2-methylbut-2-ene.",
+      "$\\mathrm{CH_2{=}CHCH(CH_3)CH_3}$ 3-methylbut-1-ene.||Moving the double bond or methyl further only repeats these, giving five structural isomers."
+    ],
+    "answer": "Pent-1-ene, pent-2-ene, 2-methylbut-1-ene, 2-methylbut-2-ene, 3-methylbut-1-ene.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Problem 9.9 (in-text)",
+    "tags": [
+      "Structural isomers",
+      "Alkenes"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-016",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkynes - structural isomers",
+    "level": "Hard",
+    "prompt": "Write structures and IUPAC names of all isomers of the fifth member of the alkyne series. What type of isomerism do the pairs show?",
+    "steps": [
+      "Fifth alkyne: $\\mathrm{C_6H_{10}}$ (general formula $\\mathrm{C_nH_{2n-2}}$).",
+      "Straight chain: $\\mathrm{HC{\\equiv}CCH_2CH_2CH_2CH_3}$ hex-1-yne; $\\mathrm{CH_3C{\\equiv}CCH_2CH_2CH_3}$ hex-2-yne; $\\mathrm{CH_3CH_2C{\\equiv}CCH_2CH_3}$ hex-3-yne.",
+      "Branched: $\\mathrm{HC{\\equiv}CCH(CH_3)CH_2CH_3}$ 3-methylpent-1-yne; $\\mathrm{CH_3C{\\equiv}CCH(CH_3)CH_3}$ 4-methylpent-2-yne; $\\mathrm{HC{\\equiv}CCH_2CH(CH_3)CH_3}$ 4-methylpent-1-yne; $\\mathrm{HC{\\equiv}CC(CH_3)_2CH_3}$ 3,3-dimethylbut-1-yne.",
+      "Pairs differing only in triple-bond position are position isomers; pairs differing in carbon skeleton are chain isomers."
+    ],
+    "answer": "Seven isomers: hex-1-yne, hex-2-yne, hex-3-yne, 3-methylpent-1-yne, 4-methylpent-1-yne, 4-methylpent-2-yne, 3,3-dimethylbut-1-yne; chain and position isomerism.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Problem 9.13 (in-text)",
+    "tags": [
+      "Alkyne isomers",
+      "Chain isomerism",
+      "Position isomerism"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-017",
+    "chapter": "Hydrocarbons",
+    "topic": "Conversions - ethanoic acid to benzene",
+    "level": "Hard",
+    "prompt": "How will you convert ethanoic acid into benzene? Write each step with reagents and conditions.",
+    "steps": [
+      "$\\mathrm{CH_3COOH + NaOH \\rightarrow CH_3COONa + H_2O}$ (sodium ethanoate).",
+      "$\\mathrm{CH_3COONa + NaOH \\xrightarrow{CaO,\\ \\Delta} CH_4 + Na_2CO_3}$ (soda-lime decarboxylation).",
+      "$\\mathrm{2CH_4 \\xrightarrow{1773\\ K} HC{\\equiv}CH + 3H_2}$ (pyrolysis to ethyne).",
+      "$\\mathrm{3HC{\\equiv}CH \\xrightarrow{red\\ hot\\ Fe\\ tube,\\ 873\\ K} C_6H_6}$ (cyclic polymerisation)."
+    ],
+    "answer": "Ethanoic acid $\\rightarrow$ sodium ethanoate $\\rightarrow$ methane $\\rightarrow$ ethyne $\\rightarrow$ benzene.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Problem 9.14 (in-text)",
+    "tags": [
+      "Conversion",
+      "Decarboxylation",
+      "Cyclic polymerisation"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-018",
+    "chapter": "Hydrocarbons",
+    "topic": "Aromatic hydrocarbons - Friedel-Crafts rearrangement",
+    "level": "Hard",
+    "prompt": "Why is isopropylbenzene (cumene), $\\mathrm{C_6H_5CH(CH_3)_2}$, obtained when benzene reacts with 1-chloropropane and anhydrous $\\mathrm{AlCl_3}$, instead of n-propylbenzene?",
+    "steps": [
+      "$\\mathrm{AlCl_3}$ ionises 1-chloropropane to the primary carbocation $\\mathrm{CH_3CH_2CH_2^+}$ (as a polarised complex).",
+      "A hydride shift from C-2 converts it into the more stable secondary carbocation $\\mathrm{CH_3\\overset{+}{C}HCH_3}$.",
+      "This rearranged electrophile attacks benzene; loss of $\\mathrm{H^+}$ restores aromaticity, giving $\\mathrm{C_6H_5CH(CH_3)_2}$.||Friedel-Crafts alkylation therefore rearranges primary alkyl halides."
+    ],
+    "answer": "Hydride shift gives the secondary isopropyl cation, so the product is isopropylbenzene.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, in-text question (Friedel-Crafts alkylation)",
+    "tags": [
+      "Friedel-Crafts",
+      "Carbocation rearrangement"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-019",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes and alkynes - IUPAC naming",
+    "level": "Hard",
+    "prompt": "Write IUPAC names of: (a) $\\mathrm{CH_3CH{=}C(CH_3)_2}$ (b) $\\mathrm{CH_2{=}CHC{\\equiv}CCH_3}$ (c) $\\mathrm{C_6H_5CH_2CH_2CH{=}CH_2}$ (d) $\\mathrm{CH_3(CH_2)_4CH(CH_2CH(CH_3)_2)(CH_2)_3CH_3}$ (e) $\\mathrm{CH_3CH{=}CHCH_2CH{=}CHCH(C_2H_5)CH_2CH{=}CH_2}$.",
+    "steps": [
+      "(a) Longest chain with the double bond has 4 C; numbering gives double bond and methyl both at C-2: 2-methylbut-2-ene.",
+      "(b) Five-carbon chain with one double and one triple bond; at a tie the double bond gets the lower locant: pent-1-en-3-yne. (c) Four-carbon chain with phenyl at C-4: 4-phenylbut-1-ene.",
+      "(d) Longest chain is 10 C with a 2-methylpropyl branch at C-5: 5-(2-methylpropyl)decane.",
+      "(e) Number from the $\\mathrm{CH_2{=}}$ end so double bonds get locants 1, 5, 8 and ethyl falls at C-4: 4-ethyldeca-1,5,8-triene."
+    ],
+    "answer": "(a) 2-Methylbut-2-ene (b) pent-1-en-3-yne (c) 4-phenylbut-1-ene (d) 5-(2-methylpropyl)decane (e) 4-ethyldeca-1,5,8-triene.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.2 (parts a, b, d, f, g; condensed formulae)",
+    "tags": [
+      "IUPAC naming",
+      "Locants"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-020",
+    "chapter": "Hydrocarbons",
+    "topic": "Isomerism - C4H8 and C5H8",
+    "level": "Medium",
+    "prompt": "Write structural formulas and IUPAC names of all isomers of (a) $\\mathrm{C_4H_8}$ with one double bond (b) $\\mathrm{C_5H_8}$ with one triple bond.",
+    "steps": [
+      "(a) $\\mathrm{CH_2{=}CHCH_2CH_3}$ but-1-ene; $\\mathrm{CH_3CH{=}CHCH_3}$ but-2-ene (cis and trans); $\\mathrm{CH_2{=}C(CH_3)CH_3}$ 2-methylpropene.",
+      "(b) $\\mathrm{HC{\\equiv}CCH_2CH_2CH_3}$ pent-1-yne; $\\mathrm{CH_3C{\\equiv}CCH_2CH_3}$ pent-2-yne; $\\mathrm{HC{\\equiv}CCH(CH_3)CH_3}$ 3-methylbut-1-yne.",
+      "Any other placement repeats one of these by symmetry."
+    ],
+    "answer": "(a) But-1-ene, cis/trans-but-2-ene, 2-methylpropene (b) pent-1-yne, pent-2-yne, 3-methylbut-1-yne.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.3",
+    "tags": [
+      "Isomers",
+      "Alkenes",
+      "Alkynes"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-021",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - ozonolysis products",
+    "level": "Hard",
+    "prompt": "Write IUPAC names of the products of reductive ozonolysis of (i) pent-2-ene (ii) 3,4-dimethylhept-3-ene (iii) 2-ethylbut-1-ene (iv) 1-phenylbut-1-ene.",
+    "steps": [
+      "Ozonolysis cuts $\\mathrm{C{=}C}$ and converts each carbon into a carbonyl carbon.",
+      "(i) $\\mathrm{CH_3CH{=}CHCH_2CH_3 \\rightarrow CH_3CHO}$ ethanal $+\\ \\mathrm{CH_3CH_2CHO}$ propanal.",
+      "(ii) $\\mathrm{CH_3CH_2C(CH_3){=}C(CH_3)CH_2CH_2CH_3 \\rightarrow CH_3CH_2COCH_3}$ butan-2-one $+\\ \\mathrm{CH_3COCH_2CH_2CH_3}$ pentan-2-one.",
+      "(iii) $\\mathrm{CH_2{=}C(C_2H_5)_2 \\rightarrow HCHO}$ methanal $+\\ \\mathrm{(C_2H_5)_2CO}$ pentan-3-one. (iv) $\\mathrm{C_6H_5CH{=}CHCH_2CH_3 \\rightarrow C_6H_5CHO}$ benzaldehyde $+\\ \\mathrm{CH_3CH_2CHO}$ propanal."
+    ],
+    "answer": "(i) Ethanal + propanal (ii) butan-2-one + pentan-2-one (iii) methanal + pentan-3-one (iv) benzaldehyde + propanal.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.4",
+    "tags": [
+      "Ozonolysis",
+      "Naming products"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-022",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - structure from ozonolysis",
+    "level": "Medium",
+    "prompt": "An alkene A on ozonolysis gives ethanal and pentan-3-one. Write the structure and IUPAC name of A.",
+    "steps": [
+      "Join the carbonyl carbons of the two products by a double bond, removing the oxygens.",
+      "$\\mathrm{CH_3CH{=}O}$ and $\\mathrm{O{=}C(CH_2CH_3)_2}$ join to give $\\mathrm{CH_3CH{=}C(CH_2CH_3)_2}$.",
+      "Longest chain through the double bond has five carbons with an ethyl group at C-3: 3-ethylpent-2-ene.||Check: ozonolysis of this alkene returns exactly the two given products."
+    ],
+    "answer": "A is 3-ethylpent-2-ene, $\\mathrm{CH_3CH{=}C(CH_2CH_3)_2}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.5",
+    "tags": [
+      "Ozonolysis",
+      "Structure deduction"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-023",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - structure from ozonolysis",
+    "level": "Hard",
+    "prompt": "An alkene A contains three $\\mathrm{C-C}$ sigma bonds, eight $\\mathrm{C-H}$ sigma bonds and one $\\mathrm{C-C}$ pi bond. On ozonolysis it gives two moles of an aldehyde of molar mass $44\\ \\mathrm{u}$. Write the IUPAC name of A and verify the bond counts.",
+    "steps": [
+      "Aldehyde of molar mass $44\\ \\mathrm{u}$ is $\\mathrm{CH_3CHO}$ ($24+4+16=44$), ethanal.",
+      "Two identical moles mean A is symmetrical; joining two $\\mathrm{CH_3CH{=}}$ units gives $\\mathrm{CH_3CH{=}CHCH_3}$, but-2-ene.",
+      "Verify: $\\mathrm{C-C}$ sigma bonds $=3$ (two single bonds plus sigma part of $\\mathrm{C{=}C}$), $\\mathrm{C-H}$ bonds $=8$, pi bonds $=1$."
+    ],
+    "answer": "A is but-2-ene, $\\mathrm{CH_3CH{=}CHCH_3}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.6",
+    "tags": [
+      "Ozonolysis",
+      "Bond counting"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-024",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - geometrical isomerism and boiling point",
+    "level": "Medium",
+    "prompt": "Describe cis- and trans-hex-2-ene in words (positions of $\\mathrm{CH_3}$ and $\\mathrm{CH_2CH_2CH_3}$ groups). Which has the higher boiling point and why?",
+    "steps": [
+      "In cis-hex-2-ene the $\\mathrm{CH_3}$ and propyl groups lie on the same side of $\\mathrm{C{=}C}$; in trans-hex-2-ene they lie on opposite sides.",
+      "In the cis form bond dipoles add, giving a net dipole moment and dipole-dipole attractions besides van der Waals forces.",
+      "In the trans form dipoles nearly cancel, so the molecule is almost non-polar and attractions are weaker."
+    ],
+    "answer": "Cis-hex-2-ene has the higher boiling point.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.9",
+    "tags": [
+      "Cis-trans",
+      "Boiling point",
+      "Dipole moment"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-025",
+    "chapter": "Hydrocarbons",
+    "topic": "Aromatic hydrocarbons - stability of benzene",
+    "level": "Medium",
+    "prompt": "Why is benzene extraordinarily stable although it contains three double bonds? Include bond length and reaction preference in your answer.",
+    "steps": [
+      "Each carbon is $sp^2$ with one unhybridised p orbital; the six p orbitals overlap sideways around the ring.",
+      "The six pi electrons are delocalised over all six carbons (resonance between two Kekulé structures), lowering the energy by about $150\\ \\mathrm{kJ\\ mol^{-1}}$ compared with a hypothetical cyclohexatriene.",
+      "All $\\mathrm{C-C}$ bonds are equal ($139\\ \\mathrm{pm}$, between single and double bond lengths), and benzene prefers substitution, which preserves the delocalised system, over addition."
+    ],
+    "answer": "Resonance delocalisation of six pi electrons makes benzene exceptionally stable.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.10",
+    "tags": [
+      "Benzene stability",
+      "Resonance",
+      "Delocalisation"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-026",
+    "chapter": "Hydrocarbons",
+    "topic": "Aromatic hydrocarbons - Huckel rule",
+    "level": "Hard",
+    "prompt": "State the conditions for aromaticity and explain why these are not aromatic: (i) a six-membered ring with two double bonds and an exocyclic $\\mathrm{{=}CH_2}$ on an $sp^3$ ring carbon (ii) cyclopentadiene (iii) cyclooctatetraene.",
+    "steps": [
+      "Conditions: cyclic, planar, complete delocalisation of pi electrons around the ring (every ring atom has a p orbital), and $(4n+2)$ pi electrons (Hückel's rule).",
+      "(i) The ring contains an $sp^3$ carbon with no p orbital, so delocalisation cannot go round the ring; the exocyclic double bond is outside the ring system.",
+      "(ii) Cyclopentadiene also has an $sp^3$ $\\mathrm{CH_2}$ breaking conjugation and only $4$ pi electrons. (iii) Cyclooctatetraene has $8$ pi electrons ($4n$) and is tub-shaped, not planar, so its double bonds do not delocalise."
+    ],
+    "answer": "None satisfies all conditions: (i) and (ii) have an $sp^3$ ring carbon breaking delocalisation; (iii) has $8$ pi electrons and is non-planar.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercises 9.11 and 9.12 (structures described in words)",
+    "tags": [
+      "Huckel rule",
+      "Aromaticity"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-027",
+    "chapter": "Hydrocarbons",
+    "topic": "Conversions - benzene derivatives",
+    "level": "Hard",
+    "prompt": "How will you convert benzene into (i) p-nitrobromobenzene (ii) m-nitrochlorobenzene (iii) p-nitrotoluene (iv) acetophenone? Justify the order of steps by directive influence.",
+    "steps": [
+      "(i) Brominate first: $\\mathrm{C_6H_6 \\xrightarrow{Br_2/FeBr_3} C_6H_5Br}$; Br is ortho/para-directing, so nitration with conc. $\\mathrm{HNO_3}$/conc. $\\mathrm{H_2SO_4}$ gives mainly p-nitrobromobenzene (separated from ortho).",
+      "(ii) Nitrate first: $\\mathrm{C_6H_6 \\rightarrow C_6H_5NO_2}$; $\\mathrm{NO_2}$ is meta-directing, so chlorination $\\mathrm{Cl_2/FeCl_3}$ gives m-nitrochlorobenzene.",
+      "(iii) Friedel-Crafts methylation $\\mathrm{CH_3Cl}$/anhyd. $\\mathrm{AlCl_3}$ gives toluene; $\\mathrm{CH_3}$ is ortho/para-directing, nitration gives p-nitrotoluene as the separated para product.",
+      "(iv) Friedel-Crafts acylation: $\\mathrm{C_6H_6 + CH_3COCl \\xrightarrow{anhyd.\\ AlCl_3} C_6H_5COCH_3 + HCl}$ (acetophenone)."
+    ],
+    "answer": "Order decided by directing effect of the group introduced first, as shown.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.13",
+    "tags": [
+      "Directive influence",
+      "Conversion",
+      "Friedel-Crafts"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-028",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkanes - types of carbon",
+    "level": "Medium",
+    "prompt": "In $\\mathrm{CH_3CH_2C(CH_3)_2CH_2CH(CH_3)_2}$, identify the primary, secondary, tertiary and quaternary carbons and give the number of H atoms on each type.",
+    "steps": [
+      "Primary ($1^{\\circ}$) carbons are attached to one other carbon: the five $\\mathrm{CH_3}$ carbons, each bearing $3$ H ($15$ H in all).",
+      "Secondary ($2^{\\circ}$): the two $\\mathrm{CH_2}$ carbons, each bearing $2$ H ($4$ H in all).",
+      "Tertiary ($3^{\\circ}$): the single $\\mathrm{CH}$ carbon, bearing $1$ H.||The $\\mathrm{C(CH_3)_2}$ carbon is quaternary ($4^{\\circ}$) and bears no H. Check: $15+4+1=20$ H, matching $\\mathrm{C_9H_{20}}$."
+    ],
+    "answer": "$1^{\\circ}$: 5 C, 15 H; $2^{\\circ}$: 2 C, 4 H; $3^{\\circ}$: 1 C, 1 H; $4^{\\circ}$: 1 C, 0 H.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.14",
+    "tags": [
+      "Primary secondary tertiary carbon",
+      "Hydrogen count"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-029",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkanes - branching and boiling point",
+    "level": "Medium",
+    "prompt": "What effect does branching of an alkane chain have on boiling point? Arrange n-pentane, 2-methylbutane and 2,2-dimethylpropane in decreasing order of boiling point with values.",
+    "steps": [
+      "Branching makes the molecule more compact and nearly spherical, reducing surface area.",
+      "Smaller surface area means weaker van der Waals forces between molecules, so less heat is needed to separate them.",
+      "Hence n-pentane ($309\\ \\mathrm{K}$) $>$ 2-methylbutane ($301\\ \\mathrm{K}$) $>$ 2,2-dimethylpropane ($282.5\\ \\mathrm{K}$)."
+    ],
+    "answer": "Branching lowers boiling point: n-pentane $>$ 2-methylbutane $>$ 2,2-dimethylpropane.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.15",
+    "tags": [
+      "Branching",
+      "Boiling point",
+      "Van der Waals forces"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-030",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - Markovnikov and peroxide effect",
+    "level": "Hard",
+    "prompt": "Addition of $\\mathrm{HBr}$ to propene gives 2-bromopropane, but in presence of benzoyl peroxide it gives 1-bromopropane. Explain with mechanisms.",
+    "steps": [
+      "Without peroxide, ionic electrophilic addition: $\\mathrm{H^+}$ adds to the terminal carbon, giving the more stable secondary carbocation $\\mathrm{CH_3\\overset{+}{C}HCH_3}$ rather than a primary one (Markovnikov's rule).",
+      "$\\mathrm{Br^-}$ attacks the carbocation: $\\mathrm{CH_3CHBrCH_3}$, 2-bromopropane.",
+      "With peroxide, free-radical addition: peroxide gives radicals that generate $\\mathrm{Br^{\\bullet}}$; $\\mathrm{Br^{\\bullet}}$ adds to the terminal carbon to give the more stable secondary radical $\\mathrm{CH_3\\overset{\\bullet}{C}HCH_2Br}$.",
+      "This radical abstracts H from $\\mathrm{HBr}$, giving $\\mathrm{CH_3CH_2CH_2Br}$, 1-bromopropane, and regenerating $\\mathrm{Br^{\\bullet}}$ (anti-Markovnikov / Kharasch effect)."
+    ],
+    "answer": "Markovnikov product 2-bromopropane without peroxide; anti-Markovnikov 1-bromopropane with peroxide.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.16",
+    "tags": [
+      "Markovnikov",
+      "Peroxide effect",
+      "Mechanism"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-031",
+    "chapter": "Hydrocarbons",
+    "topic": "Aromatic hydrocarbons - ozonolysis of o-xylene",
+    "level": "Hard",
+    "prompt": "Write the products of ozonolysis of 1,2-dimethylbenzene (o-xylene) and explain how the result supports the Kekulé structure of benzene.",
+    "steps": [
+      "Kekulé form I has the double bond between the two methyl-bearing carbons; ozonolysis of that form gives one $\\mathrm{CH_3COCOCH_3}$ (butane-2,3-dione) and two $\\mathrm{OHCCHO}$ (glyoxal).",
+      "Kekulé form II has single bonds between those carbons; ozonolysis gives two $\\mathrm{CH_3COCHO}$ (2-oxopropanal) and one $\\mathrm{OHCCHO}$.",
+      "All three products - glyoxal, 2-oxopropanal and butane-2,3-dione - are actually obtained, which is possible only if o-xylene behaves as both Kekulé structures, i.e. resonance between them."
+    ],
+    "answer": "Glyoxal, 2-oxopropanal and butane-2,3-dione; obtaining all three supports two resonating Kekulé structures.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.17",
+    "tags": [
+      "Ozonolysis",
+      "Kekulé structure",
+      "Resonance"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-032",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkynes - acidic character",
+    "level": "Medium",
+    "prompt": "Arrange benzene, n-hexane and ethyne in decreasing order of acidic behaviour and give the reason, including hybridisation and s-character.",
+    "steps": [
+      "The acidic H is attached to $sp$ carbon in ethyne ($50\\%$ s), $sp^2$ carbon in benzene ($33\\%$ s) and $sp^3$ carbon in n-hexane ($25\\%$ s).",
+      "Greater s-character holds electrons closer to the nucleus, making carbon more electronegative, the $\\mathrm{C-H}$ bond more polar and $\\mathrm{H^+}$ easier to release.",
+      "Terminal alkynes therefore react with Na or $\\mathrm{NaNH_2}$ liberating $\\mathrm{H_2}$/$\\mathrm{NH_3}$, while benzene and alkanes do not."
+    ],
+    "answer": "Ethyne $>$ benzene $>$ n-hexane in acidic behaviour.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.18",
+    "tags": [
+      "Acidity",
+      "s-character",
+      "Hybridisation"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-033",
+    "chapter": "Hydrocarbons",
+    "topic": "Conversions - to benzene",
+    "level": "Hard",
+    "prompt": "How would you convert (i) ethyne (ii) ethene (iii) n-hexane into benzene? Write reagents and conditions.",
+    "steps": [
+      "(i) $\\mathrm{3HC{\\equiv}CH \\xrightarrow{red\\ hot\\ Fe\\ tube,\\ 873\\ K} C_6H_6}$ (cyclic polymerisation).",
+      "(ii) $\\mathrm{CH_2{=}CH_2 \\xrightarrow{Br_2} CH_2BrCH_2Br \\xrightarrow{alc.\\ KOH} CH_2{=}CHBr \\xrightarrow{NaNH_2} HC{\\equiv}CH}$, then as in (i).",
+      "(iii) $\\mathrm{C_6H_{14} \\xrightarrow{Cr_2O_3/V_2O_5/Mo_2O_3\\ on\\ alumina,\\ 773\\ K,\\ 10-20\\ atm} C_6H_6 + 4H_2}$ (aromatisation)."
+    ],
+    "answer": "All three routes give benzene as shown.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.20",
+    "tags": [
+      "Conversion",
+      "Aromatisation",
+      "Cyclic polymerisation"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-034",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - hydrogenation products",
+    "level": "Medium",
+    "prompt": "Write structures and names of all alkenes which on hydrogenation give 2-methylbutane.",
+    "steps": [
+      "2-Methylbutane skeleton: $\\mathrm{(CH_3)_2CHCH_2CH_3}$; place the double bond at each distinct position without changing the skeleton.",
+      "$\\mathrm{CH_2{=}C(CH_3)CH_2CH_3}$ 2-methylbut-1-ene; $\\mathrm{(CH_3)_2C{=}CHCH_3}$ 2-methylbut-2-ene; $\\mathrm{(CH_3)_2CHCH{=}CH_2}$ 3-methylbut-1-ene.",
+      "Hydrogenation of each adds $\\mathrm{H_2}$ across $\\mathrm{C{=}C}$ and returns 2-methylbutane; no other position is distinct."
+    ],
+    "answer": "2-Methylbut-1-ene, 2-methylbut-2-ene and 3-methylbut-1-ene.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.21",
+    "tags": [
+      "Hydrogenation",
+      "Isomers"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-035",
+    "chapter": "Hydrocarbons",
+    "topic": "Aromatic hydrocarbons - reactivity towards electrophile",
+    "level": "Hard",
+    "prompt": "Arrange in decreasing relative reactivity towards an electrophile: (a) chlorobenzene, p-nitrochlorobenzene, 2,4-dinitrochlorobenzene (b) toluene, p-nitrotoluene, p-dinitrobenzene. Also state which of benzene, m-dinitrobenzene and toluene undergoes nitration most easily, and why.",
+    "steps": [
+      "Electron-withdrawing $\\mathrm{NO_2}$ lowers ring electron density and reactivity; electron-releasing $\\mathrm{CH_3}$ raises it. Each extra $\\mathrm{NO_2}$ deactivates further.",
+      "(a) Chlorobenzene $>$ p-nitrochlorobenzene $>$ 2,4-dinitrochlorobenzene.",
+      "(b) Toluene $>$ p-nitrotoluene $>$ p-dinitrobenzene.||Toluene nitrates most easily because $\\mathrm{CH_3}$ releases electrons (+I and hyperconjugation), activating the ring towards $\\mathrm{NO_2^+}$; m-dinitrobenzene is least reactive."
+    ],
+    "answer": "Orders as shown; toluene undergoes nitration most easily.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercises 9.22 and 9.23",
+    "tags": [
+      "Electrophilic substitution",
+      "Activating deactivating groups"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-036",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkanes - Wurtz reaction limitation",
+    "level": "Medium",
+    "prompt": "Why is the Wurtz reaction not preferred for preparing alkanes with an odd number of carbon atoms? Illustrate with one example.",
+    "steps": [
+      "$\\mathrm{2RX + 2Na \\xrightarrow{dry\\ ether} R-R + 2NaX}$: one alkyl halide always gives an even-carbon alkane.",
+      "An odd-carbon alkane needs two different halides, e.g. $\\mathrm{CH_3Br + C_2H_5Br + Na}$, which couple in all combinations.",
+      "Products are $\\mathrm{CH_3CH_3}$ (ethane), $\\mathrm{CH_3C_2H_5}$ (propane) and $\\mathrm{C_2H_5C_2H_5}$ (butane); yield of propane is low and separation is difficult."
+    ],
+    "answer": "Mixture of three alkanes forms, so Wurtz is not preferred for odd-carbon alkanes.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Unit 9, Exercise 9.25",
+    "tags": [
+      "Wurtz reaction",
+      "Limitation"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-037",
+    "chapter": "Hydrocarbons",
+    "topic": "Aromatic hydrocarbons - addition vs substitution",
+    "level": "Medium",
+    "prompt": "Why do alkenes prefer electrophilic addition while arenes prefer electrophilic substitution? Explain using stability of products.",
+    "steps": [
+      "Both are electron-rich and are attacked by electrophiles, forming a carbocation-type intermediate.",
+      "In alkenes, addition converts $sp^2$ carbons to $sp^3$ and gives a more stable saturated product.",
+      "In arenes, addition would destroy aromatic resonance stabilisation; substitution loses $\\mathrm{H^+}$ instead and restores the aromatic ring, so it is preferred."
+    ],
+    "answer": "Addition stabilises alkenes; substitution preserves aromaticity in arenes.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q20",
+    "tags": [
+      "Electrophilic addition",
+      "Electrophilic substitution"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-038",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkynes - reduction and geometrical isomerism",
+    "level": "Medium",
+    "prompt": "Alkynes on reduction with sodium in liquid ammonia form trans-alkenes. Will the butene formed on reduction of but-2-yne show geometrical isomerism? Name the product.",
+    "steps": [
+      "$\\mathrm{CH_3C{\\equiv}CCH_3 \\xrightarrow{Na/liq.\\ NH_3} }$ trans-$\\mathrm{CH_3CH{=}CHCH_3}$ (trans-but-2-ene).",
+      "Each double-bond carbon carries $\\mathrm{CH_3}$ and H, two different groups, so cis and trans forms are both possible in principle.",
+      "The reduction specifically gives the trans form, which is one member of the geometrical pair."
+    ],
+    "answer": "Yes; product is trans-but-2-ene, and but-2-ene shows geometrical isomerism.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q21",
+    "tags": [
+      "Birch-type reduction",
+      "Trans alkene",
+      "Geometrical isomerism"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-039",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - reactivity of hydrogen halides",
+    "level": "Medium",
+    "prompt": "The carbocation intermediate in reactions of $\\mathrm{HI}$, $\\mathrm{HBr}$ and $\\mathrm{HCl}$ with propene is the same, and bond energies of $\\mathrm{HCl}$, $\\mathrm{HBr}$, $\\mathrm{HI}$ are $430.5$, $363.7$ and $296.8\\ \\mathrm{kJ\\ mol^{-1}}$ respectively. What is the order of reactivity of these halogen acids?",
+    "steps": [
+      "Rate depends on breaking the $\\mathrm{H-X}$ bond to supply $\\mathrm{H^+}$ to the double bond.",
+      "Bond energy is least for $\\mathrm{HI}$ and greatest for $\\mathrm{HCl}$, so $\\mathrm{HI}$ reacts fastest.",
+      "Order: $\\mathrm{HI > HBr > HCl}$, matching the reactivity order for addition to alkenes."
+    ],
+    "answer": "$\\mathrm{HI > HBr > HCl}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q24",
+    "tags": [
+      "Bond energy",
+      "HX reactivity"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-040",
+    "chapter": "Hydrocarbons",
+    "topic": "Aromatic hydrocarbons - halogen directing effect",
+    "level": "Hard",
+    "prompt": "Despite their $-I$ effect, halogens are ortho- and para-directing in haloarenes. Explain, and state the effect on reactivity.",
+    "steps": [
+      "Halogens withdraw electrons inductively ($-I$) but donate a lone pair by resonance ($+R$) into the ring.",
+      "Resonance structures place increased electron density specifically at ortho and para positions, so the electrophile attacks there; $+R$ controls orientation.",
+      "The $-I$ effect still dominates overall electron density, so haloarenes are deactivated compared with benzene and react more slowly."
+    ],
+    "answer": "$+R$ effect directs ortho/para; $-I$ effect deactivates the ring overall.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q28",
+    "tags": [
+      "Directive influence",
+      "Resonance effect",
+      "Inductive effect"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-041",
+    "chapter": "Hydrocarbons",
+    "topic": "Aromatic hydrocarbons - nitro group deactivation",
+    "level": "Medium",
+    "prompt": "Why does the presence of a nitro group make the benzene ring less reactive than unsubstituted benzene towards electrophilic substitution?",
+    "steps": [
+      "$\\mathrm{NO_2}$ nitrogen is bonded to two highly electronegative oxygens and carries partial positive charge.",
+      "It withdraws electrons by both $-I$ and $-R$ effects, decreasing electron density in the ring, especially at ortho and para positions.",
+      "An electrophile is therefore attracted less strongly; substitution occurs slowly and at the relatively less deactivated meta position."
+    ],
+    "answer": "$\\mathrm{NO_2}$ is strongly electron-withdrawing and deactivating, meta-directing.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q29",
+    "tags": [
+      "Deactivation",
+      "Meta directing"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-042",
+    "chapter": "Hydrocarbons",
+    "topic": "Conversions - acetylene to nitrobenzene",
+    "level": "Medium",
+    "prompt": "Suggest a route for preparation of nitrobenzene starting from acetylene (ethyne).",
+    "steps": [
+      "$\\mathrm{3HC{\\equiv}CH \\xrightarrow{red\\ hot\\ Fe\\ tube,\\ 873\\ K} C_6H_6}$ (cyclic polymerisation to benzene).",
+      "$\\mathrm{C_6H_6 + conc.\\ HNO_3 \\xrightarrow{conc.\\ H_2SO_4,\\ 323-333\\ K} C_6H_5NO_2 + H_2O}$ (nitration)."
+    ],
+    "answer": "Ethyne $\\rightarrow$ benzene $\\rightarrow$ nitrobenzene.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q30",
+    "tags": [
+      "Conversion",
+      "Nitration"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-043",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - reagent products",
+    "level": "Hard",
+    "prompt": "Propene, $\\mathrm{CH_3CH{=}CH_2}$, is treated separately with (i) $\\mathrm{O_3}$ then $\\mathrm{Zn/H_2O}$ (ii) hot $\\mathrm{KMnO_4/H^+}$ (iii) cold dilute alkaline $\\mathrm{KMnO_4}$ (iv) $\\mathrm{H_2O/H^+}$. Write the product(s) in each case and the rule or test involved.",
+    "steps": [
+      "(i) Reductive ozonolysis cleaves $\\mathrm{C{=}C}$: $\\mathrm{CH_3CHO}$ (ethanal) $+\\ \\mathrm{HCHO}$ (methanal).",
+      "(ii) Hot acidic permanganate oxidatively cleaves: $\\mathrm{CH_3COOH}$ (ethanoic acid) $+\\ \\mathrm{CO_2}$.",
+      "(iii) Cold dilute alkaline $\\mathrm{KMnO_4}$ (Baeyer's reagent) hydroxylates: $\\mathrm{CH_3CH(OH)CH_2OH}$, propane-1,2-diol; decolourisation tests unsaturation.",
+      "(iv) Acid-catalysed hydration follows Markovnikov's rule, OH going to the more substituted carbon: $\\mathrm{CH_3CH(OH)CH_3}$, propan-2-ol."
+    ],
+    "answer": "(i) Ethanal + methanal (ii) ethanoic acid + carbon dioxide (iii) propane-1,2-diol (iv) propan-2-ol.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Matching Type Q40 (converted to product prediction; hydroboration part excluded, see evidence)",
+    "tags": [
+      "Ozonolysis",
+      "Oxidation",
+      "Hydration",
+      "Baeyer test"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-044",
+    "chapter": "Hydrocarbons",
+    "topic": "Structure deduction - alkyl halide sequence",
+    "level": "Hard",
+    "prompt": "An alkyl halide $\\mathrm{C_5H_{11}Br}$ (A) reacts with ethanolic $\\mathrm{KOH}$ to give alkene B, which reacts with $\\mathrm{Br_2}$ to give C, which on dehydrobromination gives alkyne D. One mole of D with sodium in liquid ammonia gives one mole of sodium salt of D and half a mole of hydrogen. Complete hydrogenation of D gives a straight-chain alkane. Identify A, B, C and D.",
+    "steps": [
+      "D reacts with Na liberating $\\mathrm{H_2}$, so D is a terminal alkyne, $\\mathrm{C_5H_8}$; hydrogenation to a straight-chain alkane fixes D as pent-1-yne, $\\mathrm{CH_3CH_2CH_2C{\\equiv}CH}$.",
+      "Working backwards, C is the vicinal dibromide $\\mathrm{CH_3CH_2CH_2CHBrCH_2Br}$ (1,2-dibromopentane) and B is pent-1-ene, $\\mathrm{CH_3CH_2CH_2CH{=}CH_2}$.",
+      "A is therefore 1-bromopentane, $\\mathrm{CH_3CH_2CH_2CH_2CH_2Br}$.",
+      "Check: A $\\xrightarrow{alc.\\ KOH}$ B $\\xrightarrow{Br_2}$ C $\\xrightarrow{alc.\\ KOH,\\ -2HBr}$ D; $\\mathrm{2D + 2Na \\rightarrow 2C_5H_7Na + H_2}$; D $\\xrightarrow{2H_2/Ni}$ pentane."
+    ],
+    "answer": "A = 1-bromopentane, B = pent-1-ene, C = 1,2-dibromopentane, D = pent-1-yne.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q48",
+    "tags": [
+      "Structure deduction",
+      "Terminal alkyne acidity"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-045",
+    "chapter": "Hydrocarbons",
+    "topic": "Structure deduction - molecular formula and hydration",
+    "level": "Hard",
+    "prompt": "$896\\ \\mathrm{mL}$ vapour of hydrocarbon A (C $87.80\\%$, H $12.19\\%$) weighs $3.28\\ \\mathrm{g}$ at STP. Hydrogenation of A gives 2-methylpentane. Hydration of A with $\\mathrm{H_2SO_4/HgSO_4}$ gives ketone B, $\\mathrm{C_6H_{12}O}$, which gives a positive iodoform test. Find A and B.",
+    "steps": [
+      "Molar mass: $\\frac{3.28}{896}\\times 22400 = 82\\ \\mathrm{g\\ mol^{-1}}$.",
+      "$\\mathrm{C:H} = \\frac{87.80}{12} : \\frac{12.19}{1} = 7.32 : 12.19 = 3:5$; empirical formula $\\mathrm{C_3H_5}$ (mass $41$), so molecular formula is $\\mathrm{C_6H_{10}}$.",
+      "Hydration to a ketone shows A is an alkyne; hydrogenation to 2-methylpentane fixes the branched skeleton; iodoform-positive B contains $\\mathrm{COCH_3}$, so hydration must create a methyl ketone, meaning the triple bond is terminal.",
+      "A is $\\mathrm{HC{\\equiv}CCH_2CH(CH_3)_2}$ (4-methylpent-1-yne) and B is $\\mathrm{CH_3COCH_2CH(CH_3)_2}$ (4-methylpentan-2-one)."
+    ],
+    "answer": "A = 4-methylpent-1-yne, $\\mathrm{HC{\\equiv}CCH_2CH(CH_3)_2}$; B = 4-methylpentan-2-one.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q49",
+    "tags": [
+      "Empirical formula",
+      "Iodoform test",
+      "Alkyne hydration"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-046",
+    "chapter": "Hydrocarbons",
+    "topic": "Structure deduction - diene ozonolysis",
+    "level": "Hard",
+    "prompt": "An unsaturated hydrocarbon A adds two molecules of $\\mathrm{H_2}$ and on reductive ozonolysis gives butane-1,4-dial, ethanal and propanone. Give the structure and IUPAC name of A.",
+    "steps": [
+      "Three ozonolysis fragments mean cleavage at two sites, so A has two $\\mathrm{C{=}C}$ bonds, also accounting for addition of $2\\ \\mathrm{H_2}$.",
+      "Fragments: $\\mathrm{OHCCH_2CH_2CHO}$ (4 C), $\\mathrm{CH_3CHO}$ (2 C), $\\mathrm{(CH_3)_2CO}$ (3 C); total $9$ carbons, so A is $\\mathrm{C_9H_{16}}$.",
+      "Join fragments through carbonyl carbons with the dialdehyde in the middle: $\\mathrm{CH_3CH{=}CHCH_2CH_2CH{=}C(CH_3)_2}$.",
+      "Numbering from the $\\mathrm{C(CH_3)_2}$ end gives double bonds at 2 and 6 and methyl at 2: 2-methylocta-2,6-diene."
+    ],
+    "answer": "A is $\\mathrm{CH_3CH{=}CHCH_2CH_2CH{=}C(CH_3)_2}$, 2-methylocta-2,6-diene.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q50",
+    "tags": [
+      "Ozonolysis",
+      "Diene",
+      "Structure deduction"
+    ]
+  },
+  {
+    "id": "chem-hydrocarbons-047",
+    "chapter": "Hydrocarbons",
+    "topic": "Alkenes - peroxide effect limitation",
+    "level": "Hard",
+    "prompt": "In presence of peroxide, addition of $\\mathrm{HBr}$ to propene follows anti-Markovnikov's rule, but peroxide effect is not seen with $\\mathrm{HCl}$ and $\\mathrm{HI}$. Explain.",
+    "steps": [
+      "Peroxide initiates a radical chain: $\\mathrm{ROOR \\rightarrow 2RO^{\\bullet}}$, then $\\mathrm{RO^{\\bullet} + HBr \\rightarrow ROH + Br^{\\bullet}}$.",
+      "Propagation: $\\mathrm{Br^{\\bullet}}$ adds to propene giving the more stable secondary radical $\\mathrm{CH_3\\overset{\\bullet}{C}HCH_2Br}$, which abstracts H from $\\mathrm{HBr}$ giving 1-bromopropane and regenerating $\\mathrm{Br^{\\bullet}}$.",
+      "The chain continues only if both propagation steps are exothermic. With $\\mathrm{HCl}$, breaking the strong $\\mathrm{H-Cl}$ bond makes H-abstraction endothermic, so the chain stops.",
+      "With $\\mathrm{HI}$, addition of $\\mathrm{I^{\\bullet}}$ to the double bond is endothermic and $\\mathrm{I^{\\bullet}}$ radicals instead combine to $\\mathrm{I_2}$.||Only $\\mathrm{HBr}$ has both steps exothermic."
+    ],
+    "answer": "Only $\\mathrm{HBr}$ sustains the radical chain; $\\mathrm{HCl}$ and $\\mathrm{HI}$ fail at different propagation steps.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q51",
+    "tags": [
+      "Peroxide effect",
+      "Radical chain",
+      "Bond energies"
+    ]
+  }
+]

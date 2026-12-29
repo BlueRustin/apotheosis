@@ -71,7 +71,7 @@ function selection(){
  ${list.length?btn('lib:export','download','',false,'Export filtered JSON'):''}
  ${list.length&&filter!=='Archived'?btn('lib:print','print','',false,'Print question paper')+btn('lib:exam','clock','Exam'):''}</div>`
 }
-const srcTag=p=>{const s=(p.source||'').toLowerCase();return s.includes('ushank')?'US':s.includes('exemplar')?'EX':s.includes('kvs')?'KV':s.includes('aps')?'AP':s.includes('dps')?'DP':s.includes('pyq')?'PY':s.includes('ncert')?'NC':'??'}
+const srcTag=p=>{const s=(p.source||'').toLowerCase();return s.includes('ushank')?'US':s.includes('ashu')?'AS':s.includes('exemplar')?'EX':s.includes('kvs')?'KV':s.includes('aps')?'AP':s.includes('dps')?'DP':s.includes('pyq')?'PY':s.includes('ncert')?'NC':'??'}
 function itemHTML(p,i){
  const s=state(p),paper=!!exam||view==='Paper',key='lib:',z=shown.get(p.id)||{},n=z.count||0
  const number='<small class="number">'+num(i+1)+'</small>'

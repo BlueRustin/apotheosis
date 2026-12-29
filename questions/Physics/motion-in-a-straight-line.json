@@ -1,0 +1,1076 @@
+[
+  {
+    "id": "phy-motion-in-a-straight-line-001",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Instantaneous and average velocity",
+    "level": "Medium",
+    "prompt": "The position of an object moving along the $x$-axis is $x=a+bt^2$, where $a=8.5\\ \\mathrm{m}$, $b=2.5\\ \\mathrm{m\\,s^{-2}}$ and $t$ is in seconds. What is its velocity at $t=0$ and $t=2.0\\ \\mathrm{s}$? What is the average velocity between $t=2.0\\ \\mathrm{s}$ and $t=4.0\\ \\mathrm{s}$?",
+    "steps": [
+      "$v=\\dfrac{dx}{dt}=2bt=5.0t\\ \\mathrm{m\\,s^{-1}}$.",
+      "At $t=0$, $v=0$; at $t=2.0\\ \\mathrm{s}$, $v=10\\ \\mathrm{m\\,s^{-1}}$.",
+      "$x(2)=a+4b$ and $x(4)=a+16b$, so $\\Delta x=12b=30\\ \\mathrm{m}$.||Average velocity $=\\dfrac{30}{2.0}=15\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "$v(0)=0$, $v(2.0\\ \\mathrm{s})=10\\ \\mathrm{m\\,s^{-1}}$, average velocity $15\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 12 (NCERT Example 2.1)",
+    "tags": [
+      "Differentiation",
+      "Average velocity"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-002",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Position from velocity",
+    "level": "Medium",
+    "prompt": "The relation $x=t^2-6t+9$ describes the position of a particle, where $x$ is in metres and $t$ in seconds. Find the position when the velocity is zero.",
+    "steps": [
+      "$v=\\dfrac{dx}{dt}=2t-6$.",
+      "$v=0$ gives $t=3\\ \\mathrm{s}$.",
+      "$x(3)=9-18+9=0\\ \\mathrm{m}$."
+    ],
+    "answer": "$0\\ \\mathrm{m}$ (at $t=3\\ \\mathrm{s}$)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 13",
+    "tags": [
+      "Differentiation",
+      "Turning point"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-003",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Acceleration from displacement",
+    "level": "Medium",
+    "prompt": "The displacement of a particle is $s=3t^3+7t^2+5t+8$, where $s$ is in metres and $t$ in seconds. Find its acceleration at $t=1\\ \\mathrm{s}$.",
+    "steps": [
+      "$v=\\dfrac{ds}{dt}=9t^2+14t+5$.",
+      "$a=\\dfrac{dv}{dt}=18t+14$.",
+      "At $t=1\\ \\mathrm{s}$, $a=32\\ \\mathrm{m\\,s^{-2}}$."
+    ],
+    "answer": "$32\\ \\mathrm{m\\,s^{-2}}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 14",
+    "tags": [
+      "Differentiation twice"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-004",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Distance by integration",
+    "level": "Hard",
+    "prompt": "If the velocity of a particle is $v=At+Bt^2$, where $A$ and $B$ are constants, find the distance travelled by it between $1\\ \\mathrm{s}$ and $2\\ \\mathrm{s}$ (assuming it does not reverse direction in this interval).",
+    "steps": [
+      "$dx=v\\,dt=(At+Bt^2)dt$.",
+      "Distance $=\\int_1^2(At+Bt^2)dt=A\\left[\\dfrac{t^2}{2}\\right]_1^2+B\\left[\\dfrac{t^3}{3}\\right]_1^2$.",
+      "$=A\\left(2-\\dfrac12\\right)+B\\left(\\dfrac83-\\dfrac13\\right)=\\dfrac32A+\\dfrac73B$."
+    ],
+    "answer": "$\\dfrac32A+\\dfrac73B$ (in metres if $A,B$ are in SI units)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 15",
+    "tags": [
+      "Integration",
+      "Area under v-t graph"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-005",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Equal velocities",
+    "level": "Hard",
+    "prompt": "Two cars $P$ and $Q$ start from a point at the same time in a straight line and their positions are $x_P(t)=at+bt^2$ and $x_Q(t)=ft-t^2$. At what time do the cars have the same velocity?",
+    "steps": [
+      "$v_P=\\dfrac{dx_P}{dt}=a+2bt$ and $v_Q=\\dfrac{dx_Q}{dt}=f-2t$.",
+      "Set $v_P=v_Q$: $a+2bt=f-2t$.",
+      "$t(2b+2)=f-a$, so $t=\\dfrac{f-a}{2b+2}$, provided this is positive."
+    ],
+    "answer": "$t=\\dfrac{f-a}{2(b+1)}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 16",
+    "tags": [
+      "Differentiation",
+      "Equal velocity condition"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-006",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Velocity-time graph",
+    "level": "Medium",
+    "prompt": "A body starts from rest and moves with uniform acceleration. Which $v$-$t$ graph represents its motion: (a) a curve through the origin flattening with time, (b) a straight line through the origin with positive slope, (c) a straight line with positive $v$-intercept and positive slope, or (d) a horizontal line at positive $v$?",
+    "steps": [
+      "For uniform acceleration from rest, $v=0+at$.",
+      "This is proportional to $t$: a straight line through the origin whose slope is $a$.||Graph (a) has decreasing slope, (c) starts with non-zero velocity and (d) has zero acceleration."
+    ],
+    "answer": "Graph (b): straight line through the origin",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 23",
+    "tags": [
+      "Graph identification",
+      "Uniform acceleration"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-007",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Acceleration-time graph from velocity-time graph",
+    "level": "Hard",
+    "prompt": "A body's $v$-$t$ graph is: $v=0$ from $t=0$ to $2\\ \\mathrm{s}$; $v$ rises linearly from $0$ to $3\\ \\mathrm{m\\,s^{-1}}$ between $2\\ \\mathrm{s}$ and $3\\ \\mathrm{s}$; $v=3\\ \\mathrm{m\\,s^{-1}}$ from $3\\ \\mathrm{s}$ to $6\\ \\mathrm{s}$; then $v$ falls linearly to $0$ at $t=8\\ \\mathrm{s}$. Draw the corresponding $a$-$t$ graph and give the acceleration in each interval.",
+    "steps": [
+      "Acceleration is the slope of the $v$-$t$ graph.",
+      "$0$–$2\\ \\mathrm{s}$: slope $0$, so $a=0$. $2$–$3\\ \\mathrm{s}$: $a=\\dfrac{3-0}{3-2}=3\\ \\mathrm{m\\,s^{-2}}$.",
+      "$3$–$6\\ \\mathrm{s}$: $a=0$. $6$–$8\\ \\mathrm{s}$: $a=\\dfrac{0-3}{8-6}=-1.5\\ \\mathrm{m\\,s^{-2}}$.||The $a$-$t$ graph is therefore a step graph: $0$, then $+3$, then $0$, then $-1.5\\ \\mathrm{m\\,s^{-2}}$ over those intervals."
+    ],
+    "answer": "$a=0,\\ +3\\ \\mathrm{m\\,s^{-2}},\\ 0,\\ -1.5\\ \\mathrm{m\\,s^{-2}}$ in the four successive intervals",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 24",
+    "tags": [
+      "Slope of v-t graph",
+      "Step graph"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-008",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Distance from velocity-time graph",
+    "level": "Hard",
+    "prompt": "In a $v$-$t$ graph, $v$ falls linearly from $40\\ \\mathrm{m\\,s^{-1}}$ at $t=0$ to $20\\ \\mathrm{m\\,s^{-1}}$ at $t=2\\ \\mathrm{s}$, stays at $20\\ \\mathrm{m\\,s^{-1}}$ till $t=3\\ \\mathrm{s}$, falls linearly to $0$ at $t=4\\ \\mathrm{s}$, and continues to $-20\\ \\mathrm{m\\,s^{-1}}$ at $t=5\\ \\mathrm{s}$. Find the distance travelled in $5\\ \\mathrm{s}$.",
+    "steps": [
+      "Distance is the total magnitude of area under the $v$-$t$ graph; area below the axis also counts positively for distance.",
+      "$0$–$2\\ \\mathrm{s}$: trapezium area $=\\dfrac12(40+20)(2)=60\\ \\mathrm{m}$.",
+      "$2$–$4\\ \\mathrm{s}$: rectangle $20\\times1$ plus triangle $\\dfrac12(1)(20)$, i.e. $30\\ \\mathrm{m}$.||$4$–$5\\ \\mathrm{s}$: triangle below axis, magnitude $\\dfrac12(1)(20)=10\\ \\mathrm{m}$. Total $=60+30+10=100\\ \\mathrm{m}$."
+    ],
+    "answer": "$100\\ \\mathrm{m}$ (displacement would be $80\\ \\mathrm{m}$)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 25",
+    "tags": [
+      "Area under v-t graph",
+      "Distance vs displacement"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-009",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Velocity ratio from position-time slopes",
+    "level": "Medium",
+    "prompt": "The displacement-time graphs for two particles $A$ and $B$ are straight lines inclined at angles of $30^{\\circ}$ and $60^{\\circ}$ with the time axis. Find the ratio of velocities $v_A:v_B$.",
+    "steps": [
+      "Velocity is the slope of the $x$-$t$ graph, $v=\\tan\\theta$ (with the same axis scales).",
+      "$v_A=\\tan30^{\\circ}=\\dfrac{1}{\\sqrt3}$ and $v_B=\\tan60^{\\circ}=\\sqrt3$.",
+      "$\\dfrac{v_A}{v_B}=\\dfrac{1/\\sqrt3}{\\sqrt3}=\\dfrac13$."
+    ],
+    "answer": "$v_A:v_B=1:3$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 28",
+    "tags": [
+      "Slope of x-t graph"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-010",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Braking / retardation",
+    "level": "Medium",
+    "prompt": "A car moving along a straight highway with speed $126\\ \\mathrm{km\\,h^{-1}}$ is brought to a stop within a distance of $200\\ \\mathrm{m}$. What is the retardation of the car (assumed uniform), and how long does it take to stop?",
+    "steps": [
+      "$u=126\\times\\dfrac{5}{18}=35\\ \\mathrm{m\\,s^{-1}}$, $v=0$, $s=200\\ \\mathrm{m}$.",
+      "$v^2=u^2+2as$ gives $0=35^2+400a$, so $a=-3.06\\ \\mathrm{m\\,s^{-2}}$.",
+      "$v=u+at$ gives $t=\\dfrac{35}{3.0625}\\approx11.4\\ \\mathrm{s}$."
+    ],
+    "answer": "Retardation $3.06\\ \\mathrm{m\\,s^{-2}}$; stopping time $\\approx11.4\\ \\mathrm{s}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 30 (NCERT Exercise 2.5)",
+    "tags": [
+      "Unit conversion",
+      "Third equation of motion"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-011",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Uniform acceleration",
+    "level": "Medium",
+    "prompt": "A particle moves in a straight line with constant acceleration. It changes its velocity from $10\\ \\mathrm{m\\,s^{-1}}$ to $20\\ \\mathrm{m\\,s^{-1}}$ while passing through a distance of $135\\ \\mathrm{m}$ in $t$ seconds. Find $t$.",
+    "steps": [
+      "$v^2-u^2=2as$: $20^2-10^2=2a(135)$, so $a=\\dfrac{300}{270}=\\dfrac{10}{9}\\ \\mathrm{m\\,s^{-2}}$.",
+      "$v=u+at$: $20=10+\\dfrac{10}{9}t$.",
+      "$t=9\\ \\mathrm{s}$. Check by average velocity: $\\dfrac{10+20}{2}\\times9=135\\ \\mathrm{m}$."
+    ],
+    "answer": "$9\\ \\mathrm{s}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 31",
+    "tags": [
+      "Two equations of motion",
+      "Average velocity check"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-012",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Free fall and mass independence",
+    "level": "Medium",
+    "prompt": "Three different objects of masses $m_1$, $m_2$ and $m_3$ are allowed to fall from rest from the same point $O$ along three different frictionless paths to the same ground level. In what ratio will their speeds be on reaching the ground?",
+    "steps": [
+      "For a vertical drop $h$, $v^2=0+2gh$, so $v=\\sqrt{2gh}$.",
+      "This depends only on the vertical height fallen, not on mass or on the frictionless path taken.",
+      "Hence all three speeds are equal."
+    ],
+    "answer": "$1:1:1$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 32",
+    "tags": [
+      "Free fall",
+      "Mass independence"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-013",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Vertical throw from a building",
+    "level": "Hard",
+    "prompt": "A ball is thrown vertically upwards with a velocity of $20\\ \\mathrm{m\\,s^{-1}}$ from the top of a multistorey building. The point of throw is $25.0\\ \\mathrm{m}$ from the ground. (a) How high will the ball rise? (b) How long will it be before the ball hits the ground? Take $g=10\\ \\mathrm{m\\,s^{-2}}$.",
+    "steps": [
+      "Take upward as positive: $v_0=+20\\ \\mathrm{m\\,s^{-1}}$, $a=-10\\ \\mathrm{m\\,s^{-2}}$.",
+      "(a) At the top $v=0$: $0=20^2+2(-10)(\\text{rise})$, so rise $=20\\ \\mathrm{m}$ above launch, i.e. $45\\ \\mathrm{m}$ above ground.",
+      "(b) One-step method: $0=25+20t-5t^2$, i.e. $t^2-4t-5=0$.||Positive root $t=5\\ \\mathrm{s}$ (2 s up + 3 s fall from 45 m)."
+    ],
+    "answer": "(a) $20\\ \\mathrm{m}$ above launch ($45\\ \\mathrm{m}$ above ground); (b) $5\\ \\mathrm{s}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 33 (NCERT Example 2.3)",
+    "tags": [
+      "Sign convention",
+      "Quadratic equation",
+      "Free fall"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-014",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Reaction time",
+    "level": "Medium",
+    "prompt": "A ruler dropped vertically through the gap between thumb and forefinger is caught after falling $d=21.0\\ \\mathrm{cm}$. Estimate the reaction time. Take $g=9.8\\ \\mathrm{m\\,s^{-2}}$.",
+    "steps": [
+      "The ruler falls from rest: $d=\\dfrac12gt_r^2$.",
+      "$t_r=\\sqrt{\\dfrac{2d}{g}}=\\sqrt{\\dfrac{2(0.210)}{9.8}}$.",
+      "$t_r\\approx0.21\\ \\mathrm{s}$."
+    ],
+    "answer": "$\\approx0.21\\ \\mathrm{s}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 34 (NCERT Example 2.7)",
+    "tags": [
+      "Free fall",
+      "Estimation"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-015",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Distances in successive intervals",
+    "level": "Medium",
+    "prompt": "A body starts from rest and moves under constant acceleration for $20\\ \\mathrm{s}$. If it moves distance $S_1$ in the first $10\\ \\mathrm{s}$ and $S_2$ in the next $10\\ \\mathrm{s}$, find $S_1:S_2$.",
+    "steps": [
+      "$S_1=\\dfrac12a(10)^2=50a$.",
+      "Distance in $20\\ \\mathrm{s}$ is $\\dfrac12a(20)^2=200a$, so $S_2=200a-50a=150a$.",
+      "$\\dfrac{S_1}{S_2}=\\dfrac{50a}{150a}=\\dfrac13$."
+    ],
+    "answer": "$S_1:S_2=1:3$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 35",
+    "tags": [
+      "Distance proportional to t squared"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-016",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Distance in the nth second",
+    "level": "Medium",
+    "prompt": "Find the distance travelled by a particle starting from rest and moving with acceleration $\\dfrac43\\ \\mathrm{m\\,s^{-2}}$ in the third second.",
+    "steps": [
+      "Distance in the $n$th second: $s_n=u+\\dfrac{a}{2}(2n-1)$.",
+      "Here $u=0$, $a=\\dfrac43\\ \\mathrm{m\\,s^{-2}}$, $n=3$.",
+      "$s_3=\\dfrac{2}{3}(5)=\\dfrac{10}{3}\\ \\mathrm{m}\\approx3.33\\ \\mathrm{m}$."
+    ],
+    "answer": "$\\dfrac{10}{3}\\ \\mathrm{m}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 36",
+    "tags": [
+      "nth second formula"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-017",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Derivation by calculus",
+    "level": "Hard",
+    "prompt": "Obtain the equations of motion for constant acceleration using the method of calculus.",
+    "steps": [
+      "$a=\\dfrac{dv}{dt}$ with $a$ constant: $\\int_{v_0}^{v}dv=a\\int_0^t dt$, giving $v=v_0+at$.",
+      "$v=\\dfrac{dx}{dt}$: $\\int_{x_0}^{x}dx=\\int_0^t(v_0+at)dt$, giving $x=x_0+v_0t+\\dfrac12at^2$.",
+      "$a=\\dfrac{dv}{dt}=\\dfrac{dv}{dx}\\dfrac{dx}{dt}=v\\dfrac{dv}{dx}$, so $v\\,dv=a\\,dx$.||Integrating, $\\dfrac{v^2-v_0^2}{2}=a(x-x_0)$, i.e. $v^2=v_0^2+2a(x-x_0)$."
+    ],
+    "answer": "$v=v_0+at$, $x=x_0+v_0t+\\dfrac12at^2$, $v^2=v_0^2+2a(x-x_0)$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 2.2",
+    "tags": [
+      "Derivation",
+      "Calculus method",
+      "Marks-heavy"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-018",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Free fall",
+    "level": "Medium",
+    "prompt": "Discuss the motion of an object under free fall, neglecting air resistance. Write its velocity, position and velocity-position relations if it is released from rest at $y=0$ with upward as positive.",
+    "steps": [
+      "In free fall the only acceleration is gravity: $a=-g=-9.8\\ \\mathrm{m\\,s^{-2}}$ (constant for small heights).",
+      "With $v_0=0$: $v=-gt=-9.8t\\ \\mathrm{m\\,s^{-1}}$ and $y=-\\dfrac12gt^2=-4.9t^2\\ \\mathrm{m}$.",
+      "Also $v^2=-2gy=-19.6y\\ \\mathrm{m^2\\,s^{-2}}$; the negative $y$ shows the object is below the release point."
+    ],
+    "answer": "$a=-9.8\\ \\mathrm{m\\,s^{-2}}$, $v=-9.8t\\ \\mathrm{m\\,s^{-1}}$, $y=-4.9t^2\\ \\mathrm{m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 2.4",
+    "tags": [
+      "Free fall",
+      "Sign convention"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-019",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Galileo's law of odd numbers",
+    "level": "Hard",
+    "prompt": "Prove Galileo's law of odd numbers: the distances traversed during equal intervals of time by a body falling from rest stand to one another in the ratio $1:3:5:7:\\ldots$",
+    "steps": [
+      "Let each interval be $\\tau$. Distance fallen by time $n\\tau$ is $\\dfrac12g(n\\tau)^2$.",
+      "Distances fallen by $\\tau,2\\tau,3\\tau,4\\tau$ are in ratio $1:4:9:16$ (in units of $\\dfrac12g\\tau^2$).",
+      "Distances in successive intervals are differences: $1$, $4-1=3$, $9-4=5$, $16-9=7$, and so on.||Hence the ratio is $1:3:5:7:\\ldots$"
+    ],
+    "answer": "Distances in successive equal intervals are in ratio $1:3:5:7:\\ldots$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 2.5",
+    "tags": [
+      "Proof",
+      "Free fall",
+      "Odd numbers"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-020",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Stopping distance",
+    "level": "Medium",
+    "prompt": "Derive an expression for the stopping distance of a vehicle in terms of its initial velocity $v_0$ and braking deceleration. How does the stopping distance change if the initial velocity is doubled?",
+    "steps": [
+      "Let braking acceleration be $a$ (negative) and stopping distance be $d_s$; final velocity is $0$.",
+      "$0=v_0^2+2ad_s$, so $d_s=-\\dfrac{v_0^2}{2a}=\\dfrac{v_0^2}{2|a|}$.",
+      "$d_s\\propto v_0^2$, so doubling $v_0$ makes the stopping distance four times as large for the same deceleration."
+    ],
+    "answer": "$d_s=\\dfrac{v_0^2}{2|a|}$; doubling speed quadruples stopping distance",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 2.6",
+    "tags": [
+      "Derivation",
+      "Road safety",
+      "Proportionality"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-021",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Instantaneous velocity as a limit",
+    "level": "Medium",
+    "prompt": "For a car whose position is $x=0.08t^3$ (SI units), find the velocity at $t=4.0\\ \\mathrm{s}$, and explain how average velocities over shrinking intervals centred at $t=4\\ \\mathrm{s}$ approach this value.",
+    "steps": [
+      "$v=\\dfrac{dx}{dt}=0.24t^2$.",
+      "At $t=4.0\\ \\mathrm{s}$, $v=0.24(16)=3.84\\ \\mathrm{m\\,s^{-1}}$.",
+      "Average velocity $\\Delta x/\\Delta t$ over intervals centred at $4\\ \\mathrm{s}$ is the slope of chord $P_1P_2$ on the $x$-$t$ graph.||As $\\Delta t\\to0$ the chord becomes the tangent at $t=4\\ \\mathrm{s}$, so $\\Delta x/\\Delta t\\to3.84\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "$3.84\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 2.2, Table 2.1 / Fig. 2.1 (in-text)",
+    "tags": [
+      "Limit",
+      "Slope of tangent"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-022",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Point object",
+    "level": "Medium",
+    "prompt": "In which cases can the body be considered approximately a point object: (a) a railway carriage moving without jerks between two stations, (b) a monkey sitting on top of a man cycling smoothly on a circular track, (c) a spinning cricket ball that turns sharply on hitting the ground, (d) a tumbling beaker that has slipped off the edge of a table?",
+    "steps": [
+      "A body is a point object when its size is negligible compared with the distance it moves and its rotation does not matter.",
+      "(a) Yes: inter-station distance $\\gg$ carriage size. (b) Yes: track size $\\gg$ monkey size.",
+      "(c) No: the sharp turn depends on spin and size. (d) No: fall distance is comparable to beaker size and it tumbles."
+    ],
+    "answer": "(a) and (b) yes; (c) and (d) no",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.1",
+    "tags": [
+      "Point object approximation"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-023",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Position-time graph reading",
+    "level": "Medium",
+    "prompt": "Two children $A$ and $B$ return from school $O$ to homes $P$ and $Q$. In the $x$-$t$ graph, $A$'s line starts at $t=0$ and rises gently to $P$; $B$'s line starts later, rises more steeply, crosses $A$'s line once, and reaches $Q$ (farther than $P$) at an earlier time than $A$ reaches $P$. State: who lives closer, who starts earlier, who walks faster, do they reach home at the same time, and who overtakes whom how many times?",
+    "steps": [
+      "Home distance is the final $x$: $P$ is lower than $Q$, so $A$ lives closer. $A$'s line starts at $t=0$, so $A$ starts earlier.",
+      "Speed is slope of $x$-$t$ graph; $B$'s line is steeper, so $B$ walks faster.",
+      "$B$ reaches $Q$ before $A$ reaches $P$, so arrival times differ.||The lines cross once, so $B$ overtakes $A$ once."
+    ],
+    "answer": "$A$ closer and earlier; $B$ faster; different arrival times; $B$ overtakes $A$ once",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.2, Fig. 2.9",
+    "tags": [
+      "Slope",
+      "Graph reading"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-024",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Position-time graph plotting",
+    "level": "Medium",
+    "prompt": "A woman starts from home at 9.00 am, walks at $5\\ \\mathrm{km\\,h^{-1}}$ to her office $2.5\\ \\mathrm{km}$ away, stays till 5.00 pm, and returns by auto at $25\\ \\mathrm{km\\,h^{-1}}$. Describe her $x$-$t$ graph with the key points.",
+    "steps": [
+      "Walking time $=\\dfrac{2.5}{5}=0.5\\ \\mathrm{h}$: she reaches office at 9.30 am, $x=2.5\\ \\mathrm{km}$.",
+      "She stays at $x=2.5\\ \\mathrm{km}$ from 9.30 am to 5.00 pm (horizontal line).",
+      "Return time $=\\dfrac{2.5}{25}=0.1\\ \\mathrm{h}=6\\ \\mathrm{min}$: home at 5.06 pm.||Graph: line $(9.00,0)\\to(9.30,2.5\\ \\mathrm{km})$, flat to $(5.00\\ \\mathrm{pm},2.5\\ \\mathrm{km})$, steep line down to $(5.06\\ \\mathrm{pm},0)$."
+    ],
+    "answer": "Reaches office 9.30 am, home 5.06 pm; $x$-$t$ graph as described",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.3",
+    "tags": [
+      "Graph plotting",
+      "Uniform motion"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-025",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Stepwise motion",
+    "level": "Hard",
+    "prompt": "A drunkard takes 5 steps forward and 3 steps backward repeatedly. Each step is $1\\ \\mathrm{m}$ and takes $1\\ \\mathrm{s}$. How long does he take to fall into a pit $13\\ \\mathrm{m}$ from the start? Describe the $x$-$t$ graph.",
+    "steps": [
+      "One cycle: $8\\ \\mathrm{s}$, net forward $5-3=2\\ \\mathrm{m}$. Peaks reached are $5,7,9,11,\\ldots\\ \\mathrm{m}$.",
+      "After 4 cycles ($32\\ \\mathrm{s}$) he is at $x=8\\ \\mathrm{m}$; earlier peaks ($11\\ \\mathrm{m}$ max) have not reached the pit.",
+      "He then walks forward $5\\ \\mathrm{m}$ in $5\\ \\mathrm{s}$ to reach $13\\ \\mathrm{m}$.||$x$-$t$ graph is a zig-zag rising $5\\ \\mathrm{m}$ in $5\\ \\mathrm{s}$ and falling $3\\ \\mathrm{m}$ in $3\\ \\mathrm{s}$, each peak $2\\ \\mathrm{m}$ higher."
+    ],
+    "answer": "$37\\ \\mathrm{s}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.4",
+    "tags": [
+      "Net displacement per cycle",
+      "Trap: do not average blindly"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-026",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Vertical throw signs",
+    "level": "Hard",
+    "prompt": "A player throws a ball upwards with initial speed $29.4\\ \\mathrm{m\\,s^{-1}}$ ($g=9.8\\ \\mathrm{m\\,s^{-2}}$). (a) Direction of acceleration during upward motion? (b) Velocity and acceleration at the highest point? (c) With $x=0$, $t=0$ at the highest point and downward as positive, give signs of $x$, $v$, $a$ during upward and downward motion. (d) Height risen and time to return to the player's hands?",
+    "steps": [
+      "(a) Acceleration is $g$ downward throughout, even while rising. (b) At top $v=0$ but $a=9.8\\ \\mathrm{m\\,s^{-2}}$ downward.",
+      "(c) Ball is below the top, so $x>0$ always; rising: $v<0$; falling: $v>0$; $a>0$ (downward) throughout.",
+      "(d) Height $=\\dfrac{u^2}{2g}=\\dfrac{29.4^2}{19.6}=44.1\\ \\mathrm{m}$.||Time up $=\\dfrac{29.4}{9.8}=3\\ \\mathrm{s}$, equal time down, total $6\\ \\mathrm{s}$."
+    ],
+    "answer": "(a) Downward; (b) $v=0$, $a=g$ downward; (c) up: $x>0,v<0,a>0$, down: $x>0,v>0,a>0$; (d) $44.1\\ \\mathrm{m}$, $6\\ \\mathrm{s}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.6",
+    "tags": [
+      "Sign convention",
+      "Highest point"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-027",
+    "chapter": "Motion in a Straight Line",
+    "topic": "True or false reasoning",
+    "level": "Medium",
+    "prompt": "State true or false with reasons for one-dimensional motion: (a) zero speed at an instant may have non-zero acceleration; (b) zero speed may have non-zero velocity; (c) constant speed must have zero acceleration; (d) positive acceleration must mean speeding up.",
+    "steps": [
+      "(a) True: ball at highest point has $v=0$, $a=g$ downward.",
+      "(b) False: speed $=|v|$, so zero speed means $v=0$. (c) True in 1-D: direction cannot reverse without speed passing through zero, so $v$ is constant and $a=0$.",
+      "(d) False: sign of $a$ depends on chosen positive direction; speeding up needs $v$ and $a$ of the same sign."
+    ],
+    "answer": "(a) True, (b) False, (c) True, (d) False",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.7",
+    "tags": [
+      "Conceptual traps",
+      "Points to Ponder"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-028",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Bouncing ball speed-time graph",
+    "level": "Hard",
+    "prompt": "A ball is dropped from a height of $90\\ \\mathrm{m}$. At each collision with the floor it loses one tenth of its speed. Describe the speed-time graph from $t=0$ to $12\\ \\mathrm{s}$ ($g=9.8\\ \\mathrm{m\\,s^{-2}}$).",
+    "steps": [
+      "First fall: $t_1=\\sqrt{\\dfrac{2(90)}{9.8}}\\approx4.29\\ \\mathrm{s}$; impact speed $=gt_1\\approx42\\ \\mathrm{m\\,s^{-1}}$.",
+      "Rebound speed $=\\dfrac{9}{10}(42)=37.8\\ \\mathrm{m\\,s^{-1}}$; time to rise $=\\dfrac{37.8}{9.8}\\approx3.86\\ \\mathrm{s}$, reaching top at $t\\approx8.14\\ \\mathrm{s}$.",
+      "It falls for another $3.86\\ \\mathrm{s}$, hitting again at $t\\approx12.0\\ \\mathrm{s}$ at $37.8\\ \\mathrm{m\\,s^{-1}}$.||Speed graph: $0\\to42$ (0–4.29 s), sudden drop to $37.8$, $37.8\\to0$ (4.29–8.14 s), $0\\to37.8$ (8.14–12 s); all slopes have magnitude $9.8\\ \\mathrm{m\\,s^{-2}}$."
+    ],
+    "answer": "Saw-tooth speed graph with peaks $42$ then $37.8\\ \\mathrm{m\\,s^{-1}}$ as described",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.8",
+    "tags": [
+      "Free fall",
+      "Graph plotting"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-029",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Displacement vs path length",
+    "level": "Medium",
+    "prompt": "Distinguish (a) magnitude of displacement from total path length, and (b) magnitude of average velocity from average speed, with examples. Show the second quantity is greater than or equal to the first in each case, and state when equality holds (one-dimensional motion).",
+    "steps": [
+      "(a) $|\\text{displacement}|$ is the gap between start and finish; path length is total distance travelled. E.g. $4\\ \\mathrm{m}$ forward then $3\\ \\mathrm{m}$ back: $|\\Delta x|=1\\ \\mathrm{m}$, path $=7\\ \\mathrm{m}$.",
+      "Turning back adds to path but reduces displacement, so path length $\\ge|\\Delta x|$.",
+      "(b) $|\\bar v|=|\\Delta x|/\\Delta t$ and average speed $=$ path$/\\Delta t$; dividing (a) by the same $\\Delta t$ gives average speed $\\ge|\\bar v|$.||Equality in both cases only if motion is in one direction without turning back."
+    ],
+    "answer": "Path length $\\ge|\\text{displacement}|$ and average speed $\\ge|\\text{average velocity}|$; equality only for one-direction motion",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.9",
+    "tags": [
+      "Proof",
+      "Definitions"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-030",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Average speed vs average velocity",
+    "level": "Hard",
+    "prompt": "A man walks $2.5\\ \\mathrm{km}$ to a market at $5\\ \\mathrm{km\\,h^{-1}}$, finds it closed, and instantly walks back at $7.5\\ \\mathrm{km\\,h^{-1}}$. Find (a) magnitude of average velocity and (b) average speed over (i) 0 to 30 min, (ii) 0 to 50 min, (iii) 0 to 40 min.",
+    "steps": [
+      "Outward trip takes $30\\ \\mathrm{min}$; return takes $\\dfrac{2.5}{7.5}\\ \\mathrm{h}=20\\ \\mathrm{min}$.",
+      "(i) Displacement $=$ path $=2.5\\ \\mathrm{km}$ in $0.5\\ \\mathrm{h}$: both $5\\ \\mathrm{km\\,h^{-1}}$. (ii) Back home: displacement $0$, path $5\\ \\mathrm{km}$ in $50\\ \\mathrm{min}$: $|\\bar v|=0$, average speed $6\\ \\mathrm{km\\,h^{-1}}$.",
+      "(iii) In $10\\ \\mathrm{min}$ of return he covers $1.25\\ \\mathrm{km}$ back: displacement $1.25\\ \\mathrm{km}$, path $3.75\\ \\mathrm{km}$, time $\\dfrac23\\ \\mathrm{h}$.||$|\\bar v|=1.875\\ \\mathrm{km\\,h^{-1}}$, average speed $=5.625\\ \\mathrm{km\\,h^{-1}}$."
+    ],
+    "answer": "(i) $5,5$; (ii) $0,6$; (iii) $1.875,5.625\\ \\mathrm{km\\,h^{-1}}$ (average velocity magnitude, average speed)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.10",
+    "tags": [
+      "Average quantities",
+      "Interval trap"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-031",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Instantaneous speed",
+    "level": "Medium",
+    "prompt": "Why is instantaneous speed always equal to the magnitude of instantaneous velocity, although average speed need not equal the magnitude of average velocity?",
+    "steps": [
+      "Instantaneous values are limits over $\\Delta t\\to0$.",
+      "In an infinitesimal interval the particle cannot turn back, so path length equals magnitude of displacement.",
+      "Dividing both by the same $\\Delta t$ and taking the limit gives speed $=|v|$ at every instant."
+    ],
+    "answer": "Because over $\\Delta t\\to0$, path length $=|\\text{displacement}|$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.11 (also in-text, Section 2.2)",
+    "tags": [
+      "Limit argument"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-032",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Impossible graphs",
+    "level": "Medium",
+    "prompt": "Which of these cannot represent one-dimensional motion, with reasons: (a) an $x$-$t$ curve that loops back so some instants have two positions; (b) a $v$-$t$ graph that is a full circle; (c) a speed-time graph going below the time axis; (d) a total path length-time graph that rises and then falls?",
+    "steps": [
+      "(a) Impossible: a particle cannot be at two positions at one instant.",
+      "(b) Impossible: one instant would have two velocities, and part of the circle would need time to run backward. (c) Impossible: speed is a magnitude, never negative.",
+      "(d) Impossible: total path length can only increase or stay constant, never decrease."
+    ],
+    "answer": "All four (a)–(d) are impossible",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.12, Fig. 2.10",
+    "tags": [
+      "Graph validity"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-033",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Graph vs path",
+    "level": "Medium",
+    "prompt": "An $x$-$t$ plot has $x=0$ for $t<0$ and rises parabolically ($x\\propto t^2$) for $t>0$. Is it correct to say the particle moves in a straight line for $t<0$ and on a parabolic path for $t>0$? Suggest a physical context.",
+    "steps": [
+      "No: an $x$-$t$ graph shows position versus time, not the shape of the path; motion is along the $x$-axis throughout.",
+      "For $t<0$, $x=0$: particle at rest at origin. For $t>0$, $x\\propto t^2$: constant acceleration from rest.",
+      "Context: a stone held at rest at the top of a tower and released at $t=0$, with $x$ measured downward, $x=\\dfrac12gt^2$."
+    ],
+    "answer": "Not correct; rest then uniformly accelerated straight-line motion, e.g. a dropped stone",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.13, Fig. 2.11",
+    "tags": [
+      "Misconception trap"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-034",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Relative velocity",
+    "level": "Medium",
+    "prompt": "A police van moving at $30\\ \\mathrm{km\\,h^{-1}}$ fires a bullet at a thief's car speeding away in the same direction at $192\\ \\mathrm{km\\,h^{-1}}$. Muzzle speed is $150\\ \\mathrm{m\\,s^{-1}}$. With what speed does the bullet hit the car?",
+    "steps": [
+      "Van speed $=30\\times\\dfrac{5}{18}=8.33\\ \\mathrm{m\\,s^{-1}}$; car speed $=192\\times\\dfrac{5}{18}=53.33\\ \\mathrm{m\\,s^{-1}}$.",
+      "Muzzle speed is relative to the van, so bullet speed w.r.t. ground $=150+8.33=158.33\\ \\mathrm{m\\,s^{-1}}$.",
+      "Damage depends on speed relative to car: $158.33-53.33=105\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "$105\\ \\mathrm{m\\,s^{-1}}$ relative to the car",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.14",
+    "tags": [
+      "Relative velocity",
+      "Muzzle speed trap"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-035",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Physical situation for graphs",
+    "level": "Hard",
+    "prompt": "Suggest a physical situation for each graph: (a) $x$-$t$: $x$ constant, then rises linearly to a peak, then falls linearly with smaller slope past the start to a negative value and stays constant; (b) $v$-$t$: successive straight lines of equal negative slope, each starting at a smaller positive $v$ after a sudden jump; (c) $a$-$t$: zero except for one short tall pulse.",
+    "steps": [
+      "(a) A ball at rest on a smooth floor is kicked toward a wall, rebounds with reduced speed, passes its starting point and stops against the opposite wall.",
+      "(b) A ball bouncing on a floor: between bounces $v$ decreases with slope $-g$; at each bounce $v$ jumps from negative to a smaller positive value.",
+      "(c) A uniformly moving cricket ball struck by a bat for a very short time: acceleration is large only during contact, zero otherwise."
+    ],
+    "answer": "(a) Kicked ball rebounding; (b) bouncing ball; (c) bat hitting a ball",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.15, Fig. 2.12",
+    "tags": [
+      "Graph interpretation"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-036",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Signs from x-t graph",
+    "level": "Medium",
+    "prompt": "An $x$-$t$ plot of simple harmonic motion has period $2\\ \\mathrm{s}$, passes through the origin going downward, is negative from $0$ to $1\\ \\mathrm{s}$ (minimum at $0.5\\ \\mathrm{s}$) and positive from $1$ to $2\\ \\mathrm{s}$ (maximum at $1.5\\ \\mathrm{s}$), repeating periodically. Give signs of $x$, $v$, $a$ at $t=0.3\\ \\mathrm{s}$, $1.2\\ \\mathrm{s}$ and $-1.2\\ \\mathrm{s}$.",
+    "steps": [
+      "Sign of $x$ is position w.r.t. axis; sign of $v$ is slope; in SHM $a$ is opposite in sign to $x$.",
+      "$t=0.3\\ \\mathrm{s}$: $x<0$, curve still falling so $v<0$, hence $a>0$. $t=1.2\\ \\mathrm{s}$: $x>0$, rising to crest so $v>0$, $a<0$.",
+      "$t=-1.2\\ \\mathrm{s}$ is equivalent to $0.8\\ \\mathrm{s}$ in the cycle: $x<0$, rising after trough so $v>0$, $a>0$."
+    ],
+    "answer": "$0.3\\ \\mathrm{s}$: $x<0,v<0,a>0$; $1.2\\ \\mathrm{s}$: $x>0,v>0,a<0$; $-1.2\\ \\mathrm{s}$: $x<0,v>0,a>0$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.16, Fig. 2.13",
+    "tags": [
+      "Slope sign",
+      "SHM sign reading"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-037",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Average speed in intervals",
+    "level": "Medium",
+    "prompt": "In an $x$-$t$ plot, three equal time intervals are marked: interval 1 on a slowly rising part, interval 2 where the curve flattens at its peak, interval 3 where it falls steeply. In which interval is average speed greatest and least? Give the sign of average velocity in each.",
+    "steps": [
+      "Average speed in an interval is set by steepness: $|\\Delta x|/\\Delta t$ with equal $\\Delta t$.",
+      "Interval 3 is steepest, so average speed is greatest there; interval 2 is flattest at the peak, so average speed is least.",
+      "Sign of average velocity is sign of $\\Delta x$: positive in intervals 1 and 2, negative in interval 3."
+    ],
+    "answer": "Greatest in interval 3, least in interval 2; $\\bar v$ signs $+,+,-$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.17, Fig. 2.14",
+    "tags": [
+      "Graph reading"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-038",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Speed-time graph intervals",
+    "level": "Hard",
+    "prompt": "A speed-time graph (motion along a constant direction) has three equal intervals: interval 1 where speed rises slowly from a flat point $A$ toward peak $B$; interval 2 where it falls steeply from $B$ to minimum $C$; interval 3 around a higher peak $D$ where the curve is nearly flat. In which interval is $|$average acceleration$|$ greatest? In which is average speed greatest? Give signs of $v$ and $a$ in each interval and accelerations at $A,B,C,D$.",
+    "steps": [
+      "Average acceleration magnitude is steepness of speed-time graph: greatest in interval 2 (steepest fall).",
+      "Average speed is greatest where the curve is highest: interval 3 around $D$.",
+      "Direction is constant and positive, so $v>0$ in all intervals; $a>0$ in 1 (rising), $a<0$ in 2 (falling), $a\\approx0$ in 3 (flat at peak).||At $A,B,C,D$ tangents are horizontal, so $a=0$."
+    ],
+    "answer": "$|\\bar a|$ greatest in 2; average speed greatest in 3; $v>0$ throughout, $a$ signs $+,-,0$; $a=0$ at $A,B,C,D$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 2.18, Fig. 2.15",
+    "tags": [
+      "Graph reading",
+      "Slope vs height trap"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-039",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Signs of x, v, a",
+    "level": "Medium",
+    "prompt": "A lift is coming from the 8th floor and is just about to reach the 4th floor. Taking ground floor as origin and upward as positive, which is correct: (a) $x<0,v<0,a>0$ (b) $x>0,v<0,a<0$ (c) $x>0,v<0,a>0$ (d) $x>0,v>0,a<0$?",
+    "steps": [
+      "4th floor is above ground: $x>0$. Lift moves down: $v<0$.",
+      "It is slowing to stop, so acceleration is opposite to velocity, i.e. upward: $a>0$."
+    ],
+    "answer": "(c) $x>0$, $v<0$, $a>0$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ Q2",
+    "tags": [
+      "Sign convention"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-040",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Speed bound and displacement",
+    "level": "Hard",
+    "prompt": "In one-dimensional motion, instantaneous speed satisfies $0\\le v<v_0$. Show that displacement $x$ in time $T$ satisfies $-v_0T<x<v_0T$, and explain why acceleration need not be non-negative and turning points may exist.",
+    "steps": [
+      "Distance covered in time $T$ is less than $v_0T$ since speed is always below $v_0$.",
+      "Displacement magnitude cannot exceed distance covered, so $|x|<v_0T$, i.e. $-v_0T<x<v_0T$ (either direction is possible).",
+      "Speed can decrease, so $a$ can be negative; velocity can change sign, so turning points may exist."
+    ],
+    "answer": "$-v_0T<x<v_0T$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ Q3",
+    "tags": [
+      "Inequality",
+      "Distance vs displacement"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-041",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Average speed half distance",
+    "level": "Medium",
+    "prompt": "A vehicle travels half the distance $l$ with speed $v_1$ and the other half with speed $v_2$. Find its average speed.",
+    "steps": [
+      "Times: $t_1=\\dfrac{l}{2v_1}$, $t_2=\\dfrac{l}{2v_2}$.",
+      "Average speed $=\\dfrac{l}{t_1+t_2}=\\dfrac{l}{\\dfrac{l}{2}\\left(\\dfrac1{v_1}+\\dfrac1{v_2}\\right)}$.",
+      "$=\\dfrac{2v_1v_2}{v_1+v_2}$, the harmonic mean, not $\\dfrac{v_1+v_2}{2}$."
+    ],
+    "answer": "$\\dfrac{2v_1v_2}{v_1+v_2}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ Q4",
+    "tags": [
+      "Harmonic mean trap"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-042",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Distance vs displacement turning point",
+    "level": "Hard",
+    "prompt": "The displacement of a particle is $x=(t-2)^2$, $x$ in metres, $t$ in seconds. Find the distance covered in the first $4$ seconds.",
+    "steps": [
+      "$v=\\dfrac{dx}{dt}=2(t-2)$; $v=0$ at $t=2\\ \\mathrm{s}$, the turning point.",
+      "$0$–$2\\ \\mathrm{s}$: $x$ goes $4\\to0$, distance $4\\ \\mathrm{m}$. $2$–$4\\ \\mathrm{s}$: $x$ goes $0\\to4$, distance $4\\ \\mathrm{m}$.",
+      "Total distance $=8\\ \\mathrm{m}$, although net displacement is $0$."
+    ],
+    "answer": "$8\\ \\mathrm{m}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ Q5",
+    "tags": [
+      "Turning point",
+      "Distance vs displacement"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-043",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Escalator relative speed",
+    "level": "Medium",
+    "prompt": "A girl walks up a stationary escalator in time $t_1$. Standing still on the moving escalator, she is carried up in time $t_2$. How long does she take to walk up the moving escalator?",
+    "steps": [
+      "Let escalator length be $L$: girl's speed $=L/t_1$, escalator speed $=L/t_2$.",
+      "Walking on moving escalator, speeds add: $v=L\\left(\\dfrac1{t_1}+\\dfrac1{t_2}\\right)$.",
+      "Time $=\\dfrac{L}{v}=\\dfrac{t_1t_2}{t_1+t_2}$, less than either $t_1$ or $t_2$."
+    ],
+    "answer": "$\\dfrac{t_1t_2}{t_1+t_2}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ Q6",
+    "tags": [
+      "Relative velocity",
+      "Add speeds not times"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-044",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Straight-line graph identification",
+    "level": "Medium",
+    "prompt": "A graph of quantity $A$ against quantity $B$ is a straight line cutting the $A$-axis at a positive value with positive slope, describing straight-line motion. Which are possible: (a) $B$ is time; (b) $A$ is velocity in uniform motion; (c) $A$ is displacement in uniform motion; (d) $A$ is velocity in uniformly accelerated motion?",
+    "steps": [
+      "(a) Yes: motion graphs are plotted against time.",
+      "(b) No: uniform motion has constant velocity, a horizontal $v$-$t$ line.",
+      "(c) Yes: $x=x_0+vt$ is a straight line with intercept $x_0$. (d) Yes: $v=u+at$ is a straight line with intercept $u$."
+    ],
+    "answer": "(a), (c) and (d) are possible; (b) is not",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ (more than one correct) Q7",
+    "tags": [
+      "Graph equations",
+      "Intercept meaning"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-045",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Non-uniform motion analysis",
+    "level": "Hard",
+    "prompt": "For one-dimensional motion $x=t-\\sin t$ ($t>0$), determine which hold: (a) $x(t)>0$ for all $t>0$; (b) $v(t)>0$ for all $t>0$; (c) $a(t)>0$ for all $t>0$; (d) $v(t)$ lies between $0$ and $2$.",
+    "steps": [
+      "$v=1-\\cos t$ and $a=\\sin t$.",
+      "(a) $\\sin t<t$ for $t>0$, so $x>0$: true. (b) $v=0$ when $\\cos t=1$ (e.g. $t=2\\pi$): false.",
+      "(c) $a=\\sin t<0$ for $\\pi<t<2\\pi$: false. (d) $\\cos t\\in[-1,1]$ gives $v\\in[0,2]$: true."
+    ],
+    "answer": "(a) and (d) only",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ (more than one correct) Q9",
+    "tags": [
+      "Differentiation",
+      "Range of cosine"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-046",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Relative motion in a train",
+    "level": "Hard",
+    "prompt": "A ball bounces elastically at $1\\ \\mathrm{m\\,s^{-1}}$ between walls of a railway compartment $10\\ \\mathrm{m}$ apart, perpendicular to the walls. The train moves at constant $10\\ \\mathrm{m\\,s^{-1}}$ parallel to the ball's motion. As seen from the ground, discuss direction, speed changes, average speed over $20\\ \\mathrm{s}$, and acceleration compared with the train frame.",
+    "steps": [
+      "Relative to train, crossing time $=\\dfrac{10}{1}=10\\ \\mathrm{s}$.",
+      "From ground, ball speed is $10+1=11\\ \\mathrm{m\\,s^{-1}}$ one way and $10-1=9\\ \\mathrm{m\\,s^{-1}}$ the other; velocity is always forward, so direction never changes but speed changes every $10\\ \\mathrm{s}$.",
+      "Any $20\\ \\mathrm{s}$ has $10\\ \\mathrm{s}$ at each speed, so average speed is fixed at $10\\ \\mathrm{m\\,s^{-1}}$.||Train frame moves at constant velocity (inertial), so acceleration is the same as from ground."
+    ],
+    "answer": "Direction fixed forward; speed alternates $11/9\\ \\mathrm{m\\,s^{-1}}$ every $10\\ \\mathrm{s}$; average speed $10\\ \\mathrm{m\\,s^{-1}}$; same acceleration",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ (more than one correct) Q11",
+    "tags": [
+      "Frames of reference",
+      "Relative velocity"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-047",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Impulsive acceleration graph",
+    "level": "Medium",
+    "prompt": "A uniformly moving cricket ball is turned back by hitting it with a bat for a very short time. Taking backward as positive, describe the acceleration-time graph (neglect gravity).",
+    "steps": [
+      "Before and after the hit the ball moves uniformly, so $a=0$.",
+      "During the short contact the bat exerts a large backward force, so $a$ is large and positive, rising to a peak and falling back.",
+      "The $a$-$t$ graph is a narrow positive pulse; its area equals the change in velocity."
+    ],
+    "answer": "$a=0$ except a short large positive pulse during contact",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer Q13",
+    "tags": [
+      "Impulse",
+      "a-t graph"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-048",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Periodic rest examples",
+    "level": "Hard",
+    "prompt": "Give examples of one-dimensional motion where a particle moving along $+x$ (a) comes to rest periodically and moves forward again, (b) comes to rest periodically and moves backward.",
+    "steps": [
+      "(a) $x=t-\\sin t$: $v=1-\\cos t\\ge0$, zero at $t=0,2\\pi,4\\pi,\\ldots$; it rests periodically but never moves backward.",
+      "(b) $x=\\sin t$: $v=\\cos t$, positive then zero at $t=\\pi/2$, then negative; it rests periodically and moves backward, repeating every $2\\pi$."
+    ],
+    "answer": "(a) $x=t-\\sin t$; (b) $x=\\sin t$ (SI-like units)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer Q14",
+    "tags": [
+      "Constructing examples",
+      "Differentiation"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-049",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Constructing sign example",
+    "level": "Medium",
+    "prompt": "Give an example of motion where $x>0$, $v<0$, $a>0$ at an instant, and verify the signs.",
+    "steps": [
+      "Take $x=A+Be^{-\\gamma t}$ with $A,B,\\gamma>0$; then $x>0$.",
+      "$v=-B\\gamma e^{-\\gamma t}<0$ and $a=B\\gamma^2e^{-\\gamma t}>0$.",
+      "Physically: a lift descending toward a floor above ground and slowing down."
+    ],
+    "answer": "E.g. $x=A+Be^{-\\gamma t}$ ($A,B,\\gamma>0$); descending slowing lift",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer Q15",
+    "tags": [
+      "Signs",
+      "Exponential motion"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-050",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Bouncing ball graphs",
+    "level": "Medium",
+    "prompt": "A ball is dropped and bounces repeatedly on the ground, losing speed at each bounce (displacement measured upward from ground). Qualitatively describe (a) velocity-time and (b) acceleration-time graphs.",
+    "steps": [
+      "(a) Between bounces $v$ decreases linearly with slope $-g$; at each impact $v$ jumps from negative to a smaller positive value. The $v$-$t$ graph is a saw-tooth of parallel lines of slope $-g$ with shrinking jumps.",
+      "(b) Between bounces $a=-g$ constantly (upward positive), whether rising or falling.",
+      "So $a$-$t$ graph is a horizontal line at $-g$, ignoring the very short contact instants."
+    ],
+    "answer": "(a) Saw-tooth $v$-$t$, slope $-g$; (b) $a=-g$ constant",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q17",
+    "tags": [
+      "Graph conversion",
+      "Free fall"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-051",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Exponential approach motion",
+    "level": "Hard",
+    "prompt": "A particle executes $x(t)=x_0(1-e^{-\\gamma t})$, $t\\ge0$, $x_0>0$, $\\gamma>0$. (a) Where does it start and with what velocity? (b) Find maximum and minimum values of $x$, $v$, $a$, and show $x$ and $a$ increase with time while $v$ decreases.",
+    "steps": [
+      "$v=x_0\\gamma e^{-\\gamma t}$ and $a=-x_0\\gamma^2e^{-\\gamma t}$.",
+      "(a) At $t=0$: $x=0$, $v=x_0\\gamma$.",
+      "(b) $x$: min $0$, approaches max $x_0$ as $t\\to\\infty$. $v$: max $x_0\\gamma$, min $0$. $a$: min $-x_0\\gamma^2$, max $0$.||Since $e^{-\\gamma t}$ decreases, $x$ increases, $v$ decreases, and $a$ (negative, shrinking magnitude) increases toward $0$."
+    ],
+    "answer": "Starts at $x=0$ with $v=x_0\\gamma$; $x:0\\to x_0$, $v:x_0\\gamma\\to0$, $a:-x_0\\gamma^2\\to0$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q18",
+    "tags": [
+      "Differentiation",
+      "Limits"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-052",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Bird between approaching cars",
+    "level": "Medium",
+    "prompt": "Two cars move toward each other at $18\\ \\mathrm{km\\,h^{-1}}$ and $27\\ \\mathrm{km\\,h^{-1}}$, initially $36\\ \\mathrm{km}$ apart. A bird flies to and fro between them at $36\\ \\mathrm{km\\,h^{-1}}$ until they meet. Find total distance covered by the bird.",
+    "steps": [
+      "Cars approach at relative speed $18+27=45\\ \\mathrm{km\\,h^{-1}}$.",
+      "Time to meet $=\\dfrac{36}{45}=0.8\\ \\mathrm{h}$; bird flies for this whole time.",
+      "Distance $=36\\times0.8=28.8\\ \\mathrm{km}$ (do not sum the infinite trips)."
+    ],
+    "answer": "$28.8\\ \\mathrm{km}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q19",
+    "tags": [
+      "Relative speed",
+      "Time trick"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-053",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Relative speed of two balls",
+    "level": "Medium",
+    "prompt": "A ball is dropped from a building of height $45\\ \\mathrm{m}$. Simultaneously another ball is thrown up with speed $40\\ \\mathrm{m\\,s^{-1}}$ from the ground. Calculate the relative speed of the balls as a function of time (while both are in air).",
+    "steps": [
+      "Upward positive: dropped ball $v_1=-gt$; thrown ball $v_2=40-gt$.",
+      "Relative velocity $v_2-v_1=40\\ \\mathrm{m\\,s^{-1}}$, independent of $t$.",
+      "Both have same acceleration, so relative acceleration is zero. (Dropped ball lands at $t=3\\ \\mathrm{s}$ for $g=10\\ \\mathrm{m\\,s^{-2}}$.)"
+    ],
+    "answer": "Constant $40\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q21",
+    "tags": [
+      "Relative velocity",
+      "Same acceleration"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-054",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Velocity-displacement graph",
+    "level": "Hard",
+    "prompt": "The $v$-$x$ graph of a particle is a straight line from $(0,v_0)$ to $(x_0,0)$. (a) Write the relation between $v$ and $x$. (b) Obtain acceleration as a function of displacement and describe its graph.",
+    "steps": [
+      "(a) Slope $=-\\dfrac{v_0}{x_0}$, so $v=v_0-\\dfrac{v_0}{x_0}x$, i.e. $\\dfrac{v}{v_0}+\\dfrac{x}{x_0}=1$.",
+      "(b) $a=v\\dfrac{dv}{dx}=\\left(v_0-\\dfrac{v_0}{x_0}x\\right)\\left(-\\dfrac{v_0}{x_0}\\right)=\\dfrac{v_0^2}{x_0^2}x-\\dfrac{v_0^2}{x_0}$.",
+      "$a$-$x$ graph is a straight line of positive slope $v_0^2/x_0^2$, intercept $-v_0^2/x_0$, crossing zero at $x=x_0$; particle retards and stops there."
+    ],
+    "answer": "$v=v_0(1-x/x_0)$; $a=\\dfrac{v_0^2}{x_0^2}x-\\dfrac{v_0^2}{x_0}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q22",
+    "tags": [
+      "a = v dv/dx",
+      "Graph equation"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-055",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Safe following distance",
+    "level": "Hard",
+    "prompt": "A car at $72\\ \\mathrm{km\\,h^{-1}}$ cannot stop in less than $3.0\\ \\mathrm{s}$; a truck needs $5.0\\ \\mathrm{s}$. Both move at $72\\ \\mathrm{km\\,h^{-1}}$, car behind truck. Truck signals emergency stop; human response time is $0.5\\ \\mathrm{s}$. What minimum gap must the car keep to avoid collision?",
+    "steps": [
+      "Speed $=20\\ \\mathrm{m\\,s^{-1}}$. Truck deceleration $=\\dfrac{20}{5}=4\\ \\mathrm{m\\,s^{-2}}$; car deceleration $=\\dfrac{20}{3}\\ \\mathrm{m\\,s^{-2}}$ (after $0.5\\ \\mathrm{s}$ delay).",
+      "Closest approach is when speeds become equal: $20-4t=20-\\dfrac{20}{3}(t-0.5)$, giving $t=1.25\\ \\mathrm{s}$.",
+      "Truck distance by then: $20(1.25)-2(1.25)^2=21.875\\ \\mathrm{m}$. Car: $20(0.5)+20(0.75)-\\dfrac12\\cdot\\dfrac{20}{3}(0.75)^2=23.125\\ \\mathrm{m}$.||Gap needed $=23.125-21.875=1.25\\ \\mathrm{m}$."
+    ],
+    "answer": "At least $1.25\\ \\mathrm{m}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q24",
+    "tags": [
+      "Closest approach",
+      "Reaction time",
+      "Equal speed condition"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-056",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Monkey on slippery pole",
+    "level": "Hard",
+    "prompt": "A monkey climbs a slippery pole for $3\\ \\mathrm{s}$ then slips for $3\\ \\mathrm{s}$, repeating. Velocity is $v(t)=2t(3-t)$ for $0<t<3$ and $v(t)=-(t-3)(6-t)$ for $3<t<6$ (SI units). (a) When is velocity maximum? (b) When is average velocity (from start) maximum? (c) When is $|a|$ maximum? (d) How many cycles (counting fractions) to reach height $20\\ \\mathrm{m}$?",
+    "steps": [
+      "Climb: $v=6t-2t^2$, $a=6-4t$. Slip: $v=t^2-9t+18$, $a=2t-9$.",
+      "(a) $a=0$ at $t=1.5\\ \\mathrm{s}$; $v_{max}=4.5\\ \\mathrm{m\\,s^{-1}}$. (b) Displacement to time $t$ (climb) $=3t^2-\\dfrac23t^3$, so $\\bar v=3t-\\dfrac23t^2$; maximum at $t=2.25\\ \\mathrm{s}$. ",
+      "(c) $|a|$ is largest, $6\\ \\mathrm{m\\,s^{-2}}$, at $t=0$ and $t=3\\ \\mathrm{s}$ in each cycle. (d) Climb gain $=\\int_0^3v\\,dt=9\\ \\mathrm{m}$; slip loss $=4.5\\ \\mathrm{m}$; net $4.5\\ \\mathrm{m}$/cycle.||After 3 cycles height $13.5\\ \\mathrm{m}$; in next climb $13.5+3t^2-\\dfrac23t^3=20$ gives $t\\approx1.96\\ \\mathrm{s}$, so $\\approx3.3$ cycles total."
+    ],
+    "answer": "(a) $1.5\\ \\mathrm{s}$; (b) $2.25\\ \\mathrm{s}$; (c) $t=0$ and $3\\ \\mathrm{s}$ of cycle, $|a|_{max}=6\\ \\mathrm{m\\,s^{-2}}$; (d) $\\approx3.3$ cycles",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q25",
+    "tags": [
+      "Integration",
+      "Maxima",
+      "Cycle trap"
+    ]
+  },
+  {
+    "id": "phy-motion-in-a-straight-line-057",
+    "chapter": "Motion in a Straight Line",
+    "topic": "Two balls constant gap",
+    "level": "Hard",
+    "prompt": "A man on a $100\\ \\mathrm{m}$ building throws two balls vertically, one at $t=0$ and the second a time interval (less than $2\\ \\mathrm{s}$) later at half the first ball's velocity. The vertical gap (first minus second) is $+15\\ \\mathrm{m}$ at $t=2\\ \\mathrm{s}$ and remains constant. Find both throw velocities and the time interval. Take $g=10\\ \\mathrm{m\\,s^{-2}}$.",
+    "steps": [
+      "Let first speed be $u$, second $u/2$, delay $\\tau$, upward positive. $y_1=ut-5t^2$, $y_2=\\dfrac{u}{2}(t-\\tau)-5(t-\\tau)^2$.",
+      "Gap $y_1-y_2=t\\left(\\dfrac{u}{2}-g\\tau\\right)+\\dfrac{u\\tau}{2}+\\dfrac{g\\tau^2}{2}$. Constant gap needs coefficient of $t$ zero: $u=2g\\tau$.",
+      "Then gap $=\\dfrac32g\\tau^2=15$, so $\\tau=1\\ \\mathrm{s}$ and $u=20\\ \\mathrm{m\\,s^{-1}}$.||Second ball: $10\\ \\mathrm{m\\,s^{-1}}$. Check at $t=2$: $y_1=20\\ \\mathrm{m}$, $y_2=5\\ \\mathrm{m}$, gap $15\\ \\mathrm{m}$."
+    ],
+    "answer": "First $20\\ \\mathrm{m\\,s^{-1}}$, second $10\\ \\mathrm{m\\,s^{-1}}$, interval $1\\ \\mathrm{s}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q26",
+    "tags": [
+      "Constant relative velocity",
+      "Algebraic condition"
+    ]
+  }
+]

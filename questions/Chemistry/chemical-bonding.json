@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "chem-chemical-bonding-001",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Fajan's rule",
+    "level": "Medium",
+    "prompt": "Using Fajan's rule, decide which compound has more covalent character in each pair: (i) $\\mathrm{LiCl}$ or $\\mathrm{KCl}$; (ii) $\\mathrm{MgCl_2}$ or $\\mathrm{NaCl}$. Give reasons.",
+    "steps": [
+      "Fajan's rule: covalent character in an ionic compound increases when the cation is small and highly charged and the anion is large and highly charged, because the cation polarises (distorts) the anion's electron cloud.",
+      "(i) The anion $\\mathrm{Cl^-}$ is common. $\\mathrm{Li^+}$ is much smaller than $\\mathrm{K^+}$, so it polarises $\\mathrm{Cl^-}$ more strongly.||Hence $\\mathrm{LiCl}$ is more covalent than $\\mathrm{KCl}$.",
+      "(ii) Again $\\mathrm{Cl^-}$ is common, but $\\mathrm{Mg^{2+}}$ is smaller and carries twice the charge of $\\mathrm{Na^+}$, so its polarising power is far greater.||Hence $\\mathrm{MgCl_2}$ is more covalent than $\\mathrm{NaCl}$."
+    ],
+    "answer": "(i) $\\mathrm{LiCl}$; (ii) $\\mathrm{MgCl_2}$ — smaller, more highly charged cation polarises the anion more.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 29 (Fajan's rule)",
+    "tags": [
+      "Fajan's rule",
+      "Polarisation",
+      "Covalent character"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-002",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Sigma and pi bonds",
+    "level": "Medium",
+    "prompt": "Count the sigma ($\\sigma$) and pi ($\\pi$) bonds in (i) ethanoic acid, $\\mathrm{CH_3-C(=O)-OH}$, and (ii) $\\mathrm{CH_3-CH=CH-C\\equiv C-C(=O)-OH}$.",
+    "steps": [
+      "Every single bond is one $\\sigma$ bond. A double bond is $1\\sigma+1\\pi$ and a triple bond is $1\\sigma+2\\pi$. Count each connection once for $\\sigma$, then add the extra bonds as $\\pi$.",
+      "(i) $\\sigma$ bonds: $3$ C–H, $1$ C–C, $1$ C=O ($\\sigma$ part), $1$ C–O, $1$ O–H $=7$. $\\pi$ bonds: $1$ in C=O.||So $\\sigma=7$, $\\pi=1$.",
+      "(ii) $\\sigma$ bonds: C–H bonds $3+1+1=5$; skeleton connections C–C, C=C, C–C, C$\\equiv$C, C–C, C=O, C–O, O–H $=8$; total $\\sigma=13$. $\\pi$ bonds: $1$ (C=C) $+2$ (C$\\equiv$C) $+1$ (C=O) $=4$."
+    ],
+    "answer": "(i) $\\sigma=7$, $\\pi=1$; (ii) $\\sigma=13$, $\\pi=4$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 16 (sigma/pi counting)",
+    "tags": [
+      "Sigma bonds",
+      "Pi bonds",
+      "Counting"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-003",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Hybridisation",
+    "level": "Medium",
+    "prompt": "Using $H=\\frac{1}{2}[V+M-C+A]$ ($V$ = valence electrons of central atom, $M$ = number of monovalent atoms attached, $C$ = cation charge, $A$ = anion charge), find the hybridisation and shape of $\\mathrm{NH_4^+}$, $\\mathrm{SO_4^{2-}}$, $\\mathrm{PCl_5}$ and $\\mathrm{SF_6}$.",
+    "steps": [
+      "$\\mathrm{NH_4^+}$: $H=\\frac{1}{2}[5+4-1+0]=4$, so nitrogen is $sp^3$; four bond pairs, no lone pair — tetrahedral.",
+      "$\\mathrm{SO_4^{2-}}$: oxygen is not monovalent, so $M=0$; $H=\\frac{1}{2}[6+0-0+2]=4$, so sulphur is $sp^3$ — tetrahedral.",
+      "$\\mathrm{PCl_5}$: $H=\\frac{1}{2}[5+5-0+0]=5$, so phosphorus is $sp^3d$ — trigonal bipyramidal, with no lone pair.",
+      "$\\mathrm{SF_6}$: $H=\\frac{1}{2}[6+6-0+0]=6$, so sulphur is $sp^3d^2$ — octahedral, with no lone pair.||In all four cases there is no lone pair on the central atom, so the shape is the same as the electron-pair geometry."
+    ],
+    "answer": "$\\mathrm{NH_4^+}$ $sp^3$ tetrahedral; $\\mathrm{SO_4^{2-}}$ $sp^3$ tetrahedral; $\\mathrm{PCl_5}$ $sp^3d$ trigonal bipyramidal; $\\mathrm{SF_6}$ $sp^3d^2$ octahedral.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 18-20 (hybridisation formula)",
+    "tags": [
+      "Hybridisation",
+      "Steric number",
+      "Shape"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-004",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Dipole moment",
+    "level": "Medium",
+    "prompt": "$\\mathrm{HCl}$, $\\mathrm{H_2O}$ and $\\mathrm{NH_3}$ are polar ($\\mu\\ne 0$), whereas $\\mathrm{CO_2}$ and $\\mathrm{BCl_3}$ are non-polar ($\\mu=0$) even though their bonds are polar. Explain using bond dipoles as vectors.",
+    "steps": [
+      "The dipole moment of a molecule is the vector sum of its bond dipoles (plus any lone-pair contribution). Polar bonds give $\\mu=0$ only if the bond dipoles cancel by symmetry.",
+      "$\\mathrm{HCl}$ has one polar bond, so nothing cancels it. $\\mathrm{H_2O}$ is bent and $\\mathrm{NH_3}$ is trigonal pyramidal, so their bond dipoles point partly in the same direction and add to a non-zero resultant.||Hence all three are polar.",
+      "$\\mathrm{CO_2}$ is linear ($\\mathrm{O=C=O}$): the two equal C=O bond dipoles point in exactly opposite directions and cancel. $\\mathrm{BCl_3}$ is trigonal planar with three equal B–Cl dipoles at $120^{\\circ}$, whose vector sum is also zero.||Hence both are non-polar despite polar bonds."
+    ],
+    "answer": "Polar: $\\mathrm{HCl}$, $\\mathrm{H_2O}$, $\\mathrm{NH_3}$ (dipoles do not cancel). Non-polar: $\\mathrm{CO_2}$, $\\mathrm{BCl_3}$ (equal dipoles cancel by symmetry).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 27 (polar and non-polar molecules)",
+    "tags": [
+      "Dipole moment",
+      "Vector sum",
+      "Symmetry"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-005",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "VSEPR theory",
+    "level": "Hard",
+    "prompt": "For $\\mathrm{SF_4}$, $\\mathrm{ClF_3}$, $\\mathrm{BrF_5}$ and $\\mathrm{XeF_4}$, give the number of bond pairs and lone pairs on the central atom, the electron-pair geometry, and the actual shape. Explain where the lone pairs sit.",
+    "steps": [
+      "Count pairs first; the geometry is fixed by the total pairs, but the shape is named only from the positions of the atoms, so geometry and shape differ whenever lone pairs are present.",
+      "$\\mathrm{SF_4}$: $4$ bond pairs $+1$ lone pair $=5$ pairs, trigonal bipyramidal geometry. The lone pair takes an equatorial position (fewer $90^{\\circ}$ repulsions), leaving a see-saw shape.",
+      "$\\mathrm{ClF_3}$: $3$ bond pairs $+2$ lone pairs $=5$ pairs, trigonal bipyramidal geometry. Both lone pairs go equatorial, leaving a T-shape.",
+      "$\\mathrm{BrF_5}$: $5$ bond pairs $+1$ lone pair $=6$ pairs, octahedral geometry. The lone pair occupies one octahedral position, leaving a square pyramidal shape.",
+      "$\\mathrm{XeF_4}$: $4$ bond pairs $+2$ lone pairs $=6$ pairs, octahedral geometry. The two lone pairs sit opposite each other to minimise lone pair–lone pair repulsion, leaving a square planar shape."
+    ],
+    "answer": "$\\mathrm{SF_4}$ see-saw; $\\mathrm{ClF_3}$ T-shaped; $\\mathrm{BrF_5}$ square pyramidal; $\\mathrm{XeF_4}$ square planar.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 32-34 (VSEPR table)",
+    "tags": [
+      "VSEPR",
+      "Geometry vs shape",
+      "Lone pairs"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-006",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Molecular orbital theory",
+    "level": "Hard",
+    "prompt": "Compare $\\mathrm{C_2}$ and $\\mathrm{O_2}$ using molecular orbital theory: write the valence molecular orbital configuration of each, find the bond order, state the magnetic behaviour, and say what kind of bonds are present in $\\mathrm{C_2}$.",
+    "steps": [
+      "For molecules with $14$ or fewer electrons the order is $\\sigma 2s<\\sigma^*2s<\\pi 2p_x=\\pi 2p_y<\\sigma 2p_z<\\pi^*2p_x=\\pi^*2p_y<\\sigma^*2p_z$; for $\\mathrm{O_2}$ ($16$ electrons) $\\sigma 2p_z$ falls below the $\\pi 2p$ pair. Bond order $=\\frac{1}{2}(N_b-N_a)$.",
+      "$\\mathrm{C_2}$ ($12$ electrons): $(\\sigma 1s)^2(\\sigma^*1s)^2(\\sigma 2s)^2(\\sigma^*2s)^2(\\pi 2p_x)^2(\\pi 2p_y)^2$. Bond order $=\\frac{1}{2}(8-4)=2$. All electrons are paired, so $\\mathrm{C_2}$ is diamagnetic.||Both bonding pairs beyond the $\\sigma 2s$ level are in $\\pi$ orbitals, so the double bond in $\\mathrm{C_2}$ consists of two pi bonds and no sigma bond between the carbons in this picture.",
+      "$\\mathrm{O_2}$ ($16$ electrons): $(\\sigma 1s)^2(\\sigma^*1s)^2(\\sigma 2s)^2(\\sigma^*2s)^2(\\sigma 2p_z)^2(\\pi 2p_x)^2(\\pi 2p_y)^2(\\pi^*2p_x)^1(\\pi^*2p_y)^1$. Bond order $=\\frac{1}{2}(10-6)=2$. The two $\\pi^*$ electrons are unpaired (Hund's rule), so $\\mathrm{O_2}$ is paramagnetic."
+    ],
+    "answer": "Both have bond order $2$; $\\mathrm{C_2}$ is diamagnetic with two pi bonds, $\\mathrm{O_2}$ is paramagnetic with two unpaired electrons.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 39-41 (MOT, bond order)",
+    "tags": [
+      "MOT",
+      "Bond order",
+      "Magnetic behaviour",
+      "C2"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-007",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Ionic compounds",
+    "level": "Medium",
+    "prompt": "Explain why ionic compounds (i) have high melting and boiling points, (ii) do not conduct electricity as solids but conduct when molten or in aqueous solution, and (iii) are brittle.",
+    "steps": [
+      "(i) In the crystal each ion is held by strong electrostatic attractions to many oppositely charged neighbours in the three-dimensional lattice. A large amount of energy (lattice energy) is needed to break this arrangement, so melting and boiling points are high.",
+      "(ii) The ions are present in the solid but locked in fixed lattice positions, so they cannot move to carry charge. On melting or dissolving, the lattice breaks down and the ions become free to move, so the melt/solution conducts.||Note: it is the immobility of ions, not their absence, that stops conduction in the solid.",
+      "(iii) If one layer of ions is shifted, ions of the same charge come face to face; the resulting repulsion splits the crystal along that plane, so ionic solids are brittle."
+    ],
+    "answer": "Strong lattice forces give high melting points; ions conduct only when free to move; layer shift brings like charges together, causing brittleness.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 5-6 (properties of ionic compounds)",
+    "tags": [
+      "Ionic compounds",
+      "Lattice",
+      "Conductivity"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-008",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Octet rule",
+    "level": "Medium",
+    "prompt": "Define the octet rule. Write its significance and its limitations, giving one example of each type of limitation.",
+    "steps": [
+      "Octet rule: atoms tend to gain, lose or share electrons so as to attain eight electrons in the valence shell, i.e. the stable configuration of the nearest noble gas.",
+      "Significance: it explains why atoms combine at all, predicts the formulae of many simple compounds (e.g. $\\mathrm{NaCl}$, $\\mathrm{CH_4}$), and underlies Lewis structures.",
+      "Limitations: (1) Incomplete octet — $\\mathrm{BeCl_2}$ (4 electrons around Be) and $\\mathrm{BF_3}$ (6 around B) are stable with fewer than eight. (2) Odd-electron molecules — $\\mathrm{NO}$ and $\\mathrm{NO_2}$ have an odd number of valence electrons, so every atom cannot have an octet.||(3) Expanded octet — $\\mathrm{PCl_5}$ (10 electrons around P) and $\\mathrm{SF_6}$ (12 around S) exceed eight, which is possible for elements of period 3 onwards. (4) Noble gases do form compounds, e.g. $\\mathrm{XeF_2}$, $\\mathrm{XeF_4}$, contrary to the idea of complete inertness."
+    ],
+    "answer": "Octet rule explains simple bonding but fails for incomplete octets, odd-electron molecules, expanded octets and noble-gas compounds.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.5",
+    "tags": [
+      "Octet rule",
+      "Limitations"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-009",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Ionic bond",
+    "level": "Medium",
+    "prompt": "Write the favourable factors for the formation of an ionic bond, and explain the role of lattice enthalpy in the stability of an ionic compound.",
+    "steps": [
+      "An ionic bond forms by complete transfer of electrons from a metal to a non-metal, giving a cation and an anion held by electrostatic attraction.",
+      "Favourable factors: (i) low ionisation enthalpy of the metal, so the cation forms easily; (ii) more negative electron gain enthalpy of the non-metal, so the anion forms easily; (iii) high lattice enthalpy released when the gaseous ions pack into the crystal.",
+      "Lattice enthalpy is the energy released when one mole of the ionic compound forms from its gaseous ions (equivalently, the energy needed to break one mole of the solid into gaseous ions).||The greater the lattice enthalpy, the more stable the ionic compound, because more energy must be supplied to pull the lattice apart."
+    ],
+    "answer": "Low ionisation enthalpy, highly negative electron gain enthalpy and high lattice enthalpy favour ionic bond formation.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.6",
+    "tags": [
+      "Ionic bond",
+      "Lattice enthalpy"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-010",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "VSEPR theory",
+    "level": "Hard",
+    "prompt": "Discuss the shape of $\\mathrm{BeCl_2}$, $\\mathrm{BCl_3}$, $\\mathrm{SiCl_4}$, $\\mathrm{AsF_5}$, $\\mathrm{H_2S}$ and $\\mathrm{PH_3}$ using the VSEPR model, giving bond pairs, lone pairs, geometry, shape and approximate bond angle for each.",
+    "steps": [
+      "Electron pairs around the central atom arrange themselves as far apart as possible; repulsion decreases as lone pair–lone pair $>$ lone pair–bond pair $>$ bond pair–bond pair.",
+      "$\\mathrm{BeCl_2}$: $2$ bond pairs, $0$ lone pairs — linear, $180^{\\circ}$. $\\mathrm{BCl_3}$: $3$ bond pairs, $0$ lone pairs — trigonal planar, $120^{\\circ}$. $\\mathrm{SiCl_4}$: $4$ bond pairs, $0$ lone pairs — tetrahedral, $109.5^{\\circ}$. $\\mathrm{AsF_5}$: $5$ bond pairs, $0$ lone pairs — trigonal bipyramidal, $120^{\\circ}$ (equatorial) and $90^{\\circ}$ (axial–equatorial).||With no lone pair, shape and electron-pair geometry are identical.",
+      "$\\mathrm{H_2S}$: $2$ bond pairs, $2$ lone pairs — tetrahedral geometry but bent (V-shaped); the two lone pairs compress the angle well below $109.5^{\\circ}$ (about $92^{\\circ}$). $\\mathrm{PH_3}$: $3$ bond pairs, $1$ lone pair — tetrahedral geometry but trigonal pyramidal shape, angle about $93.5^{\\circ}$, again compressed by the lone pair."
+    ],
+    "answer": "Linear, trigonal planar, tetrahedral, trigonal bipyramidal, bent and trigonal pyramidal respectively.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.7",
+    "tags": [
+      "VSEPR",
+      "Shape",
+      "Bond angle"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-011",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "VSEPR theory",
+    "level": "Medium",
+    "prompt": "Although the geometries of $\\mathrm{NH_3}$ and $\\mathrm{H_2O}$ are both distorted tetrahedral, the bond angle in water ($104.5^{\\circ}$) is less than that in ammonia ($107^{\\circ}$). Discuss.",
+    "steps": [
+      "In both molecules the central atom has four electron pairs in a tetrahedral arrangement: $\\mathrm{NH_3}$ has $3$ bond pairs $+1$ lone pair, $\\mathrm{H_2O}$ has $2$ bond pairs $+2$ lone pairs. The shape is pyramidal for $\\mathrm{NH_3}$ and bent for $\\mathrm{H_2O}$.",
+      "A lone pair is attracted by only one nucleus, so it occupies more space than a bond pair, and repulsion follows lone pair–lone pair $>$ lone pair–bond pair $>$ bond pair–bond pair.",
+      "Water has two lone pairs, so the strong lone pair–lone pair repulsion pushes the two O–H bond pairs closer together than the single lone pair in ammonia pushes the N–H bond pairs.||Hence the H–O–H angle ($104.5^{\\circ}$) is smaller than the H–N–H angle ($107^{\\circ}$), and both are smaller than the tetrahedral $109.5^{\\circ}$ of $\\mathrm{CH_4}$, which has no lone pair."
+    ],
+    "answer": "Two lone pairs in $\\mathrm{H_2O}$ repel more strongly than one in $\\mathrm{NH_3}$, compressing the bond angle further.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.8",
+    "tags": [
+      "VSEPR",
+      "Bond angle",
+      "Lone pairs"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-012",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Resonance",
+    "level": "Medium",
+    "prompt": "Explain the important aspects of resonance with reference to the $\\mathrm{CO_3^{2-}}$ ion. What is the C–O bond order and the average formal charge on each oxygen in the real ion?",
+    "steps": [
+      "A single Lewis structure of $\\mathrm{CO_3^{2-}}$ has one C=O double bond and two C–O single bonds, which would predict one short and two long C–O bonds. Experimentally all three C–O bonds are equal, so no single structure is correct.",
+      "Three equivalent canonical structures can be written, differing only in which oxygen carries the double bond. The real ion is a resonance hybrid of these structures; the atoms do not move, only the electron distribution is averaged.||The hybrid is more stable (lower in energy) than any single canonical structure — this extra stability is the resonance energy.",
+      "Averaging over the three structures, each C–O bond has bond order $\\frac{4}{3}\\approx1.33$, between single and double, so all bond lengths are equal. The $-2$ charge is shared equally over three oxygens, giving an average formal charge of $-\\frac{2}{3}$ on each oxygen."
+    ],
+    "answer": "$\\mathrm{CO_3^{2-}}$ is a resonance hybrid of three equivalent structures; C–O bond order $4/3$, average formal charge $-2/3$ per oxygen.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.11",
+    "tags": [
+      "Resonance",
+      "Carbonate",
+      "Bond order"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-013",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Resonance",
+    "level": "Hard",
+    "prompt": "$\\mathrm{H_3PO_3}$ can be written in two ways: structure 1 has phosphorus bonded to three $-\\mathrm{OH}$ groups with a lone pair on P; structure 2 has phosphorus bonded to one H directly, to two $-\\mathrm{OH}$ groups and double-bonded to one O. Can these two structures be taken as canonical forms of one resonance hybrid? Give reasons.",
+    "steps": [
+      "Canonical (resonating) structures must differ only in the positions of electrons. The positions of the atoms must be identical in every structure, and the number of unpaired electrons must be the same.",
+      "In structure 1 all three hydrogen atoms are attached to oxygen atoms, whereas in structure 2 one hydrogen is attached directly to phosphorus. The position of that hydrogen atom has changed, i.e. an atom has moved, not just electrons.",
+      "Therefore the two structures represent different arrangements of atoms (they are not even the same connectivity) and cannot be canonical forms of a resonance hybrid.||Resonance structures are imaginary; a change in atom position would mean a real chemical change."
+    ],
+    "answer": "No — the hydrogen atom changes position between the structures, which resonance does not allow.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.12",
+    "tags": [
+      "Resonance",
+      "Canonical structures"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-014",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Resonance",
+    "level": "Hard",
+    "prompt": "Write the resonance structures of $\\mathrm{SO_3}$, $\\mathrm{NO_2}$ and $\\mathrm{NO_3^-}$ in words, and give the bond order of each bond in the resonance hybrid.",
+    "steps": [
+      "$\\mathrm{SO_3}$: three equivalent structures, each with one S=O double bond and two S–O single bonds (with formal charges $+1$ on S in the octet form), the double bond being placed on a different oxygen in each. In the hybrid all three S–O bonds are equal with bond order $\\frac{4}{3}$.",
+      "$\\mathrm{NO_3^-}$: three equivalent structures, each with one N=O double bond and two N–O single bonds; formal charge $+1$ on N, $-1$ on each singly bonded O. In the hybrid all N–O bonds are equal, bond order $\\frac{4}{3}$, and the ion is trigonal planar.",
+      "$\\mathrm{NO_2}$: two equivalent structures, $\\mathrm{O=N-O}$ and $\\mathrm{O-N=O}$, with the odd (unpaired) electron on nitrogen in each; formal charges $+1$ on N and $-1$ on the singly bonded O.||In the hybrid both N–O bonds are equal with bond order $1.5$, and the molecule is bent because of the odd electron/lone-pair-like repulsion on N."
+    ],
+    "answer": "$\\mathrm{SO_3}$ and $\\mathrm{NO_3^-}$: three structures each, bond order $4/3$; $\\mathrm{NO_2}$: two structures, bond order $1.5$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.13",
+    "tags": [
+      "Resonance",
+      "Bond order"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-015",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Ionic bond",
+    "level": "Medium",
+    "prompt": "Use Lewis symbols to show electron transfer between the following atoms to form cations and anions, and write the formula of each compound: (a) K and S, (b) Ca and O, (c) Al and N.",
+    "steps": [
+      "Each metal atom loses its valence electrons to reach a noble-gas configuration; each non-metal gains electrons to complete its octet. The numbers of atoms are chosen so total electrons lost equals total electrons gained.",
+      "(a) K is $2,8,8,1$: each K loses $1$ electron to form $\\mathrm{K^+}$ ($2,8,8$). S is $2,8,6$: it gains $2$ electrons to form $\\mathrm{S^{2-}}$ ($2,8,8$). Two K atoms are needed per S atom, giving $\\mathrm{K_2S}$.",
+      "(b) Ca is $2,8,8,2$: it loses $2$ electrons to form $\\mathrm{Ca^{2+}}$ ($2,8,8$). O is $2,6$: it gains $2$ electrons to form $\\mathrm{O^{2-}}$ ($2,8$). One of each gives $\\mathrm{CaO}$.",
+      "(c) Al is $2,8,3$: it loses $3$ electrons to form $\\mathrm{Al^{3+}}$ ($2,8$). N is $2,5$: it gains $3$ electrons to form $\\mathrm{N^{3-}}$ ($2,8$). One of each gives $\\mathrm{AlN}$."
+    ],
+    "answer": "(a) $\\mathrm{K_2S}$; (b) $\\mathrm{CaO}$; (c) $\\mathrm{AlN}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.14",
+    "tags": [
+      "Lewis symbols",
+      "Electron transfer",
+      "Ionic compounds"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-016",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Dipole moment",
+    "level": "Medium",
+    "prompt": "Although both $\\mathrm{CO_2}$ and $\\mathrm{H_2O}$ are triatomic molecules, the shape of $\\mathrm{H_2O}$ is bent while that of $\\mathrm{CO_2}$ is linear. Explain this on the basis of dipole moment.",
+    "steps": [
+      "Both molecules contain polar bonds (C=O and O–H), so if the molecules had the same shape their dipole behaviour would be similar. Experimentally $\\mu(\\mathrm{CO_2})=0$ whereas $\\mu(\\mathrm{H_2O})=1.85\\ \\mathrm{D}$.",
+      "For $\\mathrm{CO_2}$ the resultant dipole is zero, which is possible only if the two equal C=O bond dipoles point in exactly opposite directions and cancel. That requires a linear molecule, $\\mathrm{O=C=O}$ with angle $180^{\\circ}$.",
+      "For $\\mathrm{H_2O}$ the dipole moment is non-zero, so the two O–H bond dipoles do not cancel; they must act at an angle to each other, giving a resultant. That requires a bent molecule (angle $104.5^{\\circ}$), with the lone pairs on oxygen adding to the resultant."
+    ],
+    "answer": "$\\mu=0$ for $\\mathrm{CO_2}$ proves it is linear; $\\mu\\ne0$ for $\\mathrm{H_2O}$ proves it is bent.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.15",
+    "tags": [
+      "Dipole moment",
+      "Shape"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-017",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Electronegativity",
+    "level": "Medium",
+    "prompt": "Define electronegativity. How does it differ from electron gain enthalpy?",
+    "steps": [
+      "Electronegativity is the tendency of an atom in a molecule to attract the shared pair of electrons towards itself. It is a relative, dimensionless quantity (Pauling scale) and depends on the atom's environment in the molecule.",
+      "Electron gain enthalpy is the enthalpy change when an isolated gaseous atom gains an electron to form a gaseous anion. It is an absolute, measurable energy quantity, expressed in $\\mathrm{kJ\\,mol^{-1}}$, for a free atom, not an atom in a molecule.",
+      "So electronegativity describes attraction for a shared pair within a bond, while electron gain enthalpy describes the energy change on adding a whole electron to an isolated atom.||A highly electronegative atom need not have the most negative electron gain enthalpy: fluorine is the most electronegative element, but chlorine has a more negative electron gain enthalpy because the small F atom repels the incoming electron strongly."
+    ],
+    "answer": "Electronegativity is a relative pull on a shared pair in a molecule; electron gain enthalpy is the measured energy change for an isolated gaseous atom gaining an electron.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.17",
+    "tags": [
+      "Electronegativity",
+      "Electron gain enthalpy"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-018",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Lewis structures",
+    "level": "Medium",
+    "prompt": "The skeleton of acetic acid is $\\mathrm{CH_3COOH}$, but a structure is drawn with the carboxyl carbon double-bonded to the $-\\mathrm{OH}$ oxygen and single-bonded to the other oxygen, which carries no hydrogen. Write the correct Lewis structure in words and give the formal charge on each atom.",
+    "steps": [
+      "In the correct structure the methyl carbon is single-bonded to three H atoms and to the carboxyl carbon. The carboxyl carbon is double-bonded to one oxygen (two lone pairs on that O) and single-bonded to the second oxygen, which is single-bonded to H and carries two lone pairs: $\\mathrm{H_3C-C(=O)-O-H}$.",
+      "Every carbon then has an octet ($4$ bonds), each oxygen has an octet ($2$ bonds $+2$ lone pairs, counting the double bond as two), and each hydrogen has a duplet. In the wrong structure an oxygen would exceed its octet or a hydrogen would be missing its bond, so it is not a valid Lewis structure.",
+      "Formal charges: methyl C $=4-0-\\frac{1}{2}(8)=0$; carboxyl C $=4-0-\\frac{1}{2}(8)=0$; double-bonded O $=6-4-\\frac{1}{2}(4)=0$; single-bonded O $=6-4-\\frac{1}{2}(4)=0$; each H $=1-0-\\frac{1}{2}(2)=0$.||All formal charges are zero, confirming this is the best Lewis structure."
+    ],
+    "answer": "$\\mathrm{H_3C-C(=O)-OH}$ with all formal charges zero.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.20",
+    "tags": [
+      "Lewis structure",
+      "Formal charge",
+      "Acetic acid"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-019",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "VSEPR theory",
+    "level": "Medium",
+    "prompt": "Apart from tetrahedral geometry, another possible geometry for $\\mathrm{CH_4}$ is square planar, with the four H atoms at the corners of a square and C at the centre. Explain why $\\mathrm{CH_4}$ is not square planar.",
+    "steps": [
+      "Carbon in $\\mathrm{CH_4}$ has four bond pairs and no lone pair. By VSEPR theory these four pairs arrange themselves as far apart as possible to minimise bond pair–bond pair repulsion.",
+      "In a tetrahedral arrangement every H–C–H angle is $109.5^{\\circ}$. In a square planar arrangement neighbouring bonds would be only $90^{\\circ}$ apart, so the bond pairs would be closer and repel each other more strongly, raising the energy.",
+      "The $sp^3$ hybrid orbitals on carbon also point towards the corners of a tetrahedron, not towards the corners of a square.||Hence the tetrahedral shape is the stable one and square planar $\\mathrm{CH_4}$ does not exist."
+    ],
+    "answer": "Tetrahedral $109.5^{\\circ}$ separation minimises repulsion; square planar $90^{\\circ}$ angles would repel more, so $\\mathrm{CH_4}$ is tetrahedral.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.21",
+    "tags": [
+      "VSEPR",
+      "Methane",
+      "Geometry"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-020",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Dipole moment",
+    "level": "Medium",
+    "prompt": "Which out of $\\mathrm{NH_3}$ and $\\mathrm{NF_3}$ has the higher dipole moment, and why?",
+    "steps": [
+      "Both molecules are trigonal pyramidal: nitrogen has three bond pairs and one lone pair in each. The lone pair contributes its own dipole moment along the axis of the pyramid.",
+      "In $\\mathrm{NH_3}$, nitrogen is more electronegative than hydrogen, so each N–H bond dipole points from H towards N, i.e. in the same direction as the lone-pair moment. The bond dipoles and the lone-pair moment add up, giving a large resultant ($\\mu\\approx1.47\\ \\mathrm{D}$).",
+      "In $\\mathrm{NF_3}$, fluorine is more electronegative than nitrogen, so each N–F bond dipole points from N towards F, opposite to the lone-pair moment. The bond dipoles partly cancel the lone-pair moment, giving a small resultant ($\\mu\\approx0.24\\ \\mathrm{D}$).||So greater bond polarity does not guarantee a greater molecular dipole moment; direction matters."
+    ],
+    "answer": "$\\mathrm{NH_3}$ has the higher dipole moment because its bond dipoles reinforce the lone-pair moment, while in $\\mathrm{NF_3}$ they oppose it.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.23",
+    "tags": [
+      "Dipole moment",
+      "Lone pair"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-021",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Hybridisation",
+    "level": "Medium",
+    "prompt": "What is meant by hybridisation of atomic orbitals? Describe the shapes and orientations of $sp$, $sp^2$ and $sp^3$ hybrid orbitals, with one example of each.",
+    "steps": [
+      "Hybridisation is the intermixing of atomic orbitals of slightly different energies on the same atom to form an equal number of new, equivalent hybrid orbitals with definite shapes and orientations. The hybrid orbitals form stronger bonds because of better overlap.",
+      "$sp$: one $s$ and one $p$ orbital mix to give two hybrid orbitals pointing in opposite directions, $180^{\\circ}$ apart — linear. Example: carbon in $\\mathrm{CO_2}$ / $\\mathrm{BeCl_2}$. $sp^2$: one $s$ and two $p$ orbitals give three hybrid orbitals in one plane at $120^{\\circ}$ — trigonal planar. Example: boron in $\\mathrm{BF_3}$.",
+      "$sp^3$: one $s$ and three $p$ orbitals give four hybrid orbitals pointing to the corners of a tetrahedron, $109.5^{\\circ}$ apart. Example: carbon in $\\mathrm{CH_4}$.||In each case the number of hybrid orbitals equals the number of atomic orbitals mixed, and any unhybridised $p$ orbital remains available for pi bonding."
+    ],
+    "answer": "$sp$ linear $180^{\\circ}$; $sp^2$ trigonal planar $120^{\\circ}$; $sp^3$ tetrahedral $109.5^{\\circ}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.24",
+    "tags": [
+      "Hybridisation",
+      "Shapes"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-022",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Hybridisation",
+    "level": "Medium",
+    "prompt": "Describe the change in hybridisation (if any) of the Al atom in the reaction $\\mathrm{AlCl_3+Cl^-\\rightarrow AlCl_4^-}$.",
+    "steps": [
+      "In $\\mathrm{AlCl_3}$ aluminium has three valence electrons and forms three sigma bonds, with no lone pair. Three electron pairs means $sp^2$ hybridisation and a trigonal planar shape; the remaining $3p$ orbital is empty, so $\\mathrm{AlCl_3}$ is electron-deficient (incomplete octet).",
+      "The chloride ion donates a lone pair into that empty orbital, forming a coordinate (dative) bond. Aluminium now has four bond pairs around it.",
+      "Four pairs require $sp^3$ hybridisation, and $\\mathrm{AlCl_4^-}$ is tetrahedral with all four Al–Cl bonds equivalent.||So the hybridisation of Al changes from $sp^2$ to $sp^3$ and the shape changes from trigonal planar to tetrahedral."
+    ],
+    "answer": "Al changes from $sp^2$ (trigonal planar) in $\\mathrm{AlCl_3}$ to $sp^3$ (tetrahedral) in $\\mathrm{AlCl_4^-}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.25",
+    "tags": [
+      "Hybridisation",
+      "Coordinate bond"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-023",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Hybridisation",
+    "level": "Medium",
+    "prompt": "Is there any change in the hybridisation of B and N atoms as a result of the reaction $\\mathrm{BF_3+NH_3\\rightarrow F_3B\\cdot NH_3}$?",
+    "steps": [
+      "In $\\mathrm{BF_3}$ boron forms three sigma bonds with no lone pair, so it is $sp^2$ hybridised and trigonal planar, with an empty $2p$ orbital perpendicular to the plane. In $\\mathrm{NH_3}$ nitrogen has three bond pairs and one lone pair, so it is $sp^3$ hybridised and pyramidal.",
+      "In the adduct, the lone pair on nitrogen is donated into the empty orbital on boron, forming a coordinate N$\\rightarrow$B bond. Boron now has four bond pairs, so it becomes $sp^3$ hybridised and tetrahedral.",
+      "Nitrogen still has four electron pairs around it — the lone pair has simply become the N–B bond pair — so nitrogen remains $sp^3$ hybridised (its shape becomes tetrahedral rather than pyramidal)."
+    ],
+    "answer": "B changes $sp^2\\rightarrow sp^3$; N remains $sp^3$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.26",
+    "tags": [
+      "Hybridisation",
+      "Coordinate bond",
+      "Adduct"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-024",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Valence bond theory",
+    "level": "Hard",
+    "prompt": "Describe the formation of the double bond in $\\mathrm{C_2H_4}$ and the triple bond in $\\mathrm{C_2H_2}$ in terms of orbital overlap, and explain the shapes of the two molecules.",
+    "steps": [
+      "$\\mathrm{C_2H_4}$ (ethene): each carbon is $sp^2$ hybridised. Two $sp^2$ orbitals on each carbon overlap with H $1s$ orbitals and the third overlaps head-on with the other carbon's $sp^2$ orbital, giving sigma bonds in one plane at $120^{\\circ}$. The unhybridised $2p$ orbital on each carbon, perpendicular to that plane, overlaps sidewise with the other to give one pi bond.||The C=C double bond is therefore $1\\sigma+1\\pi$, and the molecule is planar; rotation about C=C is restricted because it would break the pi overlap.",
+      "$\\mathrm{C_2H_2}$ (ethyne): each carbon is $sp$ hybridised. One $sp$ orbital overlaps with H $1s$ and the other overlaps head-on with the other carbon's $sp$ orbital, giving sigma bonds along a straight line ($180^{\\circ}$). The two unhybridised $2p$ orbitals on each carbon overlap sidewise in two perpendicular planes, giving two pi bonds.",
+      "The C$\\equiv$C triple bond is therefore $1\\sigma+2\\pi$, the molecule is linear, and the carbon–carbon bond is shorter and stronger than in ethene because the bond order is higher."
+    ],
+    "answer": "Ethene: $sp^2$, planar, C=C $=1\\sigma+1\\pi$. Ethyne: $sp$, linear, C$\\equiv$C $=1\\sigma+2\\pi$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.27",
+    "tags": [
+      "Orbital overlap",
+      "Sigma and pi bonds",
+      "Hybridisation"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-025",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Orbital overlap",
+    "level": "Medium",
+    "prompt": "Considering the $x$-axis as the internuclear axis, which of the following will not form a sigma bond, and why? (a) $1s$ and $1s$; (b) $1s$ and $2p_x$; (c) $2p_y$ and $2p_y$; (d) $1s$ and $2s$.",
+    "steps": [
+      "A sigma bond is formed by head-on overlap along the internuclear axis, so the overlapping lobes must lie on that axis and the electron density must be symmetric about it.",
+      "(a) Two $1s$ orbitals overlap head-on along $x$ — sigma bond. (b) The $2p_x$ orbital has its lobes along the $x$-axis, so it overlaps head-on with $1s$ — sigma bond. (d) $1s$ and $2s$ are both spherical and overlap along the axis — sigma bond.",
+      "(c) The $2p_y$ orbitals have their lobes perpendicular to the $x$-axis. They can only overlap sidewise, above and below the axis, which gives a pi bond, not a sigma bond.||Hence only (c) will not form a sigma bond."
+    ],
+    "answer": "(c) $2p_y$ and $2p_y$ — sidewise overlap gives a pi bond.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.29",
+    "tags": [
+      "Sigma bond",
+      "Orbital overlap"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-026",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Hybridisation",
+    "level": "Medium",
+    "prompt": "Which hybrid orbitals are used by the carbon atoms in (a) $\\mathrm{CH_3-CH_3}$, (b) $\\mathrm{CH_3-CH=CH_2}$, (c) $\\mathrm{CH_3-CH_2-OH}$, (d) $\\mathrm{CH_3-CHO}$, (e) $\\mathrm{CH_3COOH}$? Give the hybridisation of each carbon separately.",
+    "steps": [
+      "Count the sigma-bonded atoms (electron domains) on each carbon: $4$ domains $=sp^3$, $3$ domains $=sp^2$, $2$ domains $=sp$. A double bond counts as one domain for hybridisation but uses one unhybridised $p$ orbital for the pi bond.",
+      "(a) Both carbons have $4$ single bonds: $sp^3$, $sp^3$. (b) $\\mathrm{CH_3}$ carbon: $sp^3$; the two alkene carbons each have $3$ domains: $sp^2$, $sp^2$. (c) Both carbons are single-bonded only: $sp^3$, $sp^3$.",
+      "(d) $\\mathrm{CH_3}$ carbon: $sp^3$; aldehyde carbon is double-bonded to O and single-bonded to C and H, $3$ domains: $sp^2$. (e) $\\mathrm{CH_3}$ carbon: $sp^3$; carboxyl carbon is double-bonded to O and single-bonded to C and O, $3$ domains: $sp^2$."
+    ],
+    "answer": "(a) $sp^3,sp^3$; (b) $sp^3,sp^2,sp^2$; (c) $sp^3,sp^3$; (d) $sp^3,sp^2$; (e) $sp^3,sp^2$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.30",
+    "tags": [
+      "Hybridisation",
+      "Carbon"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-027",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Sigma and pi bonds",
+    "level": "Medium",
+    "prompt": "Distinguish between a sigma ($\\sigma$) bond and a pi ($\\pi$) bond.",
+    "steps": [
+      "Formation: a sigma bond is formed by head-on (axial) overlap of orbitals along the internuclear axis; a pi bond is formed by sidewise (lateral) overlap of $p$ orbitals perpendicular to that axis.",
+      "Electron density: in a sigma bond it is concentrated on the internuclear axis and is cylindrically symmetric about it; in a pi bond it lies in two regions above and below (or in front of and behind) the axis, with a nodal plane containing the axis.",
+      "Strength and rotation: head-on overlap is greater, so a sigma bond is stronger than a pi bond. Free rotation is possible about a sigma bond but is restricted by a pi bond, because rotating would destroy the sidewise overlap.||A pi bond is always formed in addition to a sigma bond; it cannot exist independently between two atoms in these molecules."
+    ],
+    "answer": "Sigma: head-on, on-axis, stronger, allows rotation. Pi: sidewise, off-axis with a nodal plane, weaker, restricts rotation.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.32",
+    "tags": [
+      "Sigma bond",
+      "Pi bond"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-028",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Molecular orbital theory",
+    "level": "Medium",
+    "prompt": "Write the important conditions required for the linear combination of atomic orbitals (LCAO) to form molecular orbitals.",
+    "steps": [
+      "(i) The combining atomic orbitals must have the same or nearly the same energy. For example, $1s$ combines with $1s$ and $2s$ with $2s$, but $1s$ does not combine effectively with $2s$.",
+      "(ii) The combining orbitals must have the same symmetry about the molecular axis, so that overlap does not cancel out. For example, $2p_z$ combines with $2p_z$ (sigma) and $2p_x$ with $2p_x$ (pi), but $2p_z$ does not combine with $2p_x$.",
+      "(iii) The extent of overlap must be as large as possible; greater overlap gives a more stable bonding molecular orbital and a correspondingly less stable antibonding one.||Each pair of combining atomic orbitals gives one bonding and one antibonding molecular orbital, so the total number of molecular orbitals equals the number of atomic orbitals combined."
+    ],
+    "answer": "Similar energy, same symmetry about the molecular axis, and maximum overlap.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.34",
+    "tags": [
+      "MOT",
+      "LCAO"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-029",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Molecular orbital theory",
+    "level": "Medium",
+    "prompt": "Use molecular orbital theory to explain why the $\\mathrm{Be_2}$ molecule does not exist. What would you predict for $\\mathrm{He_2}$?",
+    "steps": [
+      "Each Be atom has $4$ electrons, so $\\mathrm{Be_2}$ would have $8$ electrons. Filling the molecular orbitals in order of increasing energy: $(\\sigma 1s)^2(\\sigma^*1s)^2(\\sigma 2s)^2(\\sigma^*2s)^2$.",
+      "Bond order $=\\frac{1}{2}(N_b-N_a)=\\frac{1}{2}(4-4)=0$. The stabilising effect of the bonding electrons is exactly cancelled by the destabilising effect of the antibonding electrons, so there is no net bond and $\\mathrm{Be_2}$ does not exist as a stable molecule.",
+      "$\\mathrm{He_2}$ would have $4$ electrons: $(\\sigma 1s)^2(\\sigma^*1s)^2$, bond order $=\\frac{1}{2}(2-2)=0$, so $\\mathrm{He_2}$ also does not exist.||A bond order of zero means no stable molecule; a positive bond order is required."
+    ],
+    "answer": "$\\mathrm{Be_2}$ and $\\mathrm{He_2}$ both have bond order zero, so neither exists.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.35",
+    "tags": [
+      "MOT",
+      "Bond order",
+      "Existence"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-030",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Molecular orbital theory",
+    "level": "Hard",
+    "prompt": "Compare the relative stability of $\\mathrm{O_2^+}$, $\\mathrm{O_2}$, $\\mathrm{O_2^-}$ (superoxide) and $\\mathrm{O_2^{2-}}$ (peroxide), and indicate their magnetic properties. Also arrange them in order of increasing O–O bond length.",
+    "steps": [
+      "All four species differ only in the number of electrons in the antibonding $\\pi^*$ orbitals. The configuration up to $(\\pi 2p_x)^2(\\pi 2p_y)^2$ is common, with $N_b=10$; the $\\pi^*$ occupancy is $1,2,3,4$ for $\\mathrm{O_2^+}$, $\\mathrm{O_2}$, $\\mathrm{O_2^-}$, $\\mathrm{O_2^{2-}}$ respectively, so $N_a=5,6,7,8$.",
+      "Bond orders: $\\mathrm{O_2^+}=\\frac{1}{2}(10-5)=2.5$; $\\mathrm{O_2}=\\frac{1}{2}(10-6)=2$; $\\mathrm{O_2^-}=\\frac{1}{2}(10-7)=1.5$; $\\mathrm{O_2^{2-}}=\\frac{1}{2}(10-8)=1$. Higher bond order means greater stability, so stability decreases $\\mathrm{O_2^+}>\\mathrm{O_2}>\\mathrm{O_2^-}>\\mathrm{O_2^{2-}}$.",
+      "Unpaired electrons: $\\mathrm{O_2^+}$ has $1$, $\\mathrm{O_2}$ has $2$ (one in each $\\pi^*$ orbital), $\\mathrm{O_2^-}$ has $1$ — all three are paramagnetic. $\\mathrm{O_2^{2-}}$ has none — diamagnetic.||Bond length increases as bond order falls: $\\mathrm{O_2^+}<\\mathrm{O_2}<\\mathrm{O_2^-}<\\mathrm{O_2^{2-}}$."
+    ],
+    "answer": "Stability $\\mathrm{O_2^+}>\\mathrm{O_2}>\\mathrm{O_2^-}>\\mathrm{O_2^{2-}}$; first three paramagnetic, peroxide diamagnetic; bond length in the reverse order.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.36",
+    "tags": [
+      "MOT",
+      "Bond order",
+      "Magnetic behaviour",
+      "Bond length"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-031",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Molecular orbital theory",
+    "level": "Medium",
+    "prompt": "Write the significance of the plus and minus signs shown in representing orbitals.",
+    "steps": [
+      "The plus and minus signs do not indicate electric charge. They indicate the sign (phase) of the wave function, i.e. the sign of the orbital lobe, which is a mathematical property of the orbital.",
+      "When two lobes of the same sign overlap, the wave functions add up (constructive interference), electron density builds up between the nuclei, and a bonding molecular orbital is formed. When lobes of opposite sign overlap, the wave functions cancel (destructive interference), a node forms between the nuclei, and an antibonding molecular orbital results.",
+      "This is why a $p$ orbital is drawn with one lobe marked $+$ and the other $-$: the two lobes have opposite phases, separated by a nodal plane through the nucleus."
+    ],
+    "answer": "Plus/minus signs show the phase of the wave function; same-sign overlap is bonding, opposite-sign overlap is antibonding.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.37",
+    "tags": [
+      "MOT",
+      "Phase",
+      "Overlap"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-032",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Hydrogen bonding",
+    "level": "Medium",
+    "prompt": "Define hydrogen bond. Is it weaker or stronger than van der Waals forces? Distinguish between intermolecular and intramolecular hydrogen bonding with one example of each.",
+    "steps": [
+      "A hydrogen bond is the attractive force between a hydrogen atom covalently bonded to a highly electronegative atom (F, O or N) and a lone pair on a highly electronegative atom (F, O or N) of the same or another molecule. It is represented by a dotted line, e.g. $\\mathrm{O-H\\cdots O}$.",
+      "It is stronger than ordinary van der Waals (dipole–dipole/dispersion) forces, because the small hydrogen atom with its electron pulled away carries a relatively large partial positive charge and can approach the lone pair closely. It is still much weaker than a covalent or ionic bond.",
+      "Intermolecular hydrogen bonding occurs between different molecules, e.g. between $\\mathrm{H_2O}$ molecules or $\\mathrm{HF}$ molecules; it raises boiling point and solubility in water. Intramolecular hydrogen bonding occurs within one molecule, e.g. in $o$-nitrophenol between the $-\\mathrm{OH}$ hydrogen and an oxygen of the $-\\mathrm{NO_2}$ group; it lowers boiling point and solubility relative to the para isomer."
+    ],
+    "answer": "Hydrogen bond: $\\mathrm{X-H\\cdots Y}$ with X, Y = F, O, N; stronger than van der Waals forces, weaker than covalent bonds.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 4.39",
+    "tags": [
+      "Hydrogen bonding",
+      "Van der Waals forces"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-033",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Formal charge",
+    "level": "Medium",
+    "prompt": "One Lewis structure of ozone, $\\mathrm{O_3}$, has the central oxygen (atom 1) double-bonded to atom 2 and single-bonded to atom 3, with one lone pair on atom 1, two lone pairs on atom 2 and three lone pairs on atom 3. Calculate the formal charge on each oxygen atom.",
+    "steps": [
+      "Formal charge $=$ (valence electrons in free atom) $-$ (non-bonding electrons) $-\\frac{1}{2}$(bonding electrons). Each oxygen has $6$ valence electrons.",
+      "Atom 1 (central): non-bonding $=2$, bonding $=6$ (double $+$ single). Formal charge $=6-2-\\frac{1}{2}(6)=+1$. Atom 2 (double-bonded end): non-bonding $=4$, bonding $=4$. Formal charge $=6-4-\\frac{1}{2}(4)=0$.",
+      "Atom 3 (single-bonded end): non-bonding $=6$, bonding $=2$. Formal charge $=6-6-\\frac{1}{2}(2)=-1$.||Check: $(+1)+0+(-1)=0$, which equals the overall charge of the neutral $\\mathrm{O_3}$ molecule. The second resonance structure swaps the roles of atoms 2 and 3."
+    ],
+    "answer": "Central O $+1$, double-bonded O $0$, single-bonded O $-1$; sum zero.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Worked example, Formal Charge section (ozone)",
+    "tags": [
+      "Formal charge",
+      "Ozone"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-034",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Bond parameters",
+    "level": "Medium",
+    "prompt": "Bond lengths and bond enthalpies are: C–C $154\\ \\mathrm{pm}$, $348\\ \\mathrm{kJ\\,mol^{-1}}$; C=C $134\\ \\mathrm{pm}$, $615\\ \\mathrm{kJ\\,mol^{-1}}$; C$\\equiv$C $120\\ \\mathrm{pm}$, $837\\ \\mathrm{kJ\\,mol^{-1}}$. Explain the trends in bond length and bond enthalpy, and state how bond strength is expressed in terms of bond order.",
+    "steps": [
+      "The bond orders are $1$, $2$ and $3$ for C–C, C=C and C$\\equiv$C respectively. As bond order increases, more electron pairs are shared between the same two nuclei, pulling them closer together.",
+      "Hence bond length decreases in the order C–C $(154\\ \\mathrm{pm})>$ C=C $(134\\ \\mathrm{pm})>$ C$\\equiv$C $(120\\ \\mathrm{pm})$, while the energy needed to break the bond increases: $348<615<837\\ \\mathrm{kJ\\,mol^{-1}}$.",
+      "So bond strength is expressed directly through bond order: the higher the bond order, the shorter and stronger the bond and the greater its bond enthalpy.||The same rule explains why $\\mathrm{N_2}$ (bond order $3$) is far less reactive than $\\mathrm{O_2}$ (bond order $2$) or $\\mathrm{F_2}$ (bond order $1$)."
+    ],
+    "answer": "Higher bond order $\\Rightarrow$ shorter bond length and larger bond enthalpy.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Bond Parameters section and Exercise 4.9",
+    "tags": [
+      "Bond order",
+      "Bond length",
+      "Bond enthalpy"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-035",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Isostructural species",
+    "level": "Hard",
+    "prompt": "Isostructural species have the same shape and hybridisation. For each pair — (i) $\\mathrm{NF_3}$ and $\\mathrm{BF_3}$, (ii) $\\mathrm{BF_4^-}$ and $\\mathrm{NH_4^+}$, (iii) $\\mathrm{BCl_3}$ and $\\mathrm{BrCl_3}$, (iv) $\\mathrm{NH_3}$ and $\\mathrm{NO_3^-}$ — decide whether the pair is isostructural, justifying each with bond pairs and lone pairs.",
+    "steps": [
+      "Count electron pairs on the central atom in each species; shape follows from bond pairs plus lone pairs.",
+      "(i) $\\mathrm{NF_3}$: $3$ bond pairs $+1$ lone pair, $sp^3$, trigonal pyramidal. $\\mathrm{BF_3}$: $3$ bond pairs $+0$ lone pairs, $sp^2$, trigonal planar. Not isostructural. (ii) $\\mathrm{BF_4^-}$: $4$ bond pairs, $0$ lone pairs, $sp^3$, tetrahedral. $\\mathrm{NH_4^+}$: $4$ bond pairs, $0$ lone pairs, $sp^3$, tetrahedral. Isostructural.",
+      "(iii) $\\mathrm{BCl_3}$: $3$ bond pairs, $0$ lone pairs, $sp^2$, trigonal planar. $\\mathrm{BrCl_3}$: $3$ bond pairs $+2$ lone pairs, $sp^3d$, T-shaped. Not isostructural. (iv) $\\mathrm{NH_3}$: $3$ bond pairs $+1$ lone pair, $sp^3$, pyramidal. $\\mathrm{NO_3^-}$: $3$ bond pairs (one double bond counts as one domain), $0$ lone pairs, $sp^2$, trigonal planar. Not isostructural."
+    ],
+    "answer": "Only (ii) $\\mathrm{BF_4^-}$ and $\\mathrm{NH_4^+}$ are isostructural (both $sp^3$, tetrahedral).",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "MCQ Type-I Q1 (converted, options removed)",
+    "tags": [
+      "Isostructural",
+      "Hybridisation",
+      "VSEPR"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-036",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Hybridisation",
+    "level": "Medium",
+    "prompt": "Find the hybridisation of nitrogen in $\\mathrm{NO_2^+}$, $\\mathrm{NO_3^-}$ and $\\mathrm{NH_4^+}$, and the shape of each ion.",
+    "steps": [
+      "Count sigma-bond domains plus lone pairs on nitrogen; a double bond counts as one domain.",
+      "$\\mathrm{NO_2^+}$: nitrogen is bonded to two oxygens (two sigma domains) and has no lone pair, so $2$ domains — $sp$ hybridised, linear. $\\mathrm{NO_3^-}$: nitrogen is bonded to three oxygens (three sigma domains), no lone pair — $sp^2$, trigonal planar.",
+      "$\\mathrm{NH_4^+}$: nitrogen is bonded to four hydrogens (four sigma domains), no lone pair — $sp^3$, tetrahedral.||The positive charge removes the lone pair that nitrogen has in $\\mathrm{NH_3}$, which is why $\\mathrm{NH_4^+}$ is a regular tetrahedron."
+    ],
+    "answer": "$\\mathrm{NO_2^+}$ $sp$ linear; $\\mathrm{NO_3^-}$ $sp^2$ trigonal planar; $\\mathrm{NH_4^+}$ $sp^3$ tetrahedral.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "MCQ Type-I Q3 (converted, options removed)",
+    "tags": [
+      "Hybridisation",
+      "Shape"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-037",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Hydrogen bonding",
+    "level": "Hard",
+    "prompt": "Hydrogen bonds are formed in $\\mathrm{H_2O}$, $\\mathrm{HF}$ and $\\mathrm{NH_3}$. Arrange these compounds in decreasing order of boiling point and explain why the order is not simply the order of hydrogen-bond strength.",
+    "steps": [
+      "The strength of an individual hydrogen bond follows the electronegativity of the atom attached to H: $\\mathrm{H\\cdots F}>\\mathrm{H\\cdots O}>\\mathrm{H\\cdots N}$. On that basis alone $\\mathrm{HF}$ might be expected to boil highest.",
+      "Boiling point also depends on the number of hydrogen bonds each molecule can form. A water molecule has two H atoms and two lone pairs on oxygen, so it can form up to four hydrogen bonds in a three-dimensional network. An $\\mathrm{HF}$ molecule has only one H and can form essentially two hydrogen bonds in chains, and $\\mathrm{NH_3}$ has one lone pair for three H atoms, so its hydrogen bonding is limited and weakest.",
+      "The extensive network in water more than compensates for the slightly weaker individual $\\mathrm{H\\cdots O}$ bond. Hence the boiling points decrease $\\mathrm{H_2O}\\ (100^{\\circ}\\mathrm{C})>\\mathrm{HF}\\ (\\approx19.5^{\\circ}\\mathrm{C})>\\mathrm{NH_3}\\ (\\approx-33^{\\circ}\\mathrm{C})$."
+    ],
+    "answer": "$\\mathrm{H_2O}>\\mathrm{HF}>\\mathrm{NH_3}$ — number of hydrogen bonds per molecule matters as well as their strength.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "MCQ Type-I Q4 (converted, options removed)",
+    "tags": [
+      "Hydrogen bonding",
+      "Boiling point"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-038",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Hydrogen bonding",
+    "level": "Hard",
+    "prompt": "$o$-Nitrophenol has its $-\\mathrm{OH}$ and $-\\mathrm{NO_2}$ groups on adjacent carbons of the benzene ring; $p$-nitrophenol has them on opposite carbons. (a) Which shows intramolecular and which intermolecular hydrogen bonding? (b) Which has the higher melting point? (c) Which is more soluble in water? Explain.",
+    "steps": [
+      "(a) In $o$-nitrophenol the $-\\mathrm{OH}$ hydrogen is close to an oxygen of the neighbouring $-\\mathrm{NO_2}$ group, so hydrogen bonding occurs within the same molecule — intramolecular. In $p$-nitrophenol the groups are too far apart within one molecule, so the $-\\mathrm{OH}$ of one molecule hydrogen-bonds to the $-\\mathrm{NO_2}$ of another — intermolecular.",
+      "(b) Intermolecular hydrogen bonding in $p$-nitrophenol links molecules together into an associated structure, so more energy is needed to break it apart on melting. $p$-Nitrophenol therefore has the higher melting point. In $o$-nitrophenol the hydrogen bond is internal and does not hold molecules together.",
+      "(c) $p$-Nitrophenol can hydrogen-bond freely with water molecules through its free $-\\mathrm{OH}$ and $-\\mathrm{NO_2}$ groups, so it is more soluble in water. In $o$-nitrophenol those groups are already engaged in the internal hydrogen bond and are less available to water, so it is less soluble (and more volatile/steam-volatile)."
+    ],
+    "answer": "$o$-Nitrophenol: intramolecular H-bond, lower melting point, less soluble. $p$-Nitrophenol: intermolecular H-bond, higher melting point, more soluble.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q34",
+    "tags": [
+      "Hydrogen bonding",
+      "Intramolecular",
+      "Solubility"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-039",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Bond angle",
+    "level": "Medium",
+    "prompt": "In both water and dimethyl ether, $\\mathrm{CH_3-O-CH_3}$, oxygen is the central atom with the same hybridisation, yet the bond angles differ. Which molecule has the greater bond angle, and why?",
+    "steps": [
+      "In both molecules oxygen has two bond pairs and two lone pairs, so it is $sp^3$ hybridised with tetrahedral electron-pair geometry and a bent shape. The ideal angle is $109.5^{\\circ}$, compressed by the two lone pairs.",
+      "In water the two bond pairs lead to small hydrogen atoms, so bond pair–bond pair repulsion is small and the lone pairs compress the angle to $104.5^{\\circ}$.",
+      "In dimethyl ether the bond pairs lead to bulky $-\\mathrm{CH_3}$ groups. The repulsion between the two methyl groups (steric repulsion, in addition to bond pair–bond pair repulsion) pushes them apart, opening the C–O–C angle to about $111.7^{\\circ}$, even above the tetrahedral angle.||Hence dimethyl ether has the greater bond angle."
+    ],
+    "answer": "Dimethyl ether ($\\approx111.7^{\\circ}$) $>$ water ($104.5^{\\circ}$), because the bulky methyl groups repel each other.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q37",
+    "tags": [
+      "Bond angle",
+      "VSEPR",
+      "Steric repulsion"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-040",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Formal charge",
+    "level": "Hard",
+    "prompt": "For each of $\\mathrm{HNO_3}$, $\\mathrm{NO_2}$ and $\\mathrm{H_2SO_4}$, describe the Lewis structure and calculate the formal charge on every atom. Take $\\mathrm{HNO_3}$ as $\\mathrm{HO-N(=O)-O}$ with the singly bonded terminal O carrying three lone pairs; $\\mathrm{NO_2}$ as $\\mathrm{O=N-O}$ with one unpaired electron on N; $\\mathrm{H_2SO_4}$ as $\\mathrm{(HO)_2S(=O)_2}$.",
+    "steps": [
+      "Formal charge $=$ valence electrons $-$ non-bonding electrons $-\\frac{1}{2}$(bonding electrons).",
+      "$\\mathrm{HNO_3}$: nitrogen forms bonds to three oxygens totalling $4$ bond pairs, i.e. $8$ bonding electrons, with $0$ non-bonding electrons, so formal charge $=5-0-\\frac{1}{2}(8)=+1$. The double-bonded O: $6-4-2=0$. The singly bonded terminal O: $6-6-1=-1$. The $-\\mathrm{OH}$ oxygen: $6-4-2=0$. H: $1-0-1=0$. Sum $=0$.",
+      "$\\mathrm{NO_2}$: N has $1$ non-bonding (unpaired) electron and $6$ bonding electrons: $5-1-3=+1$. Double-bonded O: $6-4-2=0$. Single-bonded O: $6-6-1=-1$. Sum $=0$. Note the unpaired electron counts as one non-bonding electron, not a lone pair.",
+      "$\\mathrm{H_2SO_4}$: S has $0$ non-bonding and $12$ bonding electrons (two double, two single bonds): $6-0-6=0$. Each double-bonded O: $6-4-2=0$. Each $-\\mathrm{OH}$ oxygen: $6-4-2=0$. Each H: $0$. Sum $=0$, with an expanded octet (12 electrons) around sulphur."
+    ],
+    "answer": "$\\mathrm{HNO_3}$: N $+1$, terminal single-bonded O $-1$, others $0$. $\\mathrm{NO_2}$: N $+1$, single-bonded O $-1$, double-bonded O $0$. $\\mathrm{H_2SO_4}$: all formal charges $0$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q38",
+    "tags": [
+      "Formal charge",
+      "Lewis structure"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-041",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Molecular orbital theory",
+    "level": "Hard",
+    "prompt": "The energy of the $\\sigma 2p_z$ molecular orbital is greater than that of the $\\pi 2p_x$ and $\\pi 2p_y$ orbitals in $\\mathrm{N_2}$. Write the complete sequence of energy levels in increasing order, and compare the relative stability and magnetic behaviour of $\\mathrm{N_2}$, $\\mathrm{N_2^+}$, $\\mathrm{N_2^-}$ and $\\mathrm{N_2^{2+}}$.",
+    "steps": [
+      "For $\\mathrm{N_2}$ (14 electrons, i.e. 14 or fewer) the order is $\\sigma 1s<\\sigma^*1s<\\sigma 2s<\\sigma^*2s<\\pi 2p_x=\\pi 2p_y<\\sigma 2p_z<\\pi^*2p_x=\\pi^*2p_y<\\sigma^*2p_z$.",
+      "$\\mathrm{N_2}$: $(\\sigma 1s)^2(\\sigma^*1s)^2(\\sigma 2s)^2(\\sigma^*2s)^2(\\pi 2p_x)^2(\\pi 2p_y)^2(\\sigma 2p_z)^2$; bond order $=\\frac{1}{2}(10-4)=3$; all paired, diamagnetic. $\\mathrm{N_2^+}$ loses one $\\sigma 2p_z$ (bonding) electron: bond order $=\\frac{1}{2}(9-4)=2.5$; one unpaired electron, paramagnetic.",
+      "$\\mathrm{N_2^-}$ gains one electron in a $\\pi^*$ (antibonding) orbital: bond order $=\\frac{1}{2}(10-5)=2.5$; one unpaired electron, paramagnetic. $\\mathrm{N_2^{2+}}$ loses both $\\sigma 2p_z$ electrons: bond order $=\\frac{1}{2}(8-4)=2$; all paired, diamagnetic.",
+      "Stability follows bond order: $\\mathrm{N_2}$ is most stable and $\\mathrm{N_2^{2+}}$ least. $\\mathrm{N_2^+}$ and $\\mathrm{N_2^-}$ have the same bond order, but $\\mathrm{N_2^+}$ has fewer antibonding electrons ($4$ against $5$), so it is the more stable of the two.||Order: $\\mathrm{N_2}>\\mathrm{N_2^+}>\\mathrm{N_2^-}>\\mathrm{N_2^{2+}}$."
+    ],
+    "answer": "Bond orders $3$, $2.5$, $2.5$, $2$; stability $\\mathrm{N_2}>\\mathrm{N_2^+}>\\mathrm{N_2^-}>\\mathrm{N_2^{2+}}$; $\\mathrm{N_2}$ and $\\mathrm{N_2^{2+}}$ diamagnetic, $\\mathrm{N_2^+}$ and $\\mathrm{N_2^-}$ paramagnetic.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q39",
+    "tags": [
+      "MOT",
+      "Bond order",
+      "Magnetic behaviour",
+      "Stability"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-042",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Molecular orbital theory",
+    "level": "Medium",
+    "prompt": "What is the effect of the following processes on the bond order in $\\mathrm{N_2}$ and $\\mathrm{O_2}$? (i) $\\mathrm{N_2\\rightarrow N_2^+ + e^-}$; (ii) $\\mathrm{O_2\\rightarrow O_2^+ + e^-}$. Explain the difference.",
+    "steps": [
+      "(i) In $\\mathrm{N_2}$ the highest occupied molecular orbital is the bonding $\\sigma 2p_z$. Removing an electron removes a bonding electron, so $N_b$ falls from $10$ to $9$ and the bond order falls from $3$ to $\\frac{1}{2}(9-4)=2.5$. The bond becomes weaker and longer.",
+      "(ii) In $\\mathrm{O_2}$ the highest occupied molecular orbitals are the antibonding $\\pi^*$ orbitals. Removing an electron removes an antibonding electron, so $N_a$ falls from $6$ to $5$ and the bond order rises from $2$ to $\\frac{1}{2}(10-5)=2.5$. The bond becomes stronger and shorter.",
+      "The opposite effects arise because ionisation removes the least tightly held electron in each case — a bonding electron in $\\mathrm{N_2}$ but an antibonding electron in $\\mathrm{O_2}$."
+    ],
+    "answer": "Ionising $\\mathrm{N_2}$ lowers bond order $3\\rightarrow2.5$; ionising $\\mathrm{O_2}$ raises it $2\\rightarrow2.5$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q40",
+    "tags": [
+      "MOT",
+      "Bond order",
+      "Ionisation"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-043",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Ionic character",
+    "level": "Medium",
+    "prompt": "Arrange the bonds $\\mathrm{C-H}$, $\\mathrm{N-H}$, $\\mathrm{O-H}$ and $\\mathrm{F-H}$ in order of increasing ionic character, giving a reason.",
+    "steps": [
+      "The ionic character of a polar covalent bond increases with the electronegativity difference between the two bonded atoms, because the shared pair is displaced more strongly towards the more electronegative atom.",
+      "Electronegativity increases across the period: $\\mathrm{C}<\\mathrm{N}<\\mathrm{O}<\\mathrm{F}$, while hydrogen is common to all four bonds. So the electronegativity difference, and hence the ionic character, increases in the same order.",
+      "Therefore ionic character increases $\\mathrm{C-H}<\\mathrm{N-H}<\\mathrm{O-H}<\\mathrm{F-H}$, with $\\mathrm{F-H}$ the most ionic (most polar) of the four."
+    ],
+    "answer": "$\\mathrm{C-H}<\\mathrm{N-H}<\\mathrm{O-H}<\\mathrm{F-H}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q43",
+    "tags": [
+      "Ionic character",
+      "Electronegativity"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-044",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Dipole moment",
+    "level": "Hard",
+    "prompt": "Elements X, Y and Z have $4$, $5$ and $7$ valence electrons respectively. (i) Write the molecular formula of the compound each forms individually with hydrogen. (ii) Which of these compounds will have the highest dipole moment? Explain.",
+    "steps": [
+      "(i) Each element completes its octet by sharing electrons with hydrogen. X (4 valence electrons) needs $4$ more, forming $\\mathrm{XH_4}$. Y (5 valence electrons) needs $3$ more, forming $\\mathrm{YH_3}$ (with a lone pair on Y). Z (7 valence electrons) needs $1$ more, forming $\\mathrm{HZ}$.",
+      "(ii) $\\mathrm{XH_4}$ is tetrahedral with four identical bonds, so the bond dipoles cancel and $\\mu=0$ (as in $\\mathrm{CH_4}$). $\\mathrm{YH_3}$ is pyramidal, so its bond dipoles add to a moderate resultant (as in $\\mathrm{NH_3}$). $\\mathrm{HZ}$ is a diatomic molecule with the largest electronegativity difference of the three (Z is a halogen-like element, e.g. F), and its single bond dipole is the whole molecular dipole with nothing to cancel it.",
+      "Hence $\\mathrm{HZ}$ has the highest dipole moment (compare $\\mathrm{HF}$, $\\mu\\approx1.82\\ \\mathrm{D}$, with $\\mathrm{NH_3}$, $\\mu\\approx1.47\\ \\mathrm{D}$, and $\\mathrm{CH_4}$, $\\mu=0$)."
+    ],
+    "answer": "(i) $\\mathrm{XH_4}$, $\\mathrm{YH_3}$, $\\mathrm{HZ}$. (ii) $\\mathrm{HZ}$ has the highest dipole moment.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q47",
+    "tags": [
+      "Dipole moment",
+      "Valence electrons",
+      "Shape"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-045",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Bond enthalpy",
+    "level": "Medium",
+    "prompt": "What is meant by the term average bond enthalpy? Why is the O–H bond enthalpy different in ethanol, $\\mathrm{C_2H_5OH}$, and in water?",
+    "steps": [
+      "Bond dissociation enthalpy is the energy needed to break one mole of a particular bond in a gaseous molecule. In a polyatomic molecule, successive bonds of the same type do not have identical dissociation enthalpies — for example, removing the two H atoms from water one at a time costs different amounts of energy.",
+      "Average bond enthalpy is the mean value obtained by dividing the total enthalpy needed to break all bonds of that type by the number of such bonds. It is a transferable average, useful for estimating reaction enthalpies, not an exact value for any one molecule.",
+      "The O–H bond enthalpy differs between ethanol and water because the environment of the O–H bond differs: in water oxygen is bonded to H and H, in ethanol to C and H. The neighbouring atom changes the electron distribution and hence the strength of the O–H bond, so the actual dissociation enthalpy is molecule-specific even though the same average value is used in calculations."
+    ],
+    "answer": "Average bond enthalpy is a mean over similar bonds; the actual O–H value depends on the rest of the molecule, so it differs in ethanol and water.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q51",
+    "tags": [
+      "Bond enthalpy",
+      "Average bond enthalpy"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-046",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Molecular orbital theory",
+    "level": "Medium",
+    "prompt": "Use the molecular orbital energy level diagram to show that $\\mathrm{N_2}$ would be expected to have a triple bond, $\\mathrm{F_2}$ a single bond and $\\mathrm{Ne_2}$ no bond.",
+    "steps": [
+      "Fill the molecular orbitals in order of increasing energy and use bond order $=\\frac{1}{2}(N_b-N_a)$. For $\\mathrm{N_2}$ the $\\pi 2p$ pair lies below $\\sigma 2p_z$; for $\\mathrm{F_2}$ and $\\mathrm{Ne_2}$ $\\sigma 2p_z$ lies below the $\\pi 2p$ pair, but the bond order result does not depend on that detail here.",
+      "$\\mathrm{N_2}$ ($14$ electrons): $(\\sigma 1s)^2(\\sigma^*1s)^2(\\sigma 2s)^2(\\sigma^*2s)^2(\\pi 2p_x)^2(\\pi 2p_y)^2(\\sigma 2p_z)^2$. Bond order $=\\frac{1}{2}(10-4)=3$, i.e. a triple bond ($1\\sigma+2\\pi$).",
+      "$\\mathrm{F_2}$ ($18$ electrons): the $\\pi^*$ orbitals are now completely filled, $(\\sigma 1s)^2(\\sigma^*1s)^2(\\sigma 2s)^2(\\sigma^*2s)^2(\\sigma 2p_z)^2(\\pi 2p_x)^2(\\pi 2p_y)^2(\\pi^*2p_x)^2(\\pi^*2p_y)^2$. Bond order $=\\frac{1}{2}(10-8)=1$, i.e. a single bond.",
+      "$\\mathrm{Ne_2}$ ($20$ electrons) would also fill $\\sigma^*2p_z$: bond order $=\\frac{1}{2}(10-10)=0$. With no net bonding, $\\mathrm{Ne_2}$ does not exist."
+    ],
+    "answer": "Bond orders: $\\mathrm{N_2}=3$ (triple), $\\mathrm{F_2}=1$ (single), $\\mathrm{Ne_2}=0$ (no bond, does not exist).",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q61",
+    "tags": [
+      "MOT",
+      "Bond order"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-047",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Valence bond theory",
+    "level": "Medium",
+    "prompt": "Briefly describe the valence bond theory of covalent bond formation by taking the example of hydrogen. How can you interpret the energy changes taking place in the formation of dihydrogen, $\\mathrm{H_2}$?",
+    "steps": [
+      "Valence bond theory: a covalent bond forms when half-filled atomic orbitals of two atoms overlap, with the two electrons paired with opposite spins in the region of overlap. The greater the overlap, the stronger the bond.",
+      "Each H atom has a half-filled $1s$ orbital. As the atoms approach, the $1s$ orbitals overlap and electron density builds up between the two nuclei, attracting both nuclei and lowering the potential energy of the system.",
+      "The energy keeps decreasing until it reaches a minimum at an internuclear distance of $74\\ \\mathrm{pm}$, the bond length of $\\mathrm{H_2}$, where about $436\\ \\mathrm{kJ\\,mol^{-1}}$ is released. If the atoms are pushed closer still, nucleus–nucleus and electron–electron repulsions dominate and the energy rises steeply.||The depth of the minimum is the bond dissociation enthalpy, and its position is the equilibrium bond length."
+    ],
+    "answer": "Overlap of two half-filled $1s$ orbitals lowers the energy to a minimum at $74\\ \\mathrm{pm}$, releasing $436\\ \\mathrm{kJ\\,mol^{-1}}$; closer approach raises the energy through repulsion.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q62",
+    "tags": [
+      "Valence bond theory",
+      "Bond formation",
+      "Energy curve"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-048",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Hybridisation",
+    "level": "Hard",
+    "prompt": "Describe hybridisation in $\\mathrm{PCl_5}$ and $\\mathrm{SF_6}$. Why are the axial bonds longer than the equatorial bonds in $\\mathrm{PCl_5}$, whereas all bonds in $\\mathrm{SF_6}$ are equal?",
+    "steps": [
+      "$\\mathrm{PCl_5}$: phosphorus ($3s^2 3p^3$) promotes one $3s$ electron to a $3d$ orbital, giving five half-filled orbitals that hybridise as $sp^3d$. The five hybrid orbitals point to the corners of a trigonal bipyramid: three equatorial positions in a plane at $120^{\\circ}$ and two axial positions above and below the plane at $90^{\\circ}$ to the equatorial bonds.",
+      "The axial bond pairs suffer repulsion from three equatorial bond pairs at $90^{\\circ}$, whereas each equatorial bond pair has only two neighbours at $90^{\\circ}$ (the other equatorial pairs are at $120^{\\circ}$). The greater repulsion on the axial bonds pushes them out, so axial P–Cl bonds are longer and weaker than equatorial ones; this is also why $\\mathrm{PCl_5}$ is reactive.",
+      "$\\mathrm{SF_6}$: sulphur ($3s^2 3p^4$) promotes electrons to give six half-filled orbitals that hybridise as $sp^3d^2$, pointing to the corners of a regular octahedron. All six positions are equivalent, with identical repulsions, so all six S–F bonds are equal in length."
+    ],
+    "answer": "$\\mathrm{PCl_5}$ is $sp^3d$ trigonal bipyramidal with longer axial bonds due to greater $90^{\\circ}$ repulsions; $\\mathrm{SF_6}$ is $sp^3d^2$ octahedral with all bonds equal.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q63",
+    "tags": [
+      "Hybridisation",
+      "Bond length",
+      "PCl5",
+      "SF6"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-049",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Dipole moment",
+    "level": "Hard",
+    "prompt": "(i) Discuss the significance/applications of dipole moment. (ii) Describe the bond moments and the resultant dipole moment in $\\mathrm{CO_2}$, $\\mathrm{NF_3}$ and $\\mathrm{CHCl_3}$, stating whether each molecule is polar.",
+    "steps": [
+      "(i) Dipole moment ($\\mu=q\\times d$, measured in debye) measures the polarity of a bond or molecule. Its applications: it distinguishes polar from non-polar molecules; it helps predict solubility (polar substances dissolve in polar solvents); it gives information about molecular shape, since a zero resultant for a molecule with polar bonds implies a symmetrical shape; and it indicates the percentage ionic character of a bond.",
+      "(ii) $\\mathrm{CO_2}$ is linear, so the two equal C=O bond moments act in opposite directions and cancel exactly: resultant $\\mu=0$, non-polar.",
+      "$\\mathrm{NF_3}$ is trigonal pyramidal. The three N–F bond moments point from N towards the fluorine atoms, opposite to the lone-pair moment on nitrogen, so they partly cancel it: resultant $\\mu$ is small ($\\approx0.24\\ \\mathrm{D}$) but non-zero, so the molecule is polar.",
+      "$\\mathrm{CHCl_3}$ is tetrahedral but unsymmetrical: the three C–Cl bond moments do not cancel the C–H bond moment, leaving a resultant of about $1.04\\ \\mathrm{D}$ along the C–H axis. It is polar.||Contrast $\\mathrm{CCl_4}$, where four identical C–Cl moments cancel completely."
+    ],
+    "answer": "$\\mathrm{CO_2}$ $\\mu=0$ non-polar; $\\mathrm{NF_3}$ small $\\mu\\approx0.24\\ \\mathrm{D}$ polar; $\\mathrm{CHCl_3}$ $\\mu\\approx1.04\\ \\mathrm{D}$ polar.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q60",
+    "tags": [
+      "Dipole moment",
+      "Applications",
+      "Polarity"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-050",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Lewis structures",
+    "level": "Medium",
+    "prompt": "The electronic configurations of three elements are: A $=1s^2 2s^2 2p^6$; B $=1s^2 2s^2 2p^6 3s^2 3p^3$; C $=1s^2 2s^2 2p^6 3s^2 3p^5$. (i) What is the stable form of A, and of C? (ii) What is the molecular formula of the compound formed from B and C, and what type of bond is present in it?",
+    "steps": [
+      "A has a complete octet ($2p^6$, like neon), so it is stable as single atoms, A, and does not form bonds. C has $7$ valence electrons ($3s^2 3p^5$, like chlorine) and needs one more electron; two C atoms share a pair to complete both octets, so the stable form is $\\mathrm{C_2}$.",
+      "B has $5$ valence electrons ($3s^2 3p^3$, like phosphorus) and needs three more electrons to complete its octet. Each C atom can supply one shared pair, so B combines with three C atoms.",
+      "The compound is $\\mathrm{BC_3}$ (like $\\mathrm{PCl_3}$). Both B and C are non-metals with comparable electronegativity, so the electrons are shared rather than transferred: the B–C bond is covalent, and the molecule is trigonal pyramidal because of the lone pair on B."
+    ],
+    "answer": "A is monatomic, C forms $\\mathrm{C_2}$; B and C form covalent $\\mathrm{BC_3}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "MCQ Type-I Q14-Q17 (converted, options removed)",
+    "tags": [
+      "Electronic configuration",
+      "Octet",
+      "Covalent bond"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-051",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "Molecular orbital theory",
+    "level": "Hard",
+    "prompt": "Which of the species $\\mathrm{CN^-}$, $\\mathrm{NO^+}$, $\\mathrm{CO}$ and $\\mathrm{N_2}$ have identical bond order? Justify by counting total electrons, and state the magnetic behaviour of each.",
+    "steps": [
+      "Species with the same total number of electrons (isoelectronic species) fill the same molecular orbitals and therefore have the same bond order.",
+      "$\\mathrm{CN^-}$: $6+7+1=14$ electrons. $\\mathrm{NO^+}$: $7+8-1=14$ electrons. $\\mathrm{CO}$: $6+8=14$ electrons. $\\mathrm{N_2}$: $7+7=14$ electrons. All four are isoelectronic with $14$ electrons.",
+      "Each therefore has the configuration $(\\sigma 1s)^2(\\sigma^*1s)^2(\\sigma 2s)^2(\\sigma^*2s)^2(\\pi 2p_x)^2(\\pi 2p_y)^2(\\sigma 2p_z)^2$ in the homonuclear picture, giving bond order $\\frac{1}{2}(10-4)=3$. All electrons are paired, so all four species are diamagnetic.||This is why $\\mathrm{CO}$ and $\\mathrm{CN^-}$ bind strongly to metal centres, like $\\mathrm{N_2}$."
+    ],
+    "answer": "All four are isoelectronic (14 electrons) with bond order $3$ and are diamagnetic.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "MCQ Type-II Q23 and Q25 (converted, options removed)",
+    "tags": [
+      "MOT",
+      "Isoelectronic",
+      "Bond order"
+    ]
+  },
+  {
+    "id": "chem-chemical-bonding-052",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "topic": "VSEPR theory",
+    "level": "Medium",
+    "prompt": "Group the following as linear and non-linear molecules, justifying each with bond pairs and lone pairs on the central atom: $\\mathrm{H_2O}$, $\\mathrm{HOCl}$, $\\mathrm{BeCl_2}$, $\\mathrm{Cl_2O}$.",
+    "steps": [
+      "$\\mathrm{H_2O}$: oxygen has $2$ bond pairs and $2$ lone pairs; tetrahedral geometry, bent shape — non-linear. $\\mathrm{HOCl}$: oxygen is bonded to H and Cl, again $2$ bond pairs and $2$ lone pairs — bent, non-linear.",
+      "$\\mathrm{Cl_2O}$: oxygen has $2$ bond pairs and $2$ lone pairs — bent, non-linear, like water, though the angle is larger because the two bulky Cl atoms repel each other.",
+      "$\\mathrm{BeCl_2}$: beryllium has $2$ bond pairs and no lone pair, so the two pairs sit as far apart as possible at $180^{\\circ}$ — linear (in the gaseous state).||Only a central atom with two electron pairs and no lone pair gives a linear triatomic molecule here."
+    ],
+    "answer": "Linear: $\\mathrm{BeCl_2}$ only. Non-linear (bent): $\\mathrm{H_2O}$, $\\mathrm{HOCl}$, $\\mathrm{Cl_2O}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q46",
+    "tags": [
+      "VSEPR",
+      "Linear molecules"
+    ]
+  }
+]

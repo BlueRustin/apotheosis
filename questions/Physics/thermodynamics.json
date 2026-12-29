@@ -1,0 +1,672 @@
+[
+  {
+    "id": "phy-thermodynamics-001",
+    "chapter": "Thermodynamics",
+    "topic": "Isothermal process",
+    "level": "Medium",
+    "prompt": "Derive the work done by $n$ moles of an ideal gas in a reversible isothermal expansion from volume $V_1$ to $V_2$ at temperature $T$. Also state the heat absorbed.",
+    "steps": [
+      "Sign convention (Physics): $\\Delta Q=\\Delta U+\\Delta W$, with $\\Delta Q$ heat supplied to the system and $\\Delta W$ work done by the system; expansion work is positive. For a quasi-static change the work done by the gas in a small volume change $dV$ is $dW=P\\,dV$.",
+      "For an ideal gas $PV=nRT$, so at constant $T$, $P=\\dfrac{nRT}{V}$ and $dW=nRT\\dfrac{dV}{V}$.",
+      "Integrating from $V_1$ to $V_2$: $W=nRT\\int_{V_1}^{V_2}\\dfrac{dV}{V}=nRT\\ln\\dfrac{V_2}{V_1}=2.303\\,nRT\\log_{10}\\dfrac{V_2}{V_1}$.",
+      "Since $P_1V_1=P_2V_2$ at constant $T$, $\\dfrac{V_2}{V_1}=\\dfrac{P_1}{P_2}$, so $W=nRT\\ln\\dfrac{P_1}{P_2}$. For an ideal gas $U$ depends only on $T$, hence $\\Delta U=0$ and by the first law $Q=W$."
+    ],
+    "answer": "$W=Q=nRT\\ln\\dfrac{V_2}{V_1}=nRT\\ln\\dfrac{P_1}{P_2}$ (positive in expansion, negative in compression)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 23-24 (Work done by isothermal process)",
+    "tags": [
+      "Derivation",
+      "Isothermal work",
+      "First law"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-002",
+    "chapter": "Thermodynamics",
+    "topic": "Adiabatic process",
+    "level": "Medium",
+    "prompt": "Derive the work done by an ideal gas in a reversible adiabatic change from state $(P_1,V_1,T_1)$ to $(P_2,V_2,T_2)$, where $\\gamma=C_p/C_v$.",
+    "steps": [
+      "Sign convention (Physics): $\\Delta Q=\\Delta U+\\Delta W$, with $\\Delta Q$ heat supplied to the system and $\\Delta W$ work done by the system; expansion work is positive. In an adiabatic process $PV^{\\gamma}=K$ (constant), so $P=KV^{-\\gamma}$.",
+      "The work done by the gas is $W=\\int_{V_1}^{V_2}P\\,dV=K\\int_{V_1}^{V_2}V^{-\\gamma}\\,dV=K\\left[\\dfrac{V^{1-\\gamma}}{1-\\gamma}\\right]_{V_1}^{V_2}$.",
+      "Using $K=P_1V_1^{\\gamma}=P_2V_2^{\\gamma}$ gives $W=\\dfrac{P_2V_2-P_1V_1}{1-\\gamma}=\\dfrac{P_1V_1-P_2V_2}{\\gamma-1}$.",
+      "With $PV=nRT$ this becomes $W=\\dfrac{nR(T_1-T_2)}{\\gamma-1}$. Since $\\Delta Q=0$, $\\Delta U=-W$: in adiabatic expansion the gas cools, in compression it heats."
+    ],
+    "answer": "$W=\\dfrac{P_1V_1-P_2V_2}{\\gamma-1}=\\dfrac{nR(T_1-T_2)}{\\gamma-1}$, and $\\Delta U=-W$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 32-34 (Work done for adiabatic process)",
+    "tags": [
+      "Derivation",
+      "Adiabatic work",
+      "First law"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-003",
+    "chapter": "Thermodynamics",
+    "topic": "First law of thermodynamics",
+    "level": "Medium",
+    "prompt": "When $1\\ \\mathrm{g}$ of water changes from liquid to vapour at atmospheric pressure, the heat supplied is $2256\\ \\mathrm{J}$. The volume changes from $1\\ \\mathrm{cm^3}$ to $1671\\ \\mathrm{cm^3}$. Calculate the change in internal energy. (Atmospheric pressure $=1.013\\times10^{5}\\ \\mathrm{N\\,m^{-2}}$.)",
+    "steps": [
+      "Sign convention (Physics): $\\Delta Q=\\Delta U+\\Delta W$, with $\\Delta Q$ heat supplied to the system and $\\Delta W$ work done by the system; expansion work is positive. Here $\\Delta Q=+2256\\ \\mathrm{J}$ (heat supplied to the water).",
+      "Work done by the water against constant atmospheric pressure: $\\Delta W=P\\Delta V=1.013\\times10^{5}\\times(1671-1)\\times10^{-6}\\approx169.2\\ \\mathrm{J}$.",
+      "By the first law $\\Delta U=\\Delta Q-\\Delta W=2256-169.2\\approx2087\\ \\mathrm{J}$.",
+      "So most of the latent heat goes into increasing internal energy (separating the molecules); only about $169\\ \\mathrm{J}$ is spent as expansion work."
+    ],
+    "answer": "$\\Delta U\\approx2.09\\times10^{3}\\ \\mathrm{J}$ (increase)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 11.5, in-text worked application (liquid to vapour)",
+    "tags": [
+      "First law",
+      "Latent heat",
+      "Internal energy"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-004",
+    "chapter": "Thermodynamics",
+    "topic": "Specific heat capacity",
+    "level": "Medium",
+    "prompt": "Prove Mayer's relation $C_p-C_v=R$ for one mole of an ideal gas, where $C_p$ and $C_v$ are the molar specific heats at constant pressure and constant volume.",
+    "steps": [
+      "Sign convention (Physics): $\\Delta Q=\\Delta U+\\Delta W$, with $\\Delta Q$ heat supplied to the system and $\\Delta W$ work done by the system; expansion work is positive. For one mole, heat supplied at constant volume does no work, so $(\\Delta Q)_v=\\Delta U$ and $C_v=\\dfrac{\\Delta U}{\\Delta T}$.",
+      "At constant pressure, $(\\Delta Q)_p=\\Delta U+P\\Delta V$, so $C_p=\\dfrac{\\Delta U}{\\Delta T}+P\\dfrac{\\Delta V}{\\Delta T}$.",
+      "For an ideal gas $U$ depends only on $T$, so $\\Delta U/\\Delta T$ is the same in both cases and equals $C_v$. Hence $C_p-C_v=P\\dfrac{\\Delta V}{\\Delta T}$.",
+      "For one mole at constant pressure, $PV=RT$ gives $P\\Delta V=R\\Delta T$, i.e. $P\\Delta V/\\Delta T=R$. Therefore $C_p-C_v=R$, and $C_p>C_v$ because at constant pressure extra heat is spent on expansion work."
+    ],
+    "answer": "$C_p-C_v=R$ for one mole of an ideal gas",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 11.6, Eq. (11.8) derivation (Mayer's relation)",
+    "tags": [
+      "Derivation",
+      "Mayer relation",
+      "Specific heats"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-005",
+    "chapter": "Thermodynamics",
+    "topic": "Specific heat capacity",
+    "level": "Medium",
+    "prompt": "Using the law of equipartition of energy, show that the molar specific heat capacity of a solid at constant pressure is approximately $3R$. Why does carbon not follow this rule well at room temperature?",
+    "steps": [
+      "A solid can be modelled as $N$ atoms each vibrating about its mean position. A one-dimensional oscillator has average energy $k_BT$ (half kinetic, half potential).",
+      "In three dimensions the average energy per atom is $3k_BT$, so for one mole ($N=N_A$) the internal energy is $U=3N_Ak_BT=3RT$.",
+      "For a solid the volume change on heating is negligible, so $P\\Delta V\\approx0$ and $\\Delta Q\\approx\\Delta U$. Hence $C=\\dfrac{\\Delta Q}{\\Delta T}=\\dfrac{\\Delta U}{\\Delta T}=3R\\approx24.9\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, matching measured values for most solids (Al, Cu, Pb, Ag, W).",
+      "Carbon (diamond/graphite) is the exception in the NCERT table ($C\\approx6.1\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$): its stiff bonds have high vibrational frequencies, so the classical equipartition result fails at room temperature (quantum effects); the rule also breaks down for all solids at low temperatures."
+    ],
+    "answer": "$C\\approx3R\\approx24.9\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$ (Dulong-Petit law)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 11.6 and Table 11.1 (specific heat of solids)",
+    "tags": [
+      "Derivation",
+      "Equipartition",
+      "Dulong-Petit"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-006",
+    "chapter": "Thermodynamics",
+    "topic": "Adiabatic process",
+    "level": "Hard",
+    "prompt": "(a) Derive the adiabatic relations $PV^{\\gamma}=\\text{constant}$, $TV^{\\gamma-1}=\\text{constant}$ and $P^{1-\\gamma}T^{\\gamma}=\\text{constant}$ for a reversible adiabatic change of an ideal gas. (b) Show that at any point the slope of an adiabat on a $P$-$V$ diagram is $\\gamma$ times the slope of the isotherm through that point.",
+    "steps": [
+      "Sign convention (Physics): $\\Delta Q=\\Delta U+\\Delta W$, with $\\Delta Q$ heat supplied to the system and $\\Delta W$ work done by the system; expansion work is positive. For an adiabatic change $\\Delta Q=0$, so in differential form $dU+dW=0$. For $n$ moles, $dU=nC_v\\,dT$ and $dW=P\\,dV$, giving $nC_v\\,dT+P\\,dV=0$ ...(1).",
+      "From $PV=nRT$, differentiating: $P\\,dV+V\\,dP=nR\\,dT$. Eliminating $dT$ between this and (1), and using $C_p-C_v=R$ with $\\gamma=C_p/C_v$, gives $\\gamma\\dfrac{dV}{V}+\\dfrac{dP}{P}=0$.",
+      "Integrating, $\\ln P+\\gamma\\ln V=\\text{constant}$, i.e. $PV^{\\gamma}=\\text{constant}$. Substituting $P=nRT/V$ gives $TV^{\\gamma-1}=\\text{constant}$; substituting $V=nRT/P$ gives $P^{1-\\gamma}T^{\\gamma}=\\text{constant}$.",
+      "(b) For an isotherm $PV=\\text{constant}$, so $\\left(\\dfrac{dP}{dV}\\right)_{\\text{iso}}=-\\dfrac{P}{V}$. For an adiabat $PV^{\\gamma}=\\text{constant}$, differentiating gives $\\left(\\dfrac{dP}{dV}\\right)_{\\text{ad}}=-\\gamma\\dfrac{P}{V}$. Hence the adiabat is steeper by the factor $\\gamma>1$ at every point."
+    ],
+    "answer": "$PV^{\\gamma}=\\text{constant}$, $TV^{\\gamma-1}=\\text{constant}$, $P^{1-\\gamma}T^{\\gamma}=\\text{constant}$; adiabatic slope is $\\gamma$ times the isothermal slope in magnitude",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 11.8, Adiabatic process, Eqs. (11.13)-(11.14)",
+    "tags": [
+      "Derivation",
+      "Adiabatic relations",
+      "P-V slope"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-007",
+    "chapter": "Thermodynamics",
+    "topic": "Carnot engine",
+    "level": "Hard",
+    "prompt": "Describe the Carnot cycle for an ideal gas working between a source at $T_1$ and a sink at $T_2$ ($T_1>T_2$) and derive its efficiency $\\eta=1-\\dfrac{T_2}{T_1}$. State Carnot's theorem.",
+    "steps": [
+      "The Carnot cycle is a reversible cycle of four steps: (1) isothermal expansion at $T_1$ from $V_1$ to $V_2$, absorbing heat $Q_1$; (2) adiabatic expansion from $T_1$ to $T_2$, volume $V_2$ to $V_3$; (3) isothermal compression at $T_2$ from $V_3$ to $V_4$, rejecting heat $Q_2$; (4) adiabatic compression back to $T_1$ and $V_1$. Sign convention: $W$ is work done by the gas.",
+      "Step 1: $\\Delta U=0$, so $Q_1=W_{1\\to2}=nRT_1\\ln\\dfrac{V_2}{V_1}$. Step 3: heat rejected $Q_2=nRT_2\\ln\\dfrac{V_3}{V_4}$. The two adiabatic works, $\\dfrac{nR(T_1-T_2)}{\\gamma-1}$ and its negative, cancel.",
+      "Net work per cycle $W=Q_1-Q_2=nR\\left[T_1\\ln\\dfrac{V_2}{V_1}-T_2\\ln\\dfrac{V_3}{V_4}\\right]$, so $\\eta=\\dfrac{W}{Q_1}=1-\\dfrac{T_2\\ln(V_3/V_4)}{T_1\\ln(V_2/V_1)}$.",
+      "For the adiabats, $T_1V_2^{\\gamma-1}=T_2V_3^{\\gamma-1}$ and $T_2V_4^{\\gamma-1}=T_1V_1^{\\gamma-1}$; dividing gives $\\dfrac{V_3}{V_4}=\\dfrac{V_2}{V_1}$. Hence $\\eta=1-\\dfrac{T_2}{T_1}$ and $\\dfrac{Q_2}{Q_1}=\\dfrac{T_2}{T_1}$ (temperatures in kelvin).",
+      "Carnot's theorem: no engine working between two given temperatures can be more efficient than a Carnot engine, and its efficiency is independent of the working substance."
+    ],
+    "answer": "$\\eta_{\\text{Carnot}}=1-\\dfrac{T_2}{T_1}$ ($T_1,T_2$ in kelvin), the maximum possible efficiency",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 11.11, Carnot engine, Eqs. (11.23)-(11.33)",
+    "tags": [
+      "Derivation",
+      "Carnot cycle",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-008",
+    "chapter": "Thermodynamics",
+    "topic": "Specific heat capacity",
+    "level": "Medium",
+    "prompt": "A geyser heats water flowing at the rate of $3.0$ litres per minute from $27^{\\circ}\\mathrm{C}$ to $77^{\\circ}\\mathrm{C}$. If the geyser operates on a gas burner, what is the rate of consumption of the fuel if its heat of combustion is $4.0\\times10^{4}\\ \\mathrm{J\\,g^{-1}}$? (Specific heat of water $=4.2\\ \\mathrm{J\\,g^{-1}\\,^{\\circ}C^{-1}}$.)",
+    "steps": [
+      "Mass of water heated per minute $=3.0\\ \\mathrm{kg}=3000\\ \\mathrm{g}$; temperature rise $\\Delta T=77-27=50^{\\circ}\\mathrm{C}$.",
+      "Heat needed per minute $=ms\\Delta T=3000\\times4.2\\times50=6.3\\times10^{5}\\ \\mathrm{J\\,min^{-1}}$.",
+      "This heat comes from burning fuel: mass of fuel per minute $=\\dfrac{6.3\\times10^{5}}{4.0\\times10^{4}}\\approx15.8\\ \\mathrm{g\\,min^{-1}}$."
+    ],
+    "answer": "About $16\\ \\mathrm{g}$ of fuel per minute",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 11.1",
+    "tags": [
+      "Calorimetry",
+      "Heat of combustion"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-009",
+    "chapter": "Thermodynamics",
+    "topic": "Specific heat capacity",
+    "level": "Medium",
+    "prompt": "What amount of heat must be supplied to $2.0\\times10^{-2}\\ \\mathrm{kg}$ of nitrogen (at room temperature) to raise its temperature by $45^{\\circ}\\mathrm{C}$ at constant pressure? (Molecular mass of $\\mathrm{N_2}=28$; $R=8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$.)",
+    "steps": [
+      "Number of moles $n=\\dfrac{20\\ \\mathrm{g}}{28\\ \\mathrm{g\\,mol^{-1}}}\\approx0.714\\ \\mathrm{mol}$.",
+      "Nitrogen is diatomic, so $C_v=\\dfrac{5}{2}R$ and by Mayer's relation $C_p=C_v+R=\\dfrac{7}{2}R=\\dfrac{7}{2}\\times8.3\\approx29.1\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$.",
+      "At constant pressure, $\\Delta Q=nC_p\\Delta T=0.714\\times29.1\\times45\\approx934\\ \\mathrm{J}$. (The extra $R$ in $C_p$ pays for the expansion work done by the gas.)"
+    ],
+    "answer": "$\\Delta Q\\approx9.3\\times10^{2}\\ \\mathrm{J}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 11.2",
+    "tags": [
+      "Molar specific heat",
+      "Constant pressure"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-010",
+    "chapter": "Thermodynamics",
+    "topic": "Specific heat capacity",
+    "level": "Medium",
+    "prompt": "Explain why: (a) two bodies at different temperatures $T_1$ and $T_2$, brought into thermal contact, do not necessarily settle to the mean temperature $(T_1+T_2)/2$; (b) the coolant in a chemical or nuclear plant should have high specific heat; (c) air pressure in a car tyre increases during driving; (d) the climate of a harbour town is more temperate than that of a desert town at the same latitude.",
+    "steps": [
+      "(a) The final temperature is fixed by energy conservation: heat lost by the hotter body $=$ heat gained by the colder, i.e. $m_1s_1(T_1-T)=m_2s_2(T-T_2)$. Only if the heat capacities $m_1s_1$ and $m_2s_2$ are equal does $T=(T_1+T_2)/2$; in general the body with larger heat capacity changes temperature less and pulls $T$ towards its own initial temperature.",
+      "(b) A coolant must carry away a large amount of heat with only a small rise in its own temperature. Since $\\Delta Q=ms\\Delta T$, a large specific heat $s$ means a given mass absorbs much heat for a small $\\Delta T$, keeping the plant cool (water is used for this reason).",
+      "(c) During driving, flexing of the tyre and friction with the road convert work into heat in the enclosed air. The tyre volume is nearly constant, and at constant volume $P\\propto T$ for a fixed mass of gas, so the pressure rises as the air warms.",
+      "(d) Water has a much higher specific heat than sand/land. The sea near a harbour town absorbs heat in the day/summer and releases it at night/winter with only a small temperature change, moderating the climate; desert land heats and cools rapidly, giving extremes of temperature."
+    ],
+    "answer": "(a) Final $T$ is heat-capacity weighted, not a simple mean; (b) large $s$ absorbs more heat per degree; (c) frictional heating at nearly constant volume raises $P$; (d) sea's high specific heat moderates coastal climate",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 11.3",
+    "tags": [
+      "Conceptual",
+      "Specific heat",
+      "Thermal equilibrium"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-011",
+    "chapter": "Thermodynamics",
+    "topic": "Adiabatic process",
+    "level": "Medium",
+    "prompt": "A cylinder with a movable piston contains $3$ moles of hydrogen at standard temperature and pressure. The walls of the cylinder are made of a heat insulator, and the piston is insulated by having a pile of sand on it. By what factor does the pressure of the gas increase if the gas is compressed to half its original volume?",
+    "steps": [
+      "The cylinder and piston are insulated, so no heat enters or leaves: the compression is adiabatic, $PV^{\\gamma}=\\text{constant}$.",
+      "Hydrogen is diatomic, so $\\gamma=1.4$. Hence $\\dfrac{P_2}{P_1}=\\left(\\dfrac{V_1}{V_2}\\right)^{\\gamma}=2^{1.4}$.",
+      "$2^{1.4}\\approx2.64$. (The number of moles and the STP values are not needed for the ratio; the temperature also rises, by $2^{0.4}\\approx1.32$.)"
+    ],
+    "answer": "Pressure increases by a factor of about $2.64$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 11.4",
+    "tags": [
+      "Adiabatic compression",
+      "Diatomic gas"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-012",
+    "chapter": "Thermodynamics",
+    "topic": "First law of thermodynamics",
+    "level": "Medium",
+    "prompt": "In changing the state of a gas adiabatically from an equilibrium state $A$ to another equilibrium state $B$, an amount of work equal to $22.3\\ \\mathrm{J}$ is done on the system. If the gas is taken from state $A$ to $B$ via a process in which the net heat absorbed by the system is $9.35\\ \\mathrm{cal}$, how much is the net work done by the system in the latter case? (Take $1\\ \\mathrm{cal}=4.19\\ \\mathrm{J}$.)",
+    "steps": [
+      "Sign convention (Physics): $\\Delta Q=\\Delta U+\\Delta W$, with $\\Delta Q$ heat supplied to the system and $\\Delta W$ work done by the system; expansion work is positive. Adiabatic path: $\\Delta Q=0$ and work done by the system $\\Delta W=-22.3\\ \\mathrm{J}$ (work is done on it), so $\\Delta U=\\Delta Q-\\Delta W=+22.3\\ \\mathrm{J}$.",
+      "$U$ is a state variable, so $\\Delta U=U_B-U_A=+22.3\\ \\mathrm{J}$ for every path from $A$ to $B$.",
+      "Second path: $\\Delta Q=9.35\\times4.19\\approx39.2\\ \\mathrm{J}$. By the first law, $\\Delta W=\\Delta Q-\\Delta U=39.2-22.3\\approx16.9\\ \\mathrm{J}$, done by the system."
+    ],
+    "answer": "Net work done by the system $\\approx16.9\\ \\mathrm{J}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 11.5",
+    "tags": [
+      "First law",
+      "State variable",
+      "Path independence"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-013",
+    "chapter": "Thermodynamics",
+    "topic": "First law of thermodynamics",
+    "level": "Hard",
+    "prompt": "Two cylinders $A$ and $B$ of equal capacity are connected to each other via a stopcock. $A$ contains a gas at standard temperature and pressure. $B$ is completely evacuated. The entire system is thermally insulated. The stopcock is suddenly opened. (a) What is the final pressure of the gas in $A$ and $B$? (b) What is the change in internal energy of the gas? (c) What is the change in the temperature of the gas? (d) Do the intermediate states of the system (before settling to the final equilibrium state) lie on its $P$-$V$-$T$ surface?",
+    "steps": [
+      "Sign convention (Physics): $\\Delta Q=\\Delta U+\\Delta W$, with $\\Delta Q$ heat supplied to the system and $\\Delta W$ work done by the system; expansion work is positive. The gas expands freely into vacuum (free expansion). The system is insulated, so $\\Delta Q=0$; the gas pushes against no external pressure, so $\\Delta W=0$.",
+      "(b) By the first law, $\\Delta U=\\Delta Q-\\Delta W=0$: the internal energy does not change.",
+      "(c) For an (ideal) gas $U$ depends only on temperature, so $\\Delta U=0$ implies the temperature is unchanged: $\\Delta T=0$.",
+      "(a) The volume doubles at constant temperature, so by Boyle's law the pressure halves: final pressure $=0.5\\ \\mathrm{atm}$ in both cylinders.",
+      "(d) No. During the sudden expansion the gas is not in equilibrium (pressure and temperature are not uniform), so the intermediate states cannot be described by single values of $P,V,T$ and do not lie on the equilibrium $P$-$V$-$T$ surface; only the initial and final states do."
+    ],
+    "answer": "(a) $0.5\\ \\mathrm{atm}$; (b) $\\Delta U=0$; (c) $\\Delta T=0$; (d) No, intermediate states are non-equilibrium states",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 11.6",
+    "tags": [
+      "Free expansion",
+      "First law",
+      "Equilibrium state"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-014",
+    "chapter": "Thermodynamics",
+    "topic": "Work and P-V diagram",
+    "level": "Medium",
+    "prompt": "A thermodynamic system is taken from an original state $D$ ($V=2.0\\ \\mathrm{m^3}$, $P=600\\ \\mathrm{N\\,m^{-2}}$) to an intermediate state $E$ ($V=5.0\\ \\mathrm{m^3}$, $P=300\\ \\mathrm{N\\,m^{-2}}$) by a linear (straight-line) process on a $P$-$V$ diagram. Its volume is then reduced to the original value from $E$ to $F$ ($V=2.0\\ \\mathrm{m^3}$) by an isobaric process. Calculate the total work done by the gas from $D$ to $E$ to $F$.",
+    "steps": [
+      "Work done by the gas is the area under the $P$-$V$ curve, positive when volume increases and negative when it decreases.",
+      "$D\\to E$ (expansion along a straight line): $W_{DE}=\\tfrac{1}{2}(P_D+P_E)(V_E-V_D)=\\tfrac{1}{2}(600+300)(5.0-2.0)=1350\\ \\mathrm{J}$.",
+      "$E\\to F$ (isobaric compression at $300\\ \\mathrm{N\\,m^{-2}}$): $W_{EF}=P(V_F-V_E)=300(2.0-5.0)=-900\\ \\mathrm{J}$.",
+      "Total work $W=1350-900=450\\ \\mathrm{J}$, equal to the area of triangle $DEF$, $\\tfrac{1}{2}\\times3.0\\ \\mathrm{m^3}\\times300\\ \\mathrm{N\\,m^{-2}}$. Note $F\\neq D$, so this is not a closed cycle."
+    ],
+    "answer": "$W_{D\\to E\\to F}=+450\\ \\mathrm{J}$ (net work done by the gas)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 11.8 (Fig. 11.11)",
+    "tags": [
+      "P-V area",
+      "Isobaric work"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-015",
+    "chapter": "Thermodynamics",
+    "topic": "Adiabatic process",
+    "level": "Medium",
+    "prompt": "Two containers $A$ and $B$ contain identical gases at the same pressure, volume and temperature. The gas in $A$ is compressed to half its original volume isothermally, while the gas in $B$ is compressed to half its original volume adiabatically. Find the ratio of the final pressure of the gas in $B$ to that of the gas in $A$.",
+    "steps": [
+      "Let the common initial state be $(P,V)$. In $A$ (isothermal, $PV=\\text{constant}$): $P_A=\\dfrac{PV}{V/2}=2P$.",
+      "In $B$ (adiabatic, $PV^{\\gamma}=\\text{constant}$): $P_B=P\\left(\\dfrac{V}{V/2}\\right)^{\\gamma}=2^{\\gamma}P$.",
+      "Hence $\\dfrac{P_B}{P_A}=\\dfrac{2^{\\gamma}}{2}=2^{\\gamma-1}>1$: the adiabatically compressed gas ends at higher pressure because its temperature also rises."
+    ],
+    "answer": "$\\dfrac{P_B}{P_A}=2^{\\gamma-1}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.5 (MCQ I)",
+    "tags": [
+      "Isothermal vs adiabatic",
+      "Compression"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-016",
+    "chapter": "Thermodynamics",
+    "topic": "Thermal equilibrium",
+    "level": "Medium",
+    "prompt": "Three copper blocks of masses $M_1$, $M_2$ and $M_3$ are brought into thermal contact till they reach equilibrium. Before contact they were at temperatures $T_1$, $T_2$, $T_3$ with $T_1>T_2>T_3$. Assuming no heat loss to the surroundings, find the equilibrium temperature $T$ ($s$ is the specific heat of copper).",
+    "steps": [
+      "At equilibrium all three blocks are at the same temperature $T$. With no heat loss, total heat lost $=$ total heat gained; equivalently the total change in internal (thermal) energy is zero.",
+      "$M_1s(T-T_1)+M_2s(T-T_2)+M_3s(T-T_3)=0$.",
+      "Cancelling $s$ (same material) and solving: $T(M_1+M_2+M_3)=M_1T_1+M_2T_2+M_3T_3$.",
+      "So $T$ is the mass-weighted average of the initial temperatures, lying between $T_3$ and $T_1$; it is not the simple mean unless the masses are equal."
+    ],
+    "answer": "$T=\\dfrac{M_1T_1+M_2T_2+M_3T_3}{M_1+M_2+M_3}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.6 (MCQ I)",
+    "tags": [
+      "Calorimetry",
+      "Equilibrium temperature"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-017",
+    "chapter": "Thermodynamics",
+    "topic": "Reversible and irreversible processes",
+    "level": "Medium",
+    "prompt": "Which of the following processes are irreversible? (a) Increase in temperature of an iron rod by hammering it. (b) A gas in a small container at temperature $T_1$ is brought in contact with a big reservoir at higher temperature $T_2$, which increases the temperature of the gas. (c) A quasi-static isothermal expansion of an ideal gas in a cylinder fitted with a frictionless piston. (d) An ideal gas is enclosed in a piston-cylinder arrangement with adiabatic walls; a weight is added to the piston, resulting in compression of the gas. Give reasons.",
+    "steps": [
+      "A process is reversible only if it is quasi-static (system in equilibrium at every stage) and free of dissipative effects such as friction, so that both system and surroundings can be restored with no other change.",
+      "(a) Irreversible: work done in hammering is converted into heat; the reverse (rod cooling and lifting the hammer) never happens and would violate the second law.",
+      "(b) Irreversible: heat flows across a finite temperature difference $T_2-T_1$, so the process is not quasi-static; it cannot be undone without leaving a change in the surroundings.",
+      "(c) Reversible: quasi-static and frictionless, with only infinitesimal temperature/pressure differences; reversing the piston restores system and surroundings.",
+      "(d) Irreversible: adding a finite weight suddenly compresses the gas through non-equilibrium states (pressure not uniform), so it is not quasi-static, even though the walls are adiabatic."
+    ],
+    "answer": "(a), (b) and (d) are irreversible; (c) is reversible",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.7 (MCQ II)",
+    "tags": [
+      "Irreversibility",
+      "Quasi-static process"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-018",
+    "chapter": "Thermodynamics",
+    "topic": "Second law of thermodynamics",
+    "level": "Hard",
+    "prompt": "Consider a cycle followed by an engine in which $1\\to2$ is isothermal, $2\\to3$ is adiabatic and $3\\to1$ is adiabatic, returning to the starting state. Show that such a cycle cannot exist.",
+    "steps": [
+      "In this cycle heat is exchanged with the surroundings only in the isothermal step $1\\to2$; the two adiabatic steps exchange no heat. Over the full cycle $\\Delta U=0$, so by the first law the net work done by the engine equals the net heat absorbed, $W=Q$.",
+      "That would mean heat absorbed from a single reservoir is completely converted into work in a cycle, with no heat rejected to a colder reservoir. This violates the Kelvin-Planck statement of the second law: no process is possible whose sole result is absorption of heat from a reservoir and its complete conversion into work.",
+      "Geometrically also, two distinct adiabats through states $2$ and $3$ cannot intersect at state $1$: through any one state there is only one adiabat ($PV^{\\gamma}=\\text{constant}$ is fixed by that state), so steps $2\\to3$ and $3\\to1$ cannot both be adiabatic and close the cycle. (An adiabat and an isotherm, by contrast, do intersect.)"
+    ],
+    "answer": "Such a cycle is impossible: it violates the Kelvin-Planck statement, and two adiabats cannot intersect",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.10 (MCQ II)",
+    "tags": [
+      "Second law",
+      "Kelvin-Planck",
+      "Adiabats"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-019",
+    "chapter": "Thermodynamics",
+    "topic": "Heat engines and refrigerators",
+    "level": "Hard",
+    "prompt": "A heat engine works in a cycle between a hot bath at $T_1$ and a cold bath at $T_2$. In one cycle, $Q_1$ is the heat added to the hot bath and $Q_2$ is the heat taken from the cold bath (both taken as signed quantities, positive in the directions stated), and $W$ is the mechanical work done on the engine. If $W>0$, what are the possible sign combinations of $Q_1$ and $Q_2$? Examine: (a) $Q_1>Q_2>0$; (b) $Q_2>Q_1>0$; (c) $Q_2<Q_1<0$; (d) $Q_1<0$, $Q_2>0$.",
+    "steps": [
+      "Over one complete cycle the working substance returns to its initial state, so $\\Delta U=0$. Energy conservation for the engine: work done on it plus heat taken from the cold bath equals heat delivered to the hot bath, $W+Q_2=Q_1$, i.e. $Q_1-Q_2=W$.",
+      "Given $W>0$, this requires $Q_1>Q_2$. This is the refrigerator mode: work input pumps heat from cold to hot, and more heat is delivered to the hot bath than is extracted from the cold bath.",
+      "(a) $Q_1>Q_2>0$ satisfies $Q_1>Q_2$: possible. (c) $Q_2<Q_1<0$ also satisfies $Q_1>Q_2$ (both heats reversed in sign, the hot bath actually supplying $|Q_1|$ and the cold bath receiving $|Q_2|>|Q_1|$, the difference being the work input): possible.",
+      "(b) $Q_2>Q_1>0$ and (d) $Q_1<0<Q_2$ both give $Q_1-Q_2<0$, i.e. $W<0$, contradicting $W>0$: impossible."
+    ],
+    "answer": "(a) and (c) are possible; (b) and (d) are impossible, since $W=Q_1-Q_2>0$ requires $Q_1>Q_2$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.11 (MCQ II)",
+    "tags": [
+      "First law",
+      "Refrigerator",
+      "Sign convention"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-020",
+    "chapter": "Thermodynamics",
+    "topic": "First law of thermodynamics",
+    "level": "Medium",
+    "prompt": "A system goes from state $P$ to state $Q$ by two different paths on a $P$-$V$ diagram. Heat given to the system in path 1 is $1000\\ \\mathrm{J}$. The work done by the system along path 1 is more than that along path 2 by $100\\ \\mathrm{J}$. What is the heat exchanged by the system in path 2?",
+    "steps": [
+      "Sign convention (Physics): $\\Delta Q=\\Delta U+\\Delta W$, with $\\Delta Q$ heat supplied to the system and $\\Delta W$ work done by the system; expansion work is positive. $\\Delta U=U_Q-U_P$ is the same for both paths because $U$ is a state variable and the end states are the same.",
+      "Path 1: $\\Delta U=Q_1-W_1$. Path 2: $\\Delta U=Q_2-W_2$. Equating, $Q_2=Q_1-(W_1-W_2)$.",
+      "With $Q_1=1000\\ \\mathrm{J}$ and $W_1-W_2=100\\ \\mathrm{J}$: $Q_2=1000-100=900\\ \\mathrm{J}$, supplied to the system. Path 2 does less work, so it needs less heat to reach the same final state."
+    ],
+    "answer": "$Q_2=900\\ \\mathrm{J}$ supplied to the system",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.13 (Very Short Answer)",
+    "tags": [
+      "First law",
+      "Path independence"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-021",
+    "chapter": "Thermodynamics",
+    "topic": "Heat engines and refrigerators",
+    "level": "Medium",
+    "prompt": "If a refrigerator's door is kept open, will the room become cool or hot? Explain.",
+    "steps": [
+      "A refrigerator extracts heat $Q_2$ from its cold interior and rejects heat $Q_1=Q_2+W$ to the room at its back, where $W$ is the electrical work done by the compressor motor.",
+      "With the door open, the interior is part of the room itself: the room loses $Q_2$ at the cooling coils but gains $Q_2+W$ at the back.",
+      "Net effect per cycle: the room gains $W>0$. So the room becomes hotter, not cooler; the motor's work ends up as extra heat in the room."
+    ],
+    "answer": "The room becomes hot, gaining net heat $W$ per cycle",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.14 (Very Short Answer)",
+    "tags": [
+      "Refrigerator",
+      "Second law"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-022",
+    "chapter": "Thermodynamics",
+    "topic": "Carnot engine",
+    "level": "Medium",
+    "prompt": "Consider a Carnot cycle operating between $T_1=500\\ \\mathrm{K}$ and $T_2=300\\ \\mathrm{K}$ producing $1\\ \\mathrm{kJ}$ of mechanical work per cycle. Find the heat transferred to the engine by the reservoirs.",
+    "steps": [
+      "For a Carnot engine $\\dfrac{Q_2}{Q_1}=\\dfrac{T_2}{T_1}=\\dfrac{300}{500}=\\dfrac{3}{5}$, where $Q_1$ is heat absorbed from the source and $Q_2$ heat rejected to the sink.",
+      "Work per cycle $W=Q_1-Q_2=Q_1\\left(1-\\dfrac{3}{5}\\right)=\\dfrac{2}{5}Q_1$. With $W=1000\\ \\mathrm{J}$, $Q_1=\\dfrac{5}{2}\\times1000=2500\\ \\mathrm{J}$.",
+      "Then $Q_2=Q_1-W=2500-1000=1500\\ \\mathrm{J}$. (Efficiency $\\eta=1-300/500=0.40$, the maximum possible between these temperatures.)"
+    ],
+    "answer": "$Q_1=2500\\ \\mathrm{J}$ absorbed from the source at $500\\ \\mathrm{K}$; $Q_2=1500\\ \\mathrm{J}$ rejected to the sink at $300\\ \\mathrm{K}$, per cycle",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.17 (Short Answer)",
+    "tags": [
+      "Carnot cycle",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-023",
+    "chapter": "Thermodynamics",
+    "topic": "First law of thermodynamics",
+    "level": "Medium",
+    "prompt": "A person of mass $60\\ \\mathrm{kg}$ wants to lose $5\\ \\mathrm{kg}$ by going up and down a $10\\ \\mathrm{m}$ high staircase. Assume he burns twice as much fat while going up as while coming down. If $1\\ \\mathrm{kg}$ of fat is burnt on expending $7000$ kilocalories, how many times must he go up and down to reduce his weight by $5\\ \\mathrm{kg}$? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$, $1\\ \\mathrm{cal}=4.2\\ \\mathrm{J}$.)",
+    "steps": [
+      "Going up once, work done against gravity $=mgh=60\\times10\\times10=6000\\ \\mathrm{J}$. Coming down he burns half as much fat, equivalent to $3000\\ \\mathrm{J}$. So one round trip expends $9000\\ \\mathrm{J}$ of fat energy.",
+      "Energy stored in $5\\ \\mathrm{kg}$ of fat $=5\\times7000\\times10^{3}\\ \\mathrm{cal}\\times4.2\\ \\mathrm{J\\,cal^{-1}}=1.47\\times10^{8}\\ \\mathrm{J}$.",
+      "Number of round trips $N=\\dfrac{1.47\\times10^{8}}{9.0\\times10^{3}}\\approx1.6\\times10^{4}$ (keeping the mass at $60\\ \\mathrm{kg}$ throughout, as intended). Exercise alone burns fat very slowly."
+    ],
+    "answer": "About $1.6\\times10^{4}$ round trips",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.18 (Short Answer)",
+    "tags": [
+      "Energy conversion",
+      "Work against gravity"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-024",
+    "chapter": "Thermodynamics",
+    "topic": "Adiabatic process",
+    "level": "Hard",
+    "prompt": "Consider a cycle tyre being filled with air by a pump. Let $V$ be the volume of the tyre (fixed) and at each stroke of the pump a small volume $\\Delta V\\ll V$ of air (measured at the tyre pressure $P$) is transferred to the tube adiabatically. What is the work done when the pressure in the tube is increased from $P_1$ to $P_2$?",
+    "steps": [
+      "In one stroke, the air already in the tube together with the small extra volume $\\Delta V$ is compressed adiabatically from volume $V+\\Delta V$ back to the fixed volume $V$, and the pressure rises from $P$ to $P+\\Delta P$.",
+      "Adiabatic condition: $P(V+\\Delta V)^{\\gamma}=(P+\\Delta P)V^{\\gamma}$. Since $\\Delta V\\ll V$, expand to first order: $P\\left(1+\\gamma\\dfrac{\\Delta V}{V}\\right)\\approx P+\\Delta P$, giving $\\dfrac{\\Delta P}{P}=\\gamma\\dfrac{\\Delta V}{V}$, i.e. $dV=\\dfrac{V}{\\gamma P}\\,dP$.",
+      "Work done in pushing in the air in one stroke is $P\\,\\Delta V$; summing over all strokes as pressure rises from $P_1$ to $P_2$: $W=\\int P\\,dV=\\int_{P_1}^{P_2}P\\cdot\\dfrac{V}{\\gamma P}\\,dP=\\dfrac{V}{\\gamma}\\int_{P_1}^{P_2}dP$.",
+      "Hence $W=\\dfrac{(P_2-P_1)V}{\\gamma}$, the work done on the air in the tyre."
+    ],
+    "answer": "$W=\\dfrac{(P_2-P_1)V}{\\gamma}$ (work done on the air)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.19 (Short Answer)",
+    "tags": [
+      "Adiabatic compression",
+      "Integration",
+      "Pump"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-025",
+    "chapter": "Thermodynamics",
+    "topic": "Heat engines and refrigerators",
+    "level": "Hard",
+    "prompt": "In a refrigerator, heat is removed from a lower temperature and deposited to the surroundings at a higher temperature, using mechanical work provided by an electric motor. If the motor is of $1\\ \\mathrm{kW}$ power and heat is transferred from $-3^{\\circ}\\mathrm{C}$ to $27^{\\circ}\\mathrm{C}$, find the heat taken out of the refrigerator per second, assuming its coefficient of performance is $50\\%$ of that of a perfect (Carnot) refrigerator.",
+    "steps": [
+      "Temperatures in kelvin: cold reservoir $T_2=270\\ \\mathrm{K}$, hot reservoir $T_1=300\\ \\mathrm{K}$. A perfect (Carnot) refrigerator has coefficient of performance $\\beta_{\\text{Carnot}}=\\dfrac{T_2}{T_1-T_2}=\\dfrac{270}{30}=9$.",
+      "At $50\\%$ of this, $\\beta=0.5\\times9=4.5$. By definition $\\beta=\\dfrac{Q_2}{W}$, where $Q_2$ is heat extracted from the cold space and $W$ is work input.",
+      "The motor supplies $W=1\\ \\mathrm{kJ}$ each second, so $Q_2=\\beta W=4.5\\times1\\ \\mathrm{kJ}=4.5\\ \\mathrm{kJ}$ removed per second (and $Q_1=Q_2+W=5.5\\ \\mathrm{kJ\\,s^{-1}}$ delivered to the room).",
+      "Note: the $50\\%$ must be applied to the coefficient of performance, not to the Carnot engine efficiency $1-T_2/T_1$; halving the engine efficiency would give $\\beta=19$, exceeding the Carnot limit $9$, which is impossible."
+    ],
+    "answer": "About $4.5\\ \\mathrm{kJ}$ of heat taken out per second",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.20 (Short Answer)",
+    "tags": [
+      "Refrigerator",
+      "Coefficient of performance",
+      "Carnot limit"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-026",
+    "chapter": "Thermodynamics",
+    "topic": "Heat engines and refrigerators",
+    "level": "Medium",
+    "prompt": "If the coefficient of performance of a (perfect) refrigerator is $5$ and it operates at room temperature ($27^{\\circ}\\mathrm{C}$), find the temperature inside the refrigerator.",
+    "steps": [
+      "For a perfect refrigerator $\\beta=\\dfrac{T_2}{T_1-T_2}$, where $T_1$ is the hot (room) temperature and $T_2$ the cold (inside) temperature, both in kelvin.",
+      "$T_1=27+273=300\\ \\mathrm{K}$ and $\\beta=5$, so $5=\\dfrac{T_2}{300-T_2}$, giving $1500-5T_2=T_2$, i.e. $6T_2=1500$.",
+      "$T_2=250\\ \\mathrm{K}=250-273=-23^{\\circ}\\mathrm{C}$."
+    ],
+    "answer": "$T_2=250\\ \\mathrm{K}$, i.e. $-23^{\\circ}\\mathrm{C}$ inside the refrigerator",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.21 (Short Answer)",
+    "tags": [
+      "Refrigerator",
+      "Coefficient of performance"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-027",
+    "chapter": "Thermodynamics",
+    "topic": "Work and P-V diagram",
+    "level": "Medium",
+    "prompt": "The initial state of a certain gas is $(P_i,V_i,T_i)$. It undergoes expansion till its volume becomes $V_f>V_i$. Consider two cases: (a) expansion at constant temperature; (b) expansion at constant pressure. Describe the $P$-$V$ diagram for each case and state in which case the work done by the gas is more.",
+    "steps": [
+      "Both processes start at $(V_i,P_i)$ on the $P$-$V$ diagram and end at volume $V_f$. (a) Isothermal: $PV=P_iV_i$, a rectangular hyperbola falling to final pressure $P_iV_i/V_f<P_i$. Work $W_a=\\int_{V_i}^{V_f}P\\,dV=P_iV_i\\ln\\dfrac{V_f}{V_i}$.",
+      "(b) Isobaric: a horizontal line at pressure $P_i$ from $V_i$ to $V_f$. Work $W_b=P_i(V_f-V_i)$, the rectangular area under the line.",
+      "The horizontal line lies above the isotherm at every volume between $V_i$ and $V_f$, so the area under it (the work) is larger. Algebraically, with $x=V_f/V_i>1$, $\\dfrac{W_b}{W_a}=\\dfrac{x-1}{\\ln x}>1$ since $\\ln x<x-1$."
+    ],
+    "answer": "More work is done in the constant-pressure expansion: $W_b=P_i(V_f-V_i)>W_a=P_iV_i\\ln(V_f/V_i)$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.22 (Short Answer)",
+    "tags": [
+      "P-V diagram",
+      "Isothermal vs isobaric work"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-028",
+    "chapter": "Thermodynamics",
+    "topic": "Work and P-V diagram",
+    "level": "Hard",
+    "prompt": "One mole of a perfect gas is taken from state $1$ $(P_1,V_1,T_1)$ to state $2$ $(P_2,V_2,T_2)$ along the path $PV^{1/2}=\\text{constant}$ on a $P$-$V$ diagram. (a) Find the work done by the gas. (b) What is the ratio $T_1/T_2$ if $V_2=2V_1$? (c) Given that the internal energy of one mole at temperature $T$ is $\\tfrac{3}{2}RT$, find the heat supplied to the gas when $V_2=2V_1$.",
+    "steps": [
+      "Sign convention (Physics): $\\Delta Q=\\Delta U+\\Delta W$, with $\\Delta Q$ heat supplied to the system and $\\Delta W$ work done by the system; expansion work is positive. Let $PV^{1/2}=A$, so $P=AV^{-1/2}$. (a) $W=\\int_{V_1}^{V_2}P\\,dV=A\\int_{V_1}^{V_2}V^{-1/2}dV=2A\\left(\\sqrt{V_2}-\\sqrt{V_1}\\right)=2P_1\\sqrt{V_1}\\left(\\sqrt{V_2}-\\sqrt{V_1}\\right)$. Since $A\\sqrt{V}=PV$, this is also $W=2(P_2V_2-P_1V_1)$.",
+      "(b) For one mole $T=\\dfrac{PV}{R}=\\dfrac{A\\sqrt{V}}{R}$, so $T\\propto\\sqrt{V}$ and $\\dfrac{T_1}{T_2}=\\sqrt{\\dfrac{V_1}{V_2}}=\\dfrac{1}{\\sqrt{2}}$ when $V_2=2V_1$ (the gas heats up on expanding along this path).",
+      "(c) $T_2=\\sqrt{2}\\,T_1$, so $\\Delta U=\\tfrac{3}{2}R(T_2-T_1)=\\tfrac{3}{2}RT_1(\\sqrt{2}-1)$ and $W=2R(T_2-T_1)=2RT_1(\\sqrt{2}-1)$.",
+      "By the first law, heat supplied $Q=\\Delta U+W=\\tfrac{7}{2}RT_1(\\sqrt{2}-1)>0$: the gas absorbs heat while expanding and warming."
+    ],
+    "answer": "(a) $W=2P_1\\sqrt{V_1}\\left(\\sqrt{V_2}-\\sqrt{V_1}\\right)=2(P_2V_2-P_1V_1)$; (b) $T_1/T_2=1/\\sqrt{2}$; (c) $Q=\\tfrac{7}{2}RT_1(\\sqrt{2}-1)$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.23 (Long Answer)",
+    "tags": [
+      "Polytropic process",
+      "First law",
+      "Integration"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-029",
+    "chapter": "Thermodynamics",
+    "topic": "Heat engines and refrigerators",
+    "level": "Hard",
+    "prompt": "A cycle followed by an engine (one mole of perfect gas in a cylinder with a piston) consists of: $A\\to B$ volume constant (pressure rises from $P_A$ to $P_B$), $B\\to C$ adiabatic, $C\\to D$ volume constant (pressure falls), $D\\to A$ adiabatic, with $V_C=V_D=2V_A=2V_B$. (a) In which part is heat supplied to the engine from outside? (b) In which part is heat given to the surroundings? (c) What is the work done by the engine in one cycle, in terms of $P_A$, $P_B$, $V_A$? (d) What is the efficiency? [$\\gamma=5/3$, $C_v=\\tfrac{3}{2}R$ for one mole.]",
+    "steps": [
+      "(a) No heat flows on the adiabats $B\\to C$ and $D\\to A$. On $A\\to B$ the volume is fixed and pressure (hence temperature) rises, so heat must be supplied: $A\\to B$. (b) On $C\\to D$ the volume is fixed and pressure (hence temperature) falls, so heat is rejected to the surroundings: $C\\to D$.",
+      "(c) Constant-volume legs do no work. On adiabat $B\\to C$, $P_C=P_B\\left(\\dfrac{V_B}{V_C}\\right)^{\\gamma}=2^{-\\gamma}P_B$; on $D\\to A$, $P_D=2^{-\\gamma}P_A$. Adiabatic work $W=\\dfrac{P_iV_i-P_fV_f}{\\gamma-1}$ gives $W_{BC}=\\dfrac{P_BV_A\\left(1-2^{1-\\gamma}\\right)}{\\gamma-1}$ and $W_{DA}=-\\dfrac{P_AV_A\\left(1-2^{1-\\gamma}\\right)}{\\gamma-1}$.",
+      "Adding, with $\\gamma-1=2/3$: $W=\\dfrac{3}{2}\\left[1-\\left(\\dfrac{1}{2}\\right)^{2/3}\\right](P_B-P_A)V_A$ per cycle.",
+      "(d) Heat supplied (only on $A\\to B$): $Q_{AB}=C_v(T_B-T_A)=\\tfrac{3}{2}(P_B-P_A)V_A$. Hence efficiency $\\eta=\\dfrac{W}{Q_{AB}}=1-\\left(\\dfrac{1}{2}\\right)^{2/3}\\approx0.37$, i.e. about $37\\%$ (this is the Otto cycle)."
+    ],
+    "answer": "(a) $A\\to B$; (b) $C\\to D$; (c) $W=\\tfrac{3}{2}\\left[1-(1/2)^{2/3}\\right](P_B-P_A)V_A$; (d) $\\eta=1-(1/2)^{2/3}\\approx37\\%$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.24 (Long Answer)",
+    "tags": [
+      "Otto cycle",
+      "Adiabatic work",
+      "Efficiency"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-030",
+    "chapter": "Thermodynamics",
+    "topic": "Heat engines and refrigerators",
+    "level": "Hard",
+    "prompt": "A cycle followed by an engine (one mole of an ideal gas in a cylinder with a piston) consists of: $AB$ constant volume, $BC$ constant pressure, $CD$ adiabatic, $DA$ constant pressure. The states are $A(V_A,P_A)$, $B(V_A,P_B)$, $C(V_C,P_B)$, $D(V_D,P_A)$ with $P_B>P_A$ and $V_D>V_A$. Find the heat exchanged by the engine with the surroundings for each section of the cycle. ($C_v=\\tfrac{3}{2}R$, so $C_p=\\tfrac{5}{2}R$.)",
+    "steps": [
+      "Sign convention (Physics): $\\Delta Q=\\Delta U+\\Delta W$, with $\\Delta Q$ heat supplied to the system and $\\Delta W$ work done by the system; expansion work is positive. For one mole $PV=RT$, so $R\\Delta T$ can be written as a change in $PV$; heat at constant volume is $C_v\\Delta T$ and at constant pressure is $C_p\\Delta T$.",
+      "$AB$ (constant volume, no work): $Q_{AB}=C_v(T_B-T_A)=\\tfrac{3}{2}V_A(P_B-P_A)>0$, heat absorbed.",
+      "$BC$ (constant pressure): $Q_{BC}=C_p(T_C-T_B)=\\tfrac{5}{2}P_B(V_C-V_A)>0$, heat absorbed (part raises $U$, part does expansion work $P_B(V_C-V_A)$).",
+      "$CD$ (adiabatic): $Q_{CD}=0$ by definition; the temperature change is paid for entirely by work. $DA$ (constant pressure compression): $Q_{DA}=C_p(T_A-T_D)=\\tfrac{5}{2}P_A(V_A-V_D)<0$ since $V_D>V_A$: heat is rejected to the surroundings."
+    ],
+    "answer": "$Q_{AB}=\\tfrac{3}{2}V_A(P_B-P_A)$, $Q_{BC}=\\tfrac{5}{2}P_B(V_C-V_A)$, $Q_{CD}=0$, $Q_{DA}=\\tfrac{5}{2}P_A(V_A-V_D)$ (negative: heat given out)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.25 (Long Answer)",
+    "tags": [
+      "Cycle",
+      "Heat per leg",
+      "First law"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-031",
+    "chapter": "Thermodynamics",
+    "topic": "Adiabatic process",
+    "level": "Hard",
+    "prompt": "An ideal gas ($n$ moles) is expanding in a process given by $P=f(V)$, which passes through the point $(V_0,P_0)$. Show that the gas is absorbing heat at $(V_0,P_0)$ if the slope of the curve $P=f(V)$ there is larger (less negative) than the slope of the adiabat passing through $(V_0,P_0)$.",
+    "steps": [
+      "Sign convention (Physics): $\\Delta Q=\\Delta U+\\Delta W$, with $\\Delta Q$ heat supplied to the system and $\\Delta W$ work done by the system; expansion work is positive. The adiabat through $(V_0,P_0)$ is $PV^{\\gamma}=K$; differentiating, its slope there is $\\left(\\dfrac{dP}{dV}\\right)_{\\text{ad}}=-\\gamma\\dfrac{P_0}{V_0}$.",
+      "Along the process, $dQ=nC_v\\,dT+P\\,dV$. From $nRT=Vf(V)$, differentiating gives $nR\\,dT=\\left[f(V)+Vf'(V)\\right]dV$.",
+      "Using $C_v/R=1/(\\gamma-1)$ (from $C_p-C_v=R$ and $\\gamma=C_p/C_v$), at $V=V_0$: $\\dfrac{dQ}{dV}=\\dfrac{P_0+V_0f'(V_0)}{\\gamma-1}+P_0=\\dfrac{\\gamma P_0+V_0f'(V_0)}{\\gamma-1}$.",
+      "The gas is expanding, so $dV>0$, and it absorbs heat when $dQ>0$, i.e. $dQ/dV>0$. Since $\\gamma-1>0$, this needs $\\gamma P_0+V_0f'(V_0)>0$, i.e. $f'(V_0)>-\\gamma P_0/V_0$, which is exactly the statement that the slope of $P=f(V)$ exceeds the adiabatic slope $-\\gamma P_0/V_0$."
+    ],
+    "answer": "Heat is absorbed iff $f'(V_0)>-\\gamma P_0/V_0$, the slope of the adiabat through $(V_0,P_0)$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.26 (Long Answer)",
+    "tags": [
+      "Proof",
+      "Adiabatic slope",
+      "First law"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-032",
+    "chapter": "Thermodynamics",
+    "topic": "First law of thermodynamics",
+    "level": "Hard",
+    "prompt": "One mole of a perfect gas is in a cylinder of unit cross-sectional area fitted with a piston. A spring (spring constant $k$, unstretched length $L$) is attached to the piston and to the bottom of the cylinder. Initially the spring is unstretched and the gas is in equilibrium with the atmosphere at pressure $P_a$, occupying volume $V_0$. Heat $Q$ is supplied to the gas, causing its volume to increase from $V_0$ to $V_1$. (a) What is the initial pressure of the gas? (b) What is the final pressure? (c) Using the first law, write a relation between $Q$, $P_a$, $V_0$, $V_1$ and $k$ (take $C_v=\\tfrac{3}{2}R$).",
+    "steps": [
+      "(a) Initially the spring is unstretched, so it exerts no force; the piston is in equilibrium under atmospheric pressure alone. Hence initial gas pressure $=P_a$.",
+      "(b) The piston moves out by $x=\\dfrac{V_1-V_0}{A}=V_1-V_0$ (unit area $A=1$), stretching the spring by $x$. The spring pulls back with force $kx$, adding pressure $kx/A=k(V_1-V_0)$. Final pressure $P_1=P_a+k(V_1-V_0)$.",
+      "(c) Work done by the gas $W=\\int_{V_0}^{V_1}P\\,dV=\\int_{V_0}^{V_1}\\left[P_a+k(V-V_0)\\right]dV=P_a(V_1-V_0)+\\tfrac{1}{2}k(V_1-V_0)^2$.",
+      "Change in internal energy $\\Delta U=C_v(T_1-T_0)=\\tfrac{3}{2}(P_1V_1-P_aV_0)$ for one mole. By the first law $Q=\\Delta U+W=\\tfrac{3}{2}\\left[(P_a+k(V_1-V_0))V_1-P_aV_0\\right]+P_a(V_1-V_0)+\\tfrac{1}{2}k(V_1-V_0)^2$."
+    ],
+    "answer": "(a) $P_a$; (b) $P_a+k(V_1-V_0)$; (c) $Q=\\tfrac{3}{2}\\left[(P_a+k(V_1-V_0))V_1-P_aV_0\\right]+P_a(V_1-V_0)+\\tfrac{1}{2}k(V_1-V_0)^2$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q12.27 (Long Answer)",
+    "tags": [
+      "Spring piston",
+      "First law",
+      "Variable pressure work"
+    ]
+  },
+  {
+    "id": "phy-thermodynamics-033",
+    "chapter": "Thermodynamics",
+    "topic": "Carnot engine",
+    "level": "Medium",
+    "prompt": "The efficiency of a Carnot engine is $\\tfrac{1}{2}$. If the sink temperature is reduced by $100^{\\circ}\\mathrm{C}$, its efficiency becomes $\\tfrac{2}{3}$. Find the temperatures of the source and the sink.",
+    "steps": [
+      "Let source temperature be $T_1$ and sink temperature $T_2$, both in kelvin. Carnot efficiency $\\eta=1-\\dfrac{T_2}{T_1}=\\dfrac{1}{2}$, so $\\dfrac{T_2}{T_1}=\\dfrac{1}{2}$ ...(1).",
+      "Reducing the sink by $100^{\\circ}\\mathrm{C}$ reduces it by $100\\ \\mathrm{K}$: $\\eta'=1-\\dfrac{T_2-100}{T_1}=\\dfrac{2}{3}$, so $\\dfrac{T_2-100}{T_1}=\\dfrac{1}{3}$ ...(2).",
+      "Dividing (1) by (2): $\\dfrac{T_2}{T_2-100}=\\dfrac{3}{2}$, giving $2T_2=3T_2-300$, i.e. $T_2=300\\ \\mathrm{K}$. From (1), $T_1=2T_2=600\\ \\mathrm{K}$.",
+      "Check: $1-300/600=1/2$ and $1-200/600=2/3$. Temperatures must be in kelvin in the Carnot formula; only the $100^{\\circ}\\mathrm{C}$ difference can be used directly as $100\\ \\mathrm{K}$."
+    ],
+    "answer": "Source $T_1=600\\ \\mathrm{K}$ ($327^{\\circ}\\mathrm{C}$); sink $T_2=300\\ \\mathrm{K}$ ($27^{\\circ}\\mathrm{C}$)",
+    "source": "DPS Navi Mumbai Class XI Physics Sample Paper 2024-2025",
+    "sourceRef": "Q32 OR (ii)",
+    "tags": [
+      "Carnot efficiency",
+      "Kelvin scale"
+    ]
+  }
+]

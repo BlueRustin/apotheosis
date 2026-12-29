@@ -1,0 +1,1348 @@
+[
+  {
+    "id": "phy-units-and-measurements-001",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional formulae",
+    "level": "Medium",
+    "prompt": "Which of the following pairs does not have similar dimensions? (1) Tension and surface tension (2) Stress and pressure (3) Planck's constant and angular momentum (4) Angle and strain",
+    "steps": [
+      "Tension is a force: $[MLT^{-2}]$; surface tension is force/length: $[MLT^{-2}]/[L]=[MT^{-2}]$. They differ.",
+      "Stress and pressure are both force/area: $[ML^{-1}T^{-2}]$.",
+      "Planck's constant $[ML^{2}T^{-1}]$ equals angular momentum $mvr$: $[M][LT^{-1}][L]=[ML^{2}T^{-1}]$.",
+      "Angle (arc/radius) and strain (change in length/original length) are both $[M^{0}L^{0}T^{0}]$."
+    ],
+    "answer": "Option (1): tension $[MLT^{-2}]$ and surface tension $[MT^{-2}]$ do not have similar dimensions.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.10 (PDF p.10)",
+    "tags": [
+      "dimensions",
+      "pairs",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-002",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional formulae",
+    "level": "Medium",
+    "prompt": "The ratio of the dimensions of Planck's constant and that of the moment of inertia is the dimension of: (1) Frequency (2) Velocity (3) Angular momentum (4) Time",
+    "steps": [
+      "Planck's constant: $[h]=[ML^{2}T^{-1}]$.",
+      "Moment of inertia $=mr^{2}$: $[M][L^{2}]=[ML^{2}T^{0}]$.",
+      "Ratio $=[ML^{2}T^{-1}]/[ML^{2}]=[T^{-1}]$, which is frequency $f=1/T$."
+    ],
+    "answer": "Option (1) Frequency, dimension $[M^{0}L^{0}T^{-1}]$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.11 (PDF p.11)",
+    "tags": [
+      "planck-constant",
+      "moment-of-inertia",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-003",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional formulae",
+    "level": "Hard",
+    "prompt": "Dimensions of resistance are the same as which of the following, where $h$ is Planck's constant and $e$ is charge? (a) $h/e$ (b) $h^{2}/e$ (c) $h/e^{2}$ (d) $h^{2}/e^{2}$",
+    "steps": [
+      "Resistance $=$ voltage/current $=$ (work/charge)/current, so $[R]=[ML^{2}T^{-2}]/([IT][I])=[ML^{2}T^{-3}I^{-2}]$.",
+      "$[h]=[ML^{2}T^{-1}]$ and $[e]=[IT]$, so $[e^{2}]=[I^{2}T^{2}]$.",
+      "$[h/e^{2}]=[ML^{2}T^{-1}]/[I^{2}T^{2}]=[ML^{2}T^{-3}I^{-2}]$, matching resistance."
+    ],
+    "answer": "Option (c) $h/e^{2}$, dimension $[ML^{2}T^{-3}I^{-2}]$ (ohm).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.12 (PDF p.12)",
+    "tags": [
+      "resistance",
+      "planck-constant",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-004",
+    "chapter": "Units and Measurements",
+    "topic": "Principle of homogeneity",
+    "level": "Medium",
+    "prompt": "Find the dimensions of $a$ and $b$ in the equation: velocity $=\\dfrac{\\text{distance}}{a}+b(\\text{time})$.",
+    "steps": [
+      "By homogeneity each term has the dimension of velocity $[LT^{-1}]$.",
+      "$[LT^{-1}]=[L]/[a]$, so $[a]=[T]=[M^{0}L^{0}T]$.",
+      "$[LT^{-1}]=[b][T]$, so $[b]=[LT^{-2}]=[M^{0}LT^{-2}]$."
+    ],
+    "answer": "$[a]=[M^{0}L^{0}T]$ and $[b]=[M^{0}LT^{-2}]$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.14 (PDF p.14)",
+    "tags": [
+      "homogeneity",
+      "constants"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-005",
+    "chapter": "Units and Measurements",
+    "topic": "Principle of homogeneity",
+    "level": "Hard",
+    "prompt": "Find the dimensions of $a$ and $b$ in the equation $\\dfrac{KE}{\\text{time}}=(\\text{Force}\\times a)-b^{2}$, where $KE$ is kinetic energy.",
+    "steps": [
+      "Each term has dimension $[KE]/[\\text{time}]=[ML^{2}T^{-2}]/[T]=[ML^{2}T^{-3}]$.",
+      "$[ML^{2}T^{-3}]=[MLT^{-2}][a]$, so $[a]=[LT^{-1}]=[M^{0}LT^{-1}]$.",
+      "$[b^{2}]=[ML^{2}T^{-3}]$, so taking the square root, $[b]=[M^{1/2}L T^{-3/2}]$."
+    ],
+    "answer": "$[a]=[M^{0}LT^{-1}]$ and $[b]=[M^{1/2}LT^{-3/2}]$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.15 (PDF p.15)",
+    "tags": [
+      "homogeneity",
+      "constants"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-006",
+    "chapter": "Units and Measurements",
+    "topic": "Principle of homogeneity",
+    "level": "Medium",
+    "prompt": "The velocity $v$ of a particle at time $t$ is given by $v=at+\\dfrac{b}{t+c}$, where $a$, $b$ and $c$ are constants. Find the dimensions of $a$, $b$ and $c$.",
+    "steps": [
+      "$c$ is added to $t$, so $[c]=[t]=[T]$.",
+      "$[v]=[at]$ gives $[LT^{-1}]=[a][T]$, so $[a]=[LT^{-2}]$.",
+      "$[v]=[b]/[t+c]$ gives $[LT^{-1}]=[b]/[T]$, so $[b]=[L]$."
+    ],
+    "answer": "$[a]=[LT^{-2}]$, $[b]=[L]$ and $[c]=[T]$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.16 (PDF p.16)",
+    "tags": [
+      "homogeneity",
+      "constants",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-007",
+    "chapter": "Units and Measurements",
+    "topic": "Principle of homogeneity",
+    "level": "Medium",
+    "prompt": "If $F$ denotes force and $t$ time, then in the equation $F=at^{-1}+bt^{2}$ the dimensions of $a$ and $b$ respectively are: (a) $[LT^{-4}]$ and $[LT^{-1}]$ (b) $[LT^{-1}]$ and $[LT^{-4}]$ (c) $[MLT^{-4}]$ and $[MLT^{-1}]$ (d) $[MLT^{-1}]$ and $[MLT^{-4}]$",
+    "steps": [
+      "Each term must have the dimension of force $[MLT^{-2}]$.",
+      "$[a]/[T]=[MLT^{-2}]$, so $[a]=[MLT^{-1}]$.",
+      "$[b][T^{2}]=[MLT^{-2}]$, so $[b]=[MLT^{-4}]$."
+    ],
+    "answer": "Option (d): $[a]=[MLT^{-1}]$ and $[b]=[MLT^{-4}]$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.17, homework (PDF p.17)",
+    "tags": [
+      "homogeneity",
+      "constants",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-008",
+    "chapter": "Units and Measurements",
+    "topic": "Principle of homogeneity",
+    "level": "Medium",
+    "prompt": "The equation of state of some gases can be expressed as $\\left(P+\\dfrac{a}{V^{2}}\\right)(V-b)=RT$, where $P$ is pressure, $V$ is volume, $T$ is absolute temperature and $a$, $b$, $R$ are constants. Find the dimensions of $a$ and $b$.",
+    "steps": [
+      "$b$ is subtracted from $V$, so $[b]=[V]=[L^{3}]$.",
+      "$a/V^{2}$ is added to $P$, so $[a]/[V^{2}]=[P]=[ML^{-1}T^{-2}]$.",
+      "$[a]=[ML^{-1}T^{-2}][L^{3}]^{2}=[ML^{5}T^{-2}]$."
+    ],
+    "answer": "$[a]=[ML^{5}T^{-2}]$ and $[b]=[L^{3}]$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.18 (PDF p.18)",
+    "tags": [
+      "homogeneity",
+      "van-der-waals",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-009",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Medium",
+    "prompt": "Check dimensionally whether the equation $G=\\text{force}\\times(\\text{mass})^{2}$ is correct, where $G$ is the gravitational constant with unit $\\mathrm{N\\,m^{2}\\,kg^{-2}}$.",
+    "steps": [
+      "$[G]=[MLT^{-2}][L^{2}][M^{-2}]=[M^{-1}L^{3}T^{-2}]$.",
+      "RHS: $[\\text{force}\\times m^{2}]=[MLT^{-2}][M^{2}]=[M^{3}LT^{-2}]$.",
+      "LHS $[M^{-1}L^{3}T^{-2}]\\ne$ RHS $[M^{3}LT^{-2}]$."
+    ],
+    "answer": "Not dimensionally correct: $[G]=[M^{-1}L^{3}T^{-2}]$ but RHS is $[M^{3}LT^{-2}]$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.20, Applications 1(b) (PDF p.20)",
+    "tags": [
+      "dimensional-check",
+      "gravitational-constant"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-010",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Medium",
+    "prompt": "Check dimensionally whether the equation $\\text{Torque}=\\dfrac{1}{2}mv^{2}$ is correct.",
+    "steps": [
+      "Torque $=$ force $\\times$ distance: $[MLT^{-2}][L]=[ML^{2}T^{-2}]$.",
+      "RHS: $\\tfrac{1}{2}$ is dimensionless, so $[\\tfrac{1}{2}mv^{2}]=[M][LT^{-1}]^{2}=[ML^{2}T^{-2}]$.",
+      "Both sides match, so dimensions cannot rule it out, even though torque and kinetic energy are different quantities."
+    ],
+    "answer": "Dimensionally correct (both $[ML^{2}T^{-2}]$), though not a correct physical relation.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.21, Applications 1(c) (PDF p.21)",
+    "tags": [
+      "dimensional-check",
+      "torque"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-011",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Medium",
+    "prompt": "Check dimensionally whether the equation $\\text{Pressure}=(\\text{density})\\times h$ is correct, where $h$ is a height.",
+    "steps": [
+      "$[\\text{pressure}]=[ML^{-1}T^{-2}]$.",
+      "RHS: $[\\text{density}][h]=[ML^{-3}][L]=[ML^{-2}T^{0}]$.",
+      "The sides differ; a factor with dimension $[LT^{-2}]$, such as $g$, is missing."
+    ],
+    "answer": "Not dimensionally correct: LHS $[ML^{-1}T^{-2}]$, RHS $[ML^{-2}T^{0}]$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.22, Applications 1(d) (PDF p.22)",
+    "tags": [
+      "dimensional-check",
+      "pressure"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-012",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Medium",
+    "prompt": "Check dimensionally whether the equation $\\text{Strain}=\\dfrac{\\text{Planck's constant}}{\\text{Energy}\\times\\text{time}}$ is correct.",
+    "steps": [
+      "Strain is dimensionless: $[M^{0}L^{0}T^{0}]$.",
+      "RHS: $[ML^{2}T^{-1}]/([ML^{2}T^{-2}][T])=[M^{0}L^{0}T^{0}]$.",
+      "Both sides are dimensionless."
+    ],
+    "answer": "Dimensionally correct: both sides $[M^{0}L^{0}T^{0}]$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.23, Applications 1(e) (PDF p.23)",
+    "tags": [
+      "dimensional-check",
+      "strain"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-013",
+    "chapter": "Units and Measurements",
+    "topic": "Conversion of units",
+    "level": "Medium",
+    "prompt": "Convert $5\\ \\mathrm{kg^{2}\\,m^{2}\\,s^{-2}}$ into CGS units.",
+    "steps": [
+      "The quantity has dimensions $[M^{2}L^{2}T^{-2}]$.",
+      "Use $n_{2}=n_{1}(M_{1}/M_{2})^{2}(L_{1}/L_{2})^{2}(T_{1}/T_{2})^{-2}$ with $M_{1}/M_{2}=1000$, $L_{1}/L_{2}=100$, $T_{1}/T_{2}=1$.",
+      "$n_{2}=5(1000)^{2}(100)^{2}=5\\times10^{6}\\times10^{4}=5\\times10^{10}$."
+    ],
+    "answer": "$5\\times10^{10}\\ \\mathrm{g^{2}\\,cm^{2}\\,s^{-2}}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.25, Conversion (a) (PDF p.25)",
+    "tags": [
+      "unit-conversion",
+      "cgs"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-014",
+    "chapter": "Units and Measurements",
+    "topic": "Conversion of units",
+    "level": "Hard",
+    "prompt": "Convert $3\\times10^{7}\\ \\mathrm{N^{2}\\,J^{-2}\\,s^{-5}}$ into CGS units.",
+    "steps": [
+      "Use $1\\ \\mathrm{N}=10^{5}$ dyne and $1\\ \\mathrm{J}=10^{7}$ erg; seconds are unchanged.",
+      "$3\\times10^{7}\\dfrac{(10^{5}\\ \\text{dyne})^{2}}{(10^{7}\\ \\text{erg})^{2}}\\ \\mathrm{s^{-5}}=3\\times10^{7}\\times10^{-4}\\ \\text{dyne}^{2}\\,\\text{erg}^{-2}\\,\\mathrm{s^{-5}}$."
+    ],
+    "answer": "$3\\times10^{3}\\ \\mathrm{dyne^{2}\\,erg^{-2}\\,s^{-5}}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.28, Conversion (d) (PDF p.28)",
+    "tags": [
+      "unit-conversion",
+      "cgs"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-015",
+    "chapter": "Units and Measurements",
+    "topic": "Conversion of units",
+    "level": "Hard",
+    "prompt": "Convert $7.7\\times10^{-3}\\ \\mathrm{g^{2}\\,cm^{-3}\\,s^{-1}}$ into MKS units.",
+    "steps": [
+      "Dimensions are $[M^{2}L^{-3}T^{-1}]$.",
+      "$n_{2}=7.7\\times10^{-3}(\\mathrm{g}/\\mathrm{kg})^{2}(\\mathrm{cm}/\\mathrm{m})^{-3}=7.7\\times10^{-3}(10^{-3})^{2}(10^{-2})^{-3}$.",
+      "$=7.7\\times10^{-3}\\times10^{-6}\\times10^{6}=7.7\\times10^{-3}$."
+    ],
+    "answer": "$7.7\\times10^{-3}\\ \\mathrm{kg^{2}\\,m^{-3}\\,s^{-1}}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.30, Conversion (e) (PDF p.30)",
+    "tags": [
+      "unit-conversion",
+      "mks"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-016",
+    "chapter": "Units and Measurements",
+    "topic": "Deducing relations",
+    "level": "Medium",
+    "prompt": "If the power of a moving object depends on the force and velocity of the object, derive the formula for power dimensionally.",
+    "steps": [
+      "Let $P=kF^{x}v^{y}$ with $k$ dimensionless.",
+      "$[ML^{2}T^{-3}]=[MLT^{-2}]^{x}[LT^{-1}]^{y}=[M^{x}L^{x+y}T^{-2x-y}]$.",
+      "Comparing powers: $x=1$, $x+y=2$ gives $y=1$ (and $-2x-y=-3$ checks)."
+    ],
+    "answer": "$P=kFv$ (with $k=1$ in the actual relation $P=Fv$).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.32, Derive formula (PDF p.32)",
+    "tags": [
+      "dimensional-analysis",
+      "power"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-017",
+    "chapter": "Units and Measurements",
+    "topic": "Deducing relations",
+    "level": "Medium",
+    "prompt": "Using the method of dimensions, derive an expression for the energy of a body executing SHM, assuming this energy depends upon its mass $m$, frequency $f$ and amplitude of vibration $r$.",
+    "steps": [
+      "Let $E=km^{x}f^{y}r^{z}$.",
+      "$[ML^{2}T^{-2}]=[M]^{x}[T^{-1}]^{y}[L]^{z}=[M^{x}L^{z}T^{-y}]$.",
+      "Comparing: $x=1$, $z=2$, $-y=-2$ so $y=2$."
+    ],
+    "answer": "$E=kmf^{2}r^{2}=km(fr)^{2}$, $k$ dimensionless.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.33 (PDF p.33)",
+    "tags": [
+      "dimensional-analysis",
+      "shm",
+      "energy"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-018",
+    "chapter": "Units and Measurements",
+    "topic": "Deducing relations",
+    "level": "Hard",
+    "prompt": "If the critical velocity $v$ of a liquid flowing through a tube is expressed as $[\\eta^{x}\\rho^{y}r^{z}]$, where $\\eta$, $\\rho$ and $r$ are the coefficient of viscosity, density of the liquid and radius of the tube respectively, find $x$, $y$ and $z$. (1) $1,1,1$ (2) $1,-1,-1$ (3) $-1,-1,1$ (4) $-1,-1,-1$",
+    "steps": [
+      "$[\\eta]=[ML^{-1}T^{-1}]$, $[\\rho]=[ML^{-3}]$, $[r]=[L]$, $[v]=[M^{0}LT^{-1}]$.",
+      "$[M^{0}LT^{-1}]=[ML^{-1}T^{-1}]^{x}[ML^{-3}]^{y}[L]^{z}=[M^{x+y}L^{-x-3y+z}T^{-x}]$.",
+      "Time: $-x=-1$ so $x=1$. Mass: $x+y=0$ so $y=-1$. Length: $1=-x-3y+z=-1+3+z$, so $z=-1$."
+    ],
+    "answer": "Option (2): $x=1$, $y=-1$, $z=-1$, i.e. $v\\propto\\eta/(\\rho r)$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.34-35 (PDF pp.34-35)",
+    "tags": [
+      "dimensional-analysis",
+      "viscosity",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-019",
+    "chapter": "Units and Measurements",
+    "topic": "Deducing relations",
+    "level": "Hard",
+    "prompt": "If the energy $E=G^{p}h^{q}c^{r}$, where $G$ is the universal gravitational constant, $h$ is Planck's constant and $c$ is the velocity of light, then the values of $p$, $q$ and $r$ are respectively: (a) $-1/2,\\ 1/2,\\ 5/2$ (b) $1/2,\\ -1/2,\\ -5/2$ (c) $-1/2,\\ 1/2,\\ 3/2$ (d) $1/2,\\ 1/2,\\ -3/2$",
+    "steps": [
+      "$[G]=[M^{-1}L^{3}T^{-2}]$, $[h]=[ML^{2}T^{-1}]$, $[c]=[LT^{-1}]$, $[E]=[ML^{2}T^{-2}]$.",
+      "Equating powers: $M:\\ -p+q=1$; $L:\\ 3p+2q+r=2$; $T:\\ -2p-q-r=-2$.",
+      "Solving gives $p=-1/2$, $q=1/2$, $r=5/2$."
+    ],
+    "answer": "Option (a): $p=-1/2$, $q=1/2$, $r=5/2$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.39, homework (PDF p.39)",
+    "tags": [
+      "dimensional-analysis",
+      "planck-units",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-020",
+    "chapter": "Units and Measurements",
+    "topic": "Significant figures",
+    "level": "Medium",
+    "prompt": "Each side of a cube is measured to be $7.203\\ \\mathrm{m}$. What are the total surface area and the volume of the cube to appropriate significant figures?",
+    "steps": [
+      "Side has 4 significant figures, so both results keep 4 significant figures.",
+      "Surface area $=6a^{2}=6(7.203)^{2}=311.299\\ldots\\ \\mathrm{m^{2}}\\approx311.3\\ \\mathrm{m^{2}}$.",
+      "Volume $=a^{3}=(7.203)^{3}=373.714\\ldots\\ \\mathrm{m^{3}}\\approx373.7\\ \\mathrm{m^{3}}$."
+    ],
+    "answer": "Surface area $311.3\\ \\mathrm{m^{2}}$; volume $373.7\\ \\mathrm{m^{3}}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 1.1 (Ch.1, Significant Figures)",
+    "tags": [
+      "significant-figures",
+      "worked-example"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-021",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Medium",
+    "prompt": "Consider the equation $\\dfrac{1}{2}mv^{2}=mgh$, where $m$ is the mass of the body, $v$ its velocity, $g$ the acceleration due to gravity and $h$ the height. Check whether this equation is dimensionally correct.",
+    "steps": [
+      "LHS: $\\tfrac{1}{2}$ is dimensionless, so $[\\tfrac{1}{2}mv^{2}]=[M][LT^{-1}]^{2}=[ML^{2}T^{-2}]$.",
+      "RHS: $[mgh]=[M][LT^{-2}][L]=[ML^{2}T^{-2}]$.",
+      "Both sides have the same dimensions."
+    ],
+    "answer": "Dimensionally correct: both sides $[ML^{2}T^{-2}]$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 1.3 (Ch.1, Dimensional Analysis); also Ashu slide p.19",
+    "tags": [
+      "dimensional-check",
+      "worked-example"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-022",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Hard",
+    "prompt": "The SI unit of energy is $\\mathrm{kg\\,m^{2}\\,s^{-2}}$. Which of the following formulae for kinetic energy $K$ can be ruled out on the basis of dimensional arguments ($m$ is mass, $v$ speed, $a$ acceleration)? (a) $K=m^{2}v^{3}$ (b) $K=\\dfrac{1}{2}mv^{2}$ (c) $K=ma$ (d) $K=\\dfrac{3}{16}mv^{2}$ (e) $K=\\dfrac{1}{2}mv^{2}+ma$",
+    "steps": [
+      "Energy has dimensions $[ML^{2}T^{-2}]$; pure numbers like $1/2$ and $3/16$ are dimensionless.",
+      "(a) $[M^{2}L^{3}T^{-3}]$ and (c) $[MLT^{-2}]$ do not match, so both are ruled out.",
+      "(e) adds $[ML^{2}T^{-2}]$ to $[MLT^{-2}]$, which homogeneity forbids, so it is ruled out.",
+      "(b) and (d) both give $[ML^{2}T^{-2}]$; dimensions cannot choose between them."
+    ],
+    "answer": "(a), (c) and (e) are ruled out; (b) and (d) are dimensionally possible.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 1.4 (Ch.1, Dimensional Analysis)",
+    "tags": [
+      "dimensional-check",
+      "kinetic-energy",
+      "worked-example"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-023",
+    "chapter": "Units and Measurements",
+    "topic": "Deducing relations",
+    "level": "Medium",
+    "prompt": "Use dimensional analysis to find how the period $T$ of a simple pendulum depends on its length $l$, the mass $m$ of the bob and the acceleration due to gravity $g$.",
+    "steps": [
+      "Let $T=kl^{x}m^{y}g^{z}$ with $k$ dimensionless.",
+      "$[T]=[L]^{x}[M]^{y}[LT^{-2}]^{z}=[M^{y}L^{x+z}T^{-2z}]$.",
+      "Comparing: $y=0$, $x+z=0$, $-2z=1$, so $z=-1/2$ and $x=1/2$; the period does not depend on mass."
+    ],
+    "answer": "$T=k\\sqrt{l/g}$ (full theory gives $k=2\\pi$).",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 1.5 (Ch.1, Dimensional Analysis); also Ashu slides pp.36-37",
+    "tags": [
+      "dimensional-analysis",
+      "pendulum",
+      "worked-example"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-024",
+    "chapter": "Units and Measurements",
+    "topic": "Conversion of units",
+    "level": "Medium",
+    "prompt": "Fill in the blanks: (a) The volume of a cube of side $1\\ \\mathrm{cm}$ is $\\ldots\\ \\mathrm{m^{3}}$. (b) The surface area of a solid cylinder of radius $2.0\\ \\mathrm{cm}$ and height $10.0\\ \\mathrm{cm}$ is $\\ldots\\ \\mathrm{mm^{2}}$. (c) A vehicle moving with a speed of $18\\ \\mathrm{km\\,h^{-1}}$ covers $\\ldots\\ \\mathrm{m}$ in $1\\ \\mathrm{s}$. (d) The relative density of lead is $11.3$. Its density is $\\ldots\\ \\mathrm{g\\,cm^{-3}}$ or $\\ldots\\ \\mathrm{kg\\,m^{-3}}$.",
+    "steps": [
+      "(a) $(10^{-2}\\ \\mathrm{m})^{3}=10^{-6}\\ \\mathrm{m^{3}}$.",
+      "(b) $S=2\\pi r(r+h)=2\\pi(2.0)(12.0)=150.8\\ \\mathrm{cm^{2}}=15080\\ \\mathrm{mm^{2}}$, i.e. $1.5\\times10^{4}\\ \\mathrm{mm^{2}}$ to 2 significant figures.",
+      "(c) $18\\ \\mathrm{km\\,h^{-1}}=18\\times1000/3600=5\\ \\mathrm{m\\,s^{-1}}$, so $5\\ \\mathrm{m}$ in $1\\ \\mathrm{s}$.",
+      "(d) Density $=11.3\\times1\\ \\mathrm{g\\,cm^{-3}}=11.3\\ \\mathrm{g\\,cm^{-3}}=11.3\\times10^{3}=1.13\\times10^{4}\\ \\mathrm{kg\\,m^{-3}}$."
+    ],
+    "answer": "(a) $10^{-6}\\ \\mathrm{m^{3}}$ (b) $1.5\\times10^{4}\\ \\mathrm{mm^{2}}$ (c) $5\\ \\mathrm{m}$ (d) $11.3\\ \\mathrm{g\\,cm^{-3}}=1.13\\times10^{4}\\ \\mathrm{kg\\,m^{-3}}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.1",
+    "tags": [
+      "unit-conversion",
+      "significant-figures"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-025",
+    "chapter": "Units and Measurements",
+    "topic": "Conversion of units",
+    "level": "Medium",
+    "prompt": "Fill in the blanks by suitable conversion of units: (a) $1\\ \\mathrm{kg\\,m^{2}\\,s^{-2}}=\\ldots\\ \\mathrm{g\\,cm^{2}\\,s^{-2}}$ (b) $1\\ \\mathrm{m}=\\ldots\\ \\mathrm{ly}$ (c) $3.0\\ \\mathrm{m\\,s^{-2}}=\\ldots\\ \\mathrm{km\\,h^{-2}}$ (d) $G=6.67\\times10^{-11}\\ \\mathrm{N\\,m^{2}\\,kg^{-2}}=\\ldots\\ \\mathrm{cm^{3}\\,s^{-2}\\,g^{-1}}$",
+    "steps": [
+      "(a) $1\\ \\mathrm{kg}=10^{3}\\ \\mathrm{g}$ and $1\\ \\mathrm{m^{2}}=10^{4}\\ \\mathrm{cm^{2}}$, giving $10^{7}\\ \\mathrm{g\\,cm^{2}\\,s^{-2}}$.",
+      "(b) $1\\ \\mathrm{ly}\\approx9.46\\times10^{15}\\ \\mathrm{m}$, so $1\\ \\mathrm{m}\\approx1.06\\times10^{-16}\\ \\mathrm{ly}\\approx10^{-16}\\ \\mathrm{ly}$.",
+      "(c) $3.0\\ \\mathrm{m\\,s^{-2}}=3.0\\times10^{-3}\\times(3600)^{2}\\ \\mathrm{km\\,h^{-2}}=3.9\\times10^{4}\\ \\mathrm{km\\,h^{-2}}$ (2 significant figures).",
+      "(d) $G=6.67\\times10^{-11}\\ \\mathrm{m^{3}\\,s^{-2}\\,kg^{-1}}=6.67\\times10^{-11}\\times10^{6}\\times10^{-3}=6.67\\times10^{-8}\\ \\mathrm{cm^{3}\\,s^{-2}\\,g^{-1}}$."
+    ],
+    "answer": "(a) $10^{7}\\ \\mathrm{g\\,cm^{2}\\,s^{-2}}$ (b) $\\approx10^{-16}\\ \\mathrm{ly}$ (c) $3.9\\times10^{4}\\ \\mathrm{km\\,h^{-2}}$ (d) $6.67\\times10^{-8}\\ \\mathrm{cm^{3}\\,s^{-2}\\,g^{-1}}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.2",
+    "tags": [
+      "unit-conversion",
+      "gravitational-constant"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-026",
+    "chapter": "Units and Measurements",
+    "topic": "Conversion of units",
+    "level": "Medium",
+    "prompt": "A calorie is a unit of heat and equals about $4.2\\ \\mathrm{J}$, where $1\\ \\mathrm{J}=1\\ \\mathrm{kg\\,m^{2}\\,s^{-2}}$. Suppose we employ a system of units in which the unit of mass equals $\\alpha\\ \\mathrm{kg}$, the unit of length equals $\\beta\\ \\mathrm{m}$ and the unit of time is $\\gamma\\ \\mathrm{s}$. Show that a calorie has a magnitude $4.2\\,\\alpha^{-1}\\beta^{-2}\\gamma^{2}$ in terms of the new units.",
+    "steps": [
+      "Energy has dimensions $[ML^{2}T^{-2}]$, so $1$ calorie $=4.2\\ \\mathrm{kg\\,m^{2}\\,s^{-2}}$.",
+      "Use $n_{2}=n_{1}(M_{1}/M_{2})(L_{1}/L_{2})^{2}(T_{1}/T_{2})^{-2}$ with $M_{1}/M_{2}=1/\\alpha$, $L_{1}/L_{2}=1/\\beta$, $T_{1}/T_{2}=1/\\gamma$.",
+      "$n_{2}=4.2(1/\\alpha)(1/\\beta)^{2}(1/\\gamma)^{-2}=4.2\\,\\alpha^{-1}\\beta^{-2}\\gamma^{2}$."
+    ],
+    "answer": "$1$ calorie $=4.2\\,\\alpha^{-1}\\beta^{-2}\\gamma^{2}$ new units of energy, as required.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.3; also Ashu slide p.31",
+    "tags": [
+      "unit-conversion",
+      "new-system"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-027",
+    "chapter": "Units and Measurements",
+    "topic": "Units and standards",
+    "level": "Medium",
+    "prompt": "Explain clearly: 'To call a dimensional quantity large or small is meaningless without specifying a standard for comparison.' Reframe where necessary: (a) atoms are very small objects (b) a jet plane moves with great speed (c) the mass of Jupiter is very large (d) the air inside this room contains a large number of molecules (e) a proton is much more massive than an electron (f) the speed of sound is much smaller than the speed of light.",
+    "steps": [
+      "A dimensional quantity is large or small only relative to another quantity of the same kind chosen as standard.",
+      "(a) Atoms are very small compared with everyday objects such as a grain of sand. (b) A jet plane moves with great speed compared with a car or train. (c) Jupiter's mass is very large compared with Earth's mass. (d) The room's air contains a very large number of molecules compared with, say, the number of people on Earth.",
+      "(e) and (f) already name the comparison, so they need no reframing."
+    ],
+    "answer": "Statements (a)-(d) must name a standard of comparison as shown; (e) and (f) are already meaningful.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.4",
+    "tags": [
+      "conceptual",
+      "standards"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-028",
+    "chapter": "Units and Measurements",
+    "topic": "Conversion of units",
+    "level": "Medium",
+    "prompt": "A new unit of length is chosen such that the speed of light in vacuum is unity. What is the distance between the Sun and the Earth in terms of the new unit if light takes $8$ min $20$ s to cover this distance?",
+    "steps": [
+      "With $c=1$ new unit per second, the new unit is the distance light travels in $1\\ \\mathrm{s}$.",
+      "Time $=8\\times60+20=500\\ \\mathrm{s}$.",
+      "Distance $=c\\times t=1\\times500=500$ new units."
+    ],
+    "answer": "$500$ new units of length.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.5",
+    "tags": [
+      "unit-conversion",
+      "speed-of-light"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-029",
+    "chapter": "Units and Measurements",
+    "topic": "Precision and least count",
+    "level": "Medium",
+    "prompt": "Which of the following is the most precise device for measuring length: (a) a vernier callipers with $20$ divisions on the sliding scale (b) a screw gauge of pitch $1\\ \\mathrm{mm}$ and $100$ divisions on the circular scale (c) an optical instrument that can measure length to within a wavelength of light?",
+    "steps": [
+      "Least count of vernier $=1\\ \\mathrm{mm}/20=0.05\\ \\mathrm{mm}$.",
+      "Least count of screw gauge $=$ pitch/divisions $=1\\ \\mathrm{mm}/100=0.01\\ \\mathrm{mm}$.",
+      "Optical instrument reads to about one wavelength, $\\sim10^{-7}\\ \\mathrm{m}$, far smaller than both."
+    ],
+    "answer": "(c) The optical instrument is most precise (smallest least count, $\\sim10^{-7}\\ \\mathrm{m}$).",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.6",
+    "tags": [
+      "least-count",
+      "precision"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-030",
+    "chapter": "Units and Measurements",
+    "topic": "Precision and least count",
+    "level": "Medium",
+    "prompt": "Answer the following: (a) You are given a thread and a metre scale. How will you estimate the diameter of the thread? (b) A screw gauge has a pitch of $1.0\\ \\mathrm{mm}$ and $200$ divisions on the circular scale. Is it possible to increase the accuracy of the screw gauge arbitrarily by increasing the number of divisions? (c) Why is a set of $100$ measurements of the diameter of a thin brass rod by vernier callipers expected to yield a more reliable estimate than a set of $5$ measurements only?",
+    "steps": [
+      "(a) Wind the thread tightly in $n$ close turns on a rod, measure the length $L$ covered, and take diameter $=L/n$.",
+      "(b) Least count $=1.0/200=0.005\\ \\mathrm{mm}$, but no: divisions would crowd beyond readability and thread imperfections limit accuracy.",
+      "(c) Random errors partly cancel on averaging, so the mean of $100$ readings is much closer to the true value than the mean of $5$."
+    ],
+    "answer": "(a) Diameter $=L/n$ for $n$ wound turns (b) No, accuracy cannot increase arbitrarily (c) Averaging many readings cancels random errors.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.8",
+    "tags": [
+      "least-count",
+      "measurement-method"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-031",
+    "chapter": "Units and Measurements",
+    "topic": "Magnification",
+    "level": "Medium",
+    "prompt": "The photograph of a house occupies an area of $1.75\\ \\mathrm{cm^{2}}$ on a $35\\ \\mathrm{mm}$ slide. The slide is projected on to a screen, and the area of the house on the screen is $1.55\\ \\mathrm{m^{2}}$. What is the linear magnification of the projector-screen arrangement?",
+    "steps": [
+      "Area on screen $=1.55\\ \\mathrm{m^{2}}=1.55\\times10^{4}\\ \\mathrm{cm^{2}}$.",
+      "Areal magnification $=1.55\\times10^{4}/1.75=8857$.",
+      "Linear magnification $=\\sqrt{8857}\\approx94.1$ (3 significant figures)."
+    ],
+    "answer": "Linear magnification $\\approx94.1$ (dimensionless).",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.9",
+    "tags": [
+      "magnification",
+      "area"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-032",
+    "chapter": "Units and Measurements",
+    "topic": "Significant figures",
+    "level": "Medium",
+    "prompt": "The length, breadth and thickness of a rectangular sheet of metal are $4.234\\ \\mathrm{m}$, $1.005\\ \\mathrm{m}$ and $2.01\\ \\mathrm{cm}$ respectively. Give the area and volume of the sheet to correct significant figures.",
+    "steps": [
+      "Thickness $=2.01\\ \\mathrm{cm}=0.0201\\ \\mathrm{m}$ (3 significant figures); length and breadth have 4.",
+      "Area $=4.234\\times1.005=4.25517\\ \\mathrm{m^{2}}\\approx4.255\\ \\mathrm{m^{2}}$ (4 significant figures).",
+      "Volume $=4.234\\times1.005\\times0.0201=0.08553\\ \\mathrm{m^{3}}\\approx0.0855\\ \\mathrm{m^{3}}$ (3 significant figures)."
+    ],
+    "answer": "Area $4.255\\ \\mathrm{m^{2}}$; volume $0.0855\\ \\mathrm{m^{3}}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.11",
+    "tags": [
+      "significant-figures"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-033",
+    "chapter": "Units and Measurements",
+    "topic": "Significant figures",
+    "level": "Medium",
+    "prompt": "The mass of a box measured by a grocer's balance is $2.30\\ \\mathrm{kg}$. Two gold pieces of masses $20.15\\ \\mathrm{g}$ and $20.17\\ \\mathrm{g}$ are added to the box. What is (a) the total mass of the box, (b) the difference in the masses of the pieces, to correct significant figures?",
+    "steps": [
+      "(a) Total $=2.30+0.02015+0.02017=2.34032\\ \\mathrm{kg}$; keep 2 decimal places as in $2.30\\ \\mathrm{kg}$, giving $2.34\\ \\mathrm{kg}$.",
+      "(b) Difference $=20.17-20.15=0.02\\ \\mathrm{g}$, keeping 2 decimal places (only 1 significant figure survives)."
+    ],
+    "answer": "(a) $2.34\\ \\mathrm{kg}$ (b) $0.02\\ \\mathrm{g}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.12",
+    "tags": [
+      "significant-figures",
+      "addition-subtraction"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-034",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Hard",
+    "prompt": "A famous relation in physics relates 'moving mass' $m$ to the 'rest mass' $m_{0}$ of a particle in terms of its speed $v$ and the speed of light $c$. A boy recalls the relation almost correctly but forgets where to put the constant $c$. He writes $m=\\dfrac{m_{0}}{(1-v^{2})^{1/2}}$. Guess where to put the missing $c$.",
+    "steps": [
+      "$m/m_{0}$ is dimensionless, so $(1-v^{2})^{1/2}$ must be dimensionless.",
+      "$1$ is dimensionless, so the term subtracted from it must also be dimensionless; but $[v^{2}]=[L^{2}T^{-2}]$.",
+      "Dividing by $c^{2}$, which has the same dimensions as $v^{2}$, makes $v^{2}/c^{2}$ a pure number."
+    ],
+    "answer": "$m=\\dfrac{m_{0}}{(1-v^{2}/c^{2})^{1/2}}$.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.13",
+    "tags": [
+      "dimensional-check",
+      "relativity"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-035",
+    "chapter": "Units and Measurements",
+    "topic": "Estimation",
+    "level": "Medium",
+    "prompt": "The unit of length convenient on the atomic scale is known as an angstrom, $1\\ \\text{\\AA}=10^{-10}\\ \\mathrm{m}$. The size of a hydrogen atom is about $0.5\\ \\text{\\AA}$. What is the total atomic volume in $\\mathrm{m^{3}}$ of a mole of hydrogen atoms?",
+    "steps": [
+      "Treat the atom as a sphere of radius $r=0.5\\times10^{-10}\\ \\mathrm{m}$.",
+      "Volume of one atom $=\\tfrac{4}{3}\\pi r^{3}\\approx5.2\\times10^{-31}\\ \\mathrm{m^{3}}$.",
+      "For a mole, multiply by $6.02\\times10^{23}$: $\\approx3.2\\times10^{-7}\\ \\mathrm{m^{3}}$, i.e. about $3\\times10^{-7}\\ \\mathrm{m^{3}}$ to 1 significant figure."
+    ],
+    "answer": "About $3\\times10^{-7}\\ \\mathrm{m^{3}}$ per mole.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.14",
+    "tags": [
+      "estimation",
+      "atomic-volume"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-036",
+    "chapter": "Units and Measurements",
+    "topic": "Estimation",
+    "level": "Hard",
+    "prompt": "One mole of an ideal gas at standard temperature and pressure occupies $22.4\\ \\mathrm{L}$ (molar volume). What is the ratio of molar volume to the atomic volume of a mole of hydrogen? (Take the size of hydrogen molecule to be about $1\\ \\text{\\AA}$.) Why is this ratio so large?",
+    "steps": [
+      "Molar volume $=22.4\\ \\mathrm{L}=22.4\\times10^{-3}\\ \\mathrm{m^{3}}$.",
+      "Atomic volume of a mole (radius $0.5\\ \\text{\\AA}$) $\\approx3.2\\times10^{-7}\\ \\mathrm{m^{3}}$.",
+      "Ratio $=22.4\\times10^{-3}/3.2\\times10^{-7}\\approx7\\times10^{4}$, of order $10^{4}$-$10^{5}$.",
+      "The ratio is large because gas molecules are far apart; most of the molar volume is empty space."
+    ],
+    "answer": "Ratio $\\approx7\\times10^{4}$ (order $10^{4}$), because the gas is mostly empty space.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.15",
+    "tags": [
+      "estimation",
+      "molar-volume"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-037",
+    "chapter": "Units and Measurements",
+    "topic": "Parallax",
+    "level": "Medium",
+    "prompt": "Explain this common observation clearly: if you look out of the window of a fast moving train, the nearby trees and houses seem to move rapidly in a direction opposite to the train's motion, but the distant objects (hill tops, the Moon, the stars) seem to be stationary. In fact, since you are aware that you are moving, these distant objects seem to move with you.",
+    "steps": [
+      "Apparent motion across the view depends on how fast the line of sight to the object turns.",
+      "For a nearby object the line of sight turns through a large angle as the train moves, so it sweeps backwards rapidly.",
+      "For a distant object the angle turned is tiny, so it seems almost stationary and appears to travel with you."
+    ],
+    "answer": "Nearby objects subtend a rapidly changing angle at the eye; distant objects subtend a negligible angle, so they seem stationary.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.16",
+    "tags": [
+      "parallax",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-038",
+    "chapter": "Units and Measurements",
+    "topic": "Estimation",
+    "level": "Medium",
+    "prompt": "The Sun is a hot plasma with its inner core above $10^{7}\\ \\mathrm{K}$ and its outer surface at about $6000\\ \\mathrm{K}$, so no substance remains solid or liquid. In what range do you expect the mass density of the Sun to be: that of solids and liquids, or of gases? Check from the data: mass of the Sun $=2.0\\times10^{30}\\ \\mathrm{kg}$, radius of the Sun $=7.0\\times10^{8}\\ \\mathrm{m}$.",
+    "steps": [
+      "Volume $=\\tfrac{4}{3}\\pi R^{3}=\\tfrac{4}{3}\\pi(7.0\\times10^{8})^{3}\\approx1.44\\times10^{27}\\ \\mathrm{m^{3}}$.",
+      "Density $=M/V=2.0\\times10^{30}/1.44\\times10^{27}\\approx1.4\\times10^{3}\\ \\mathrm{kg\\,m^{-3}}$ (2 significant figures).",
+      "This is like water ($1.0\\times10^{3}\\ \\mathrm{kg\\,m^{-3}}$), not a gas; gravity compresses the Sun's interior."
+    ],
+    "answer": "Density $\\approx1.4\\times10^{3}\\ \\mathrm{kg\\,m^{-3}}$, in the range of solids and liquids, not gases.",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 1.17",
+    "tags": [
+      "estimation",
+      "density"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-039",
+    "chapter": "Units and Measurements",
+    "topic": "Significant figures",
+    "level": "Medium",
+    "prompt": "The sum of the numbers $436.32$, $227.2$ and $0.301$ in appropriate significant figures is: (a) $663.821$ (b) $664$ (c) $663.8$ (d) $663.82$",
+    "steps": [
+      "Raw sum $=436.32+227.2+0.301=663.821$.",
+      "The least precise addend, $0.301$, has 3 significant figures, so the Exemplar key reports the sum to 3 significant figures.",
+      "$663.821$ rounded to 3 significant figures is $664$."
+    ],
+    "answer": "Option (b) $664$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I Q1.2; also Ashu slide p.41",
+    "tags": [
+      "significant-figures",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-040",
+    "chapter": "Units and Measurements",
+    "topic": "Significant figures",
+    "level": "Medium",
+    "prompt": "The mass and volume of a body are $4.237\\ \\mathrm{g}$ and $2.5\\ \\mathrm{cm^{3}}$ respectively. The density of the material of the body in correct significant figures is: (a) $1.6048\\ \\mathrm{g\\,cm^{-3}}$ (b) $1.69\\ \\mathrm{g\\,cm^{-3}}$ (c) $1.7\\ \\mathrm{g\\,cm^{-3}}$ (d) $1.695\\ \\mathrm{g\\,cm^{-3}}$",
+    "steps": [
+      "Density $=4.237/2.5=1.6948\\ \\mathrm{g\\,cm^{-3}}$.",
+      "In division the result keeps as many significant figures as the least precise input: volume $2.5$ has 2.",
+      "Round $1.6948$ to 2 significant figures: $1.7\\ \\mathrm{g\\,cm^{-3}}$."
+    ],
+    "answer": "Option (c) $1.7\\ \\mathrm{g\\,cm^{-3}}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I Q1.3; also Ashu slide p.40",
+    "tags": [
+      "significant-figures",
+      "density",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-041",
+    "chapter": "Units and Measurements",
+    "topic": "Rounding off",
+    "level": "Medium",
+    "prompt": "The numbers $2.745$ and $2.735$ on rounding off to 3 significant figures will give: (a) $2.75$ and $2.74$ (b) $2.74$ and $2.73$ (c) $2.75$ and $2.73$ (d) $2.74$ and $2.74$",
+    "steps": [
+      "When the digit dropped is exactly $5$, round so the preceding digit becomes even (round-half-to-even).",
+      "$2.745$: preceding digit $4$ is already even, so it stays: $2.74$.",
+      "$2.735$: preceding digit $3$ is odd, so it rises to $4$: $2.74$."
+    ],
+    "answer": "Option (d): both round to $2.74$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I Q1.4",
+    "tags": [
+      "rounding",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-042",
+    "chapter": "Units and Measurements",
+    "topic": "Error propagation",
+    "level": "Hard",
+    "prompt": "The length and breadth of a rectangular sheet are $16.2\\ \\mathrm{cm}$ and $10.1\\ \\mathrm{cm}$ respectively. The area of the sheet in appropriate significant figures and error is: (a) $164\\pm3\\ \\mathrm{cm^{2}}$ (b) $163.62\\pm2.6\\ \\mathrm{cm^{2}}$ (c) $163.6\\pm2.6\\ \\mathrm{cm^{2}}$ (d) $163.62\\pm3\\ \\mathrm{cm^{2}}$",
+    "steps": [
+      "Area $=16.2\\times10.1=163.62\\ \\mathrm{cm^{2}}$, reported as $164\\ \\mathrm{cm^{2}}$ (3 significant figures).",
+      "Taking least-count errors $\\Delta l=\\Delta b=0.1\\ \\mathrm{cm}$, relative errors add: $\\Delta A/A=0.1/16.2+0.1/10.1\\approx0.0161$.",
+      "$\\Delta A\\approx0.0161\\times163.62\\approx2.6\\approx3\\ \\mathrm{cm^{2}}$ (error to 1 significant figure)."
+    ],
+    "answer": "Option (a) $164\\pm3\\ \\mathrm{cm^{2}}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I Q1.5",
+    "tags": [
+      "error-propagation",
+      "area",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-043",
+    "chapter": "Units and Measurements",
+    "topic": "Error propagation",
+    "level": "Medium",
+    "prompt": "Measure of two quantities along with the precision of the respective measuring instrument is $A=2.5\\ \\mathrm{m\\,s^{-1}}\\pm0.5\\ \\mathrm{m\\,s^{-1}}$, $B=0.10\\ \\mathrm{s}\\pm0.01\\ \\mathrm{s}$. The value of $AB$ will be: (a) $(0.25\\pm0.08)\\ \\mathrm{m}$ (b) $(0.25\\pm0.5)\\ \\mathrm{m}$ (c) $(0.25\\pm0.05)\\ \\mathrm{m}$ (d) $(0.25\\pm0.135)\\ \\mathrm{m}$",
+    "steps": [
+      "$AB=2.5\\times0.10=0.25\\ \\mathrm{m}$.",
+      "Relative errors add: $\\Delta(AB)/(AB)=0.5/2.5+0.01/0.10=0.20+0.10=0.30$.",
+      "Absolute error $=0.30\\times0.25=0.075\\approx0.08\\ \\mathrm{m}$."
+    ],
+    "answer": "Option (a) $(0.25\\pm0.08)\\ \\mathrm{m}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I Q1.7",
+    "tags": [
+      "error-propagation",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-044",
+    "chapter": "Units and Measurements",
+    "topic": "Error propagation",
+    "level": "Hard",
+    "prompt": "You measure two quantities as $A=1.0\\ \\mathrm{m}\\pm0.2\\ \\mathrm{m}$, $B=2.0\\ \\mathrm{m}\\pm0.2\\ \\mathrm{m}$. We should report the correct value for $\\sqrt{AB}$ as: (a) $1.4\\ \\mathrm{m}\\pm0.4\\ \\mathrm{m}$ (b) $1.41\\ \\mathrm{m}\\pm0.15\\ \\mathrm{m}$ (c) $1.4\\ \\mathrm{m}\\pm0.3\\ \\mathrm{m}$ (d) $1.4\\ \\mathrm{m}\\pm0.2\\ \\mathrm{m}$",
+    "steps": [
+      "$\\sqrt{AB}=\\sqrt{1.0\\times2.0}=\\sqrt{2}\\approx1.4\\ \\mathrm{m}$ (2 significant figures).",
+      "Relative error in $\\sqrt{AB}$ is half the sum: $\\tfrac{1}{2}(0.2/1.0+0.2/2.0)=\\tfrac{1}{2}(0.30)=0.15$.",
+      "Absolute error $=0.15\\times1.41\\approx0.21\\approx0.2\\ \\mathrm{m}$."
+    ],
+    "answer": "Option (d) $1.4\\ \\mathrm{m}\\pm0.2\\ \\mathrm{m}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I Q1.8",
+    "tags": [
+      "error-propagation",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-045",
+    "chapter": "Units and Measurements",
+    "topic": "Precision and accuracy",
+    "level": "Medium",
+    "prompt": "Which of the following measurements is most precise? (a) $5.00\\ \\mathrm{mm}$ (b) $5.00\\ \\mathrm{cm}$ (c) $5.00\\ \\mathrm{m}$ (d) $5.00\\ \\mathrm{km}$",
+    "steps": [
+      "Precision is set by the least count, the smallest division read.",
+      "Here the least counts are $0.01\\ \\mathrm{mm}$, $0.01\\ \\mathrm{cm}$, $0.01\\ \\mathrm{m}$ and $0.01\\ \\mathrm{km}$ respectively.",
+      "The smallest least count is $0.01\\ \\mathrm{mm}$, for $5.00\\ \\mathrm{mm}$."
+    ],
+    "answer": "Option (a) $5.00\\ \\mathrm{mm}$ is most precise.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I Q1.9",
+    "tags": [
+      "precision",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-046",
+    "chapter": "Units and Measurements",
+    "topic": "Precision and accuracy",
+    "level": "Medium",
+    "prompt": "The mean length of an object is $5\\ \\mathrm{cm}$. Which of the following measurements is most accurate? (a) $4.9\\ \\mathrm{cm}$ (b) $4.805\\ \\mathrm{cm}$ (c) $5.25\\ \\mathrm{cm}$ (d) $5.4\\ \\mathrm{cm}$",
+    "steps": [
+      "Accuracy means closeness to the true (mean) value $5\\ \\mathrm{cm}$, not the number of decimal places.",
+      "Deviations: $|4.9-5|=0.1$, $|4.805-5|=0.195$, $|5.25-5|=0.25$, $|5.4-5|=0.4$ cm.",
+      "The smallest deviation is for $4.9\\ \\mathrm{cm}$."
+    ],
+    "answer": "Option (a) $4.9\\ \\mathrm{cm}$ is most accurate.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I Q1.10",
+    "tags": [
+      "accuracy",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-047",
+    "chapter": "Units and Measurements",
+    "topic": "Conversion of units",
+    "level": "Medium",
+    "prompt": "Young's modulus of steel is $1.9\\times10^{11}\\ \\mathrm{N\\,m^{-2}}$. When expressed in CGS units of $\\mathrm{dyne\\,cm^{-2}}$, it will be equal to ($1\\ \\mathrm{N}=10^{5}$ dyne, $1\\ \\mathrm{m^{2}}=10^{4}\\ \\mathrm{cm^{2}}$): (a) $1.9\\times10^{10}$ (b) $1.9\\times10^{11}$ (c) $1.9\\times10^{12}$ (d) $1.9\\times10^{13}$",
+    "steps": [
+      "$1.9\\times10^{11}\\ \\mathrm{N\\,m^{-2}}=1.9\\times10^{11}\\times10^{5}\\ \\text{dyne}/10^{4}\\ \\mathrm{cm^{2}}$.",
+      "$=1.9\\times10^{11+5-4}=1.9\\times10^{12}\\ \\mathrm{dyne\\,cm^{-2}}$."
+    ],
+    "answer": "Option (c) $1.9\\times10^{12}\\ \\mathrm{dyne\\,cm^{-2}}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I Q1.11; also Ashu slide p.29 (homework)",
+    "tags": [
+      "unit-conversion",
+      "youngs-modulus",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-048",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional formulae",
+    "level": "Hard",
+    "prompt": "If momentum $P$, area $A$ and time $T$ are taken to be fundamental quantities, then energy has the dimensional formula: (a) $[P^{1}A^{-1}T^{1}]$ (b) $[P^{2}A^{1}T^{1}]$ (c) $[P^{2}A^{-1/2}T^{1}]$ (d) $[P^{1}A^{1/2}T^{-1}]$",
+    "steps": [
+      "Let energy $\\propto P^{x}A^{y}T^{z}$; $[P]=[MLT^{-1}]$, $[A]=[L^{2}]$, $[E]=[ML^{2}T^{-2}]$.",
+      "$[ML^{2}T^{-2}]=[MLT^{-1}]^{x}[L^{2}]^{y}[T]^{z}=[M^{x}L^{x+2y}T^{-x+z}]$.",
+      "$x=1$; $x+2y=2$ gives $y=1/2$; $-x+z=-2$ gives $z=-1$."
+    ],
+    "answer": "Option (d) $[P^{1}A^{1/2}T^{-1}]$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I Q1.12",
+    "tags": [
+      "dimensional-analysis",
+      "fundamental-quantities",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-049",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Medium",
+    "prompt": "On the basis of dimensions, decide which of the following relations for the displacement $y$ of a particle undergoing simple harmonic motion is not correct ($a$ = amplitude, $T$ = period, $v$ = speed, $t$ = time): (a) $y=a\\sin\\left(\\dfrac{2\\pi t}{T}\\right)$ (b) $y=a\\sin vt$ (c) $y=\\dfrac{a}{T}\\sin\\left(\\dfrac{t}{a}\\right)$ (d) $y=\\dfrac{a}{\\sqrt{2}}\\left[\\sin\\left(\\dfrac{2\\pi t}{T}\\right)+\\cos\\left(\\dfrac{2\\pi t}{T}\\right)\\right]$",
+    "steps": [
+      "The argument of sine/cosine must be dimensionless and the prefactor must be a length.",
+      "(a) and (d): argument $2\\pi t/T$ is dimensionless and prefactors $a$, $a/\\sqrt{2}$ are lengths: correct.",
+      "(b): $vt$ has dimension $[L]$, not dimensionless: not correct. (c): $t/a$ has dimension $[TL^{-1}]$ and $a/T$ is a velocity: not correct."
+    ],
+    "answer": "Relations (b) and (c) are dimensionally not correct.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ II Q1.13",
+    "tags": [
+      "dimensional-check",
+      "shm",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-050",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Medium",
+    "prompt": "If $P$, $Q$, $R$ are physical quantities having different dimensions, which of the following combinations can never be a meaningful quantity? (a) $(P-Q)/R$ (b) $PQ-R$ (c) $PQ/R$ (d) $(PR-Q^{2})/R$ (e) $(R+Q)/P$",
+    "steps": [
+      "Only quantities with the same dimensions can be added or subtracted.",
+      "(a) subtracts $Q$ from $P$ and (e) adds $Q$ to $R$; since all dimensions differ, these can never be meaningful.",
+      "(b) and (d) can be meaningful if the product terms happen to match the subtracted term; (c) is a pure product/quotient."
+    ],
+    "answer": "Combinations (a) and (e) can never be meaningful.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ II Q1.14",
+    "tags": [
+      "homogeneity",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-051",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional formulae",
+    "level": "Medium",
+    "prompt": "Photon is a quantum of radiation with energy $E=h\\nu$, where $\\nu$ is frequency and $h$ is Planck's constant. The dimensions of $h$ are the same as that of: (a) linear impulse (b) angular impulse (c) linear momentum (d) angular momentum",
+    "steps": [
+      "$[h]=[E]/[\\nu]=[ML^{2}T^{-2}]/[T^{-1}]=[ML^{2}T^{-1}]$.",
+      "Linear impulse and linear momentum are $[MLT^{-1}]$.",
+      "Angular impulse (torque $\\times$ time) and angular momentum ($mvr$) are both $[ML^{2}T^{-1}]$."
+    ],
+    "answer": "(b) Angular impulse and (d) angular momentum.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ II Q1.15",
+    "tags": [
+      "planck-constant",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-052",
+    "chapter": "Units and Measurements",
+    "topic": "Fundamental quantities",
+    "level": "Hard",
+    "prompt": "If Planck's constant $h$ and speed of light in vacuum $c$ are taken as two fundamental quantities, which one of the following can, in addition, be taken to express length, mass and time in terms of the three chosen fundamental quantities? (a) Mass of electron $m_{e}$ (b) Universal gravitational constant $G$ (c) Charge of electron $e$ (d) Mass of proton $m_{p}$",
+    "steps": [
+      "$[h]=[ML^{2}T^{-1}]$ and $[c]=[LT^{-1}]$ are purely mechanical; the third quantity must also be mechanical and independent.",
+      "A mass ($m_{e}$ or $m_{p}$) and $G$ ($[M^{-1}L^{3}T^{-2}]$) each complete an independent mechanical set.",
+      "Charge $e$ has dimension $[IT]$, introducing current, which cannot be reduced to $M$, $L$, $T$."
+    ],
+    "answer": "(a) $m_{e}$, (b) $G$ and (d) $m_{p}$ can be taken; (c) $e$ cannot.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ II Q1.16",
+    "tags": [
+      "fundamental-quantities",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-053",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional formulae",
+    "level": "Medium",
+    "prompt": "Which of the following ratios express pressure? (a) Force/Area (b) Energy/Volume (c) Energy/Area (d) Force/Volume",
+    "steps": [
+      "Pressure has dimensions $[ML^{-1}T^{-2}]$.",
+      "Force/Area $=[MLT^{-2}]/[L^{2}]=[ML^{-1}T^{-2}]$ and Energy/Volume $=[ML^{2}T^{-2}]/[L^{3}]=[ML^{-1}T^{-2}]$.",
+      "Energy/Area $=[MT^{-2}]$ and Force/Volume $=[ML^{-2}T^{-2}]$ do not match."
+    ],
+    "answer": "(a) Force/Area and (b) Energy/Volume express pressure.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ II Q1.17",
+    "tags": [
+      "pressure",
+      "mcq"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-054",
+    "chapter": "Units and Measurements",
+    "topic": "Order of magnitude",
+    "level": "Medium",
+    "prompt": "The radius of an atom is of the order of $1\\ \\text{\\AA}$ and the radius of a nucleus is of the order of $1$ fermi. How many orders of magnitude higher is the volume of an atom as compared to the volume of a nucleus?",
+    "steps": [
+      "$1\\ \\text{\\AA}=10^{-10}\\ \\mathrm{m}$ and $1$ fermi $=10^{-15}\\ \\mathrm{m}$, so the radius ratio is $10^{5}$.",
+      "Volume scales as radius cubed, so the volume ratio is $(10^{5})^{3}=10^{15}$."
+    ],
+    "answer": "Atomic volume is about $10^{15}$ times nuclear volume, i.e. 15 orders of magnitude higher.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer Q1.20",
+    "tags": [
+      "order-of-magnitude",
+      "atomic-volume"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-055",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Medium",
+    "prompt": "A function $f(\\theta)$ is defined as $f(\\theta)=1-\\theta+\\dfrac{\\theta^{2}}{2!}-\\dfrac{\\theta^{3}}{3!}+\\cdots$. Why is it necessary for $\\theta$ to be a dimensionless quantity?",
+    "steps": [
+      "Every term in the series is added to the pure number $1$.",
+      "By homogeneity, only quantities with the same dimensions can be added, so $\\theta$, $\\theta^{2}$, $\\ldots$ must each be dimensionless.",
+      "Hence $\\theta$ itself must be dimensionless (like an angle in radians)."
+    ],
+    "answer": "$\\theta$ must be dimensionless because it is added to the pure number $1$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer Q1.23",
+    "tags": [
+      "homogeneity",
+      "series"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-056",
+    "chapter": "Units and Measurements",
+    "topic": "Parallax and angular size",
+    "level": "Hard",
+    "prompt": "(a) The Earth-Moon distance is about $60$ Earth radii. What will be the diameter of the Earth (approximately, in degrees) as seen from the Moon? (b) The Moon is seen to be of $(1/2)^{\\circ}$ diameter from the Earth. What must be its relative size compared to the Earth? (c) From parallax measurement, the Sun is found to be at a distance of about $400$ times the Earth-Moon distance. Estimate the ratio of Sun-Earth diameters.",
+    "steps": [
+      "(a) Angular diameter $\\approx$ diameter/distance $=2R/(60R)=1/30$ rad $\\approx1.9^{\\circ}\\approx2^{\\circ}$.",
+      "(b) Earth appears $\\approx2^{\\circ}$ from the Moon while the Moon appears $0.5^{\\circ}$ from Earth at the same distance, so Moon diameter $\\approx(0.5/2)=1/4$ of Earth's.",
+      "(c) The Sun also appears $\\approx0.5^{\\circ}$ but is $400$ times farther than the Moon, so Sun diameter $\\approx400\\times$ Moon diameter $\\approx400\\times(1/4)=100$ Earth diameters."
+    ],
+    "answer": "(a) About $2^{\\circ}$ (b) Moon diameter $\\approx1/4$ Earth diameter (c) Sun/Earth diameter ratio $\\approx100$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q1.25",
+    "tags": [
+      "parallax",
+      "angular-size",
+      "estimation"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-057",
+    "chapter": "Units and Measurements",
+    "topic": "Order of magnitude",
+    "level": "Medium",
+    "prompt": "The distance of a galaxy is of the order of $10^{25}\\ \\mathrm{m}$. Calculate the order of magnitude of the time taken by light to reach us from the galaxy.",
+    "steps": [
+      "Time $=$ distance$/c=10^{25}/(3\\times10^{8})\\approx3.3\\times10^{16}\\ \\mathrm{s}$.",
+      "Since $3.3>\\sqrt{10}$, the closest power of ten is $10^{17}$."
+    ],
+    "answer": "About $3\\times10^{16}\\ \\mathrm{s}$, i.e. order of magnitude $10^{17}\\ \\mathrm{s}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q1.27",
+    "tags": [
+      "order-of-magnitude",
+      "light-travel-time"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-058",
+    "chapter": "Units and Measurements",
+    "topic": "Precision and least count",
+    "level": "Medium",
+    "prompt": "The vernier scale of a travelling microscope has $50$ divisions which coincide with $49$ main scale divisions. If each main scale division is $0.5\\ \\mathrm{mm}$, calculate the minimum inaccuracy in the measurement of distance.",
+    "steps": [
+      "$1$ vernier division $=(49/50)\\times0.5\\ \\mathrm{mm}=0.49\\ \\mathrm{mm}$.",
+      "Least count $=1$ main scale division $-1$ vernier division $=0.5-0.49=0.01\\ \\mathrm{mm}$."
+    ],
+    "answer": "Minimum inaccuracy $=0.01\\ \\mathrm{mm}=10^{-5}\\ \\mathrm{m}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q1.28",
+    "tags": [
+      "least-count",
+      "vernier"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-059",
+    "chapter": "Units and Measurements",
+    "topic": "Conversion of units",
+    "level": "Medium",
+    "prompt": "If the unit of force is $100\\ \\mathrm{N}$, the unit of length is $10\\ \\mathrm{m}$ and the unit of time is $100\\ \\mathrm{s}$, what is the unit of mass in this system of units?",
+    "steps": [
+      "Force $=$ mass $\\times$ length/time$^{2}$, so mass $=$ force $\\times$ time$^{2}$/length.",
+      "Unit of mass $=100\\ \\mathrm{N}\\times(100\\ \\mathrm{s})^{2}/(10\\ \\mathrm{m})=100\\times10^{4}/10\\ \\mathrm{kg}=10^{5}\\ \\mathrm{kg}$."
+    ],
+    "answer": "Unit of mass $=10^{5}\\ \\mathrm{kg}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q1.30",
+    "tags": [
+      "unit-conversion",
+      "new-system"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-060",
+    "chapter": "Units and Measurements",
+    "topic": "Units and dimensions",
+    "level": "Medium",
+    "prompt": "Give an example of: (a) a physical quantity which has a unit but no dimensions (b) a physical quantity which has neither unit nor dimensions (c) a constant which has a unit (d) a constant which has no unit.",
+    "steps": [
+      "(a) Plane angle: unit radian, dimensionless since arc/radius.",
+      "(b) Relative density (or refractive index, strain): a pure ratio, no unit and no dimensions.",
+      "(c) Gravitational constant $G$ (unit $\\mathrm{N\\,m^{2}\\,kg^{-2}}$) or Planck's constant. (d) A pure number such as $\\pi$."
+    ],
+    "answer": "(a) Angle (radian) (b) Relative density (c) $G$ (d) $\\pi$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q1.31",
+    "tags": [
+      "dimensionless",
+      "examples"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-061",
+    "chapter": "Units and Measurements",
+    "topic": "Solid angle",
+    "level": "Medium",
+    "prompt": "Calculate the solid angle subtended by the periphery of an area of $1\\ \\mathrm{cm^{2}}$ at a point situated symmetrically at a distance of $5\\ \\mathrm{cm}$ from the area.",
+    "steps": [
+      "Solid angle $\\Omega=$ area/distance$^{2}$.",
+      "$\\Omega=1\\ \\mathrm{cm^{2}}/(5\\ \\mathrm{cm})^{2}=1/25=0.04$ steradian."
+    ],
+    "answer": "$0.04\\ \\mathrm{sr}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q1.33",
+    "tags": [
+      "solid-angle"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-062",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional formulae",
+    "level": "Medium",
+    "prompt": "The displacement of a progressive wave is represented by $y=A\\sin(\\omega t-kx)$, where $x$ is distance and $t$ is time. Write the dimensional formula of (i) $\\omega$ and (ii) $k$.",
+    "steps": [
+      "The argument $\\omega t-kx$ must be dimensionless, so each term is dimensionless.",
+      "$[\\omega][T]=1$ gives $[\\omega]=[T^{-1}]$.",
+      "$[k][L]=1$ gives $[k]=[L^{-1}]$."
+    ],
+    "answer": "(i) $[\\omega]=[M^{0}L^{0}T^{-1}]$ (ii) $[k]=[M^{0}L^{-1}T^{0}]$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q1.34",
+    "tags": [
+      "waves",
+      "dimensional-formula"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-063",
+    "chapter": "Units and Measurements",
+    "topic": "Precision and accuracy",
+    "level": "Medium",
+    "prompt": "Time for $20$ oscillations of a pendulum is measured as $t_{1}=39.6\\ \\mathrm{s}$, $t_{2}=39.9\\ \\mathrm{s}$, $t_{3}=39.5\\ \\mathrm{s}$. What is the precision in the measurements? What is the accuracy of the measurement?",
+    "steps": [
+      "Mean time $=(39.6+39.9+39.5)/3\\approx39.63\\ \\mathrm{s}$.",
+      "Readings are given to $0.1\\ \\mathrm{s}$, so the precision (least count) is $0.1\\ \\mathrm{s}$.",
+      "Mean absolute deviation $\\approx(0.03+0.27+0.13)/3\\approx0.14\\ \\mathrm{s}$, which measures the accuracy."
+    ],
+    "answer": "Precision $0.1\\ \\mathrm{s}$; accuracy about $0.14\\ \\mathrm{s}$ about the mean $39.63\\ \\mathrm{s}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer Q1.35",
+    "tags": [
+      "precision",
+      "accuracy",
+      "pendulum"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-064",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Hard",
+    "prompt": "The volume of liquid flowing out per second from a pipe of length $l$ and radius $r$ is written by a student as $V=\\dfrac{\\pi Pr^{4}}{8\\eta l}$, where $P$ is the pressure difference between the two ends of the pipe and $\\eta$ is the coefficient of viscosity of the liquid, having dimensional formula $[ML^{-1}T^{-1}]$. Check whether the equation is dimensionally correct.",
+    "steps": [
+      "LHS: volume per second has dimensions $[L^{3}T^{-1}]$.",
+      "RHS: $[P]=[ML^{-1}T^{-2}]$, so $[Pr^{4}]=[ML^{3}T^{-2}]$; $[\\eta l]=[ML^{-1}T^{-1}][L]=[MT^{-1}]$ ($\\pi/8$ dimensionless).",
+      "RHS $=[ML^{3}T^{-2}]/[MT^{-1}]=[L^{3}T^{-1}]$, matching LHS."
+    ],
+    "answer": "Dimensionally correct: both sides $[L^{3}T^{-1}]$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q1.37",
+    "tags": [
+      "dimensional-check",
+      "viscosity",
+      "poiseuille"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-065",
+    "chapter": "Units and Measurements",
+    "topic": "Error propagation",
+    "level": "Hard",
+    "prompt": "A physical quantity $X$ is related to four measurable quantities $a$, $b$, $c$ and $d$ as $X=a^{2}b^{3}c^{5/2}d^{-2}$. The percentage errors in the measurement of $a$, $b$, $c$ and $d$ are $1\\%$, $2\\%$, $3\\%$ and $4\\%$ respectively. What is the percentage error in quantity $X$? If the value of $X$ calculated on the basis of the above relation is $2.763$, to what value should you round off the result?",
+    "steps": [
+      "For a power law, percentage errors add weighted by the powers: $\\Delta X/X=2(1\\%)+3(2\\%)+\\tfrac{5}{2}(3\\%)+2(4\\%)$.",
+      "$=2\\%+6\\%+7.5\\%+8\\%=23.5\\%$.",
+      "Absolute error $\\approx0.235\\times2.763\\approx0.65$, so the value is trustworthy only to about one decimal place: round to $2.8$."
+    ],
+    "answer": "Percentage error $23.5\\%$; round $2.763$ to $2.8$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q1.38",
+    "tags": [
+      "error-propagation",
+      "percentage-error"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-066",
+    "chapter": "Units and Measurements",
+    "topic": "Dimensional consistency",
+    "level": "Hard",
+    "prompt": "In the expression $P=El^{2}m^{-5}G^{-2}$, $E$, $m$, $l$ and $G$ denote energy, mass, angular momentum and gravitational constant respectively. Show that $P$ is a dimensionless quantity.",
+    "steps": [
+      "$[E]=[ML^{2}T^{-2}]$, $[l]=[ML^{2}T^{-1}]$, $[m]=[M]$, $[G]=[M^{-1}L^{3}T^{-2}]$.",
+      "$[P]=[ML^{2}T^{-2}][ML^{2}T^{-1}]^{2}[M]^{-5}[M^{-1}L^{3}T^{-2}]^{-2}$.",
+      "Collecting powers: $M:\\ 1+2-5+2=0$; $L:\\ 2+4-6=0$; $T:\\ -2-2+4=0$."
+    ],
+    "answer": "$[P]=[M^{0}L^{0}T^{0}]$, so $P$ is dimensionless, as required.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q1.39",
+    "tags": [
+      "dimensional-check",
+      "dimensionless-proof"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-067",
+    "chapter": "Units and Measurements",
+    "topic": "Fundamental quantities",
+    "level": "Hard",
+    "prompt": "If velocity of light $c$, Planck's constant $h$ and gravitational constant $G$ are taken as fundamental quantities, then express mass, length and time in terms of dimensions of these quantities.",
+    "steps": [
+      "$[c]=[LT^{-1}]$, $[h]=[ML^{2}T^{-1}]$, $[G]=[M^{-1}L^{3}T^{-2}]$; write each of $M$, $L$, $T$ as $c^{x}h^{y}G^{z}$ and equate powers.",
+      "Solving the three systems gives mass $\\propto\\sqrt{hc/G}$, length $\\propto\\sqrt{hG/c^{3}}$ and time $\\propto\\sqrt{hG/c^{5}}$.",
+      "Check: $hc/G$ has dimensions $[M^{2}]$, $hG/c^{3}$ has $[L^{2}]$ and $hG/c^{5}$ has $[T^{2}]$."
+    ],
+    "answer": "Mass $\\propto\\sqrt{hc/G}$, length $\\propto\\sqrt{hG/c^{3}}$, time $\\propto\\sqrt{hG/c^{5}}$ (Planck units, up to dimensionless factors).",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q1.40",
+    "tags": [
+      "fundamental-quantities",
+      "planck-units"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-068",
+    "chapter": "Units and Measurements",
+    "topic": "Deducing relations",
+    "level": "Hard",
+    "prompt": "An artificial satellite is revolving around a planet of mass $M$ and radius $R$, in a circular orbit of radius $r$. From Kepler's third law, the square of the period of revolution $T$ is proportional to the cube of the radius of the orbit $r$. Show using dimensional analysis that $T=\\dfrac{2\\pi r}{R}\\sqrt{\\dfrac{r}{g}}$, where $g$ is acceleration due to gravity at the planet's surface.",
+    "steps": [
+      "Kepler: $T^{2}\\propto r^{3}$, and dimensionally $T=k\\sqrt{r^{3}/(GM)}$ since $[GM]=[L^{3}T^{-2}]$.",
+      "Surface gravity $g=GM/R^{2}$, so $GM=gR^{2}$.",
+      "$T=k\\sqrt{r^{3}/(gR^{2})}=(k r/R)\\sqrt{r/g}$; the full theory gives $k=2\\pi$."
+    ],
+    "answer": "$T=\\dfrac{2\\pi r}{R}\\sqrt{\\dfrac{r}{g}}$, as required.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q1.41",
+    "tags": [
+      "dimensional-analysis",
+      "kepler",
+      "satellite"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-069",
+    "chapter": "Units and Measurements",
+    "topic": "Parallax and angular size",
+    "level": "Hard",
+    "prompt": "(a) How many astronomical units (AU) make $1$ parsec? (b) Consider a Sun-like star at a distance of $2$ parsecs. When seen through a telescope with $100$ magnification, what should be the angular size of the star? The Sun appears to be $(1/2)^{\\circ}$ from Earth, and due to atmospheric fluctuations the eye cannot resolve objects smaller than $1$ arc minute. (c) Mars has approximately half of Earth's diameter. When it is closest to Earth it is at about $1/2$ AU from Earth. Calculate what size it will appear when seen through the same telescope.",
+    "steps": [
+      "(a) $1$ parsec is the distance at which $1$ AU subtends $1$ arc second: $1\\ \\mathrm{pc}\\approx206265\\ \\mathrm{AU}\\approx2.06\\times10^{5}\\ \\mathrm{AU}$.",
+      "(b) At $2\\ \\mathrm{pc}\\approx4.1\\times10^{5}$ AU the star's angular size is $0.5^{\\circ}/4.1\\times10^{5}\\approx4.4\\times10^{-3}$ arc second; magnified $100\\times$ it is $\\approx0.44$ arc second, far below the $1$ arc minute limit, so it remains a point.",
+      "(c) Mars has half Earth's diameter at half the Sun-Earth distance, so it subtends about the same angle Earth would from the Sun, $\\approx18$ arc seconds; magnified $100\\times$ this is $\\approx30$ arc minutes $=0.5^{\\circ}$, clearly resolvable as a disc."
+    ],
+    "answer": "(a) $1\\ \\mathrm{pc}\\approx2.06\\times10^{5}$ AU (b) $\\approx0.44$ arc second after magnification, unresolved (c) $\\approx0.5^{\\circ}$ after magnification, resolvable.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q1.43",
+    "tags": [
+      "parsec",
+      "angular-size",
+      "telescope"
+    ]
+  },
+  {
+    "id": "phy-units-and-measurements-070",
+    "chapter": "Units and Measurements",
+    "topic": "Conversion of units",
+    "level": "Hard",
+    "prompt": "Einstein's mass-energy relation relates mass $m$ to energy $E$ as $E=mc^{2}$, where $c$ is the speed of light in vacuum. At the nuclear level energy is usually measured in MeV, where $1\\ \\mathrm{MeV}=1.6\\times10^{-13}\\ \\mathrm{J}$; masses are measured in unified atomic mass unit $u$, where $1\\ u=1.67\\times10^{-27}\\ \\mathrm{kg}$. (a) Show that the energy equivalent of $1\\ u$ is $931.5\\ \\mathrm{MeV}$. (b) A student writes the relation as $1\\ u=931.5\\ \\mathrm{MeV}$. The teacher points out that the relation is dimensionally incorrect. Write the correct relation.",
+    "steps": [
+      "(a) $E=mc^{2}=1.67\\times10^{-27}\\times(3\\times10^{8})^{2}\\approx1.50\\times10^{-10}\\ \\mathrm{J}$.",
+      "In MeV: $1.50\\times10^{-10}/1.6\\times10^{-13}\\approx9.4\\times10^{2}\\ \\mathrm{MeV}$, i.e. $931.5\\ \\mathrm{MeV}$ with precise constants.",
+      "(b) Mass cannot equal energy; the correct statement equates $1\\ u$ times $c^{2}$ to the energy."
+    ],
+    "answer": "(a) $1\\ u\\,c^{2}\\approx931.5\\ \\mathrm{MeV}$ (b) Correct relation: $1\\ u\\,c^{2}=931.5\\ \\mathrm{MeV}$.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer Q1.44",
+    "tags": [
+      "mass-energy",
+      "unit-conversion"
+    ]
+  }
+]

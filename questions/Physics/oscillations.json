@@ -1,0 +1,706 @@
+[
+  {
+    "id": "phy-oscillations-001",
+    "chapter": "Oscillations",
+    "topic": "Velocity and Acceleration in SHM",
+    "level": "Medium",
+    "prompt": "For a particle in SHM with displacement $x=A\\sin(\\omega t+\\phi)$, derive its velocity and acceleration, and show that the acceleration is proportional to the negative of displacement.",
+    "steps": [
+      "Differentiate displacement: $v=\\dfrac{dx}{dt}=A\\cos(\\omega t+\\phi)\\cdot\\omega$ || $v=A\\omega\\cos(\\omega t+\\phi)$, so maximum speed is $v_{\\max}=A\\omega$ at the mean position || Differentiate again: $a=\\dfrac{dv}{dt}=-A\\omega\\sin(\\omega t+\\phi)\\cdot\\omega$ || $a=-\\omega^2A\\sin(\\omega t+\\phi)=-\\omega^2x$ || Hence $a\\propto -x$: acceleration is always directed towards the mean position"
+    ],
+    "answer": "$v=A\\omega\\cos(\\omega t+\\phi)$; $a=-\\omega^2x$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.4: Velocity and acceleration of particle",
+    "tags": [
+      "derivation",
+      "SHM equation"
+    ]
+  },
+  {
+    "id": "phy-oscillations-002",
+    "chapter": "Oscillations",
+    "topic": "Energy in SHM",
+    "level": "Hard",
+    "prompt": "Derive expressions for kinetic energy, potential energy and total energy of a particle of mass $m$ executing SHM of amplitude $A$ and angular frequency $\\omega$. State their values at mean and extreme positions.",
+    "steps": [
+      "$x=A\\sin(\\omega t+\\phi)$ and $v=A\\omega\\cos(\\omega t+\\phi)$ || $K=\\tfrac12mv^2=\\tfrac12mA^2\\omega^2\\cos^2(\\omega t+\\phi)=\\tfrac12m\\omega^2(A^2-x^2)=\\tfrac12k(A^2-x^2)$ using $k=m\\omega^2$ || $U=\\tfrac12kx^2=\\tfrac12m\\omega^2x^2$ || Total $E=K+U=\\tfrac12m\\omega^2A^2=\\tfrac12kA^2$, constant || At mean $x=0$: $K$ maximum $=\\tfrac12m\\omega^2A^2$, $U=0$; at extreme $x=\\pm A$: $K=0$, $U$ maximum $=\\tfrac12m\\omega^2A^2$"
+    ],
+    "answer": "$K=\\tfrac12m\\omega^2(A^2-x^2)$, $U=\\tfrac12m\\omega^2x^2$, $E=\\tfrac12m\\omega^2A^2$ (constant)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.5-7: KE, PE and TE in SHM",
+    "tags": [
+      "derivation",
+      "energy"
+    ]
+  },
+  {
+    "id": "phy-oscillations-003",
+    "chapter": "Oscillations",
+    "topic": "Simple Pendulum",
+    "level": "Hard",
+    "prompt": "Derive the time period of a simple pendulum of length $l$ executing small oscillations. Why is the period independent of the mass of the bob?",
+    "steps": [
+      "At angular displacement $\\theta$, weight $mg$ resolves into $mg\\cos\\theta$ along the string and restoring tangential component $mg\\sin\\theta$ || $ma=-mg\\sin\\theta$, so $a=-g\\sin\\theta$ || For small $\\theta$ (in radians), $\\sin\\theta\\approx\\theta$ and arc displacement $x=l\\theta$, giving $a=-g\\theta=-\\dfrac{g}{l}x$ || Compare $a=-\\omega^2x$: $\\omega^2=\\dfrac{g}{l}$ || $T=\\dfrac{2\\pi}{\\omega}=2\\pi\\sqrt{\\dfrac{l}{g}}$; mass cancels in $ma=-mg\\sin\\theta$, so $T$ is independent of bob mass"
+    ],
+    "answer": "$T=2\\pi\\sqrt{l/g}$, independent of bob mass",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.8: Time period of pendulum",
+    "tags": [
+      "derivation",
+      "pendulum",
+      "UT-2 important"
+    ]
+  },
+  {
+    "id": "phy-oscillations-004",
+    "chapter": "Oscillations",
+    "topic": "Spring-Mass System",
+    "level": "Medium",
+    "prompt": "Derive the time period of a mass $m$ attached to a spring of force constant $k$ oscillating on a frictionless surface.",
+    "steps": [
+      "Displace mass by $x$ from equilibrium; restoring force $F=-kx$ || $ma=-kx$, so $a=-\\dfrac{k}{m}x$ || Compare $a=-\\omega^2x$: $\\omega^2=\\dfrac{k}{m}$ || $T=\\dfrac{2\\pi}{\\omega}=2\\pi\\sqrt{\\dfrac{m}{k}}$, so $T\\propto\\sqrt{m}$"
+    ],
+    "answer": "$T=2\\pi\\sqrt{m/k}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.9-10: Spring-mass system",
+    "tags": [
+      "derivation",
+      "spring"
+    ]
+  },
+  {
+    "id": "phy-oscillations-005",
+    "chapter": "Oscillations",
+    "topic": "Spring Combinations",
+    "level": "Hard",
+    "prompt": "Derive the equivalent force constant when two springs of constants $k_1$ and $k_2$ are connected (a) in series, (b) in parallel, to a mass $m$.",
+    "steps": [
+      "Series: same force $F$ in both springs, extensions add: $x=x_1+x_2$ || $\\dfrac{F}{k_{eq}}=\\dfrac{F}{k_1}+\\dfrac{F}{k_2}$, so $\\dfrac{1}{k_{eq}}=\\dfrac{1}{k_1}+\\dfrac{1}{k_2}$ || Parallel: same extension $x$, forces add: $F=F_1+F_2=-(k_1+k_2)x$ || Hence $k_{eq}=k_1+k_2$ in parallel; period in each case is $T=2\\pi\\sqrt{m/k_{eq}}$"
+    ],
+    "answer": "Series: $1/k_{eq}=1/k_1+1/k_2$; parallel: $k_{eq}=k_1+k_2$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.11: Series and parallel combination of springs",
+    "tags": [
+      "derivation",
+      "spring combination"
+    ]
+  },
+  {
+    "id": "phy-oscillations-006",
+    "chapter": "Oscillations",
+    "topic": "SHM and Uniform Circular Motion",
+    "level": "Hard",
+    "prompt": "Show that the projection of a particle in uniform circular motion on a diameter of the circle executes SHM.",
+    "steps": [
+      "Particle moves on circle radius $r=A$ with angular speed $\\omega$; at angle $\\theta=\\omega t$ its projection on the diameter is $x=r\\cos\\theta=A\\cos\\omega t$ || $v=\\dfrac{dx}{dt}=-A\\omega\\sin\\omega t$ || $a=\\dfrac{dv}{dt}=-A\\omega^2\\cos\\omega t=-\\omega^2x$ || Since $a\\propto -x$, the projection executes SHM of amplitude $A$ and period $T=2\\pi/\\omega$"
+    ],
+    "answer": "$x=A\\cos\\omega t$, $a=-\\omega^2x$: projection is SHM",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.12: Projection of object in uniform circular motion on its diameter",
+    "tags": [
+      "derivation",
+      "reference circle"
+    ]
+  },
+  {
+    "id": "phy-oscillations-007",
+    "chapter": "Oscillations",
+    "topic": "Periodic Functions",
+    "level": "Medium",
+    "prompt": "Which of the following functions of time represent periodic motion? Give the period in each case ($\\omega$ is a positive constant): (a) $\\sin\\omega t+\\cos\\omega t$ (b) $\\sin\\omega t+\\cos2\\omega t+\\sin4\\omega t$ (c) $e^{-\\omega t}$ (d) $\\log(\\omega t)$.",
+    "steps": [
+      "(a) $\\sin\\omega t+\\cos\\omega t=\\sqrt{2}\\sin(\\omega t+\\pi/4)$: single sinusoid, periodic with $T=2\\pi/\\omega$ || (b) Terms have periods $2\\pi/\\omega$, $\\pi/\\omega$, $\\pi/2\\omega$; common repeat time is $2\\pi/\\omega$, so periodic || (c) $e^{-\\omega t}$ decreases monotonically and never repeats: non-periodic || (d) $\\log(\\omega t)$ increases monotonically: non-periodic"
+    ],
+    "answer": "(a), (b) periodic, $T=2\\pi/\\omega$; (c), (d) non-periodic",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 13.2",
+    "tags": [
+      "periodic function"
+    ]
+  },
+  {
+    "id": "phy-oscillations-008",
+    "chapter": "Oscillations",
+    "topic": "Identifying SHM",
+    "level": "Medium",
+    "prompt": "Classify as SHM or periodic but not SHM, giving the period: (a) $\\sin\\omega t-\\cos\\omega t$ (b) $\\sin^2\\omega t$.",
+    "steps": [
+      "(a) $\\sin\\omega t-\\cos\\omega t=\\sqrt{2}\\sin(\\omega t-\\pi/4)$: single sinusoid, SHM with $T=2\\pi/\\omega$ || (b) $\\sin^2\\omega t=\\tfrac12(1-\\cos2\\omega t)$: oscillates about $1/2$, not about zero, with angular frequency $2\\omega$ || So (b) is periodic but not SHM about zero, $T=\\pi/\\omega$"
+    ],
+    "answer": "(a) SHM, $T=2\\pi/\\omega$; (b) periodic not SHM, $T=\\pi/\\omega$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 13.3",
+    "tags": [
+      "identifying SHM"
+    ]
+  },
+  {
+    "id": "phy-oscillations-009",
+    "chapter": "Oscillations",
+    "topic": "Reference Circle",
+    "level": "Hard",
+    "prompt": "Obtain the SHM of the $x$-projection of circular motion in each case: (a) radius $A$, period $4\\ \\mathrm{s}$, initial angle $\\pi/4$ with the $x$-axis, anticlockwise; (b) radius $B$, period $30\\ \\mathrm{s}$, initial angle $\\pi/2$ (at the top), clockwise.",
+    "steps": [
+      "Projection: $x=R\\cos(\\phi\\pm\\omega t)$ with $\\omega=2\\pi/T$, plus for anticlockwise, minus for clockwise || (a) $\\omega=2\\pi/4=\\pi/2\\ \\mathrm{rad\\,s^{-1}}$: $x=A\\cos\\left(\\dfrac{\\pi t}{2}+\\dfrac{\\pi}{4}\\right)$ || (b) $\\omega=2\\pi/30=\\pi/15\\ \\mathrm{rad\\,s^{-1}}$: $x=B\\cos\\left(\\dfrac{\\pi}{2}-\\dfrac{\\pi t}{15}\\right)=B\\sin\\dfrac{\\pi t}{15}$"
+    ],
+    "answer": "(a) $x=A\\cos(\\pi t/2+\\pi/4)$; (b) $x=B\\sin(\\pi t/15)$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 13.4",
+    "tags": [
+      "reference circle",
+      "phase"
+    ]
+  },
+  {
+    "id": "phy-oscillations-010",
+    "chapter": "Oscillations",
+    "topic": "SHM Equation Numerical",
+    "level": "Medium",
+    "prompt": "A body oscillates with SHM according to $x=5\\cos\\left(2\\pi t+\\dfrac{\\pi}{4}\\right)$ in SI units. At $t=1.5\\ \\mathrm{s}$, calculate (a) displacement, (b) speed, (c) acceleration.",
+    "steps": [
+      "Amplitude $A=5\\ \\mathrm{m}$, $\\omega=2\\pi\\ \\mathrm{rad\\,s^{-1}}$, phase at $t=1.5\\ \\mathrm{s}$ is $3\\pi+\\pi/4$ || (a) $x=5\\cos(3\\pi+\\pi/4)=-5(0.707)=-3.54\\ \\mathrm{m}$ || (b) $v=-\\omega A\\sin(3\\pi+\\pi/4)=-10\\pi(-0.707)=22\\ \\mathrm{m\\,s^{-1}}$ speed || (c) $a=-\\omega^2x=-(2\\pi)^2(-3.54)\\approx140\\ \\mathrm{m\\,s^{-2}}$ towards mean position"
+    ],
+    "answer": "(a) $-3.54\\ \\mathrm{m}$ (b) $22\\ \\mathrm{m\\,s^{-1}}$ (c) $140\\ \\mathrm{m\\,s^{-2}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 13.5",
+    "tags": [
+      "numerical",
+      "velocity acceleration"
+    ]
+  },
+  {
+    "id": "phy-oscillations-011",
+    "chapter": "Oscillations",
+    "topic": "Spring Combinations",
+    "level": "Hard",
+    "prompt": "Two identical springs of spring constant $k$ are attached to a block of mass $m$ and to fixed supports on either side of the block. Show that when the mass is displaced from equilibrium it executes SHM, and find the period.",
+    "steps": [
+      "Displace block by $x$ to the right: left spring stretches by $x$, pulling left with $kx$; right spring compresses by $x$, pushing left with $kx$ || Net restoring force $F=-kx-kx=-2kx$, of the form $F=-k_{eq}x$ with $k_{eq}=2k$ || Hence motion is SHM with $\\omega=\\sqrt{2k/m}$ || $T=2\\pi\\sqrt{\\dfrac{m}{2k}}$"
+    ],
+    "answer": "SHM with $T=2\\pi\\sqrt{m/(2k)}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 13.6",
+    "tags": [
+      "spring combination",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-oscillations-012",
+    "chapter": "Oscillations",
+    "topic": "Energy in SHM",
+    "level": "Medium",
+    "prompt": "A block of mass $1\\ \\mathrm{kg}$ is fastened to a spring of constant $50\\ \\mathrm{N\\,m^{-1}}$. The block is pulled $10\\ \\mathrm{cm}$ from equilibrium on a frictionless surface and released from rest. Calculate kinetic, potential and total energy when it is $5\\ \\mathrm{cm}$ from the mean position.",
+    "steps": [
+      "Amplitude $A=0.10\\ \\mathrm{m}$, displacement $x=0.05\\ \\mathrm{m}$ || $U=\\tfrac12kx^2=\\tfrac12(50)(0.05)^2=0.0625\\ \\mathrm{J}$ || $E=\\tfrac12kA^2=\\tfrac12(50)(0.10)^2=0.25\\ \\mathrm{J}$ || $K=E-U=0.25-0.0625=0.1875\\ \\mathrm{J}$"
+    ],
+    "answer": "$K=0.188\\ \\mathrm{J}$, $U=0.0625\\ \\mathrm{J}$, $E=0.25\\ \\mathrm{J}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 13.7",
+    "tags": [
+      "energy",
+      "numerical"
+    ]
+  },
+  {
+    "id": "phy-oscillations-013",
+    "chapter": "Oscillations",
+    "topic": "Simple Pendulum",
+    "level": "Medium",
+    "prompt": "What is the length of a simple pendulum which ticks seconds? Take $g=9.8\\ \\mathrm{m\\,s^{-2}}$.",
+    "steps": [
+      "A seconds pendulum ticks once each second, so one full oscillation takes $T=2\\ \\mathrm{s}$ || $T=2\\pi\\sqrt{l/g}$ gives $l=\\dfrac{gT^2}{4\\pi^2}$ || $l=\\dfrac{9.8\\times4}{4\\pi^2}\\approx0.99\\ \\mathrm{m}\\approx1\\ \\mathrm{m}$"
+    ],
+    "answer": "$l\\approx0.99\\ \\mathrm{m}\\approx1\\ \\mathrm{m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 13.8 (seconds pendulum)",
+    "tags": [
+      "pendulum",
+      "numerical"
+    ]
+  },
+  {
+    "id": "phy-oscillations-014",
+    "chapter": "Oscillations",
+    "topic": "Identifying SHM",
+    "level": "Medium",
+    "prompt": "Which examples represent (nearly) SHM and which periodic but not SHM? (a) rotation of Earth about its axis (b) oscillating mercury column in a U-tube (c) ball bearing in a smooth curved bowl released slightly above the lowest point (d) general vibrations of a polyatomic molecule about equilibrium.",
+    "steps": [
+      "SHM needs to-and-fro motion with restoring force proportional to displacement || (a) Rotation repeats but is not to-and-fro about a mean position: periodic, not SHM || (b) Restoring force from unequal mercury levels is proportional to displacement: SHM || (c) For small displacement restoring force is nearly proportional to displacement: nearly SHM || (d) Sum of several SHMs of different frequencies: periodic, not simple harmonic"
+    ],
+    "answer": "SHM: (b), (c); periodic not SHM: (a), (d)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.2",
+    "tags": [
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-oscillations-015",
+    "chapter": "Oscillations",
+    "topic": "Identifying SHM",
+    "level": "Hard",
+    "prompt": "Which functions represent (a) SHM, (b) periodic but not SHM, (c) non-periodic motion? Give period where periodic ($\\omega>0$): (i) $\\sin\\omega t-\\cos\\omega t$ (ii) $\\sin^3\\omega t$ (iii) $3\\cos(\\pi/4-2\\omega t)$ (iv) $\\cos\\omega t+\\cos3\\omega t+\\cos5\\omega t$ (v) $e^{-\\omega^2t^2}$ (vi) $1+\\omega t+\\omega^2t^2$.",
+    "steps": [
+      "(i) $=\\sqrt{2}\\sin(\\omega t-\\pi/4)$: SHM, $T=2\\pi/\\omega$ || (ii) $\\sin^3\\omega t=\\tfrac14(3\\sin\\omega t-\\sin3\\omega t)$: two frequencies, periodic not SHM, $T=2\\pi/\\omega$ || (iii) $=3\\cos(2\\omega t-\\pi/4)$: SHM, $T=\\pi/\\omega$ || (iv) Three frequencies, common period $2\\pi/\\omega$: periodic not SHM || (v) Decays to zero, never repeats: non-periodic || (vi) Grows monotonically: non-periodic"
+    ],
+    "answer": "SHM: (i) $T=2\\pi/\\omega$, (iii) $T=\\pi/\\omega$; periodic not SHM: (ii), (iv) $T=2\\pi/\\omega$; non-periodic: (v), (vi)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.4",
+    "tags": [
+      "identifying SHM",
+      "UT-2 important"
+    ]
+  },
+  {
+    "id": "phy-oscillations-016",
+    "chapter": "Oscillations",
+    "topic": "Signs in SHM",
+    "level": "Medium",
+    "prompt": "A particle is in linear SHM between points $A$ and $B$, $10\\ \\mathrm{cm}$ apart. Taking $A\\to B$ as positive, give signs of velocity, acceleration and force when it is (a) at $A$ (b) at $B$ (c) at mid-point going towards $A$ (d) $2\\ \\mathrm{cm}$ from $B$ going towards $A$ (e) $3\\ \\mathrm{cm}$ from $A$ going towards $B$ (f) $4\\ \\mathrm{cm}$ from $B$ going towards $A$.",
+    "steps": [
+      "Mean position is mid-point; $A$ at $x=-5\\ \\mathrm{cm}$, $B$ at $x=+5\\ \\mathrm{cm}$ || Acceleration and force point towards mean position, sign opposite to $x$; velocity sign is direction of motion, zero at ends || (a) $0,+,+$ (b) $0,-,-$ (c) $-,0,0$ || (d) $x=+3\\ \\mathrm{cm}$: $-,-,-$ (e) $x=-2\\ \\mathrm{cm}$: $+,+,+$ (f) $x=+1\\ \\mathrm{cm}$: $-,-,-$"
+    ],
+    "answer": "(a) $0,+,+$ (b) $0,-,-$ (c) $-,0,0$ (d) $-,-,-$ (e) $+,+,+$ (f) $-,-,-$ (velocity, acceleration, force)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.5",
+    "tags": [
+      "conceptual",
+      "signs"
+    ]
+  },
+  {
+    "id": "phy-oscillations-017",
+    "chapter": "Oscillations",
+    "topic": "Phase and Amplitude",
+    "level": "Hard",
+    "prompt": "SHM is described by $x(t)=A\\cos(\\omega t+\\phi)$. Initial position is $1\\ \\mathrm{cm}$, initial velocity is $\\omega\\ \\mathrm{cm\\,s^{-1}}$, and $\\omega=\\pi\\ \\mathrm{s^{-1}}$. Find amplitude and initial phase. If instead $x=B\\sin(\\omega t+\\alpha)$, find $B$ and $\\alpha$.",
+    "steps": [
+      "At $t=0$: $A\\cos\\phi=1$ and $v(0)=-A\\omega\\sin\\phi=\\omega$, so $A\\sin\\phi=-1$ || $A=\\sqrt{1^2+1^2}=\\sqrt{2}\\ \\mathrm{cm}$; $\\tan\\phi=-1$ with $\\cos\\phi>0$ gives $\\phi=-\\pi/4$ || Sine form: $B\\sin\\alpha=1$ and $v(0)=B\\omega\\cos\\alpha=\\omega$, so $B\\cos\\alpha=1$ || $B=\\sqrt{2}\\ \\mathrm{cm}$, $\\alpha=\\pi/4$"
+    ],
+    "answer": "$A=\\sqrt{2}\\ \\mathrm{cm}$, $\\phi=-\\pi/4$; $B=\\sqrt{2}\\ \\mathrm{cm}$, $\\alpha=\\pi/4$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.7",
+    "tags": [
+      "phase",
+      "amplitude"
+    ]
+  },
+  {
+    "id": "phy-oscillations-018",
+    "chapter": "Oscillations",
+    "topic": "Spring Balance",
+    "level": "Hard",
+    "prompt": "A spring balance scale reads $0$ to $50\\ \\mathrm{kg}$ and is $20\\ \\mathrm{cm}$ long. A body suspended from it oscillates with period $0.6\\ \\mathrm{s}$. What is the weight of the body? Take $g=9.8\\ \\mathrm{m\\,s^{-2}}$.",
+    "steps": [
+      "$50\\ \\mathrm{kg}$ load stretches spring $0.20\\ \\mathrm{m}$: $k=\\dfrac{50\\times9.8}{0.20}=2450\\ \\mathrm{N\\,m^{-1}}$ || $T=2\\pi\\sqrt{m/k}$ gives $m=\\dfrac{kT^2}{4\\pi^2}=\\dfrac{2450\\times0.36}{4\\pi^2}\\approx22.3\\ \\mathrm{kg}$ || Weight $=mg=22.3\\times9.8\\approx219\\ \\mathrm{N}$"
+    ],
+    "answer": "Weight $\\approx219\\ \\mathrm{N}$ (mass $\\approx22.3\\ \\mathrm{kg}$)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.8",
+    "tags": [
+      "spring",
+      "numerical"
+    ]
+  },
+  {
+    "id": "phy-oscillations-019",
+    "chapter": "Oscillations",
+    "topic": "Spring-Mass Numerical",
+    "level": "Medium",
+    "prompt": "A spring of constant $1200\\ \\mathrm{N\\,m^{-1}}$ is mounted on a horizontal table. A mass of $3\\ \\mathrm{kg}$ attached to its free end is pulled $2.0\\ \\mathrm{cm}$ and released. Determine (i) frequency, (ii) maximum acceleration, (iii) maximum speed.",
+    "steps": [
+      "$\\omega=\\sqrt{k/m}=\\sqrt{1200/3}=20\\ \\mathrm{rad\\,s^{-1}}$, amplitude $A=0.020\\ \\mathrm{m}$ || (i) $\\nu=\\omega/2\\pi=20/2\\pi\\approx3.18\\ \\mathrm{Hz}$ || (ii) $a_{\\max}=\\omega^2A=400\\times0.020=8.0\\ \\mathrm{m\\,s^{-2}}$ || (iii) $v_{\\max}=\\omega A=20\\times0.020=0.40\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": "(i) $3.18\\ \\mathrm{Hz}$ (ii) $8.0\\ \\mathrm{m\\,s^{-2}}$ (iii) $0.40\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.9",
+    "tags": [
+      "spring",
+      "numerical"
+    ]
+  },
+  {
+    "id": "phy-oscillations-020",
+    "chapter": "Oscillations",
+    "topic": "Phase and Amplitude",
+    "level": "Medium",
+    "prompt": "In Exercise 13.9 ($k=1200\\ \\mathrm{N\\,m^{-1}}$, $m=3\\ \\mathrm{kg}$, amplitude $2\\ \\mathrm{cm}$), take unstretched position as $x=0$, left to right positive. Give $x(t)$ if at $t=0$ the mass is (a) at mean position moving right, (b) at maximum stretched position, (c) at maximum compressed position. How do the functions differ?",
+    "steps": [
+      "$\\omega=\\sqrt{1200/3}=20\\ \\mathrm{rad\\,s^{-1}}$, $A=2\\ \\mathrm{cm}$ in all cases || (a) $x=2\\sin20t\\ \\mathrm{cm}$ (zero at $t=0$, increasing) || (b) $x=2\\cos20t\\ \\mathrm{cm}$ || (c) $x=-2\\cos20t\\ \\mathrm{cm}$ || Amplitude and frequency are same; only initial phase differs"
+    ],
+    "answer": "(a) $x=2\\sin20t$ (b) $x=2\\cos20t$ (c) $x=-2\\cos20t$ ($x$ in cm); differ only in phase",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.10",
+    "tags": [
+      "phase"
+    ]
+  },
+  {
+    "id": "phy-oscillations-021",
+    "chapter": "Oscillations",
+    "topic": "Reference Circle",
+    "level": "Hard",
+    "prompt": "Obtain SHM of the $x$-projection in each circular motion: (a) radius $3\\ \\mathrm{cm}$, period $2\\ \\mathrm{s}$, particle starts on negative $y$-axis, clockwise; (b) radius $2\\ \\mathrm{m}$, period $4\\ \\mathrm{s}$, particle starts on negative $x$-axis, anticlockwise.",
+    "steps": [
+      "$x=r\\cos\\theta(t)$; $\\theta$ decreases for clockwise, increases for anticlockwise || (a) $\\omega=\\pi\\ \\mathrm{rad\\,s^{-1}}$, $\\theta=-\\pi/2-\\pi t$: $x=3\\cos(-\\pi/2-\\pi t)=-3\\sin\\pi t\\ \\mathrm{cm}$ || (b) $\\omega=\\pi/2\\ \\mathrm{rad\\,s^{-1}}$, $\\theta=\\pi+\\pi t/2$: $x=2\\cos(\\pi+\\pi t/2)=-2\\cos(\\pi t/2)\\ \\mathrm{m}$"
+    ],
+    "answer": "(a) $x=-3\\sin\\pi t\\ \\mathrm{cm}$ (b) $x=-2\\cos(\\pi t/2)\\ \\mathrm{m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.11, Fig. 13.20 (described in text)",
+    "tags": [
+      "reference circle"
+    ]
+  },
+  {
+    "id": "phy-oscillations-022",
+    "chapter": "Oscillations",
+    "topic": "Reference Circle",
+    "level": "Hard",
+    "prompt": "For each SHM ($x$ in cm, $t$ in s), give radius, angular speed and initial angle of the reference circle (anticlockwise): (a) $x=-2\\sin(3t+\\pi/3)$ (b) $x=\\cos(\\pi/6-t)$ (c) $x=3\\sin(2\\pi t+\\pi/4)$ (d) $x=2\\cos\\pi t$.",
+    "steps": [
+      "Write each as $x=A\\cos(\\omega t+\\phi)$; radius $=A$, angular speed $=\\omega$, initial angle $=\\phi$ || (a) $x=2\\cos(3t+5\\pi/6)$: radius $2\\ \\mathrm{cm}$, $3\\ \\mathrm{rad\\,s^{-1}}$, $5\\pi/6$ || (b) $x=\\cos(t-\\pi/6)$: radius $1\\ \\mathrm{cm}$, $1\\ \\mathrm{rad\\,s^{-1}}$, $-\\pi/6$ || (c) $x=3\\cos(2\\pi t-\\pi/4)$: radius $3\\ \\mathrm{cm}$, $2\\pi\\ \\mathrm{rad\\,s^{-1}}$, $-\\pi/4$ || (d) radius $2\\ \\mathrm{cm}$, $\\pi\\ \\mathrm{rad\\,s^{-1}}$, angle $0$"
+    ],
+    "answer": "(a) $2\\ \\mathrm{cm},3\\ \\mathrm{rad\\,s^{-1}},5\\pi/6$ (b) $1\\ \\mathrm{cm},1\\ \\mathrm{rad\\,s^{-1}},-\\pi/6$ (c) $3\\ \\mathrm{cm},2\\pi\\ \\mathrm{rad\\,s^{-1}},-\\pi/4$ (d) $2\\ \\mathrm{cm},\\pi\\ \\mathrm{rad\\,s^{-1}},0$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.12",
+    "tags": [
+      "reference circle",
+      "phase"
+    ]
+  },
+  {
+    "id": "phy-oscillations-023",
+    "chapter": "Oscillations",
+    "topic": "Spring Both Ends",
+    "level": "Hard",
+    "prompt": "(a) A spring of constant $k$ is clamped at one end, mass $m$ at the other; force $F$ applied at free end stretches it. (b) Same spring has mass $m$ at each end and each end is pulled by force $F$. Find maximum extension and period of oscillation after release in each case.",
+    "steps": [
+      "Tension in spring is $F$ in both cases (wall pulls with $F$ in (a)), so extension $=F/k$ in both || (a) $T=2\\pi\\sqrt{m/k}$ || (b) Centre of spring stays fixed; each mass oscillates on half-spring of constant $2k$ || (b) $T=2\\pi\\sqrt{m/(2k)}$"
+    ],
+    "answer": "Extension $F/k$ both; (a) $T=2\\pi\\sqrt{m/k}$ (b) $T=2\\pi\\sqrt{m/(2k)}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.13",
+    "tags": [
+      "spring",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-oscillations-024",
+    "chapter": "Oscillations",
+    "topic": "SHM Numerical",
+    "level": "Medium",
+    "prompt": "The piston in a locomotive cylinder has stroke (twice the amplitude) $1.0\\ \\mathrm{m}$. If piston moves with SHM of angular frequency $200\\ \\mathrm{rad\\,min^{-1}}$, what is its maximum speed?",
+    "steps": [
+      "Amplitude $A=$ stroke$/2=0.50\\ \\mathrm{m}$ || $v_{\\max}=\\omega A=200\\times0.50=100\\ \\mathrm{m\\,min^{-1}}$ || $=100/60\\approx1.7\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": "$v_{\\max}=100\\ \\mathrm{m\\,min^{-1}}\\approx1.7\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.14",
+    "tags": [
+      "numerical"
+    ]
+  },
+  {
+    "id": "phy-oscillations-025",
+    "chapter": "Oscillations",
+    "topic": "Simple Pendulum",
+    "level": "Medium",
+    "prompt": "Acceleration due to gravity on Moon is $1.7\\ \\mathrm{m\\,s^{-2}}$. A pendulum on Earth has period $3.5\\ \\mathrm{s}$. What is its period on Moon?",
+    "steps": [
+      "$T=2\\pi\\sqrt{l/g}$, so $T\\propto1/\\sqrt{g}$ for same length || $T_{Moon}=T_{Earth}\\sqrt{g_{Earth}/g_{Moon}}=3.5\\sqrt{9.8/1.7}$ || $\\approx3.5\\times2.40=8.4\\ \\mathrm{s}$"
+    ],
+    "answer": "$T_{Moon}\\approx8.4\\ \\mathrm{s}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.15",
+    "tags": [
+      "pendulum",
+      "numerical"
+    ]
+  },
+  {
+    "id": "phy-oscillations-026",
+    "chapter": "Oscillations",
+    "topic": "Pendulum in Accelerating Frame",
+    "level": "Hard",
+    "prompt": "A simple pendulum of length $l$, bob mass $M$, is suspended in a car moving on a circular track of radius $R$ with uniform speed $v$. If pendulum makes small oscillations in radial direction about equilibrium, what is its time period?",
+    "steps": [
+      "In car frame, bob experiences gravity $g$ downward and centrifugal acceleration $v^2/R$ horizontally outward || Effective gravity $g_{eff}=\\sqrt{g^2+(v^2/R)^2}=\\sqrt{g^2+v^4/R^2}$ || Pendulum oscillates about direction of $g_{eff}$ as ordinary pendulum with $g_{eff}$ replacing $g$ || $T=2\\pi\\sqrt{l/g_{eff}}=2\\pi\\sqrt{\\dfrac{l}{\\sqrt{g^2+v^4/R^2}}}$, independent of $M$"
+    ],
+    "answer": "$T=2\\pi\\sqrt{l/\\sqrt{g^2+v^4/R^2}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.16",
+    "tags": [
+      "pendulum",
+      "effective gravity",
+      "UT-2 important"
+    ]
+  },
+  {
+    "id": "phy-oscillations-027",
+    "chapter": "Oscillations",
+    "topic": "Floating Body SHM",
+    "level": "Hard",
+    "prompt": "A cylindrical cork of density $\\rho$, base area $A$, height $h$ floats in liquid of density $\\rho_l$. Cork is depressed slightly and released. Show it oscillates simple harmonically with period $T=2\\pi\\sqrt{h\\rho/(\\rho_l g)}$, ignoring viscosity.",
+    "steps": [
+      "Mass of cork $m=Ah\\rho$; in equilibrium weight balances upthrust || Depress by extra $x$: extra displaced volume $Ax$, extra upthrust $Ax\\rho_l g$ upward || Net force $F=-(A\\rho_l g)x$, form $F=-kx$ with $k=A\\rho_l g$, so SHM || $T=2\\pi\\sqrt{m/k}=2\\pi\\sqrt{Ah\\rho/(A\\rho_l g)}=2\\pi\\sqrt{h\\rho/(\\rho_l g)}$"
+    ],
+    "answer": "SHM with $T=2\\pi\\sqrt{h\\rho/(\\rho_l g)}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.17",
+    "tags": [
+      "buoyancy",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-oscillations-028",
+    "chapter": "Oscillations",
+    "topic": "U-Tube SHM",
+    "level": "Hard",
+    "prompt": "One end of a U-tube containing mercury is connected to a suction pump, other to atmosphere; small pressure difference maintains unequal levels. Show that when pump is removed, mercury column executes SHM, and find its period in terms of total length $L$ of mercury column.",
+    "steps": [
+      "Let cross-section $A$, density $\\rho$, one level rises $y$ and other falls $y$; height difference $=2y$ || Restoring force $=$ weight of excess column $=-(2yA\\rho g)$, proportional to $-y$: SHM || Mass of column $m=LA\\rho$, so $a=F/m=-(2g/L)y$ || $\\omega^2=2g/L$, hence $T=2\\pi\\sqrt{L/(2g)}$, independent of density"
+    ],
+    "answer": "SHM with $T=2\\pi\\sqrt{L/(2g)}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 13.18",
+    "tags": [
+      "U-tube",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-oscillations-029",
+    "chapter": "Oscillations",
+    "topic": "Perpendicular SHMs",
+    "level": "Medium",
+    "prompt": "A particle is acted on simultaneously by mutually perpendicular SHMs $x=a\\cos\\omega t$ and $y=a\\sin\\omega t$. Find trajectory of the particle.",
+    "steps": [
+      "Square and add: $x^2+y^2=a^2\\cos^2\\omega t+a^2\\sin^2\\omega t=a^2$ || Distance from origin is constant $a$ || Trajectory is a circle of radius $a$"
+    ],
+    "answer": "Circle of radius $a$: $x^2+y^2=a^2$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I 14.5",
+    "tags": [
+      "trajectory"
+    ]
+  },
+  {
+    "id": "phy-oscillations-030",
+    "chapter": "Oscillations",
+    "topic": "Identifying SHM",
+    "level": "Medium",
+    "prompt": "Displacement varies as $y=a\\sin\\omega t+b\\cos\\omega t$. Show motion is SHM and find its amplitude.",
+    "steps": [
+      "Write $y=R\\sin(\\omega t+\\phi)=R\\sin\\omega t\\cos\\phi+R\\cos\\omega t\\sin\\phi$ || Match coefficients: $R\\cos\\phi=a$, $R\\sin\\phi=b$ || $R=\\sqrt{a^2+b^2}$, single sinusoid of angular frequency $\\omega$, hence SHM"
+    ],
+    "answer": "SHM with amplitude $\\sqrt{a^2+b^2}$, period $2\\pi/\\omega$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I 14.6",
+    "tags": [
+      "identifying SHM"
+    ]
+  },
+  {
+    "id": "phy-oscillations-031",
+    "chapter": "Oscillations",
+    "topic": "Identifying SHM",
+    "level": "Medium",
+    "prompt": "Equation of motion of a particle is $x=a\\cos^2(\\alpha t)$. Is motion periodic, oscillatory, both or neither? Give period.",
+    "steps": [
+      "$\\cos^2(\\alpha t)=\\tfrac12(1+\\cos2\\alpha t)$, so $x=\\tfrac{a}{2}+\\tfrac{a}{2}\\cos2\\alpha t$ || Oscillates about $x=a/2$ between $0$ and $a$ with angular frequency $2\\alpha$ || Periodic and oscillatory, $T=2\\pi/(2\\alpha)=\\pi/\\alpha$"
+    ],
+    "answer": "Periodic and oscillatory, $T=\\pi/\\alpha$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I 14.9",
+    "tags": [
+      "identifying SHM"
+    ]
+  },
+  {
+    "id": "phy-oscillations-032",
+    "chapter": "Oscillations",
+    "topic": "SHM Numerical",
+    "level": "Medium",
+    "prompt": "A particle executing SHM has maximum speed $30\\ \\mathrm{cm\\,s^{-1}}$ and maximum acceleration $60\\ \\mathrm{cm\\,s^{-2}}$. Find period of oscillation.",
+    "steps": [
+      "$v_{\\max}=\\omega A=30$ and $a_{\\max}=\\omega^2A=60$ (cm units) || Divide: $\\omega=a_{\\max}/v_{\\max}=60/30=2\\ \\mathrm{rad\\,s^{-1}}$ || $T=2\\pi/\\omega=\\pi\\ \\mathrm{s}$"
+    ],
+    "answer": "$T=\\pi\\ \\mathrm{s}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I 14.10",
+    "tags": [
+      "numerical"
+    ]
+  },
+  {
+    "id": "phy-oscillations-033",
+    "chapter": "Oscillations",
+    "topic": "Spring Combinations",
+    "level": "Hard",
+    "prompt": "When mass $m$ is connected individually to springs $S_1$ and $S_2$, oscillation frequencies are $\\nu_1$ and $\\nu_2$. If same mass is attached to the two springs in series, what is oscillation frequency?",
+    "steps": [
+      "$\\nu_1=\\dfrac{1}{2\\pi}\\sqrt{k_1/m}$, $\\nu_2=\\dfrac{1}{2\\pi}\\sqrt{k_2/m}$ || Series: $\\dfrac{1}{k_{eq}}=\\dfrac{1}{k_1}+\\dfrac{1}{k_2}$ || $\\dfrac{1}{\\nu^2}=\\dfrac{1}{\\nu_1^2}+\\dfrac{1}{\\nu_2^2}$, so $\\nu=\\dfrac{\\nu_1\\nu_2}{\\sqrt{\\nu_1^2+\\nu_2^2}}$"
+    ],
+    "answer": "$\\nu=\\nu_1\\nu_2/\\sqrt{\\nu_1^2+\\nu_2^2}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ I 14.11 (springs in series, Fig. 14.3 described)",
+    "tags": [
+      "spring combination"
+    ]
+  },
+  {
+    "id": "phy-oscillations-034",
+    "chapter": "Oscillations",
+    "topic": "Pulley Spring System",
+    "level": "Hard",
+    "prompt": "A mass $M$ hangs from a movable pulley; a spring of constant $k$ is attached so that when mass moves down by $y$, spring stretches by $2y$ (spring end fixed, pulley supported by spring on both sides). Find period of small oscillations.",
+    "steps": [
+      "Displacement $y$ gives spring extension $2y$, tension $T_s=k(2y)=2ky$ || Two upward tension forces act on pulley-mass system: restoring force $F=-2T_s=-4ky$ || $a=-(4k/M)y$, so $\\omega^2=4k/M$ || $T=2\\pi\\sqrt{M/(4k)}=\\pi\\sqrt{M/k}$"
+    ],
+    "answer": "$T=2\\pi\\sqrt{M/(4k)}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer 14.29, Fig. 14.10 (described in text)",
+    "tags": [
+      "spring",
+      "pulley"
+    ]
+  },
+  {
+    "id": "phy-oscillations-035",
+    "chapter": "Oscillations",
+    "topic": "Energy in SHM",
+    "level": "Medium",
+    "prompt": "Find displacement of a simple harmonic oscillator at which its potential energy is half of maximum (total) energy of oscillator.",
+    "steps": [
+      "$U=\\tfrac12kx^2$, total $E=\\tfrac12kA^2$ || Set $U=E/2$: $\\tfrac12kx^2=\\tfrac12\\cdot\\tfrac12kA^2$ || $x^2=A^2/2$, so $x=\\pm A/\\sqrt{2}$; kinetic energy also equals potential energy there"
+    ],
+    "answer": "$x=\\pm A/\\sqrt{2}\\approx\\pm0.707A$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer 14.31",
+    "tags": [
+      "energy"
+    ]
+  },
+  {
+    "id": "phy-oscillations-036",
+    "chapter": "Oscillations",
+    "topic": "Potential Field SHM",
+    "level": "Hard",
+    "prompt": "A body of mass $m$ is in potential field $U(x)=U_0(1-\\cos\\alpha x)$, $U_0,\\alpha$ constants. Find period of small oscillations about equilibrium.",
+    "steps": [
+      "Force $F=-dU/dx=-U_0\\alpha\\sin\\alpha x$ || For small $x$, $\\sin\\alpha x\\approx\\alpha x$, so $F\\approx-U_0\\alpha^2x$ || Form $F=-kx$ with $k=U_0\\alpha^2$: SHM || $T=2\\pi\\sqrt{m/k}=\\dfrac{2\\pi}{\\alpha}\\sqrt{\\dfrac{m}{U_0}}$"
+    ],
+    "answer": "$T=\\dfrac{2\\pi}{\\alpha}\\sqrt{m/U_0}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer 14.32",
+    "tags": [
+      "potential energy",
+      "small oscillations"
+    ]
+  },
+  {
+    "id": "phy-oscillations-037",
+    "chapter": "Oscillations",
+    "topic": "Phase Difference",
+    "level": "Hard",
+    "prompt": "Two identical pendulums oscillate with equal amplitude independently. When one is at extreme position making $2^{\\circ}$ to right with vertical, other makes $1^{\\circ}$ to left of vertical. What is phase difference between pendulums?",
+    "steps": [
+      "Amplitude $\\theta_0=2^{\\circ}$; write $\\theta_1=\\theta_0\\sin(\\omega t+\\delta_1)$, $\\theta_2=\\theta_0\\sin(\\omega t+\\delta_2)$ || First at right extreme: $\\sin(\\omega t+\\delta_1)=1$, phase $=90^{\\circ}$ || Second at $-1^{\\circ}=-\\theta_0/2$: $\\sin(\\omega t+\\delta_2)=-1/2$, phase $=-30^{\\circ}$ (or $210^{\\circ}$) || Difference $=120^{\\circ}=2\\pi/3\\ \\mathrm{rad}$ either way"
+    ],
+    "answer": "Phase difference $120^{\\circ}$ ($2\\pi/3\\ \\mathrm{rad}$)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer 14.34",
+    "tags": [
+      "phase",
+      "pendulum"
+    ]
+  },
+  {
+    "id": "phy-oscillations-038",
+    "chapter": "Oscillations",
+    "topic": "Weighing Machine in SHM",
+    "level": "Hard",
+    "prompt": "A person of mass $50\\ \\mathrm{kg}$ stands on a massless platform oscillating up and down harmonically with frequency $2\\ \\mathrm{s^{-1}}$ and amplitude $5\\ \\mathrm{cm}$. A weighing machine on platform gives person's weight. (a) Does reading change? (b) Find maximum and minimum readings and positions. Take $g=9.8\\ \\mathrm{m\\,s^{-2}}$.",
+    "steps": [
+      "$\\omega=2\\pi\\nu=4\\pi\\ \\mathrm{rad\\,s^{-1}}$; platform acceleration amplitude $a_{\\max}=\\omega^2A=(4\\pi)^2(0.05)\\approx7.90\\ \\mathrm{m\\,s^{-2}}$ || Normal reaction $N=m(g\\pm a)$ varies during oscillation, so reading changes || Maximum at lowest position (acceleration upward): $N_{\\max}=50(9.8+7.90)\\approx885\\ \\mathrm{N}$ || Minimum at highest position: $N_{\\min}=50(9.8-7.90)\\approx95\\ \\mathrm{N}$"
+    ],
+    "answer": "Yes; $N_{\\max}\\approx885\\ \\mathrm{N}$ at bottom, $N_{\\min}\\approx95\\ \\mathrm{N}$ at top",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 14.35",
+    "tags": [
+      "apparent weight",
+      "numerical"
+    ]
+  },
+  {
+    "id": "phy-oscillations-039",
+    "chapter": "Oscillations",
+    "topic": "Vertical Spring Release",
+    "level": "Hard",
+    "prompt": "A body of mass $m$ attached to massless spring suspended vertically is held so spring is neither stretched nor compressed, then released. Lowest position attained is $4\\ \\mathrm{cm}$ below release point. (a) Amplitude? (b) Frequency of oscillation? Take $g=9.8\\ \\mathrm{m\\,s^{-2}}$.",
+    "steps": [
+      "Equilibrium stretch $x_0=mg/k$; released from unstretched position, oscillation is symmetric about equilibrium || Lowest point is $2x_0$ below release, so $2x_0=4\\ \\mathrm{cm}$, amplitude $=x_0=2\\ \\mathrm{cm}$ || $\\omega=\\sqrt{k/m}=\\sqrt{g/x_0}=\\sqrt{9.8/0.02}\\approx22.1\\ \\mathrm{rad\\,s^{-1}}$ || $\\nu=\\omega/2\\pi\\approx3.52\\ \\mathrm{Hz}$"
+    ],
+    "answer": "(a) $2\\ \\mathrm{cm}$ (b) $\\nu\\approx3.52\\ \\mathrm{Hz}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 14.36",
+    "tags": [
+      "vertical spring",
+      "numerical"
+    ]
+  },
+  {
+    "id": "phy-oscillations-040",
+    "chapter": "Oscillations",
+    "topic": "V-Tube SHM",
+    "level": "Hard",
+    "prompt": "A V-tube containing mercury has arms inclined at $45^{\\circ}$ to horizontal. Small pressure difference creates unequal levels; when released, will mercury execute SHM? Find period in terms of total length $L$ of mercury column, neglecting viscosity.",
+    "steps": [
+      "Displace column by $x$ along tube: one side rises $x\\sin45^{\\circ}$, other falls same; height difference $=2x\\sin45^{\\circ}$ || Restoring force along tube proportional to $-x$: SHM, like U-tube with effective gravity $g\\sin45^{\\circ}$ along arms || $\\omega^2=\\dfrac{2g\\sin45^{\\circ}}{L}=\\dfrac{\\sqrt{2}g}{L}$ || $T=2\\pi\\sqrt{\\dfrac{L}{\\sqrt{2}g}}$"
+    ],
+    "answer": "SHM with $T=2\\pi\\sqrt{L/(\\sqrt{2}g)}$ ($L$ = total column length)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 14.38",
+    "tags": [
+      "U-tube",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-oscillations-041",
+    "chapter": "Oscillations",
+    "topic": "Tunnel Through Earth",
+    "level": "Hard",
+    "prompt": "A tunnel is dug through centre of Earth (radius $R$). Show that a body of mass $m$ dropped from rest at one end executes SHM, and find period. Take $g$ at surface, uniform density.",
+    "steps": [
+      "At distance $y$ from centre, gravity inside Earth is $g'=(g/R)y$, directed towards centre || Force $F=-m(g/R)y$, proportional to $-y$: SHM || $\\omega^2=g/R$, so $T=2\\pi\\sqrt{R/g}$ || Numerically $\\approx84.6\\ \\mathrm{min}$ for Earth"
+    ],
+    "answer": "SHM with $T=2\\pi\\sqrt{R/g}\\approx84.6\\ \\mathrm{min}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 14.39",
+    "tags": [
+      "gravitation",
+      "SHM"
+    ]
+  },
+  {
+    "id": "phy-oscillations-042",
+    "chapter": "Oscillations",
+    "topic": "Pendulum String Snaps",
+    "level": "Hard",
+    "prompt": "A simple pendulum of period $1\\ \\mathrm{s}$ and length $l$ hangs so bob at mean position is height $H$ above point $A$ on ground. Amplitude is $\\theta_0$ (small). String snaps when $\\theta=\\theta_0/2$ while bob moves towards mean position. Find time to hit ground and distance from $A$ where it lands.",
+    "steps": [
+      "Take $t=0$ at extreme: $\\theta=\\theta_0\\cos2\\pi t$ since $T=1\\ \\mathrm{s}$, $\\omega=2\\pi$ || $\\theta=\\theta_0/2$ when $\\cos2\\pi t_1=1/2$, $t_1=1/6\\ \\mathrm{s}$; angular speed $|\\dot\\theta|=2\\pi\\theta_0\\sin(\\pi/3)=\\sqrt{3}\\pi\\theta_0$, bob speed $u=\\sqrt{3}\\pi\\theta_0l$, nearly horizontal for small $\\theta_0$ || Falls height $\\approx H$ from rest vertically: $t=\\sqrt{2H/g}$ || At snap, horizontal distance from $A$ vertical is $l\\sin(\\theta_0/2)\\approx l\\theta_0/2$; during fall moves towards it by $ut=\\pi\\theta_0l\\sqrt{6H/g}$ || Landing distance from $A$, on snap side: $X=l\\theta_0\\left(\\tfrac12-\\pi\\sqrt{6H/g}\\right)$ (negative sign means it lands past $A$)"
+    ],
+    "answer": "$t=\\sqrt{2H/g}$; $X=l\\theta_0\\left(1/2-\\pi\\sqrt{6H/g}\\right)$ from $A$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 14.40, Fig. 14.11 (described in text)",
+    "tags": [
+      "pendulum",
+      "projectile"
+    ]
+  }
+]

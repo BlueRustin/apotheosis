@@ -1,0 +1,872 @@
+[
+  {
+    "id": "chem-organic-chemistry-basic-principles-001",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "IUPAC nomenclature of unsaturated hydrocarbons",
+    "level": "Medium",
+    "prompt": "Give IUPAC names of (a) $CH_2=CH-CH=CH_2$, (b) $CH_3-CH_2-CH=CH-CH_3$ and (c) $CH_3-C\\equiv C-CH_2-CH_2-CH_3$, numbering each chain so the multiple bond(s) get the lowest locants.",
+    "steps": [
+      "Count the longest chain first: (a) four carbons with double bonds starting at C-1 and C-3.||buta-1,3-diene",
+      "(b) Five carbons; numbering from the right puts the double bond at C-2 instead of C-3.||pent-2-ene",
+      "(c) Six carbons; numbering from the left puts the triple bond at C-2 instead of C-4.||hex-2-yne"
+    ],
+    "answer": "buta-1,3-diene; pent-2-ene; hex-2-yne.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 4",
+    "tags": [
+      "Locants",
+      "Diene",
+      "Alkyne"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-002",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Branched alkanes: longest chain",
+    "level": "Medium",
+    "prompt": "Name (a) $CH_3CH_2-C(CH_3)_2-CH_2CH_3$ and (b) $CH_3CH_2CH_2-CH(CH_3)_2$. In (b), explain why the parent chain is not four carbons long.",
+    "steps": [
+      "(a) The longest chain has five carbons and two methyl groups on C-3.||3,3-dimethylpentane",
+      "(b) A chain can run through one methyl of the $-CH(CH_3)_2$ end, giving five carbons in all, with the remaining methyl on C-2.||2-methylpentane"
+    ],
+    "answer": "3,3-dimethylpentane; 2-methylpentane.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 6, homework 1-2",
+    "tags": [
+      "Longest chain",
+      "Homework"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-003",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Functional-group nomenclature",
+    "level": "Medium",
+    "prompt": "Give IUPAC names of (a) $CH_3CH_2COCH_2CH_3$, (b) $CH_3CH_2CCl_2CH_3$, (c) $CH_3CH_2CH_2CH_2CH(OH)CH_3$ and (d) $CH_3-CHBr-CHF-CH_2-CH_3$.",
+    "steps": [
+      "(a) Five-carbon chain, ketone carbon in the middle: pentan-3-one. (b) Four-carbon chain with both Cl on C-2: 2,2-dichlorobutane.",
+      "(c) Number from the end nearer $-OH$ so it gets C-2, not C-5: hexan-2-ol.",
+      "(d) Both numbering directions give locants 2 and 3; bromo is cited before fluoro alphabetically, so Br gets the lower locant.||2-bromo-3-fluoropentane"
+    ],
+    "answer": "pentan-3-one; 2,2-dichlorobutane; hexan-2-ol; 2-bromo-3-fluoropentane.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 8, examples 2, 3, 5, 6",
+    "tags": [
+      "Suffix",
+      "Alphabetical order",
+      "Locants"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-004",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Amine nomenclature",
+    "level": "Medium",
+    "prompt": "Name $(CH_3)_2N-CH_2CH_3$ as a substituted amine, choosing the longest carbon chain attached to nitrogen as the parent. Why is 'N-ethyl-N-methylmethanamine' not the preferred name?",
+    "steps": [
+      "The longest alkyl group on nitrogen is ethyl, so the parent is ethanamine and the two methyl groups on nitrogen are cited with locant $N,N$.||$N,N$-dimethylethanamine",
+      "Choosing a methyl group as parent (methanamine) uses a shorter parent chain, so it is not preferred even though it describes the same compound."
+    ],
+    "answer": "N,N-dimethylethanamine.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 17, tertiary amines example 1",
+    "tags": [
+      "Amines",
+      "Parent chain"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-005",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Polyfunctional compounds: priority order",
+    "level": "Hard",
+    "prompt": "Name (a) $CH_3CH_2-CH(OH)-COOH$ and (b) $N\\equiv C-CH_2-C(Cl)(NO_2)-CH_2-COOH$, applying the priority order $-COOH > -CN > -OH$ and citing lower-priority groups as prefixes.",
+    "steps": [
+      "(a) $-COOH$ is the principal group and its carbon is C-1; $-OH$ becomes hydroxy on C-2.||2-hydroxybutanoic acid",
+      "(b) $-COOH$ carbon is C-1, so the chain runs $-COOH$ (C-1), $CH_2$ (C-2), $C(Cl)(NO_2)$ (C-3), $CH_2$ (C-4), nitrile carbon (C-5): a pentanoic acid.",
+      "The nitrile is cited as cyano at C-5, and chloro and nitro are both on C-3, cited alphabetically.||3-chloro-5-cyano-3-nitropentanoic acid"
+    ],
+    "answer": "2-hydroxybutanoic acid; 3-chloro-5-cyano-3-nitropentanoic acid.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 20, examples 1 and 3",
+    "tags": [
+      "Priority order",
+      "Polyfunctional"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-006",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Structural isomerism: chain, position, functional, metamerism",
+    "level": "Hard",
+    "prompt": "Classify each pair as chain, position, functional-group or metameric isomers, verifying the molecular formula in each case: (a) $CH_3CH_2CH_2CH_3$ and $CH_3-CH(CH_3)-CH_3$; (b) $CH_3CH_2CH_2OH$ and $CH_3-CH(OH)-CH_3$; (c) $CH_3CH_2COOCH_3$ and $CH_3CH_2CH_2COOH$; (d) $CH_3CH_2CH_2-O-CH_3$ and $CH_3CH_2-O-CH_2CH_3$.",
+    "steps": [
+      "(a) Both $C_4H_{10}$; straight chain versus branched chain, so chain isomers.",
+      "(b) Both $C_3H_8O$ with the same $-OH$ group at different carbons, so position isomers.",
+      "(c) Both $C_4H_8O_2$, but one is an ester and the other a carboxylic acid, so functional-group isomers.",
+      "(d) Both $C_4H_{10}O$ ethers, but the alkyl groups on either side of oxygen are propyl/methyl versus ethyl/ethyl, so metamers."
+    ],
+    "answer": "(a) chain, (b) position, (c) functional-group, (d) metameric isomers.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp. 21-23",
+    "tags": [
+      "Isomerism",
+      "Metamerism"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-007",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Resonance effect and directing influence",
+    "level": "Hard",
+    "prompt": "Aniline, phenol and chlorobenzene direct an incoming electrophile to the ortho and para positions, whereas benzaldehyde and benzoic acid direct it to the meta position. Explain this using resonance structures, stating where the charge appears in each case.",
+    "steps": [
+      "$-NH_2$, $-OH$ and $-Cl$ donate a lone pair into the ring (+R effect); the resonance forms place negative charge at the ortho and para carbons, making those positions electron-rich and attractive to an electrophile.",
+      "$-CHO$ and $-COOH$ withdraw ring electrons (-R effect); the resonance forms place positive charge at the ortho and para carbons, so those positions are deactivated and attack occurs at the meta position instead.",
+      "Chlorobenzene is deactivated overall by the -I effect of Cl, but its +R donation still controls the orientation, giving ortho/para substitution."
+    ],
+    "answer": "+R groups put negative charge at ortho/para positions (ortho/para directors); -R groups put positive charge there, leaving meta attack.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp. 26-27",
+    "tags": [
+      "Resonance",
+      "Directing effect"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-008",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Homolytic and heterolytic bond cleavage",
+    "level": "Medium",
+    "prompt": "Classify each cleavage as homolysis or heterolysis and name the reactive intermediate(s): (a) $Cl-Cl \\to 2Cl^{\\bullet}$; (b) $H-Cl \\to H^{\\bullet}+Cl^{\\bullet}$; (c) $H-Cl \\to H^+ + Cl^-$; (d) $CH_3-Cl \\to CH_3^+ + Cl^-$.",
+    "steps": [
+      "In homolysis each atom takes one electron of the shared pair (fish-hook arrows), giving free radicals: (a) and (b) are homolysis.",
+      "In heterolysis one atom takes both electrons (full curved arrow), giving ions: (c) is heterolysis to $H^+$ and $Cl^-$.",
+      "(d) is heterolysis in which the more electronegative Cl takes the pair, giving a carbocation, $CH_3^+$, and $Cl^-$."
+    ],
+    "answer": "(a), (b) homolysis, free radicals; (c), (d) heterolysis, ions; (d) gives a carbocation.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p. 28",
+    "tags": [
+      "Bond fission",
+      "Free radicals",
+      "Carbocation"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-009",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Carbocation stability and hyperconjugation",
+    "level": "Medium",
+    "prompt": "Arrange $CH_3CH_2^+$, $(CH_3)_2CH^+$ and $(CH_3)_3C^+$ in increasing order of stability and explain the order by counting alpha-hydrogens.",
+    "steps": [
+      "The alpha-hydrogens (on carbons next to $C^+$) number 3, 6 and 9 respectively; each alpha $C-H$ sigma bond can delocalise into the empty p orbital of $C^+$ (hyperconjugation, no-bond resonance).",
+      "More alkyl groups also donate by the +I effect, dispersing the positive charge further in the tertiary cation.",
+      "Hence stability increases primary < secondary < tertiary.||$CH_3CH_2^+ < (CH_3)_2CH^+ < (CH_3)_3C^+$"
+    ],
+    "answer": "CH3CH2+ < (CH3)2CH+ < (CH3)3C+ (primary < secondary < tertiary).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp. 29 and 34",
+    "tags": [
+      "Carbocation stability",
+      "Hyperconjugation"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-010",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Electromeric effect",
+    "level": "Medium",
+    "prompt": "A $C=C$ bond is attacked first by $CN^-$ and then, in a separate reaction, by $NO_2^+$. State whether each shows the +E or -E electromeric effect and where the pi electron pair goes in each case.",
+    "steps": [
+      "The electromeric effect is the temporary, complete transfer of a pi pair on the demand of an attacking reagent; it disappears when the reagent is removed.",
+      "With $CN^-$ the pi pair moves to the carbon to which $CN^-$ does not attach, leaving a carbanion there: this is the -E effect.",
+      "With $NO_2^+$ the pi pair moves towards the carbon where $NO_2^+$ attaches (forming the new bond), leaving positive charge on the other carbon: this is the +E effect."
+    ],
+    "answer": "CN- attack: -E effect; NO2+ attack: +E effect.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp. 32-33",
+    "tags": [
+      "Electromeric effect"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-011",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Sigma and pi bonds",
+    "level": "Medium",
+    "prompt": "How many sigma and pi bonds are present in (a) $HC\\equiv C-CH=CH-CH_3$ and (b) $CH_2=C=CH-CH_3$?",
+    "steps": [
+      "Every atom-to-atom connection contributes one sigma bond; a double bond adds one pi bond and a triple bond adds two.",
+      "(a) Sigma: 4 $C-C$ + 6 $C-H$ = 10; pi: 2 from $C\\equiv C$ + 1 from $C=C$ = 3.",
+      "(b) Sigma: 3 $C-C$ + 6 $C-H$ = 9; pi: 1 + 1 from the two cumulated double bonds = 2."
+    ],
+    "answer": "(a) 10 sigma, 3 pi; (b) 9 sigma, 2 pi.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 8.1 (in-text)",
+    "tags": [
+      "Sigma pi counting"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-012",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Incorrect IUPAC names",
+    "level": "Medium",
+    "prompt": "Two branched alkanes were wrongly named (a) 3,4,7-trimethyloctane and (b) 5-ethyl-3-methylheptane. Give the correct name in each case and the rule that was broken.",
+    "steps": [
+      "(a) Numbering the octane chain from the other end gives methyl locants 2,5,6, which is lower than 3,4,7 at the first point of difference.||2,5,6-trimethyloctane",
+      "(b) Both directions give the locant set 3,5; when locant sets tie, the substituent cited first alphabetically (ethyl before methyl) gets the lower locant.||3-ethyl-5-methylheptane"
+    ],
+    "answer": "(a) 2,5,6-trimethyloctane; (b) 3-ethyl-5-methylheptane.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 8.7 (in-text)",
+    "tags": [
+      "Lowest locants",
+      "Alphabetical tie-break"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-013",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "IUPAC names with principal groups and multiple bonds",
+    "level": "Hard",
+    "prompt": "Give IUPAC names of (a) $CH_3CH_2-CH(OH)-CH_2-CH_2-CH(CH_3)-CH_2-CH_3$, (b) $CH_3-CO-CH_2-CO-CH_2-CH_3$, (c) $HOOC-CH_2-CH_2-CH_2-CO-CH_3$ and (d) $CH_2=CH-CH=CH-C\\equiv CH$.",
+    "steps": [
+      "(a) Eight-carbon chain containing $-OH$; number so $-OH$ gets C-3 and the methyl falls on C-6.||6-methyloctan-3-ol",
+      "(b) Six-carbon chain with ketone groups at C-2 and C-4.||hexane-2,4-dione",
+      "(c) $-COOH$ outranks the ketone, so the ketone is cited as oxo; $-COOH$ carbon is C-1 and the oxo group is on C-5.||5-oxohexanoic acid",
+      "(d) Six-carbon chain with double bonds at C-1 and C-3 and a triple bond at C-5; numbering gives the multiple bonds the lowest locants.||hexa-1,3-dien-5-yne"
+    ],
+    "answer": "6-methyloctan-3-ol; hexane-2,4-dione; 5-oxohexanoic acid; hexa-1,3-dien-5-yne.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 8.8 (in-text)",
+    "tags": [
+      "Priority order",
+      "Multiple bonds"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-014",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Heterolytic cleavage and intermediates",
+    "level": "Medium",
+    "prompt": "Show the heterolytic cleavage of the marked bond and name the intermediate formed: (a) $CH_3-SCH_3$, (b) $CH_3-CN$, (c) $CH_3-Cu$.",
+    "steps": [
+      "In heterolysis the bonding pair goes to the more electronegative atom; the curved arrow starts at the bond and points to that atom.",
+      "(a) S is more electronegative than C: $CH_3-SCH_3 \\to CH_3^+ + {}^-SCH_3$, a carbocation. (b) The pair goes to the $-CN$ carbon/nitrogen end: $CH_3-CN \\to CH_3^+ + {}^-CN$, again a carbocation.",
+      "(c) Carbon is more electronegative than copper, so carbon keeps the pair: $CH_3-Cu \\to {}^-CH_3 + Cu^+$, a carbanion."
+    ],
+    "answer": "(a) CH3+ carbocation; (b) CH3+ carbocation; (c) CH3- carbanion.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 8.11 (in-text)",
+    "tags": [
+      "Heterolysis",
+      "Carbanion"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-015",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Nucleophiles and electrophiles",
+    "level": "Medium",
+    "prompt": "Categorise $HS^-$, $BF_3$, $C_2H_5O^-$, $(CH_3)_3N$, $Cl^+$, $CH_3\\overset{+}{C}=O$, $H_2N^-$ and $NO_2^+$ as nucleophiles or electrophiles, with justification.",
+    "steps": [
+      "Nucleophiles donate an electron pair: they carry a negative charge or a lone pair. $HS^-$, $C_2H_5O^-$, $H_2N^-$ (anions) and $(CH_3)_3N$ (lone pair on N) are nucleophiles.",
+      "Electrophiles accept an electron pair: they are electron-deficient. $BF_3$ (incomplete octet on B), $Cl^+$, $CH_3\\overset{+}{C}=O$ and $NO_2^+$ are electrophiles."
+    ],
+    "answer": "Nucleophiles: HS-, C2H5O-, (CH3)3N, H2N-. Electrophiles: BF3, Cl+, CH3C+=O, NO2+.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 8.12 (in-text)",
+    "tags": [
+      "Nucleophile",
+      "Electrophile"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-016",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Bond polarity and inductive effect",
+    "level": "Medium",
+    "prompt": "(a) Which bond is more polar in each pair: $H_3C-H$ or $H_3C-Br$; $H_3C-NH_2$ or $H_3C-OH$; $H_3C-O-H$ or $H_3C-S-H$? (b) In $CH_3-CH_2-CH_2Br$, in which $C-C$ bond is the inductive effect of Br least?",
+    "steps": [
+      "(a) Polarity grows with the electronegativity difference: $C-Br$ is more polar than $C-H$; $C-O$ more polar than $C-N$; $O-H$ more polar than $S-H$.",
+      "(b) The -I effect of Br is transmitted through sigma bonds and fades with distance, so it is least in the $C-C$ bond farthest from Br, the bond between the $CH_3$ carbon and the middle $CH_2$ carbon."
+    ],
+    "answer": "(a) C-Br, C-O and O-H are the more polar bonds. (b) The C-C bond farthest from Br.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problems 8.14 and 8.15 (in-text)",
+    "tags": [
+      "Inductive effect",
+      "Polarity"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-017",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Resonance contributors and their stability",
+    "level": "Hard",
+    "prompt": "Write the resonance structures of $CH_2=CH-CHO$ (propenal) and arrange them in decreasing order of stability, giving reasons.",
+    "steps": [
+      "Structure I is the neutral form $CH_2=CH-CH=O$: most covalent bonds, complete octets, no charges, so it contributes most.",
+      "Moving the $C=C$ pi pair to form a $C-C$ bond and the $C=O$ pi pair onto oxygen gives structure II, $\\overset{+}{C}H_2-CH=CH-O^-$: charge-separated, but the negative charge is on electronegative oxygen.",
+      "Moving only the $C=O$ pi pair onto oxygen gives structure III, $CH_2=CH-\\overset{+}{C}H-O^-$, also charge-separated with an electron-deficient carbon and no extra conjugation benefit, so it contributes least.",
+      "More bonds, complete octets, less charge separation and negative charge on the more electronegative atom make a contributor more stable.||I > II > III"
+    ],
+    "answer": "I (neutral) > II (+CH2-CH=CH-O-) > III (CH2=CH-CH+-O-).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 8.17 (in-text)",
+    "tags": [
+      "Resonance",
+      "Contributor stability"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-018",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Hybridisation of carbon",
+    "level": "Medium",
+    "prompt": "What are the hybridisation states of each carbon atom in $CH_2=C=O$, $CH_3CH=CH_2$, $(CH_3)_2CO$, $CH_2=CHCN$ and $C_6H_6$?",
+    "steps": [
+      "Count sigma bonds at each carbon: 4 sigma bonds means $sp^3$, 3 means $sp^2$, 2 means $sp$.",
+      "$CH_2=C=O$: $CH_2$ carbon $sp^2$, central carbon (two double bonds) $sp$. $CH_3CH=CH_2$: $sp^3$, $sp^2$, $sp^2$.",
+      "$(CH_3)_2CO$: both methyl carbons $sp^3$, carbonyl carbon $sp^2$. $CH_2=CHCN$: $sp^2$, $sp^2$, nitrile carbon $sp$. $C_6H_6$: all six carbons $sp^2$."
+    ],
+    "answer": "CH2=C=O: sp2, sp; CH3CH=CH2: sp3, sp2, sp2; (CH3)2CO: sp3, sp2; CH2=CHCN: sp2, sp2, sp; C6H6: all sp2.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.1",
+    "tags": [
+      "Hybridisation"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-019",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Sigma and pi bonds in molecules",
+    "level": "Medium",
+    "prompt": "Indicate the sigma and pi bonds in $C_6H_6$ (benzene), $C_6H_{12}$ (cyclohexane), $CH_2Cl_2$, $CH_2=C=CH_2$, $CH_3NO_2$ and $HCONHCH_3$.",
+    "steps": [
+      "A single bond is one sigma bond; a double bond is one sigma plus one pi bond.",
+      "$C_6H_6$: 6 $C-C$ + 6 $C-H$ = 12 sigma, 3 pi. $C_6H_{12}$: 6 $C-C$ + 12 $C-H$ = 18 sigma, 0 pi. $CH_2Cl_2$: 4 sigma, 0 pi.",
+      "$CH_2=C=CH_2$: 6 sigma, 2 pi. $CH_3NO_2$: 6 sigma (3 $C-H$, 1 $C-N$, 2 $N-O$), 1 pi. $HCONHCH_3$: 8 sigma, 1 pi ($C=O$)."
+    ],
+    "answer": "C6H6: 12 sigma, 3 pi; C6H12: 18 sigma, 0 pi; CH2Cl2: 4 sigma; CH2=C=CH2: 6 sigma, 2 pi; CH3NO2: 6 sigma, 1 pi; HCONHCH3: 8 sigma, 1 pi.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.2",
+    "tags": [
+      "Sigma pi counting"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-020",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "IUPAC names of substituted compounds",
+    "level": "Hard",
+    "prompt": "Give IUPAC names of (a) $C_6H_5CH_2CH_2CH_3$, (b) $CH_3CH_2CH(CH_3)CH_2CN$, (c) $CH_3CH(CH_3)CH_2CH_2CH(CH_3)CH_2CH_3$, (d) $CH_3CH_2C(Cl)(Br)CH_2CH_2CH_2CH_3$ and (f) $Cl_2CHCH_2OH$.",
+    "steps": [
+      "(a) Benzene ring bearing a straight three-carbon chain: propylbenzene.",
+      "(b) The nitrile carbon is C-1 of a five-carbon chain; methyl falls on C-3.||3-methylpentanenitrile",
+      "(c) Longest chain seven carbons; numbering gives methyl locants 2,5 rather than 3,6.||2,5-dimethylheptane",
+      "(d) Seven-carbon chain with Br and Cl both on C-3; bromo is cited before chloro.||3-bromo-3-chloroheptane",
+      "(f) $-OH$ carbon is C-1 and both Cl atoms are on C-2.||2,2-dichloroethan-1-ol"
+    ],
+    "answer": "propylbenzene; 3-methylpentanenitrile; 2,5-dimethylheptane; 3-bromo-3-chloroheptane; 2,2-dichloroethan-1-ol.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.4 (a)-(d), (f)",
+    "tags": [
+      "IUPAC nomenclature"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-021",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Correct IUPAC name selection",
+    "level": "Medium",
+    "prompt": "Which name is correct in each pair, and why? (a) 2,2-dimethylpentane or 2-dimethylpentane; (b) 2,4,7-trimethyloctane or 2,5,7-trimethyloctane; (c) 2-chloro-4-methylpentane or 4-chloro-2-methylpentane; (d) but-3-yn-1-ol or but-4-ol-1-yne.",
+    "steps": [
+      "(a) Two identical methyl groups need two locants, even if the same: 2,2-dimethylpentane.",
+      "(b) Compare locant sets term by term: 2,4,7 beats 2,5,7 at the first difference (4 < 5): 2,4,7-trimethyloctane.",
+      "(c) Both directions give locants 2,4, so chloro, cited first alphabetically, gets the lower locant: 2-chloro-4-methylpentane.",
+      "(d) $-OH$ is the principal group and gets the lowest locant, with suffix -ol after -yne: but-3-yn-1-ol."
+    ],
+    "answer": "2,2-dimethylpentane; 2,4,7-trimethyloctane; 2-chloro-4-methylpentane; but-3-yn-1-ol.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.5",
+    "tags": [
+      "Locants",
+      "Principal group"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-022",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Condensed formulae and functional groups",
+    "level": "Medium",
+    "prompt": "Give condensed structural formulae and identify the functional group(s), if any, in (a) 2,2,4-trimethylpentane, (b) 2-hydroxypropane-1,2,3-tricarboxylic acid and (c) hexanedial.",
+    "steps": [
+      "(a) $(CH_3)_3C-CH_2-CH(CH_3)_2$; an alkane, no functional group.",
+      "(b) $HOOC-CH_2-C(OH)(COOH)-CH_2-COOH$ (citric acid); three carboxylic acid groups and one hydroxyl group on the central carbon.",
+      "(c) $OHC-(CH_2)_4-CHO$; two aldehyde groups, one at each end of the six-carbon chain."
+    ],
+    "answer": "(a) (CH3)3CCH2CH(CH3)2, none; (b) HOOCCH2C(OH)(COOH)CH2COOH, -COOH x3 and -OH; (c) OHC(CH2)4CHO, -CHO x2.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.7",
+    "tags": [
+      "Functional groups",
+      "Condensed formula"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-023",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Identifying functional groups",
+    "level": "Medium",
+    "prompt": "Identify the functional groups in (a) a benzene ring bearing $-CHO$, $-OH$ and $-OCH_3$ groups, (b) $H_2N-C_6H_4-COO-CH_2CH_2-N(C_2H_5)_2$ and (c) $C_6H_5-CH=CH-NO_2$.",
+    "steps": [
+      "(a) Aldehyde ($-CHO$), phenolic hydroxyl ($-OH$ on the ring) and methoxy/ether ($-OCH_3$).",
+      "(b) Primary aromatic amino group ($-NH_2$), ester group ($-COO-$) and tertiary amino group ($-N(C_2H_5)_2$).",
+      "(c) Alkene $C=C$ double bond and nitro group ($-NO_2$); all three compounds also contain a benzene ring."
+    ],
+    "answer": "(a) aldehyde, phenolic -OH, methoxy; (b) -NH2, ester, tertiary amine; (c) C=C and -NO2.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.8",
+    "tags": [
+      "Functional groups"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-024",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Inductive effect and anion stability",
+    "level": "Medium",
+    "prompt": "Which of $O_2NCH_2CH_2O^-$ and $CH_3CH_2O^-$ is expected to be more stable, and why?",
+    "steps": [
+      "The nitro group is strongly electron-withdrawing (-I effect); it pulls electron density through the sigma bonds away from the negatively charged oxygen, dispersing the charge.",
+      "In $CH_3CH_2O^-$ the ethyl group is electron-donating (+I effect), pushing density towards oxygen and concentrating the negative charge.",
+      "Dispersal of charge stabilises an ion, so the nitro compound is more stable.||$O_2NCH_2CH_2O^-$"
+    ],
+    "answer": "O2NCH2CH2O- is more stable, because the -I effect of NO2 disperses the negative charge.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.9",
+    "tags": [
+      "Inductive effect",
+      "Anion stability"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-025",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Alkyl groups as electron donors: hyperconjugation",
+    "level": "Medium",
+    "prompt": "Explain why alkyl groups act as electron donors when attached to a pi system, using propene as an example.",
+    "steps": [
+      "A $C-H$ sigma bond on the carbon next to the pi system (alpha carbon) can overlap with the adjacent p orbitals; its electrons delocalise into the pi system. This is hyperconjugation (no-bond resonance).",
+      "In propene, $H-CH_2-CH=CH_2 \\leftrightarrow H^+\\ \\ CH_2=CH-\\overset{-}{C}H_2$; each of the three alpha $C-H$ bonds can do this, giving three such structures.",
+      "The +I effect of the alkyl group donates in the same direction, so the alkyl group behaves as an electron donor towards the pi system."
+    ],
+    "answer": "Hyperconjugation of alpha C-H sigma bonds into the pi system, helped by the +I effect.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.10",
+    "tags": [
+      "Hyperconjugation"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-026",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Resonance structures of aromatic and conjugated systems",
+    "level": "Hard",
+    "prompt": "For each species, state where the charge appears in the resonance structures and which effect operates: (a) $C_6H_5OH$, (b) $C_6H_5NO_2$, (c) $CH_3CH=CHCHO$, (d) $C_6H_5CHO$, (e) $C_6H_5\\overset{+}{C}H_2$, (f) $CH_3CH=CH\\overset{+}{C}H_2$. Curved arrows must start at an electron pair (pi bond or lone pair); atoms do not move.",
+    "steps": [
+      "(a) Phenol: lone pair on O delocalises into the ring (+R); negative charge appears at the ortho and para carbons.",
+      "(b) Nitrobenzene: ring pi electrons move towards $-NO_2$ (-R); positive charge appears at the ortho and para carbons.",
+      "(c) But-2-enal: the $C=C$ pi pair moves towards the carbonyl carbon and the $C=O$ pi pair onto oxygen, giving $CH_3-\\overset{+}{C}H-CH=CH-O^-$.",
+      "(d) Benzaldehyde: -R effect of $-CHO$ puts positive charge at ortho/para carbons and negative charge on oxygen.",
+      "(e) Benzyl cation: ring pi electrons move towards the $\\overset{+}{C}H_2$ carbon, spreading positive charge over the benzylic, ortho and para carbons.",
+      "(f) But-2-enyl cation: the $C=C$ pi pair moves towards $C^+$, so positive charge is shared between C-1 and C-3: $CH_3CH=CH\\overset{+}{C}H_2 \\leftrightarrow CH_3\\overset{+}{C}H-CH=CH_2$."
+    ],
+    "answer": "(a) - charge at o/p; (b) + charge at o/p; (c) CH3-CH+-CH=CH-O-; (d) + charge at o/p, - on O; (e) + charge at benzylic/o/p; (f) + charge shared between C-1 and C-3.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.11",
+    "tags": [
+      "Resonance",
+      "Curved arrows"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-027",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Classification of organic reactions",
+    "level": "Hard",
+    "prompt": "Classify each reaction as substitution, addition, elimination or rearrangement, stating nucleophilic/electrophilic where relevant: (a) $CH_3CH_2Br + HS^- \\to CH_3CH_2SH + Br^-$; (b) $(CH_3)_2C=CH_2 + HCl \\to (CH_3)_2CCl-CH_3$; (c) $CH_3CH_2Br + HO^- \\to CH_2=CH_2 + H_2O + Br^-$; (d) $(CH_3)_3C-CH_2OH + HBr \\to (CH_3)_2CBr-CH_2CH_3 + H_2O$.",
+    "steps": [
+      "(a) $HS^-$ replaces $Br^-$ on carbon: nucleophilic substitution.",
+      "(b) H and Cl add across the $C=C$ bond and two molecules give one product: electrophilic addition.",
+      "(c) H and Br are removed from adjacent carbons and a $C=C$ bond forms: elimination.",
+      "(d) Br replaces OH but the carbon skeleton changes (a methyl group shifts, giving the more stable tertiary carbocation intermediate): substitution with rearrangement."
+    ],
+    "answer": "(a) nucleophilic substitution; (b) electrophilic addition; (c) elimination; (d) substitution with rearrangement.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.14",
+    "tags": [
+      "Reaction types",
+      "Rearrangement"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-028",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Structural, geometrical isomers and resonance contributors",
+    "level": "Medium",
+    "prompt": "State the relationship in each pair: (a) $CH_3CH_2COCH_2CH_3$ and $CH_3COCH_2CH_2CH_3$; (b) $CHD=CHD$ with the two D atoms on opposite sides of the double bond, and $CHD=CHD$ with both D atoms on the same side; (c) two structures of protonated methanoic acid differing only in whether a pi pair is drawn as $C=O$ or as a lone pair on O with positive charge on C.",
+    "steps": [
+      "(a) Both are $C_5H_{10}O$ ketones (pentan-3-one and pentan-2-one) with $C=O$ at different positions: structural (position) isomers, also metamers.",
+      "(b) Same connectivity, different arrangement in space about the rigid $C=C$ bond: geometrical isomers, trans and cis respectively.",
+      "(c) Nuclei are in identical positions and only electron placement differs: resonance contributors, not isomers."
+    ],
+    "answer": "(a) structural (position) isomers; (b) geometrical isomers; (c) resonance contributors.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.15",
+    "tags": [
+      "Isomerism",
+      "Resonance"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-029",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Bond cleavage, homolysis and heterolysis",
+    "level": "Hard",
+    "prompt": "For each cleavage, state homolysis or heterolysis and identify the reactive intermediate: (a) $CH_3O-OCH_3 \\to 2CH_3\\overset{\\bullet}{O}$; (b) $CH_3COCH_3 + OH^- \\to CH_3COCH_2^- + H_2O$; (c) $(CH_3)_3C-Br \\to (CH_3)_3C^+ + Br^-$; (d) benzene $+ E^+ \\to$ ring cation (arenium ion).",
+    "steps": [
+      "(a) Each O takes one electron of the $O-O$ bond (fish-hook arrows): homolysis, giving methoxyl free radicals.",
+      "(b) $OH^-$ takes $H^+$ and the $C-H$ bonding pair stays on carbon: heterolysis, giving the carbanion $CH_3COCH_2^-$ (enolate).",
+      "(c) The $C-Br$ pair goes entirely to the more electronegative Br: heterolysis, giving the tertiary carbocation $(CH_3)_3C^+$.",
+      "(d) A ring pi pair moves entirely to form the bond to $E^+$: heterolysis of a pi bond, giving a carbocation (arenium ion)."
+    ],
+    "answer": "(a) homolysis, free radical; (b) heterolysis, carbanion; (c) heterolysis, carbocation; (d) heterolysis, carbocation.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.16",
+    "tags": [
+      "Bond fission",
+      "Reactive intermediates"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-030",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Inductive effect and acidity of carboxylic acids",
+    "level": "Hard",
+    "prompt": "Explain the inductive and electromeric effects, and state which effect explains the acidity orders (a) $Cl_3CCOOH > Cl_2CHCOOH > ClCH_2COOH$ and (b) $CH_3CH_2COOH > (CH_3)_2CHCOOH > (CH_3)_3C-COOH$.",
+    "steps": [
+      "Inductive effect: permanent, partial displacement of sigma electrons along a chain due to electronegativity differences, fading after about three bonds. Electromeric effect: temporary, complete transfer of a pi pair to one atom on the demand of an attacking reagent.",
+      "(a) Cl has a -I effect: it withdraws density from the carboxylate ion, dispersing its negative charge and stabilising it, so the acid ionises more. Three Cl atoms withdraw more than two, and two more than one.",
+      "(b) Alkyl groups have a +I effect: they push density into $-COO^-$, concentrating its charge and destabilising it. The push grows from $CH_3CH_2-$ to $(CH_3)_2CH-$ to $(CH_3)_3C-$, so acidity falls in that order.",
+      "Both orders are explained by the inductive effect, not the electromeric effect."
+    ],
+    "answer": "Both orders follow from the inductive effect: -I of Cl raises acidity with more Cl atoms; +I of alkyl groups lowers it with more methyl groups.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.17",
+    "tags": [
+      "Acidity",
+      "Inductive effect"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-031",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Hybridisation and sigma-bond formation",
+    "level": "Medium",
+    "prompt": "In $CH_2=CH-CH_2-CH_2-C\\equiv CH$, give the hybridisation of every carbon and state which pair of hybrid orbitals forms the sigma bond between C-2 and C-3 (numbering from the left as written).",
+    "steps": [
+      "Count sigma bonds: $CH_2=$ and $=CH-$ are $sp^2$; the two $-CH_2-$ carbons are $sp^3$; both carbons of $C\\equiv CH$ are $sp$.",
+      "C-2 is the $=CH-$ carbon ($sp^2$) and C-3 is the first $-CH_2-$ carbon ($sp^3$), so their sigma bond is formed by $sp^2$-$sp^3$ overlap."
+    ],
+    "answer": "Hybridisations left to right: sp2, sp2, sp3, sp3, sp, sp. C-2/C-3 sigma bond: sp2-sp3 overlap.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 8.36 (restated without options)",
+    "tags": [
+      "Hybridisation"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-032",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Functional-group isomerism",
+    "level": "Medium",
+    "prompt": "In which of alcohols, aldehydes, alkyl halides and cyanides is functional-group isomerism not possible? Give an isomeric pair for each of the other three.",
+    "steps": [
+      "Alcohols are functional isomers of ethers (both $C_nH_{2n+2}O$), aldehydes of ketones (both $C_nH_{2n}O$), and cyanides of isocyanides ($R-C\\equiv N$ versus $R-N\\equiv C$).",
+      "An alkyl halide $R-X$ has no different functional group with the same molecular formula $C_nH_{2n+1}X$, so functional-group isomerism is not possible for alkyl halides."
+    ],
+    "answer": "Alkyl halides; alcohols/ethers, aldehydes/ketones and cyanides/isocyanides do show it.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q5",
+    "tags": [
+      "Functional isomerism"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-033",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Carbocation stability: resonance versus inductive effect",
+    "level": "Hard",
+    "prompt": "Arrange in decreasing order of stability: I $CH_3-\\overset{+}{C}H-CH_3$, II $CH_3-\\overset{+}{C}H-OCH_3$, III $CH_3-\\overset{+}{C}H-CH_2-OCH_3$. Explain.",
+    "steps": [
+      "In II the oxygen lone pair next to $C^+$ donates by resonance ($CH_3-CH=O^+CH_3$ form), strongly dispersing the positive charge, so II is the most stable.",
+      "I is a simple secondary carbocation stabilised by +I effect and hyperconjugation from six alpha-hydrogens.",
+      "In III the $-OCH_3$ group is one carbon farther away, so it cannot donate by resonance; its -I effect withdraws density and destabilises $C^+$, and there are only five alpha-hydrogens, so III is least stable.",
+      "Hence the order is II > I > III."
+    ],
+    "answer": "II > I > III.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q9",
+    "tags": [
+      "Carbocation stability",
+      "Resonance"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-034",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Longest chain selection in branched alkanes",
+    "level": "Medium",
+    "prompt": "Give the correct IUPAC name of $CH_3-CH(CH_2CH_3)-CH(CH_2CH_3)-CH_3$ and explain why a pentane parent chain is wrong.",
+    "steps": [
+      "The longest continuous carbon chain runs through the ethyl branches and has six carbons, not five: trace from one ethyl end, through both central carbons, to the other ethyl end.",
+      "On that hexane chain the two remaining methyl groups fall on C-3 and C-4.||3,4-dimethylhexane"
+    ],
+    "answer": "3,4-dimethylhexane.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q10",
+    "tags": [
+      "Longest chain"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-035",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Stability of carboxylate ions",
+    "level": "Medium",
+    "prompt": "Which carboxylate ion is most stable: $CH_3COO^-$, $ClCH_2COO^-$ or $FCH_2COO^-$? Explain using dispersal of charge.",
+    "steps": [
+      "Ionic species are stabilised by dispersal of charge; an electron-withdrawing group next to $-COO^-$ pulls density away and spreads the negative charge.",
+      "$CH_3$ is electron-donating (+I) and destabilises the ion; Cl withdraws (-I), and F, being more electronegative than Cl, withdraws still more strongly.",
+      "Hence $FCH_2COO^-$ is the most stable, followed by $ClCH_2COO^-$, then $CH_3COO^-$."
+    ],
+    "answer": "FCH2COO- > ClCH2COO- > CH3COO- in stability.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q12 (i)-(iii)",
+    "tags": [
+      "Carboxylate stability",
+      "Inductive effect"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-036",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Electrophilic addition intermediate",
+    "level": "Medium",
+    "prompt": "Electrophilic addition to an alkene proceeds in two steps, the first being addition of the electrophile. When $H^+$ adds to propene, $CH_2=CH-CH_3$, what intermediate is formed, and why is the alternative primary carbocation not formed?",
+    "steps": [
+      "The pi electrons attack $H^+$, which attaches to the terminal carbon (the carbon with more hydrogens), placing positive charge on the middle carbon.",
+      "This gives the secondary carbocation $CH_3-\\overset{+}{C}H-CH_3$, stabilised by two alkyl groups (+I and hyperconjugation, six alpha-hydrogens).",
+      "Attachment of $H^+$ to the middle carbon would give the primary cation $\\overset{+}{C}H_2-CH_2-CH_3$, which is much less stable, so it is not formed appreciably."
+    ],
+    "answer": "The secondary carbocation CH3-CH+-CH3.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q13",
+    "tags": [
+      "Electrophilic addition",
+      "Carbocation"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-037",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Isomerism in C4H10O compounds",
+    "level": "Hard",
+    "prompt": "Consider I $CH_3CH_2CH_2CH_2OH$, II $CH_3CH_2CH(OH)CH_3$, III $(CH_3)_3COH$, IV $(CH_3)_2CHCH_2OH$, V $CH_3CH_2OCH_2CH_3$, VI $CH_3OCH_2CH_2CH_3$, VII $CH_3OCH(CH_3)_2$, all $C_4H_{10}O$. Identify the pairs that are (a) metamers, (b) functional-group isomers, (c) position isomers and (d) chain isomers.",
+    "steps": [
+      "(a) V, VI and VII are ethers differing in the alkyl groups on either side of oxygen (ethyl/ethyl, methyl/propyl, methyl/isopropyl): pairs V-VI, VI-VII and V-VII are metamers.",
+      "(b) I-IV are alcohols ($-OH$) and V-VII are ethers ($-O-$) with the same formula, so every alcohol-ether pair (I-V, I-VI, I-VII, II-V, II-VI, II-VII, III-V, III-VI, III-VII, IV-V, IV-VI, IV-VII) is a pair of functional-group isomers.",
+      "(c) I and II differ only in the position of $-OH$ on the butane chain; III and IV differ in $-OH$ position on the branched skeleton; VI and VII differ in the position of the ether oxygen: these are position isomers.",
+      "(d) I and III, I and IV, II and III, II and IV pair a straight-chain alcohol with a branched-chain alcohol: chain isomers."
+    ],
+    "answer": "(a) V-VI, VI-VII, V-VII; (b) all alcohol (I-IV) with ether (V-VII) pairs; (c) I-II, III-IV, VI-VII; (d) I-III, I-IV, II-III, II-IV.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q23-Q26",
+    "tags": [
+      "Isomerism",
+      "Metamerism"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-038",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Chain isomerism versus metamerism",
+    "level": "Medium",
+    "prompt": "What type of structural isomerism is shown by $CH_3-S-CH_2CH_2CH_3$ and $CH_3-S-CH(CH_3)_2$? Explain why they are not metamers.",
+    "steps": [
+      "Both are $C_4H_{10}S$ thioethers with the same $-S-$ functional group; the difference is a straight propyl chain versus a branched isopropyl chain on sulphur.",
+      "They are not metamers because the number of carbons on either side of S is the same (1 and 3) in both; only the branching of the carbon skeleton differs, which is chain isomerism."
+    ],
+    "answer": "Chain isomerism, not metamerism.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q31",
+    "tags": [
+      "Chain isomerism",
+      "Metamerism"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-039",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Resonance structures of acetone",
+    "level": "Medium",
+    "prompt": "Draw (describe) the possible resonance structures of propanone, $CH_3-CO-CH_3$, and predict which is more stable, giving reasons.",
+    "steps": [
+      "Structure I is the neutral form $CH_3-C(=O)-CH_3$ with complete octets and no formal charges.",
+      "Structure II moves the $C=O$ pi pair onto oxygen: $CH_3-\\overset{+}{C}(O^-)-CH_3$, with separated charges and a carbon with only six electrons.",
+      "More covalent bonds, complete octets and no charge separation make I far more stable; II is a minor contributor, though it explains why the carbonyl carbon is electrophilic."
+    ],
+    "answer": "The neutral structure I is much more stable than the charge-separated structure II.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q35",
+    "tags": [
+      "Resonance",
+      "Contributor stability"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-040",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Resonance stabilisation of acetate ion",
+    "level": "Hard",
+    "prompt": "Which ion is more stable, $CH_3COO^-$ or $CH_3CH_2O^-$? Use resonance to explain, and state the consequence for the acidity of ethanoic acid versus ethanol.",
+    "steps": [
+      "In $CH_3COO^-$ the negative charge is delocalised over two equivalent oxygen atoms: $CH_3-C(=O)-O^- \\leftrightarrow CH_3-C(O^-)=O$, so both $C-O$ bonds are equivalent and the charge is dispersed.",
+      "In $CH_3CH_2O^-$ the charge is localised on one oxygen with no resonance delocalisation, and the ethyl group donates (+I), concentrating it further.",
+      "Ethanoate is therefore much more stable, so ethanoic acid ionises far more readily than ethanol: ethanoic acid is the stronger acid."
+    ],
+    "answer": "CH3COO- is more stable; hence ethanoic acid is much more acidic than ethanol.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q36",
+    "tags": [
+      "Resonance",
+      "Acidity"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-041",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Stability of triphenylmethyl cation",
+    "level": "Hard",
+    "prompt": "The triphenylmethyl cation, $(C_6H_5)_3C^+$, is so stable that some of its salts can be stored for months. Explain the cause of this high stability.",
+    "steps": [
+      "The central carbon is $sp^2$ with an empty p orbital conjugated with all three benzene rings.",
+      "Ring pi electrons delocalise towards the cationic centre, spreading the positive charge to the ortho and para positions of each ring; there are many equivalent resonance structures (three rings, each giving ortho/para forms).",
+      "This extensive dispersal of charge over a large framework lowers the energy greatly, which is why the cation is exceptionally stable."
+    ],
+    "answer": "Extensive resonance delocalisation of the positive charge over three phenyl rings.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q37",
+    "tags": [
+      "Carbocation stability",
+      "Resonance"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-042",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Carbocations from 2-methylbutane",
+    "level": "Hard",
+    "prompt": "Write the structures of the various carbocations that can be obtained from 2-methylbutane, $CH_3-CH(CH_3)-CH_2-CH_3$, by removing a hydride ion from different carbons, and arrange them in increasing order of stability.",
+    "steps": [
+      "Removing hydride from a terminal methyl of the branched end gives the primary cation $\\overset{+}{C}H_2-CH(CH_3)-CH_2-CH_3$; from the far terminal methyl gives the primary cation $CH_3-CH(CH_3)-CH_2-\\overset{+}{C}H_2$.",
+      "Removing hydride from the $CH_2$ carbon gives the secondary cation $CH_3-CH(CH_3)-\\overset{+}{C}H-CH_3$; from the branched $CH$ carbon gives the tertiary cation $CH_3-\\overset{+}{C}(CH_3)-CH_2-CH_3$.",
+      "Stability increases with alkyl substitution (+I effect and hyperconjugation): primary < secondary < tertiary. Of the two primary cations, the one adjacent to the branched carbon has more alpha-hydrogens and is slightly more stable.",
+      "Increasing order: $CH_3CH(CH_3)CH_2\\overset{+}{C}H_2$ < $\\overset{+}{C}H_2CH(CH_3)CH_2CH_3$ < secondary < tertiary cation."
+    ],
+    "answer": "Four carbocations: two primary, one secondary, one tertiary; stability primary < secondary < tertiary.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q38",
+    "tags": [
+      "Carbocation stability"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-043",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Resonance in vinyl alcohol and butadiene",
+    "level": "Hard",
+    "prompt": "Write resonance structures for (a) $CH_2=CH-OH$ and (b) $CH_2=CH-CH=CH_2$, and state which structure contributes most in each case.",
+    "steps": [
+      "(a) The oxygen lone pair delocalises into the $C=C$ bond: $CH_2=CH-OH \\leftrightarrow \\overset{-}{C}H_2-CH=\\overset{+}{O}H$. The neutral structure contributes most; the charge-separated form, with positive charge on electronegative oxygen, is minor.",
+      "(b) One $C=C$ pi pair moves to form the central $C-C$ double bond while the other pi pair moves onto the terminal carbon: $CH_2=CH-CH=CH_2 \\leftrightarrow \\overset{+}{C}H_2-CH=CH-\\overset{-}{C}H_2$ (and the mirror form). The neutral structure with two double bonds and no charges contributes most."
+    ],
+    "answer": "(a) Neutral CH2=CH-OH major; (b) neutral butadiene major, charge-separated forms minor.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q42 (i), (ii)",
+    "tags": [
+      "Resonance"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-044",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Carbanion stability and inductive effect",
+    "level": "Hard",
+    "prompt": "Identify the most stable species in each set, giving reasons: (i) $CH_3^-$, $CH_2Br^-$, $CHBr_2^-$, $CBr_3^-$; (ii) $CH_3^-$, $CH_2Cl^-$, $CHCl_2^-$, $CCl_3^-$.",
+    "steps": [
+      "A carbanion is stabilised by electron-withdrawing groups, which disperse the negative charge by the -I effect; alkyl/H substitution does not.",
+      "(i) Each additional Br withdraws more density, so stability increases $CH_3^- < CH_2Br^- < CHBr_2^- < CBr_3^-$; $CBr_3^-$ is most stable.",
+      "(ii) Similarly $CH_3^- < CH_2Cl^- < CHCl_2^- < CCl_3^-$; $CCl_3^-$ is most stable."
+    ],
+    "answer": "(i) CBr3-; (ii) CCl3-.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q43",
+    "tags": [
+      "Carbanion stability",
+      "Inductive effect"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-045",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Geometry of reactive intermediates",
+    "level": "Medium",
+    "prompt": "State the hybridisation and shape of (a) a carbon free radical, (b) a carbocation and (c) a carbanion, explaining each from the number of electron pairs on carbon.",
+    "steps": [
+      "(a) A free radical carbon has three bonding pairs and one unpaired electron in a p orbital: approximately $sp^2$, trigonal planar (nearly planar).",
+      "(b) A carbocation carbon has three bonding pairs and an empty p orbital: $sp^2$, trigonal planar.",
+      "(c) A carbanion carbon has three bonding pairs and one lone pair: $sp^3$, pyramidal, like ammonia."
+    ],
+    "answer": "(a) sp2, trigonal planar; (b) sp2, trigonal planar; (c) sp3, pyramidal.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q53 (restated without matching format)",
+    "tags": [
+      "Reactive intermediates",
+      "Geometry"
+    ]
+  },
+  {
+    "id": "chem-organic-chemistry-basic-principles-046",
+    "chapter": "Organic Chemistry – Basic Principles and Techniques",
+    "topic": "Allene: hybridisation and planarity",
+    "level": "Hard",
+    "prompt": "Compound $CH_2=C=CH_2$ contains $sp$ and $sp^2$ hybridised carbons. Assign the hybridisation of each carbon and decide, with reasoning, whether the molecule is planar.",
+    "steps": [
+      "Each terminal $=CH_2$ carbon has three sigma bonds, so it is $sp^2$; the central carbon has two sigma bonds and two pi bonds, so it is $sp$.",
+      "The two pi bonds of the central $sp$ carbon use two mutually perpendicular p orbitals, so the two $=CH_2$ groups lie in perpendicular planes.",
+      "Therefore allene is not planar: the planes of the two terminal $CH_2$ groups are at right angles to each other."
+    ],
+    "answer": "Terminal carbons sp2, central carbon sp; the molecule is non-planar.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q61",
+    "tags": [
+      "Hybridisation",
+      "Allene"
+    ]
+  }
+]

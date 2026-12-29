@@ -1,0 +1,1348 @@
+[
+  {
+    "id": "phy-work-energy-and-power-001",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work by variable force",
+    "level": "Medium",
+    "prompt": "If $F=(3x^2+4)\\ \\mathrm{N}$ acts along $x$, find the work done when the object is displaced from $x=0$ to $x=2\\ \\mathrm{m}$.",
+    "steps": [
+      "Variable force: $W=\\int_{x_i}^{x_f}F\\,dx$. || $W=\\int_0^2(3x^2+4)\\,dx$",
+      "$W=\\left[x^3+4x\\right]_0^2=(8-0)+4(2-0)$",
+      "$W=8+8=16\\ \\mathrm{J}$"
+    ],
+    "answer": "$W=16\\ \\mathrm{J}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.8 (PDF p.8)",
+    "tags": [
+      "variable force",
+      "integration",
+      "work"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-002",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work by variable force",
+    "level": "Medium",
+    "prompt": "Derive the work done by a variable force and state its graphical meaning.",
+    "steps": [
+      "For a small displacement $dx$, force is nearly constant: $dW=F\\,dx\\cos\\theta$. || For force along displacement, $dW=F\\,dx$.",
+      "Add all small works: $W=\\int_A^B\\vec F\\cdot d\\vec x=\\int_{x_i}^{x_f}F(x)\\,dx$.",
+      "Graphically, $W$ is the signed area under the $F$–$x$ graph between $x_i$ and $x_f$; area below the axis is negative."
+    ],
+    "answer": "$W=\\int_{x_i}^{x_f}F(x)\\,dx$ = signed area under $F$–$x$ graph, in joules",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.9",
+    "tags": [
+      "variable force",
+      "F-x graph",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-003",
+    "chapter": "Work, Energy and Power",
+    "topic": "Kinetic energy derivation",
+    "level": "Medium",
+    "prompt": "Derive an expression for the kinetic energy of a body of mass $m$ moving with speed $v$, starting from rest.",
+    "steps": [
+      "Constant force method: $v^2-u^2=2ax$ with $u=0$ gives $x=\\dfrac{v^2}{2a}$. || Work $W=Fx=(ma)x$.",
+      "$W=ma\\left(\\dfrac{v^2}{2a}\\right)=\\dfrac12mv^2$. All work becomes kinetic energy.",
+      "Calculus method: $dW=F\\,dx=m\\dfrac{dv}{dt}dx=mv\\,dv$, so $W=\\int_0^v mv\\,dv=\\dfrac12mv^2$."
+    ],
+    "answer": "$K=\\dfrac12mv^2$ joules",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.13-14",
+    "tags": [
+      "kinetic energy",
+      "derivation",
+      "calculus"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-004",
+    "chapter": "Work, Energy and Power",
+    "topic": "Kinetic energy and momentum",
+    "level": "Medium",
+    "prompt": "Derive the relation between kinetic energy and linear momentum.",
+    "steps": [
+      "$K=\\dfrac12mv^2=\\dfrac12\\dfrac{m^2v^2}{m}=\\dfrac{(mv)^2}{2m}$.",
+      "With $p=mv$: $K=\\dfrac{p^2}{2m}$, i.e. $p^2=2mK$.",
+      "Hence $p=\\sqrt{2mK}$, so for fixed mass $p\\propto\\sqrt{K}$."
+    ],
+    "answer": "$K=\\dfrac{p^2}{2m}$, $p=\\sqrt{2mK}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.15",
+    "tags": [
+      "momentum",
+      "kinetic energy",
+      "relation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-005",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work-energy theorem",
+    "level": "Medium",
+    "prompt": "State and prove the work-energy theorem for a constant force.",
+    "steps": [
+      "Work-energy theorem: work done by net force equals change in kinetic energy, $W=K_f-K_i=\\Delta K$.",
+      "From third equation of motion: $v^2-u^2=2as$, so $\\dfrac{v^2}{2}-\\dfrac{u^2}{2}=as$.",
+      "Multiply by $m$: $\\dfrac12mv^2-\\dfrac12mu^2=mas=Fs=W$. || Hence $K_f-K_i=W$."
+    ],
+    "answer": "$W=K_f-K_i=\\Delta K$ joules",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.16",
+    "tags": [
+      "work-energy theorem",
+      "derivation",
+      "constant force"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-006",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work-energy theorem",
+    "level": "Hard",
+    "prompt": "Prove the work-energy theorem for a variable force.",
+    "steps": [
+      "$K=\\dfrac12mv^2$, so $\\dfrac{dK}{dt}=\\dfrac12m\\dfrac{d(v^2)}{dt}=\\dfrac12m(2v)\\dfrac{dv}{dt}=mv a$.",
+      "$\\dfrac{dK}{dt}=Fv=F\\dfrac{dx}{dt}$, hence $dK=F\\,dx$.",
+      "Integrate from initial to final position: $\\int_{K_i}^{K_f}dK=\\int_{x_i}^{x_f}F\\,dx$. || $K_f-K_i=W$."
+    ],
+    "answer": "$K_f-K_i=\\int_{x_i}^{x_f}F\\,dx=W$ joules",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.17",
+    "tags": [
+      "work-energy theorem",
+      "variable force",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-007",
+    "chapter": "Work, Energy and Power",
+    "topic": "Gravitational potential energy",
+    "level": "Medium",
+    "prompt": "Derive the gravitational potential energy of a mass $m$ raised through height $h$ near the Earth.",
+    "steps": [
+      "Gravity $mg$ acts downward, displacement $h$ is upward, so $\\theta=180^{\\circ}$.",
+      "Work done by gravity: $W=Fx\\cos\\theta=(mg)h\\cos180^{\\circ}=-mgh$.",
+      "Work done against gravity is $+mgh$; this work against a conservative force is stored as potential energy."
+    ],
+    "answer": "$U=mgh$ joules (zero at reference level)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.19",
+    "tags": [
+      "potential energy",
+      "gravity",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-008",
+    "chapter": "Work, Energy and Power",
+    "topic": "Spring potential energy",
+    "level": "Medium",
+    "prompt": "Derive the elastic potential energy stored in a spring of constant $k$ stretched by $x$.",
+    "steps": [
+      "Spring force $F_s=-kx$ (Hooke's law); $k$ depends on material and dimensions of spring.",
+      "Work against spring force for small stretch $dx$: $dW=kx\\,dx$. || Integrate from $0$ to $x$: $W=\\int_0^x kx\\,dx$.",
+      "$W=\\dfrac12kx^2$. This work is stored as elastic potential energy, for stretch or compression."
+    ],
+    "answer": "$U=\\dfrac12kx^2$ joules",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.21-22",
+    "tags": [
+      "spring",
+      "potential energy",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-009",
+    "chapter": "Work, Energy and Power",
+    "topic": "Conservation of mechanical energy",
+    "level": "Medium",
+    "prompt": "Show that total mechanical energy of a freely falling body remains constant.",
+    "steps": [
+      "At top $A$ (height $h$, at rest): $K_A=0$, $U_A=mgh$, so $E_A=mgh$.",
+      "At $B$, fallen distance $x$: $v_B^2=2gx$, $K_B=\\dfrac12m(2gx)=mgx$; height is $h-x$, so $U_B=mg(h-x)$. || $E_B=mgx+mg(h-x)=mgh$.",
+      "At ground $C$: $U_C=0$, $v_C^2=2gh$, $K_C=mgh$, so $E_C=mgh$. || Hence $E_A=E_B=E_C$."
+    ],
+    "answer": "$E_A=E_B=E_C=mgh$ joules, constant",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.24-25",
+    "tags": [
+      "conservation",
+      "free fall",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-010",
+    "chapter": "Work, Energy and Power",
+    "topic": "Elastic collision",
+    "level": "Hard",
+    "prompt": "Show that the coefficient of restitution for a perfectly elastic head-on collision is unity.",
+    "steps": [
+      "Momentum conservation: $m_1u_1+m_2u_2=m_1v_1+m_2v_2$, so $m_1(u_1-v_1)=m_2(v_2-u_2)$ ...(1)",
+      "Elastic collision, KE conserved: $\\dfrac12m_1u_1^2+\\dfrac12m_2u_2^2=\\dfrac12m_1v_1^2+\\dfrac12m_2v_2^2$, so $m_1(u_1^2-v_1^2)=m_2(v_2^2-u_2^2)$ ...(2)",
+      "Divide (2) by (1) and factorise: $u_1+v_1=v_2+u_2$, i.e. $u_1-u_2=v_2-v_1$.",
+      "Speed of separation equals speed of approach, so $e=\\dfrac{|v_1-v_2|}{|u_1-u_2|}=1$."
+    ],
+    "answer": "$e=1$ (dimensionless) for perfectly elastic collision",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.27-28",
+    "tags": [
+      "collision",
+      "restitution",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-011",
+    "chapter": "Work, Energy and Power",
+    "topic": "Elastic collision",
+    "level": "Medium",
+    "prompt": "Show that in a head-on elastic collision between identical bodies, the velocities are interchanged.",
+    "steps": [
+      "Equal masses $m$: momentum gives $u_1-v_1=v_2-u_2$ ...(1)",
+      "KE conservation gives $u_1^2-v_1^2=v_2^2-u_2^2$, i.e. $(u_1-v_1)(u_1+v_1)=(v_2-u_2)(v_2+u_2)$, so $u_1+v_1=v_2+u_2$ ...(2)",
+      "Adding (1) and (2): $2u_1=2v_2$, so $v_2=u_1$. Subtracting: $2v_1=2u_2$, so $v_1=u_2$."
+    ],
+    "answer": "$v_1=u_2$ and $v_2=u_1$: velocities exchange",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.30,29 (in that order in PDF)",
+    "tags": [
+      "collision",
+      "equal masses",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-012",
+    "chapter": "Work, Energy and Power",
+    "topic": "Collision in two dimensions",
+    "level": "Hard",
+    "prompt": "Write the conservation equations for a two-dimensional collision where mass $m_1$ moving with $u_1$ along $x$ hits stationary $m_2$, and after collision they move at angles $\\theta_1$ below and $\\theta_2$ above the $x$-axis with speeds $v_1,v_2$.",
+    "steps": [
+      "Momentum is conserved separately along $x$ and $y$ (no external impulse).",
+      "Along $x$: $m_1u_1+0=m_1v_1\\cos\\theta_1+m_2v_2\\cos\\theta_2$.",
+      "Along $y$: $0=-m_1v_1\\sin\\theta_1+m_2v_2\\sin\\theta_2$, i.e. $m_1v_1\\sin\\theta_1=m_2v_2\\sin\\theta_2$.",
+      "If elastic, also $\\dfrac12m_1u_1^2=\\dfrac12m_1v_1^2+\\dfrac12m_2v_2^2$."
+    ],
+    "answer": "$x$: $m_1u_1=m_1v_1\\cos\\theta_1+m_2v_2\\cos\\theta_2$; $y$: $m_1v_1\\sin\\theta_1=m_2v_2\\sin\\theta_2$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.32",
+    "tags": [
+      "collision",
+      "two dimensions",
+      "momentum"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-013",
+    "chapter": "Work, Energy and Power",
+    "topic": "Power",
+    "level": "Medium",
+    "prompt": "Derive the relation between power, force and velocity.",
+    "steps": [
+      "Power is rate of doing work: $P=\\dfrac{W}{t}$.",
+      "For constant force along displacement, $W=Fx$, so $P=\\dfrac{Fx}{t}=F\\left(\\dfrac{x}{t}\\right)$.",
+      "$\\dfrac{x}{t}=v$, hence $P=Fv$; in vector form instantaneous power $P=\\vec F\\cdot\\vec v$."
+    ],
+    "answer": "$P=\\vec F\\cdot\\vec v$ watts",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.33",
+    "tags": [
+      "power",
+      "derivation",
+      "velocity"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-014",
+    "chapter": "Work, Energy and Power",
+    "topic": "Scalar product",
+    "level": "Medium",
+    "prompt": "Find the angle between force $\\vec F=(3\\hat i+4\\hat j-5\\hat k)$ unit and displacement $\\vec d=(5\\hat i+4\\hat j+3\\hat k)$ unit. Also find the projection of $\\vec F$ on $\\vec d$.",
+    "steps": [
+      "$\\vec F\\cdot\\vec d=3(5)+4(4)+(-5)(3)=15+16-15=16$ unit.",
+      "$|\\vec F|=\\sqrt{9+16+25}=\\sqrt{50}$, $|\\vec d|=\\sqrt{25+16+9}=\\sqrt{50}$.",
+      "$\\cos\\theta=\\dfrac{\\vec F\\cdot\\vec d}{|\\vec F|\\,|\\vec d|}=\\dfrac{16}{50}=0.32$, so $\\theta=\\cos^{-1}(0.32)\\approx71.3^{\\circ}$.",
+      "Projection of $\\vec F$ on $\\vec d$ is $|\\vec F|\\cos\\theta=\\dfrac{\\vec F\\cdot\\vec d}{|\\vec d|}=\\dfrac{16}{\\sqrt{50}}\\approx2.26$ unit."
+    ],
+    "answer": "$\\theta=\\cos^{-1}(0.32)\\approx71.3^{\\circ}$; projection $\\approx2.26$ unit",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 5.1",
+    "tags": [
+      "dot product",
+      "projection",
+      "angle"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-015",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work-energy theorem",
+    "level": "Medium",
+    "prompt": "A raindrop of mass $1.00\\ \\mathrm{g}$ falls from height $1.00\\ \\mathrm{km}$ and hits the ground with speed $50.0\\ \\mathrm{m\\,s^{-1}}$. Find work done by gravity and by the resistive force. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$)",
+    "steps": [
+      "$\\Delta K=\\dfrac12mv^2-0=\\dfrac12(10^{-3})(50)^2=1.25\\ \\mathrm{J}$.",
+      "Work by gravity: $W_g=mgh=10^{-3}\\times10\\times10^3=10.0\\ \\mathrm{J}$.",
+      "Work-energy theorem: $\\Delta K=W_g+W_r$, so $W_r=1.25-10.0=-8.75\\ \\mathrm{J}$."
+    ],
+    "answer": "$W_g=10.0\\ \\mathrm{J}$, $W_{\\text{resistive}}=-8.75\\ \\mathrm{J}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 5.2",
+    "tags": [
+      "work-energy theorem",
+      "resistive force"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-016",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work",
+    "level": "Medium",
+    "prompt": "A cyclist comes to a skidding stop in $10\\ \\mathrm{m}$. The force on the cycle due to the road is $200\\ \\mathrm{N}$, directly opposed to motion. (a) How much work does the road do on the cycle? (b) How much work does the cycle do on the road?",
+    "steps": [
+      "(a) Force and displacement are at $180^{\\circ}$: $W=F d\\cos180^{\\circ}=200\\times10\\times(-1)=-2000\\ \\mathrm{J}$.",
+      "(b) By Newton's third law cycle exerts $200\\ \\mathrm{N}$ on road, but road has no displacement.",
+      "Hence work done by cycle on road is zero. Action-reaction works need not be equal and opposite."
+    ],
+    "answer": "(a) $-2000\\ \\mathrm{J}$ (b) $0\\ \\mathrm{J}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 5.3",
+    "tags": [
+      "negative work",
+      "third law"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-017",
+    "chapter": "Work, Energy and Power",
+    "topic": "Kinetic energy",
+    "level": "Medium",
+    "prompt": "A bullet of mass $50.0\\ \\mathrm{g}$ with speed $200\\ \\mathrm{m\\,s^{-1}}$ emerges from plywood with only $10\\%$ of its initial kinetic energy. Find its emergent speed.",
+    "steps": [
+      "Initial KE $=\\dfrac12(0.050)(200)^2=1000\\ \\mathrm{J}$.",
+      "Final KE $=0.10\\times1000=100\\ \\mathrm{J}=\\dfrac12mv_f^2$.",
+      "$v_f=\\sqrt{\\dfrac{2\\times100}{0.050}}=\\sqrt{4000}\\approx63.2\\ \\mathrm{m\\,s^{-1}}$, a fall of about $68\\%$, not $90\\%$."
+    ],
+    "answer": "$v_f\\approx63.2\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 5.4",
+    "tags": [
+      "kinetic energy",
+      "percentage"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-018",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work by variable force",
+    "level": "Hard",
+    "prompt": "A woman pushes a trunk on a rough platform. She applies $100\\ \\mathrm{N}$ over first $10\\ \\mathrm{m}$, then her force decreases linearly to $50\\ \\mathrm{N}$ by total distance $20\\ \\mathrm{m}$. Friction is $50\\ \\mathrm{N}$ opposing motion. Calculate work done by the woman and by friction over $20\\ \\mathrm{m}$.",
+    "steps": [
+      "Work = area under $F$–$x$ graph. First part rectangle: $100\\times10=1000\\ \\mathrm{J}$.",
+      "Second part trapezium: $\\dfrac12(100+50)\\times10=750\\ \\mathrm{J}$. || Total by woman $=1750\\ \\mathrm{J}$.",
+      "Friction acts opposite, plotted at $-50\\ \\mathrm{N}$: $W_f=(-50)\\times20=-1000\\ \\mathrm{J}$."
+    ],
+    "answer": "Work by woman $1750\\ \\mathrm{J}$; by friction $-1000\\ \\mathrm{J}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 5.5",
+    "tags": [
+      "F-x graph",
+      "area",
+      "variable force"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-019",
+    "chapter": "Work, Energy and Power",
+    "topic": "Vertical circle",
+    "level": "Hard",
+    "prompt": "A bob of mass $m$ on a light string of length $L$ is given horizontal speed $v_0$ at lowest point $A$ so that it just completes the vertical circle, string going slack only at top $C$. Find $v_0$, speed at horizontal point $B$, and speed at $C$.",
+    "steps": [
+      "Tension is perpendicular to displacement, does no work; only gravity works, so mechanical energy is conserved. Take $U=0$ at $A$.",
+      "At $C$, height $2L$, tension just zero: $mg=\\dfrac{mv_C^2}{L}$, so $v_C=\\sqrt{gL}$.",
+      "Energy at $C$: $E=\\dfrac12mv_C^2+2mgL=\\dfrac52mgL$. Equate to $\\dfrac12mv_0^2$: $v_0=\\sqrt{5gL}$.",
+      "At $B$, height $L$: $\\dfrac12mv_B^2+mgL=\\dfrac52mgL$, so $v_B=\\sqrt{3gL}$. || $K_B/K_C=3$."
+    ],
+    "answer": "$v_0=\\sqrt{5gL}$, $v_B=\\sqrt{3gL}$, $v_C=\\sqrt{gL}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 5.7",
+    "tags": [
+      "vertical circle",
+      "conservation",
+      "tension"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-020",
+    "chapter": "Work, Energy and Power",
+    "topic": "Spring potential energy",
+    "level": "Medium",
+    "prompt": "A car of mass $1000\\ \\mathrm{kg}$ moving at $18\\ \\mathrm{km\\,h^{-1}}$ hits a spring of constant $6.25\\times10^3\\ \\mathrm{N\\,m^{-1}}$ on a smooth road. Find maximum compression.",
+    "steps": [
+      "$v=18\\ \\mathrm{km\\,h^{-1}}=5\\ \\mathrm{m\\,s^{-1}}$. KE $=\\dfrac12(1000)(5)^2=1.25\\times10^4\\ \\mathrm{J}$.",
+      "At maximum compression car stops, KE becomes spring PE: $\\dfrac12kx_m^2=1.25\\times10^4$.",
+      "$x_m=\\sqrt{\\dfrac{2(1.25\\times10^4)}{6.25\\times10^3}}=\\sqrt{4}=2.00\\ \\mathrm{m}$."
+    ],
+    "answer": "$x_m=2.00\\ \\mathrm{m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 5.8",
+    "tags": [
+      "spring",
+      "conservation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-021",
+    "chapter": "Work, Energy and Power",
+    "topic": "Spring with friction",
+    "level": "Hard",
+    "prompt": "In Example 5.8, if coefficient of friction is $\\mu=0.5$ (take $g=10\\ \\mathrm{m\\,s^{-2}}$), find maximum compression of the spring.",
+    "steps": [
+      "Initial KE $1.25\\times10^4\\ \\mathrm{J}$ is spent against spring and friction: $K_i=\\dfrac12kx_m^2+\\mu mgx_m$.",
+      "$12500=\\dfrac12(6250)x_m^2+0.5(1000)(10)x_m=3125x_m^2+5000x_m$.",
+      "Solve $3125x_m^2+5000x_m-12500=0$: positive root $x_m\\approx1.35\\ \\mathrm{m}$."
+    ],
+    "answer": "$x_m\\approx1.35\\ \\mathrm{m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 5.9",
+    "tags": [
+      "spring",
+      "friction",
+      "quadratic"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-022",
+    "chapter": "Work, Energy and Power",
+    "topic": "Power",
+    "level": "Medium",
+    "prompt": "An elevator of total mass $1800\\ \\mathrm{kg}$ moves up at constant speed $2\\ \\mathrm{m\\,s^{-1}}$ against friction $4000\\ \\mathrm{N}$. Find minimum power of motor in kW and hp. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$, $1\\ \\mathrm{hp}=746\\ \\mathrm{W}$)",
+    "steps": [
+      "Constant speed: motor force balances $mg+f=1800\\times10+4000=22000\\ \\mathrm{N}$.",
+      "$P=Fv=22000\\times2=44000\\ \\mathrm{W}=44\\ \\mathrm{kW}$.",
+      "In hp: $44000/746\\approx59\\ \\mathrm{hp}$."
+    ],
+    "answer": "$P_{\\min}=44\\ \\mathrm{kW}\\approx59\\ \\mathrm{hp}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 5.10",
+    "tags": [
+      "power",
+      "elevator",
+      "horsepower"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-023",
+    "chapter": "Work, Energy and Power",
+    "topic": "Elastic collision",
+    "level": "Hard",
+    "prompt": "Derive final velocities in one-dimensional elastic collision of $m_1$ (speed $u_1$) with $m_2$ at rest. Discuss $m_1=m_2$, $m_1\\gg m_2$, $m_1\\ll m_2$.",
+    "steps": [
+      "Momentum: $m_1u_1=m_1v_1+m_2v_2$. KE: $\\dfrac12m_1u_1^2=\\dfrac12m_1v_1^2+\\dfrac12m_2v_2^2$.",
+      "These give relative speed reversal $v_2-v_1=u_1$. Solving with momentum equation:",
+      "$v_1=\\dfrac{m_1-m_2}{m_1+m_2}u_1$, $v_2=\\dfrac{2m_1}{m_1+m_2}u_1$.",
+      "$m_1=m_2$: $v_1=0$, $v_2=u_1$ (exchange). $m_1\\gg m_2$: $v_1\\approx u_1$, $v_2\\approx2u_1$. $m_1\\ll m_2$: $v_1\\approx-u_1$, $v_2\\approx0$ (rebound)."
+    ],
+    "answer": "$v_1=\\dfrac{m_1-m_2}{m_1+m_2}u_1$, $v_2=\\dfrac{2m_1}{m_1+m_2}u_1$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 5.11, Collisions in one dimension",
+    "tags": [
+      "elastic collision",
+      "derivation",
+      "special cases"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-024",
+    "chapter": "Work, Energy and Power",
+    "topic": "Inelastic collision",
+    "level": "Hard",
+    "prompt": "Derive final speed and loss of kinetic energy in perfectly inelastic collision of $m_1$ moving at $u_1$ with stationary $m_2$, bodies sticking together.",
+    "steps": [
+      "Momentum conserved: $m_1u_1=(m_1+m_2)v$, so $v=\\dfrac{m_1u_1}{m_1+m_2}$.",
+      "Initial KE $=\\dfrac12m_1u_1^2$. Final KE $=\\dfrac12(m_1+m_2)v^2=\\dfrac12\\dfrac{m_1^2u_1^2}{m_1+m_2}$.",
+      "Loss $\\Delta K=\\dfrac12m_1u_1^2\\left(1-\\dfrac{m_1}{m_1+m_2}\\right)=\\dfrac{m_1m_2u_1^2}{2(m_1+m_2)}$, appearing as heat/deformation."
+    ],
+    "answer": "$v=\\dfrac{m_1u_1}{m_1+m_2}$; KE loss $=\\dfrac{m_1m_2u_1^2}{2(m_1+m_2)}$ joules",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 5.11, perfectly inelastic collision",
+    "tags": [
+      "inelastic collision",
+      "energy loss",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-025",
+    "chapter": "Work, Energy and Power",
+    "topic": "Collision in two dimensions",
+    "level": "Hard",
+    "prompt": "Show that in elastic collision of two equal masses, one initially at rest, the two masses move at right angles to each other after collision (non-head-on).",
+    "steps": [
+      "Momentum: $m\\vec u=m\\vec v_1+m\\vec v_2$, so $\\vec u=\\vec v_1+\\vec v_2$.",
+      "KE conserved: $\\dfrac12mu^2=\\dfrac12mv_1^2+\\dfrac12mv_2^2$, so $u^2=v_1^2+v_2^2$.",
+      "Squaring momentum equation: $u^2=v_1^2+v_2^2+2\\vec v_1\\cdot\\vec v_2$. Compare: $\\vec v_1\\cdot\\vec v_2=0$."
+    ],
+    "answer": "$\\vec v_1\\perp\\vec v_2$: angle between final velocities $=90^{\\circ}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 5.11, Collisions in two dimensions",
+    "tags": [
+      "two dimensions",
+      "equal masses",
+      "90 degrees"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-026",
+    "chapter": "Work, Energy and Power",
+    "topic": "Sign of work",
+    "level": "Medium",
+    "prompt": "State whether work is positive or negative: (a) man lifting bucket from well, (b) gravity in same case, (c) friction on body sliding down incline, (d) applied force on body moving uniformly on rough horizontal plane, (e) air resistance on vibrating pendulum coming to rest.",
+    "steps": [
+      "Sign depends on angle between force and displacement: acute positive, obtuse negative.",
+      "(a) Force and displacement up: positive. (b) Gravity down, displacement up: negative. (c) Friction opposes motion: negative.",
+      "(d) Applied force along motion (balances friction): positive. (e) Resistance opposes motion: negative."
+    ],
+    "answer": "(a) positive (b) negative (c) negative (d) positive (e) negative",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.1",
+    "tags": [
+      "sign of work",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-027",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work-energy theorem",
+    "level": "Hard",
+    "prompt": "A body of mass $2\\ \\mathrm{kg}$ initially at rest moves under horizontal force $7\\ \\mathrm{N}$ on table with $\\mu_k=0.1$. Compute in $10\\ \\mathrm{s}$: (a) work by applied force, (b) work by friction, (c) work by net force, (d) change in KE. Interpret. (Take $g=9.8\\ \\mathrm{m\\,s^{-2}}$)",
+    "steps": [
+      "Friction $f=\\mu mg=0.1\\times2\\times9.8=1.96\\ \\mathrm{N}$. Net force $=5.04\\ \\mathrm{N}$, $a=2.52\\ \\mathrm{m\\,s^{-2}}$.",
+      "Distance in $10\\ \\mathrm{s}$: $s=\\dfrac12at^2=\\dfrac12(2.52)(100)=126\\ \\mathrm{m}$.",
+      "(a) $7\\times126=882\\ \\mathrm{J}$. (b) $-1.96\\times126\\approx-247\\ \\mathrm{J}$. (c) $5.04\\times126\\approx635\\ \\mathrm{J}$.",
+      "(d) $v=at=25.2\\ \\mathrm{m\\,s^{-1}}$, $\\Delta K=\\dfrac12(2)(25.2)^2\\approx635\\ \\mathrm{J}$. Net work $=\\Delta K$: work-energy theorem."
+    ],
+    "answer": "(a) $882\\ \\mathrm{J}$ (b) $-247\\ \\mathrm{J}$ (c) $635\\ \\mathrm{J}$ (d) $635\\ \\mathrm{J}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.2",
+    "tags": [
+      "friction",
+      "work-energy theorem"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-028",
+    "chapter": "Work, Energy and Power",
+    "topic": "Potential energy curves",
+    "level": "Hard",
+    "prompt": "Four one-dimensional potential energy functions $V(x)$ are given with total energy $E$ marked: (i) $V=0$ for $x<a$, $V=V_0>E$ for $x>a$; (ii) $V>E$ everywhere, lowest level $V_0$, highest $V_1$; (iii) $V=V_0>E$ for $x<a$ and $x>b$, $V=-V_1$ between; (iv) $V>E$ in $-b/2<x<-a/2$ and $a/2<x<b/2$, minimum $-V_1$. In each case state where particle cannot be found and minimum total energy needed.",
+    "steps": [
+      "$K=E-V\\ge0$, so particle cannot be where $V(x)>E$. Minimum $E$ is minimum of $V$.",
+      "(i) Cannot be in $x>a$; $E_{\\min}=0$. (ii) Cannot be anywhere for given $E$; needs at least $V_0$ to exist in low region, $>V_1$ to be everywhere.",
+      "(iii) Cannot be in $x<a$ or $x>b$ (potential well); $E_{\\min}=-V_1$. (iv) Cannot be in $-b/2<x<-a/2$ and $a/2<x<b/2$; $E_{\\min}=-V_1$."
+    ],
+    "answer": "Forbidden where $V>E$; $E_{\\min}=0$, $V_0$, $-V_1$, $-V_1$ respectively",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.3, Fig. 5.11 (described in words)",
+    "tags": [
+      "potential energy",
+      "forbidden region",
+      "graph"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-029",
+    "chapter": "Work, Energy and Power",
+    "topic": "Potential energy",
+    "level": "Medium",
+    "prompt": "Potential energy for linear SHM is $V(x)=\\dfrac12kx^2$, $k=0.5\\ \\mathrm{N\\,m^{-1}}$. Show particle of total energy $1\\ \\mathrm{J}$ must turn back at $x=\\pm2\\ \\mathrm{m}$.",
+    "steps": [
+      "$E=K+V$. At turning point speed zero, $K=0$, so $V=E$.",
+      "$\\dfrac12kx^2=1\\Rightarrow\\dfrac12(0.5)x^2=1\\Rightarrow x^2=4$.",
+      "$x=\\pm2\\ \\mathrm{m}$. Beyond, $V>E$ would need $K<0$, impossible."
+    ],
+    "answer": "Turns back at $x=\\pm2\\ \\mathrm{m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.4",
+    "tags": [
+      "turning point",
+      "SHM potential"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-030",
+    "chapter": "Work, Energy and Power",
+    "topic": "Conservative forces",
+    "level": "Hard",
+    "prompt": "Answer: (a) Rocket casing burns by friction — at whose expense, rocket or atmosphere? (b) Why is work by Sun's gravity on comet over complete elliptical orbit zero though force is not normal to velocity? (c) Satellite in thin atmosphere loses energy yet speed increases as it comes closer — why? (d) Man walks $2\\ \\mathrm{m}$ carrying $15\\ \\mathrm{kg}$ in hands, vs walking $2\\ \\mathrm{m}$ pulling rope over pulley lifting $15\\ \\mathrm{kg}$ — where is work greater?",
+    "steps": [
+      "(a) Rocket: heat comes from its own mechanical energy. (b) Gravity is conservative; work over closed path is zero.",
+      "(c) As satellite falls closer, PE decreases; part becomes KE (speed rises), small part lost to friction. Total energy falls, KE rises.",
+      "(d) Carrying: force vertical, displacement horizontal, work zero. Pulling: $W=mgd=15\\times9.8\\times2=294\\ \\mathrm{J}$. Greater in pulley case."
+    ],
+    "answer": "(a) rocket (b) conservative, closed loop (c) PE fall exceeds loss (d) pulley case, $294\\ \\mathrm{J}$ vs $0$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.5",
+    "tags": [
+      "conservative force",
+      "satellite",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-031",
+    "chapter": "Work, Energy and Power",
+    "topic": "Conservative forces",
+    "level": "Medium",
+    "prompt": "Choose correct alternative: (a) Conservative force does positive work — PE increases/decreases/unaltered. (b) Work against friction causes loss of kinetic/potential energy. (c) Rate of change of total momentum is proportional to external force/sum of internal forces. (d) In inelastic collision, unchanged quantities: total KE/total linear momentum/total energy.",
+    "steps": [
+      "(a) $W=-\\Delta U$, positive $W$ means $U$ decreases. (b) Friction opposes motion, kinetic energy is lost (as heat).",
+      "(c) Internal forces cancel in pairs; rate equals external force.",
+      "(d) Total linear momentum and total energy unchanged; total KE changes."
+    ],
+    "answer": "(a) decreases (b) kinetic (c) external force (d) total linear momentum and total energy",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.6",
+    "tags": [
+      "conceptual",
+      "conservative"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-032",
+    "chapter": "Work, Energy and Power",
+    "topic": "Collisions",
+    "level": "Medium",
+    "prompt": "True or false with reasons: (a) In elastic collision, momentum and energy of each body are conserved. (b) Total energy of system is always conserved whatever forces act. (c) Work over closed loop is zero for every force. (d) In inelastic collision final KE is always less than initial KE.",
+    "steps": [
+      "(a) False: totals for system conserved, not each body. (b) False: external forces can do work; only isolated system conserves total energy.",
+      "(c) False: only conservative forces; friction over closed loop does non-zero work.",
+      "(d) True in usual inelastic collision: KE converts to heat/sound/deformation. (If stored energy is released, e.g. explosion, KE can increase — not ordinary inelastic collision.)"
+    ],
+    "answer": "(a) False (b) False (c) False (d) True (ordinary inelastic)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.7",
+    "tags": [
+      "true false",
+      "collision",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-033",
+    "chapter": "Work, Energy and Power",
+    "topic": "Collisions",
+    "level": "Hard",
+    "prompt": "(a) In elastic collision of two billiard balls, is total KE conserved during short contact time? (b) Is total linear momentum conserved during contact? (c) Answers for inelastic collision? (d) If PE of two balls depends only on separation of centres, is collision elastic or inelastic?",
+    "steps": [
+      "(a) No: during contact balls deform, part of KE stored as elastic PE, returned after.",
+      "(b) Yes: no external force, momentum conserved at every instant.",
+      "(c) Inelastic: KE not conserved during or after; linear momentum conserved.",
+      "(d) Elastic: PE depending only on separation means conservative force, KE fully recovered."
+    ],
+    "answer": "(a) No (b) Yes (c) KE no, momentum yes (d) elastic",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.8",
+    "tags": [
+      "collision",
+      "during contact",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-034",
+    "chapter": "Work, Energy and Power",
+    "topic": "Power",
+    "level": "Medium",
+    "prompt": "(i) Body at rest undergoes constant acceleration. Power delivered at time $t$ is proportional to $t^{1/2}$, $t$, $t^{3/2}$ or $t^2$? (ii) Body moves under constant power source from rest. Displacement in time $t$ is proportional to which of these?",
+    "steps": [
+      "(i) $F=ma$ constant, $v=at$, $P=Fv=ma^2t\\propto t$.",
+      "(ii) Constant power: $Pt=\\Delta K=\\dfrac12mv^2$, so $v\\propto t^{1/2}$.",
+      "$x=\\int v\\,dt\\propto t^{3/2}$."
+    ],
+    "answer": "(i) $P\\propto t$ (ii) $x\\propto t^{3/2}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercises 5.9-5.10",
+    "tags": [
+      "power",
+      "proportionality"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-035",
+    "chapter": "Work, Energy and Power",
+    "topic": "Kinetic energy",
+    "level": "Medium",
+    "prompt": "Electron has KE $10\\ \\mathrm{keV}$, proton $100\\ \\mathrm{keV}$. Which is faster? Find ratio of speeds. ($m_p=1.67\\times10^{-27}\\ \\mathrm{kg}$, $m_e=9.11\\times10^{-31}\\ \\mathrm{kg}$)",
+    "steps": [
+      "$K=\\dfrac12mv^2$, so $v=\\sqrt{2K/m}$.",
+      "$\\dfrac{v_e}{v_p}=\\sqrt{\\dfrac{K_e}{K_p}\\cdot\\dfrac{m_p}{m_e}}=\\sqrt{\\dfrac{10}{100}\\times1833}\\approx\\sqrt{183}\\approx13.5$.",
+      "Electron is faster despite lower KE, due to much smaller mass."
+    ],
+    "answer": "Electron faster; $v_e/v_p\\approx13.5$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.12",
+    "tags": [
+      "electron proton",
+      "speed ratio"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-036",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work-energy theorem",
+    "level": "Hard",
+    "prompt": "Raindrop radius $2\\ \\mathrm{mm}$ falls $500\\ \\mathrm{m}$, attaining terminal speed at half height, reaching ground at $10\\ \\mathrm{m\\,s^{-1}}$. Find work by gravity in each half and work by resistive force in whole journey. (Density of water $1000\\ \\mathrm{kg\\,m^{-3}}$, $g=9.8\\ \\mathrm{m\\,s^{-2}}$)",
+    "steps": [
+      "$m=\\rho\\cdot\\dfrac43\\pi r^3=1000\\times\\dfrac43\\pi(2\\times10^{-3})^3\\approx3.35\\times10^{-5}\\ \\mathrm{kg}$.",
+      "Each half is $250\\ \\mathrm{m}$: $W_g=mgh=3.35\\times10^{-5}\\times9.8\\times250\\approx0.082\\ \\mathrm{J}$, same in both halves.",
+      "Total $W_g\\approx0.164\\ \\mathrm{J}$. Final KE $=\\dfrac12mv^2\\approx1.68\\times10^{-3}\\ \\mathrm{J}$.",
+      "$W_g+W_r=\\Delta K$, so $W_r\\approx0.00168-0.164\\approx-0.162\\ \\mathrm{J}$."
+    ],
+    "answer": "$W_g\\approx0.082\\ \\mathrm{J}$ each half; $W_{\\text{resistive}}\\approx-0.162\\ \\mathrm{J}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.13",
+    "tags": [
+      "raindrop",
+      "terminal speed",
+      "work-energy"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-037",
+    "chapter": "Work, Energy and Power",
+    "topic": "Collisions",
+    "level": "Medium",
+    "prompt": "Molecule hits horizontal wall with speed $200\\ \\mathrm{m\\,s^{-1}}$ at $30^{\\circ}$ to normal and rebounds with same speed. Is momentum conserved? Is collision elastic or inelastic?",
+    "steps": [
+      "Molecule momentum changes (normal component reverses); wall takes up change with negligible speed due to large mass.",
+      "Momentum of molecule + wall system is conserved.",
+      "Speed unchanged, so KE unchanged: collision is elastic."
+    ],
+    "answer": "System momentum conserved; collision elastic",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.14",
+    "tags": [
+      "molecule wall",
+      "elastic"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-038",
+    "chapter": "Work, Energy and Power",
+    "topic": "Power",
+    "level": "Medium",
+    "prompt": "Pump fills tank volume $30\\ \\mathrm{m^3}$ in $15\\ \\mathrm{min}$, tank $40\\ \\mathrm{m}$ above ground, efficiency $30\\%$. Find electric power consumed. ($g=9.8\\ \\mathrm{m\\,s^{-2}}$)",
+    "steps": [
+      "Mass of water $=30\\times1000=3.0\\times10^4\\ \\mathrm{kg}$, $t=900\\ \\mathrm{s}$.",
+      "Output power $=\\dfrac{mgh}{t}=\\dfrac{3.0\\times10^4\\times9.8\\times40}{900}\\approx1.31\\times10^4\\ \\mathrm{W}$.",
+      "Input $=$ output$/0.30\\approx4.36\\times10^4\\ \\mathrm{W}\\approx43.6\\ \\mathrm{kW}$."
+    ],
+    "answer": "Electric power $\\approx43.6\\ \\mathrm{kW}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.15",
+    "tags": [
+      "pump",
+      "efficiency",
+      "power"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-039",
+    "chapter": "Work, Energy and Power",
+    "topic": "Elastic collision",
+    "level": "Medium",
+    "prompt": "Two identical ball bearings in contact at rest on frictionless table are hit head-on by identical bearing moving at speed $V$. Elastic collision. Which is possible: (i) both target balls move at $V/2$, (ii) far ball moves at $V$, others at rest, (iii) all three move at $V/3$?",
+    "steps": [
+      "Initial momentum $mV$, KE $\\dfrac12mV^2$. Both must be conserved.",
+      "(i) Momentum $2m(V/2)=mV$ ok, KE $\\dfrac12(2m)(V/2)^2=mV^2/4$ not ok. (iii) Momentum ok, KE $mV^2/6$ not ok.",
+      "(ii) Momentum $mV$, KE $\\dfrac12mV^2$: both conserved."
+    ],
+    "answer": "Only (ii): far ball moves off at $V$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.16",
+    "tags": [
+      "ball bearings",
+      "conservation check"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-040",
+    "chapter": "Work, Energy and Power",
+    "topic": "Elastic collision",
+    "level": "Medium",
+    "prompt": "Bob $A$ of pendulum released from $30^{\\circ}$ to vertical hits identical bob $B$ at rest on table. Elastic collision, neglect bob size. How high does $A$ rise after collision?",
+    "steps": [
+      "Equal masses, head-on elastic: velocities exchange.",
+      "$A$ comes to rest at lowest point, $B$ moves off with $A$'s velocity.",
+      "So $A$ does not rise."
+    ],
+    "answer": "Height risen by $A$ $=0\\ \\mathrm{m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.17",
+    "tags": [
+      "pendulum",
+      "equal masses"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-041",
+    "chapter": "Work, Energy and Power",
+    "topic": "Conservation of energy",
+    "level": "Medium",
+    "prompt": "Pendulum bob released from horizontal, length $1.5\\ \\mathrm{m}$, dissipates $5\\%$ of initial energy against air resistance. Speed at lowermost point? ($g=9.8\\ \\mathrm{m\\,s^{-2}}$)",
+    "steps": [
+      "Initial PE relative to lowest point $=mgl$. $95\\%$ becomes KE.",
+      "$\\dfrac12mv^2=0.95mgl$, so $v=\\sqrt{2(0.95)(9.8)(1.5)}=\\sqrt{27.93}$.",
+      "$v\\approx5.3\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "$v\\approx5.3\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.18",
+    "tags": [
+      "pendulum",
+      "dissipation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-042",
+    "chapter": "Work, Energy and Power",
+    "topic": "Momentum",
+    "level": "Medium",
+    "prompt": "Trolley mass $300\\ \\mathrm{kg}$ carrying sandbag $25\\ \\mathrm{kg}$ moves uniformly at $27\\ \\mathrm{km\\,h^{-1}}$ on frictionless track. Sand leaks at $0.05\\ \\mathrm{kg\\,s^{-1}}$. Speed after bag is empty?",
+    "steps": [
+      "Sand leaks vertically relative to trolley, carrying away its own horizontal momentum at trolley speed.",
+      "No external horizontal force acts on trolley, so its horizontal speed does not change.",
+      "Speed remains $27\\ \\mathrm{km\\,h^{-1}}=7.5\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "$27\\ \\mathrm{km\\,h^{-1}}$ ($7.5\\ \\mathrm{m\\,s^{-1}}$), unchanged",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.19",
+    "tags": [
+      "trolley",
+      "variable mass",
+      "trick"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-043",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work-energy theorem",
+    "level": "Medium",
+    "prompt": "Body mass $0.5\\ \\mathrm{kg}$ travels with velocity $v=ax^{3/2}$, $a=5\\ \\mathrm{m^{-1/2}s^{-1}}$. Work done by net force from $x=0$ to $x=2\\ \\mathrm{m}$?",
+    "steps": [
+      "At $x=0$, $v=0$. At $x=2$, $v=5(2)^{3/2}$, $v^2=25\\times8=200\\ \\mathrm{m^2s^{-2}}$.",
+      "Work-energy theorem: $W=\\Delta K=\\dfrac12(0.5)(200)-0$.",
+      "$W=50\\ \\mathrm{J}$."
+    ],
+    "answer": "$W=50\\ \\mathrm{J}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.20",
+    "tags": [
+      "work-energy theorem",
+      "variable velocity"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-044",
+    "chapter": "Work, Energy and Power",
+    "topic": "Power",
+    "level": "Hard",
+    "prompt": "Windmill blades sweep area $A$, wind speed $v$ perpendicular to circle. (a) Mass of air passing in time $t$? (b) KE of air? (c) If $25\\%$ converted to electrical energy, $A=30\\ \\mathrm{m^2}$, $v=36\\ \\mathrm{km\\,h^{-1}}$, air density $1.2\\ \\mathrm{kg\\,m^{-3}}$, find electrical power.",
+    "steps": [
+      "(a) Volume in time $t$ is $Avt$, mass $m=\\rho Avt$.",
+      "(b) KE $=\\dfrac12mv^2=\\dfrac12\\rho Av^3t$.",
+      "(c) $v=10\\ \\mathrm{m\\,s^{-1}}$. Wind power $=\\dfrac12\\rho Av^3=\\dfrac12(1.2)(30)(1000)=18000\\ \\mathrm{W}$.",
+      "Electrical power $=0.25\\times18000=4500\\ \\mathrm{W}=4.5\\ \\mathrm{kW}$."
+    ],
+    "answer": "(a) $\\rho Avt$ kg (b) $\\dfrac12\\rho Av^3t$ J (c) $4.5\\ \\mathrm{kW}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.21",
+    "tags": [
+      "windmill",
+      "power",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-045",
+    "chapter": "Work, Energy and Power",
+    "topic": "Power and efficiency",
+    "level": "Medium",
+    "prompt": "Dieter lifts $10\\ \\mathrm{kg}$ mass $1000$ times to height $0.5\\ \\mathrm{m}$ each time; PE lost on lowering is dissipated. (a) Work against gravity? (b) Fat supplies $3.8\\times10^7\\ \\mathrm{J\\,kg^{-1}}$, converted at $20\\%$ efficiency. Fat used? ($g=9.8\\ \\mathrm{m\\,s^{-2}}$)",
+    "steps": [
+      "(a) $W=nmgh=1000\\times10\\times9.8\\times0.5=4.9\\times10^4\\ \\mathrm{J}$.",
+      "(b) Useful energy per kg fat $=0.20\\times3.8\\times10^7=7.6\\times10^6\\ \\mathrm{J}$.",
+      "Fat used $=\\dfrac{4.9\\times10^4}{7.6\\times10^6}\\approx6.45\\times10^{-3}\\ \\mathrm{kg}\\approx6.45\\ \\mathrm{g}$."
+    ],
+    "answer": "(a) $4.9\\times10^4\\ \\mathrm{J}$ (b) $\\approx6.45\\ \\mathrm{g}$ fat",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.22",
+    "tags": [
+      "efficiency",
+      "work against gravity"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-046",
+    "chapter": "Work, Energy and Power",
+    "topic": "Power",
+    "level": "Medium",
+    "prompt": "Family uses $8\\ \\mathrm{kW}$. Solar energy incident at $200\\ \\mathrm{W\\,m^{-2}}$, $20\\%$ convertible to useful electrical energy. Area needed? Compare with typical house roof.",
+    "steps": [
+      "Useful power per $\\mathrm{m^2}=0.20\\times200=40\\ \\mathrm{W\\,m^{-2}}$.",
+      "Area $=\\dfrac{8000}{40}=200\\ \\mathrm{m^2}$.",
+      "$200\\ \\mathrm{m^2}$ is about $14\\ \\mathrm{m}\\times14\\ \\mathrm{m}$, comparable to roof of a large house; typical roof may be smaller."
+    ],
+    "answer": "Area $200\\ \\mathrm{m^2}$, about a large house roof",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 5.23",
+    "tags": [
+      "solar",
+      "power",
+      "area"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-047",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work",
+    "level": "Medium",
+    "prompt": "Electron and proton move under mutual forces. In calculating change in KE of system, magnetic force of one on other is ignored because: (a) equal and opposite, no net effect (b) magnetic forces do no work on each particle (c) equal and opposite work (d) necessarily negligible. Choose and justify.",
+    "steps": [
+      "Magnetic force on a charge is perpendicular to its velocity at every instant.",
+      "Work $=\\vec F\\cdot d\\vec x=0$ for perpendicular force, so KE of each particle is unchanged by magnetic force.",
+      "Hence (b)."
+    ],
+    "answer": "(b) magnetic forces do no work",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.1 (MCQ I)",
+    "tags": [
+      "magnetic force",
+      "zero work"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-048",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work",
+    "level": "Hard",
+    "prompt": "Proton kept at rest. Positively charged particle released from rest at distance $d$ in its field: experiment 1 particle is proton, experiment 2 positron. In same time $t$, work done on moving particle is: same / less for positron / more for positron? Justify.",
+    "steps": [
+      "Charge same, so initial repulsive force same in both experiments.",
+      "Positron mass is far smaller, so acceleration far larger; it moves away larger distance in time $t$.",
+      "Work $=\\int F\\,dx$ over larger displacement is more, despite force weakening faster."
+    ],
+    "answer": "More work for positron",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.2 (MCQ I)",
+    "tags": [
+      "work",
+      "positron",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-049",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work and energy",
+    "level": "Medium",
+    "prompt": "Man squatting on ground gets up and stands. Reaction of ground during process is: constant $=mg$ / constant $>mg$ / variable always $>mg$ / at first $>mg$, later $=mg$. Choose and justify.",
+    "steps": [
+      "To accelerate centre of mass upward initially, net force up needed: $N-mg=ma>0$, so $N>mg$.",
+      "As he slows to stand still, acceleration falls; finally at rest $N=mg$.",
+      "Reaction is variable, first greater than $mg$, later equal."
+    ],
+    "answer": "At first $>mg$, later $=mg$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.3 (MCQ I)",
+    "tags": [
+      "normal reaction",
+      "centre of mass"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-050",
+    "chapter": "Work, Energy and Power",
+    "topic": "Conservation of energy",
+    "level": "Medium",
+    "prompt": "Two inclined frictionless tracks, one gradual, one steep, meet at top $A$; stones slide from rest, one on each, to same bottom level. Compare speeds and times at bottom.",
+    "steps": [
+      "Frictionless, mechanical energy conserved: $mgh=\\dfrac12mv^2$, same $h$ gives same speed $v=\\sqrt{2gh}$.",
+      "Steeper track has larger component $g\\sin\\theta$, larger acceleration and shorter path.",
+      "Stone on steep track reaches earlier, with same speed."
+    ],
+    "answer": "Same speed; steep-track stone reaches earlier",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.7 (MCQ I)",
+    "tags": [
+      "incline",
+      "conservation",
+      "time"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-051",
+    "chapter": "Work, Energy and Power",
+    "topic": "Conservation of energy",
+    "level": "Medium",
+    "prompt": "Shotput mass $10\\ \\mathrm{kg}$ thrown at $1\\ \\mathrm{m\\,s^{-1}}$ at $45^{\\circ}$ from height $1.5\\ \\mathrm{m}$. KE when it just reaches ground? ($g=10\\ \\mathrm{m\\,s^{-2}}$, no air resistance)",
+    "steps": [
+      "Mechanical energy conserved: $K_{\\text{ground}}=K_{\\text{initial}}+mgh$.",
+      "$K_i=\\dfrac12(10)(1)^2=5\\ \\mathrm{J}$; $mgh=10\\times10\\times1.5=150\\ \\mathrm{J}$.",
+      "$K_{\\text{ground}}=155\\ \\mathrm{J}$, independent of angle."
+    ],
+    "answer": "$K=155\\ \\mathrm{J}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.16 (MCQ I)",
+    "tags": [
+      "projectile",
+      "energy conservation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-052",
+    "chapter": "Work, Energy and Power",
+    "topic": "Collisions",
+    "level": "Hard",
+    "prompt": "Cricket ball mass $150\\ \\mathrm{g}$ moving at $126\\ \\mathrm{km\\,h^{-1}}$ hits bat held firmly, rebounds straight back with same speed (elastic). Contact time $0.001\\ \\mathrm{s}$. Average force batsman must apply to hold bat?",
+    "steps": [
+      "$v=126\\ \\mathrm{km\\,h^{-1}}=35\\ \\mathrm{m\\,s^{-1}}$. Momentum change of ball $=mv-(-mv)=2mv$.",
+      "$\\Delta p=2(0.150)(35)=10.5\\ \\mathrm{kg\\,m\\,s^{-1}}$.",
+      "Average force $=\\Delta p/\\Delta t=10.5/0.001=1.05\\times10^4\\ \\mathrm{N}$."
+    ],
+    "answer": "$F_{\\text{avg}}=1.05\\times10^4\\ \\mathrm{N}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.18 (MCQ I)",
+    "tags": [
+      "impulse",
+      "elastic collision"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-053",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work",
+    "level": "Hard",
+    "prompt": "Man mass $m$ at bottom of staircase height $L$ climbs and stands at top. Which are correct: (a) work by all forces is zero (b) work by gravitational force is $mgL$ (c) reaction from step does no work as point of application does not move while force exists? Justify.",
+    "steps": [
+      "Starts and ends at rest: $\\Delta K=0$, so net work by all forces $=0$ by work-energy theorem. (a) correct.",
+      "Gravity acts down, displacement up: $W_g=-mgL$, not $+mgL$. (b) wrong.",
+      "Foot in contact does not move while normal reaction acts, so reaction does no work; energy comes from internal muscular work. (c) correct."
+    ],
+    "answer": "(a) and (c) correct; $W_g=-mgL$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.19 (MCQ II)",
+    "tags": [
+      "staircase",
+      "work-energy",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-054",
+    "chapter": "Work, Energy and Power",
+    "topic": "Kinetic energy",
+    "level": "Hard",
+    "prompt": "Bullet fired at $30^{\\circ}$ to horizontal hits soft target at height $h$ while moving downward, emerges with half KE it had before hitting. Which hold: velocity halves / velocity more than half earlier / same parabolic path / different parabolic path / falls vertically / internal energy of target increases?",
+    "steps": [
+      "KE halves, so speed becomes $v/\\sqrt2\\approx0.71v$, more than half. Velocity does not halve.",
+      "Direction essentially continues but speed changed, so new projectile trajectory is a different parabola.",
+      "Lost KE becomes internal energy (heat/deformation) of target."
+    ],
+    "answer": "Speed $> $ half, different parabola, target internal energy increases",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.20 (MCQ II)",
+    "tags": [
+      "bullet",
+      "kinetic energy",
+      "projectile"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-055",
+    "chapter": "Work, Energy and Power",
+    "topic": "Spring collision",
+    "level": "Hard",
+    "prompt": "Two equal blocks $M_1,M_2$ on horizontal frictionless surface; $M_2$ attached to massless spring, initially at rest, $M_1$ moves at $v$ and collides head-on. Which hold: (a) at full compression all KE of $M_1$ stored as spring PE (b) momentum not conserved at full compression (c) final state of $M_1$ is rest (d) with friction collision cannot be elastic?",
+    "steps": [
+      "At full compression both move together with common velocity $v/2$ by momentum conservation, so KE remains; not all stored. (a) false, (b) false.",
+      "Equal masses elastic-like exchange through spring: finally $M_1$ at rest, $M_2$ moves at $v$ (spring back to natural length). (c) true.",
+      "Friction dissipates mechanical energy, so collision cannot be perfectly elastic. (d) true."
+    ],
+    "answer": "(c) and (d) correct",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.21 (MCQ II)",
+    "tags": [
+      "spring",
+      "collision",
+      "momentum"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-056",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work by friction",
+    "level": "Hard",
+    "prompt": "Rough inclined plane on cart moving at constant velocity $u$ on horizontal ground. Block mass $M$ rests on incline (no slipping). Is work done by friction between block and incline? Is energy dissipated?",
+    "steps": [
+      "Block moves horizontally with cart; friction acts up incline, has horizontal component along displacement.",
+      "So friction does positive work on block in ground frame; normal reaction does equal negative work, net zero as KE constant.",
+      "No relative slipping at contact, so no dissipation of energy as heat."
+    ],
+    "answer": "Friction does work (balanced by normal), but no energy dissipated",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.22 (Very Short Answer)",
+    "tags": [
+      "friction",
+      "frame",
+      "dissipation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-057",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work-energy theorem",
+    "level": "Medium",
+    "prompt": "Two bodies of unequal mass move in same direction with equal KE. Brought to rest by retarding force of same magnitude. Compare stopping distances.",
+    "steps": [
+      "Work-energy theorem: retarding work $Fs$ equals initial KE (magnitude).",
+      "$F_1s_1=K_1$, $F_2s_2=K_2$, with $K_1=K_2$ and $F_1=F_2$.",
+      "Hence $s_1=s_2$: equal stopping distances despite unequal masses."
+    ],
+    "answer": "Stopping distances are equal",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.32 (Very Short Answer)",
+    "tags": [
+      "stopping distance",
+      "equal KE"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-058",
+    "chapter": "Work, Energy and Power",
+    "topic": "Vertical circle",
+    "level": "Medium",
+    "prompt": "Bob mass $m$ on light string length $L$ whirled in vertical circle. Trajectory if string is cut at (a) side point $B$ moving downward vertically tangent, (b) top point $C$, (c) intermediate point $X$ at angle $\\theta$?",
+    "steps": [
+      "On cutting, bob moves along tangent at that instant under gravity: projectile motion.",
+      "(a) Tangent vertical: falls vertically down along tangent line. (b) Tangent horizontal: horizontal projectile, parabolic path.",
+      "(c) Tangent inclined: projectile along tangent direction, parabolic path."
+    ],
+    "answer": "(a) vertical fall (b) horizontal projectile parabola (c) inclined projectile parabola",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.33 (Very Short Answer)",
+    "tags": [
+      "vertical circle",
+      "trajectory",
+      "tangent"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-059",
+    "chapter": "Work, Energy and Power",
+    "topic": "Inelastic collision",
+    "level": "Hard",
+    "prompt": "Ball mass $m$ moving at speed $2v_0$ collides inelastically with identical ball at rest. Show (a) head-on, both balls move forward; (b) general collision, angle between scattered velocities is less than $90^{\\circ}$.",
+    "steps": [
+      "(a) Momentum: $2mv_0=mv_1+mv_2$. With restitution $e<1$, $v_2-v_1=2ev_0$. Solving, $v_1=(1-e)v_0>0$, $v_2=(1+e)v_0>0$: both forward.",
+      "(b) Momentum vector: $\\vec p=\\vec p_1+\\vec p_2$. Inelastic: $p_1^2+p_2^2<p^2$ as KE lost (equal masses).",
+      "$p^2=p_1^2+p_2^2+2p_1p_2\\cos\\phi$ gives $\\cos\\phi>0$, so $\\phi<90^{\\circ}$."
+    ],
+    "answer": "Both forward head-on; scattering angle $<90^{\\circ}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.35 (Short Answer)",
+    "tags": [
+      "inelastic",
+      "scattering angle",
+      "proof"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-060",
+    "chapter": "Work, Energy and Power",
+    "topic": "Potential energy",
+    "level": "Medium",
+    "prompt": "Particle total energy $E$. Regions: A: $V>E$, B: $V<E$, C: $K>E$, D: $V>K$. Can particle be found in each? Give reasons.",
+    "steps": [
+      "$E=K+V$, $K\\ge0$. A: $V>E$ needs $K<0$: impossible, cannot be found.",
+      "B: $V<E$ gives $K=E-V>0$: can be found. C: $K>E$ needs $V=E-K<0$: possible only if PE can be negative (depends on zero choice); with usual $V\\ge0$ reference, not possible — state assumption.",
+      "D: $V>K$ is possible, e.g. near turning point where $V$ dominates; can be found."
+    ],
+    "answer": "A no; B yes; C only if $V<0$ allowed; D yes",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.36 (Short Answer)",
+    "tags": [
+      "potential energy",
+      "regions",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-061",
+    "chapter": "Work, Energy and Power",
+    "topic": "Power and energy",
+    "level": "Medium",
+    "prompt": "Average raindrop mass $3.0\\times10^{-5}\\ \\mathrm{kg}$, terminal velocity $9\\ \\mathrm{m\\,s^{-1}}$. Energy transferred by rain to each square metre receiving $100\\ \\mathrm{cm}$ rain in a year?",
+    "steps": [
+      "Volume per $\\mathrm{m^2}=1.00\\ \\mathrm{m}\\times1\\ \\mathrm{m^2}=1\\ \\mathrm{m^3}$, mass $=1000\\ \\mathrm{kg}$.",
+      "KE transferred $=\\dfrac12mv^2=\\dfrac12(1000)(9)^2$.",
+      "$=4.05\\times10^4\\ \\mathrm{J}$ per square metre per year."
+    ],
+    "answer": "$4.05\\times10^4\\ \\mathrm{J\\,m^{-2}}$ per year",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.40 (Short Answer)",
+    "tags": [
+      "rain",
+      "kinetic energy"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-062",
+    "chapter": "Work, Energy and Power",
+    "topic": "Spring potential energy",
+    "level": "Hard",
+    "prompt": "Engine-wagon system total mass $50000\\ \\mathrm{kg}$ moving at $36\\ \\mathrm{km\\,h^{-1}}$ braked to rest; shock absorber spring compressed by $1.0\\ \\mathrm{m}$, $90\\%$ of energy lost to friction. Spring constant?",
+    "steps": [
+      "$v=10\\ \\mathrm{m\\,s^{-1}}$, KE $=\\dfrac12(50000)(10)^2=2.5\\times10^6\\ \\mathrm{J}$.",
+      "Spring stores remaining $10\\%$: $\\dfrac12kx^2=0.10(2.5\\times10^6)=2.5\\times10^5\\ \\mathrm{J}$, $x=1.0\\ \\mathrm{m}$.",
+      "$k=2(2.5\\times10^5)/1^2=5.0\\times10^5\\ \\mathrm{N\\,m^{-1}}$."
+    ],
+    "answer": "$k=5.0\\times10^5\\ \\mathrm{N\\,m^{-1}}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.41 (Short Answer)",
+    "tags": [
+      "spring",
+      "friction loss"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-063",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work and efficiency",
+    "level": "Medium",
+    "prompt": "Adult weight $600\\ \\mathrm{N}$ raises centre of gravity by $0.25\\ \\mathrm{m}$ each step of $1\\ \\mathrm{m}$ while jogging $6\\ \\mathrm{km}$. Energy utilised? If body converts $10\\%$ of food energy, food energy equivalent required?",
+    "steps": [
+      "Steps $=6000$. Work per step $=600\\times0.25=150\\ \\mathrm{J}$.",
+      "Total $=6000\\times150=9.0\\times10^5\\ \\mathrm{J}$.",
+      "Food energy needed $=9.0\\times10^5/0.10=9.0\\times10^6\\ \\mathrm{J}$."
+    ],
+    "answer": "Utilised $9.0\\times10^5\\ \\mathrm{J}$; food equivalent $9.0\\times10^6\\ \\mathrm{J}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.42 (Short Answer)",
+    "tags": [
+      "jogging",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-064",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work and efficiency",
+    "level": "Medium",
+    "prompt": "One litre petrol on combustion gives $3\\times10^7\\ \\mathrm{J}$. Car mass $1200\\ \\mathrm{kg}$ runs $15\\ \\mathrm{km}$ per litre at uniform speed, engine efficiency $0.5$. Force of friction?",
+    "steps": [
+      "Useful work per litre $=0.5\\times3\\times10^7=1.5\\times10^7\\ \\mathrm{J}$.",
+      "Uniform speed: work against friction $f\\times d$ equals useful work, $d=15000\\ \\mathrm{m}$.",
+      "$f=1.5\\times10^7/15000=1.0\\times10^3\\ \\mathrm{N}$."
+    ],
+    "answer": "$f=1.0\\times10^3\\ \\mathrm{N}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.43 (Short Answer)",
+    "tags": [
+      "petrol",
+      "friction",
+      "efficiency"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-065",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work on incline",
+    "level": "Hard",
+    "prompt": "Block mass $1\\ \\mathrm{kg}$ pushed up incline $30^{\\circ}$ by force $10\\ \\mathrm{N}$ parallel to incline, $\\mu=0.1$, pushed $10\\ \\mathrm{m}$ along incline. Calculate (a) work against gravity (b) work against friction (c) increase in PE (d) increase in KE (e) work by applied force. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$)",
+    "steps": [
+      "Height gained $h=10\\sin30^{\\circ}=5\\ \\mathrm{m}$. (a) Against gravity $=mgh=1\\times10\\times5=50\\ \\mathrm{J}$. (c) $\\Delta U=50\\ \\mathrm{J}$.",
+      "(b) Friction $=\\mu mg\\cos30^{\\circ}=0.1\\times10\\times0.866=0.866\\ \\mathrm{N}$; work against friction $=0.866\\times10=8.66\\ \\mathrm{J}$.",
+      "(e) Applied work $=10\\times10=100\\ \\mathrm{J}$. (d) $\\Delta K=W_{\\text{net}}=100-50-8.66\\approx41.3\\ \\mathrm{J}$."
+    ],
+    "answer": "(a) $50\\ \\mathrm{J}$ (b) $8.66\\ \\mathrm{J}$ (c) $50\\ \\mathrm{J}$ (d) $41.3\\ \\mathrm{J}$ (e) $100\\ \\mathrm{J}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.44 (Long Answer)",
+    "tags": [
+      "incline",
+      "friction",
+      "work-energy"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-066",
+    "chapter": "Work, Energy and Power",
+    "topic": "Conservation of energy",
+    "level": "Hard",
+    "prompt": "Curved surface, portion $BCD$ frictionless, $C$ is a rise slightly lower than release point $A$ on $AB$. Three identical balls released from rest at $A$: ball 1 rolls without slipping on $AB$ (large friction), ball 2 small friction (slips), ball 3 negligible friction. (a) For which is mechanical energy conserved? (b) Which can reach $D$ beyond $C$? (c) For those not reaching $D$, which can reach back to $A$?",
+    "steps": [
+      "(a) Ball 1: static friction in pure rolling does no work, energy conserved (translational + rotational). Ball 3: no friction, conserved. Ball 2: kinetic friction dissipates, not conserved.",
+      "(b) Ball 3 converts all $mgh_A$ to translational KE, enough to cross $C$ ($h_A>h_C$) and reach $D$. Ball 1 has part energy rotational, translational KE at $B$ insufficient to climb to $C$ as pure translation on frictionless $BCD$; ball 2 lost energy. Only ball 3 reaches $D$.",
+      "(c) Neither ball 1 nor 2 returns to $A$: ball 2 lost energy; ball 1 returns spinning wrong way, slips on $AB$, kinetic friction dissipates energy."
+    ],
+    "answer": "(a) balls 1 and 3 (b) ball 3 only (c) neither 1 nor 2",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.45 (Long Answer)",
+    "tags": [
+      "rolling",
+      "friction",
+      "conservation"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-067",
+    "chapter": "Work, Energy and Power",
+    "topic": "Work-energy theorem",
+    "level": "Hard",
+    "prompt": "Rocket accelerates up ejecting gas down. In small time $\\Delta t$ it ejects gas mass $\\Delta m$ at relative speed $u$. Show work done by ejecting device in $\\Delta t$ is $\\dfrac12\\Delta m u^2$.",
+    "steps": [
+      "At time $t$: rocket mass $M$, velocity $v$, KE $=\\dfrac12Mv^2$.",
+      "At $t+\\Delta t$: rocket $(M-\\Delta m)$ at $v+\\Delta v$, gas $\\Delta m$ at $v-u$ (approx). Momentum conservation (neglect gravity in $\\Delta t$): $Mv=(M-\\Delta m)(v+\\Delta v)+\\Delta m(v-u)$, giving $M\\Delta v\\approx\\Delta m\\,u$.",
+      "KE at $t+\\Delta t$ minus KE at $t$, keeping first order in $\\Delta m$, simplifies using $M\\Delta v=\\Delta m u$ to $\\dfrac12\\Delta m u^2$.",
+      "By work-energy theorem this increase is work done by ejecting device."
+    ],
+    "answer": "Work $=\\dfrac12\\Delta m u^2$ joules",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.46 (Long Answer)",
+    "tags": [
+      "rocket",
+      "work-energy",
+      "proof"
+    ]
+  },
+  {
+    "id": "phy-work-energy-and-power-068",
+    "chapter": "Work, Energy and Power",
+    "topic": "Conservation of energy",
+    "level": "Hard",
+    "prompt": "Helium balloon rises against gravity, PE increases and speed also increases. Reconcile with conservation of mechanical energy, neglecting viscous drag, air density constant.",
+    "steps": [
+      "Balloon alone is not isolated system: buoyant force from air does work on it.",
+      "As balloon rises, displaced air moves down; PE of air decreases by more than balloon PE + KE increase.",
+      "Total mechanical energy of balloon + air is conserved; balloon gains energy at expense of air's PE."
+    ],
+    "answer": "Balloon gains from PE lost by displaced air; system energy conserved",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 6.48 (Long Answer)",
+    "tags": [
+      "balloon",
+      "buoyancy",
+      "conservation"
+    ]
+  }
+]

@@ -1,0 +1,622 @@
+[
+  {
+    "id": "phy-mechanical-properties-of-solids-001",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Stress-strain curve",
+    "level": "Medium",
+    "prompt": "Describe the stress-strain curve for a ductile metal wire. Identify the proportional limit, elastic limit (yield point), plastic region, ultimate tensile strength and fracture point. How do brittle materials and elastomers differ on such a graph?",
+    "steps": [
+      "Plot stress on the vertical axis and strain on the horizontal axis.",
+      "From $O$ to $A$ the graph is a straight line: Hooke's law holds, stress $\\propto$ strain, and the slope $\\dfrac{\\text{stress}}{\\text{strain}}$ is Young's modulus; $A$ is the proportional limit.",
+      "From $A$ to $B$ stress and strain are no longer proportional but the wire still recovers fully on unloading; $B$ is the elastic limit or yield point and the stress there is the yield strength.",
+      "Beyond $B$ strain grows rapidly for a small increase in stress and unloading leaves a permanent set: this is the plastic region.",
+      "The maximum stress on the curve is the ultimate tensile strength; beyond it the wire stretches even under reduced force and finally fractures.",
+      "A brittle material has a very small plastic range, so fracture follows soon after the ultimate strength, whereas a ductile material has a large plastic range.",
+      "An elastomer such as rubber can be stretched to very large strain and still recover, but it does not obey Hooke's law over most of the range and has no well-defined plastic region."
+    ],
+    "answer": "$OA$: Hooke's law, slope $=Y$; $B$: yield point; large plastic range $=$ ductile, small plastic range $=$ brittle; elastomers recover from large strain without obeying Hooke's law.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.15-18 (stress-strain graph, ductile/brittle, elastomers)",
+    "tags": [
+      "stress-strain curve",
+      "yield point",
+      "ductile",
+      "brittle",
+      "elastomer",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-002",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Elastic potential energy",
+    "level": "Medium",
+    "prompt": "Derive the elastic potential energy stored in a stretched wire of length $l$, cross-sectional area $A$ and Young's modulus $Y$, stretched by $\\Delta l$ within the elastic limit. Hence obtain the energy stored per unit volume.",
+    "steps": [
+      "At an intermediate extension $x$, Hooke's law gives the restoring force $F=\\dfrac{YA}{l}x$, so the wire behaves like a spring of constant $k=\\dfrac{YA}{l}$.",
+      "Work done in stretching it from $0$ to $\\Delta l$ is $W=\\int_0^{\\Delta l} kx\\,dx=\\dfrac{1}{2}k(\\Delta l)^2=\\dfrac{1}{2}F\\Delta l$, where $F$ is the final force.",
+      "Multiply and divide by the volume $V=Al$: $W=\\dfrac{1}{2}\\left(\\dfrac{F}{A}\\right)\\left(\\dfrac{\\Delta l}{l}\\right)V$.",
+      "Since $\\dfrac{F}{A}$ is stress and $\\dfrac{\\Delta l}{l}$ is strain, $U=\\dfrac{1}{2}\\times\\text{stress}\\times\\text{strain}\\times\\text{volume}$.",
+      "Dividing by volume, energy per unit volume $u=\\dfrac{1}{2}\\times\\text{stress}\\times\\text{strain}=\\dfrac{\\text{stress}^2}{2Y}$."
+    ],
+    "answer": "$U=\\dfrac{1}{2}F\\Delta l=\\dfrac{1}{2}\\times\\text{stress}\\times\\text{strain}\\times V$; per unit volume $u=\\dfrac{1}{2}\\times\\text{stress}\\times\\text{strain}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.22-23 (elastic potential energy of a stretched wire)",
+    "tags": [
+      "elastic energy",
+      "derivation",
+      "energy density"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-003",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Young's modulus - composite wires",
+    "level": "Medium",
+    "prompt": "A copper wire $2.2\\ \\text{m}$ long and a steel wire $1.6\\ \\text{m}$ long, both of diameter $3.0\\ \\text{mm}$, are joined end to end. Under a load the total elongation is $0.70\\ \\text{mm}$. Find the load. ($Y_{\\text{copper}}=1.1\\times10^{11}\\ \\text{N m}^{-2}$, $Y_{\\text{steel}}=2.0\\times10^{11}\\ \\text{N m}^{-2}$)",
+    "steps": [
+      "Joined end to end, both wires carry the same tension $F$ and have the same area $A=\\pi(1.5\\times10^{-3})^2=7.07\\times10^{-6}\\ \\text{m}^2$.",
+      "Total elongation $\\Delta l=\\dfrac{F}{A}\\left(\\dfrac{l_{\\text{Cu}}}{Y_{\\text{Cu}}}+\\dfrac{l_{\\text{steel}}}{Y_{\\text{steel}}}\\right)$.",
+      "$0.70\\times10^{-3}=\\dfrac{F}{7.07\\times10^{-6}}\\left(\\dfrac{2.2}{1.1\\times10^{11}}+\\dfrac{1.6}{2.0\\times10^{11}}\\right)=F(3.96\\times10^{-6})$.",
+      "Hence $F=\\dfrac{0.70\\times10^{-3}}{3.96\\times10^{-6}}\\approx1.8\\times10^{2}\\ \\text{N}$."
+    ],
+    "answer": "$F\\approx1.8\\times10^{2}\\ \\text{N}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 8.2",
+    "tags": [
+      "composite wire",
+      "series",
+      "elongation"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-004",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Young's modulus - compression",
+    "level": "Medium",
+    "prompt": "In a human pyramid a performer of mass $60\\ \\text{kg}$ supports a pyramid of total mass $280\\ \\text{kg}$ on his legs. Each femur (thighbone) is $50\\ \\text{cm}$ long with effective radius $2.0\\ \\text{cm}$. How much is each femur compressed? ($Y_{\\text{bone}}=9.4\\times10^{9}\\ \\text{N m}^{-2}$, $g=9.8\\ \\text{m s}^{-2}$)",
+    "steps": [
+      "Mass supported on the legs $=280-60=220\\ \\text{kg}$, shared by two femurs, so each carries $F=110\\times9.8=1078\\ \\text{N}$.",
+      "Area $A=\\pi(0.020)^2=1.26\\times10^{-3}\\ \\text{m}^2$.",
+      "Compression $\\Delta l=\\dfrac{Fl}{AY}=\\dfrac{1078\\times0.50}{1.26\\times10^{-3}\\times9.4\\times10^{9}}\\approx4.6\\times10^{-5}\\ \\text{m}$."
+    ],
+    "answer": "$\\Delta l\\approx4.6\\times10^{-5}\\ \\text{m}$ (about $0.046\\ \\text{mm}$) per femur",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 8.3",
+    "tags": [
+      "compression",
+      "femur",
+      "elongation"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-005",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Shear modulus",
+    "level": "Medium",
+    "prompt": "A square lead slab of side $50\\ \\text{cm}$ and thickness $10\\ \\text{cm}$ is riveted along its lower edge and pushed on its narrow upper face by a shearing force of $9.0\\times10^{4}\\ \\text{N}$. How far does the upper edge move? (Shear modulus of lead $G=5.6\\times10^{9}\\ \\text{N m}^{-2}$)",
+    "steps": [
+      "The face parallel to the force has area $A=0.50\\times0.10=0.050\\ \\text{m}^2$.",
+      "Shearing stress $=\\dfrac{F}{A}=\\dfrac{9.0\\times10^{4}}{0.050}=1.8\\times10^{6}\\ \\text{N m}^{-2}$.",
+      "Shearing strain $=\\dfrac{\\text{stress}}{G}=\\dfrac{1.8\\times10^{6}}{5.6\\times10^{9}}=3.2\\times10^{-4}$.",
+      "Displacement of the upper edge $\\Delta x=\\text{strain}\\times0.50\\approx1.6\\times10^{-4}\\ \\text{m}$."
+    ],
+    "answer": "$\\Delta x\\approx1.6\\times10^{-4}\\ \\text{m}=0.16\\ \\text{mm}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 8.4",
+    "tags": [
+      "shear modulus",
+      "lead slab",
+      "deflection"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-006",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Applications - crane rope",
+    "level": "Medium",
+    "prompt": "A crane must lift a load of $10{,}000\\ \\text{kg}$. The yield strength of mild steel is $3.0\\times10^{8}\\ \\text{N m}^{-2}$. Find the minimum cross-sectional area and radius of a steel rope so that the stress does not exceed the yield strength, and explain why a much thicker braided rope is used in practice. ($g=9.8\\ \\text{m s}^{-2}$)",
+    "steps": [
+      "Load $F=mg=10{,}000\\times9.8=9.8\\times10^{4}\\ \\text{N}$.",
+      "Stress must stay below yield strength: $\\dfrac{F}{A}\\le3.0\\times10^{8}$, so $A\\ge\\dfrac{9.8\\times10^{4}}{3.0\\times10^{8}}=3.3\\times10^{-4}\\ \\text{m}^2$.",
+      "Radius $r=\\sqrt{A/\\pi}\\approx1.0\\times10^{-2}\\ \\text{m}=1.0\\ \\text{cm}$.",
+      "In practice a safety factor of about ten is used, giving a radius of about $3\\ \\text{cm}$, and the rope is made of many thin wires braided together for flexibility and strength."
+    ],
+    "answer": "$A_{\\min}\\approx3.3\\times10^{-4}\\ \\text{m}^2$, $r_{\\min}\\approx1.0\\ \\text{cm}$; with safety factor $\\approx10$, $r\\approx3\\ \\text{cm}$ braided",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 8.6, Applications (crane rope)",
+    "tags": [
+      "yield strength",
+      "applications",
+      "safety factor"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-007",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Applications - height of mountains",
+    "level": "Medium",
+    "prompt": "Estimate the maximum possible height of a mountain on Earth. The elastic limit of rock is about $3\\times10^{8}\\ \\text{N m}^{-2}$ and the density of rock is about $3\\times10^{3}\\ \\text{kg m}^{-3}$. ($g\\approx10\\ \\text{m s}^{-2}$)",
+    "steps": [
+      "For a mountain of height $h$, the weight of rock above unit area at the base gives a stress of about $\\rho gh$; this acts as a shear stress because the sides are free.",
+      "The rock will flow if this exceeds its elastic limit: $\\rho gh\\lesssim3\\times10^{8}\\ \\text{N m}^{-2}$.",
+      "$h\\lesssim\\dfrac{3\\times10^{8}}{3\\times10^{3}\\times10}=1.0\\times10^{4}\\ \\text{m}$.",
+      "So no mountain can be much taller than about $10\\ \\text{km}$, consistent with Everest being under $9\\ \\text{km}$."
+    ],
+    "answer": "$h_{\\max}\\approx10\\ \\text{km}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 8.6, Applications (height of mountains)",
+    "tags": [
+      "elastic limit",
+      "applications",
+      "estimation"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-008",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Young's modulus - ratio",
+    "level": "Medium",
+    "prompt": "A steel wire of length $4.7\\ \\text{m}$ and cross-sectional area $3.0\\times10^{-5}\\ \\text{m}^2$ stretches by the same amount as a copper wire of length $3.5\\ \\text{m}$ and cross-sectional area $4.0\\times10^{-5}\\ \\text{m}^2$ under a given load. What is the ratio of Young's modulus of steel to that of copper?",
+    "steps": [
+      "$Y=\\dfrac{FL}{A\\Delta L}$ with the same load $F$ and same extension $\\Delta L$ for both wires, so $Y\\propto\\dfrac{L}{A}$.",
+      "$\\dfrac{Y_{\\text{steel}}}{Y_{\\text{copper}}}=\\dfrac{L_s/A_s}{L_c/A_c}=\\dfrac{4.7\\times4.0\\times10^{-5}}{3.5\\times3.0\\times10^{-5}}=\\dfrac{18.8}{10.5}\\approx1.79$."
+    ],
+    "answer": "$Y_{\\text{steel}}:Y_{\\text{copper}}\\approx1.79:1$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 8.1",
+    "tags": [
+      "ratio",
+      "Young's modulus"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-009",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Stress-strain graph",
+    "level": "Medium",
+    "prompt": "The stress-strain curve for a material is a straight line from the origin through the point stress $=150\\times10^{6}\\ \\text{N m}^{-2}$, strain $=0.002$, and then bends over, levelling near a stress of $300\\times10^{6}\\ \\text{N m}^{-2}$. Find (a) Young's modulus and (b) the approximate yield strength of the material.",
+    "steps": [
+      "(a) Young's modulus is the slope of the straight part: $Y=\\dfrac{\\text{stress}}{\\text{strain}}=\\dfrac{150\\times10^{6}}{0.002}=7.5\\times10^{10}\\ \\text{N m}^{-2}$.",
+      "(b) The yield strength is the stress at which the curve stops being linear and bends over, about $300\\times10^{6}\\ \\text{N m}^{-2}=3\\times10^{8}\\ \\text{N m}^{-2}$."
+    ],
+    "answer": "(a) $Y=7.5\\times10^{10}\\ \\text{N m}^{-2}$ (b) yield strength $\\approx3\\times10^{8}\\ \\text{N m}^{-2}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 8.2 (Fig. 8.9, graph described in words)",
+    "tags": [
+      "stress-strain graph",
+      "yield strength"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-010",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Stress-strain graph",
+    "level": "Medium",
+    "prompt": "The stress-strain graphs of materials A and B are drawn to the same scale. The initial straight portion of A is steeper than that of B, and A reaches a higher stress before fracture than B. (a) Which material has the greater Young's modulus? (b) Which is the stronger material?",
+    "steps": [
+      "(a) Young's modulus $Y$ is the slope of the initial linear part, stress divided by strain. A's slope is greater, so A has the greater Young's modulus.",
+      "(b) Strength is measured by the maximum stress the material bears before fracture. A fractures at a higher stress, so A is stronger."
+    ],
+    "answer": "(a) Material A (b) Material A",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 8.3 (Fig. 8.10, graph described in words)",
+    "tags": [
+      "stress-strain graph",
+      "strength"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-011",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Elasticity concepts",
+    "level": "Medium",
+    "prompt": "State with reasons whether each statement is true or false: (a) The Young's modulus of rubber is greater than that of steel. (b) The stretching of a coil spring is determined by its shear modulus.",
+    "steps": [
+      "(a) False. For the same stress rubber undergoes a far larger strain than steel, and $Y=\\dfrac{\\text{stress}}{\\text{strain}}$, so rubber's Young's modulus is much smaller; steel is more elastic in the physics sense.",
+      "(b) True. When a coil spring is stretched, the wire itself hardly lengthens; it is twisted, changing shape, so the stretching is governed by the shear modulus."
+    ],
+    "answer": "(a) False (b) True",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 8.4",
+    "tags": [
+      "steel vs rubber",
+      "coil spring",
+      "shear modulus"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-012",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Young's modulus - two wires",
+    "level": "Medium",
+    "prompt": "Two wires of diameter $0.25\\ \\text{cm}$, one of steel (unloaded length $1.5\\ \\text{m}$) and one of brass (unloaded length $1.0\\ \\text{m}$), hang one below the other: the steel wire carries a $4.0\\ \\text{kg}$ mass plus the brass wire with a $6.0\\ \\text{kg}$ mass at its end. Compute the elongation of each wire. ($Y_{\\text{steel}}=2.0\\times10^{11}$, $Y_{\\text{brass}}=0.91\\times10^{11}\\ \\text{N m}^{-2}$; $g=9.8\\ \\text{m s}^{-2}$)",
+    "steps": [
+      "Area of each wire $A=\\pi(1.25\\times10^{-3})^2=4.91\\times10^{-6}\\ \\text{m}^2$.",
+      "Steel wire carries $10\\ \\text{kg}$: $F=98\\ \\text{N}$, $\\Delta L_s=\\dfrac{FL}{AY}=\\dfrac{98\\times1.5}{4.91\\times10^{-6}\\times2.0\\times10^{11}}=1.5\\times10^{-4}\\ \\text{m}$.",
+      "Brass wire carries $6.0\\ \\text{kg}$: $F=58.8\\ \\text{N}$, $\\Delta L_b=\\dfrac{58.8\\times1.0}{4.91\\times10^{-6}\\times0.91\\times10^{11}}=1.3\\times10^{-4}\\ \\text{m}$."
+    ],
+    "answer": "Steel: $1.5\\times10^{-4}\\ \\text{m}$; brass: $1.3\\times10^{-4}\\ \\text{m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 8.5 (Fig. 8.11, loading described in words)",
+    "tags": [
+      "elongation",
+      "two wires"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-013",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Shear modulus",
+    "level": "Medium",
+    "prompt": "The edge of an aluminium cube is $10\\ \\text{cm}$ long. One face is firmly fixed to a vertical wall and a mass of $100\\ \\text{kg}$ is attached to the opposite face. The shear modulus of aluminium is $25\\ \\text{GPa}$. What is the vertical deflection of this face? ($g=9.8\\ \\text{m s}^{-2}$)",
+    "steps": [
+      "Shearing force $F=100\\times9.8=980\\ \\text{N}$; face area $A=(0.10)^2=0.010\\ \\text{m}^2$; separation of faces $L=0.10\\ \\text{m}$.",
+      "$G=\\dfrac{F/A}{\\Delta x/L}$, so $\\Delta x=\\dfrac{FL}{AG}=\\dfrac{980\\times0.10}{0.010\\times25\\times10^{9}}=3.9\\times10^{-7}\\ \\text{m}$."
+    ],
+    "answer": "$\\Delta x\\approx3.9\\times10^{-7}\\ \\text{m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 8.6",
+    "tags": [
+      "shear modulus",
+      "cube",
+      "deflection"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-014",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Young's modulus - columns",
+    "level": "Medium",
+    "prompt": "Four identical hollow cylindrical columns of mild steel support a structure of mass $50{,}000\\ \\text{kg}$. The inner and outer radii of each column are $30\\ \\text{cm}$ and $60\\ \\text{cm}$. Assuming uniform load distribution, calculate the compressional strain of each column. ($Y_{\\text{steel}}=2.0\\times10^{11}\\ \\text{N m}^{-2}$, $g=9.8\\ \\text{m s}^{-2}$)",
+    "steps": [
+      "Load per column $F=\\dfrac{50{,}000\\times9.8}{4}=1.225\\times10^{5}\\ \\text{N}$.",
+      "Cross-sectional area of the hollow column $A=\\pi(R^2-r^2)=\\pi(0.60^2-0.30^2)=0.848\\ \\text{m}^2$.",
+      "Strain $=\\dfrac{\\text{stress}}{Y}=\\dfrac{F}{AY}=\\dfrac{1.225\\times10^{5}}{0.848\\times2.0\\times10^{11}}=7.2\\times10^{-7}$."
+    ],
+    "answer": "Compressional strain $\\approx7.2\\times10^{-7}$ (dimensionless)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 8.7",
+    "tags": [
+      "hollow column",
+      "strain",
+      "compression"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-015",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Young's modulus - three wires",
+    "level": "Hard",
+    "prompt": "A rigid bar of mass $15\\ \\text{kg}$ is supported symmetrically by three wires each $2.0\\ \\text{m}$ long. Those at each end are of copper and the middle one is of iron. Determine the ratio of their diameters if each wire is to have the same tension. ($Y_{\\text{copper}}=1.1\\times10^{11}$, $Y_{\\text{iron}}=1.9\\times10^{11}\\ \\text{N m}^{-2}$)",
+    "steps": [
+      "The rigid bar stays horizontal, so all three wires have the same elongation and, being of equal length, the same strain.",
+      "With the same tension $F$ also, $\\text{strain}=\\dfrac{F}{AY}$ is equal for each wire, so $AY$ is the same for copper and iron.",
+      "Since $A\\propto d^2$, $d^2Y=\\text{constant}$, giving $\\dfrac{d_{\\text{Cu}}}{d_{\\text{Fe}}}=\\sqrt{\\dfrac{Y_{\\text{Fe}}}{Y_{\\text{Cu}}}}=\\sqrt{\\dfrac{1.9}{1.1}}\\approx1.31$."
+    ],
+    "answer": "$d_{\\text{copper}}:d_{\\text{iron}}\\approx1.31:1$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 8.10",
+    "tags": [
+      "three wires",
+      "equal tension",
+      "diameter ratio"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-016",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Young's modulus - circular motion",
+    "level": "Hard",
+    "prompt": "A $14.5\\ \\text{kg}$ mass fastened to the end of a steel wire of unstretched length $1.0\\ \\text{m}$ is whirled in a vertical circle with angular velocity $2\\ \\text{rev s}^{-1}$ at the bottom of the circle. The cross-sectional area of the wire is $0.065\\ \\text{cm}^2$. Calculate the elongation of the wire at the lowest point. ($Y_{\\text{steel}}=2.0\\times10^{11}\\ \\text{N m}^{-2}$, $g=9.8\\ \\text{m s}^{-2}$)",
+    "steps": [
+      "$\\omega=2\\times2\\pi=4\\pi\\ \\text{rad s}^{-1}$ and radius $r\\approx1.0\\ \\text{m}$.",
+      "At the lowest point tension supplies weight plus centripetal force: $T=mg+m\\omega^2r=14.5(9.8+16\\pi^2\\times1.0)\\approx2.43\\times10^{3}\\ \\text{N}$.",
+      "Elongation $\\Delta L=\\dfrac{TL}{AY}=\\dfrac{2.43\\times10^{3}\\times1.0}{0.065\\times10^{-4}\\times2.0\\times10^{11}}\\approx1.9\\times10^{-3}\\ \\text{m}$."
+    ],
+    "answer": "$\\Delta L\\approx1.9\\times10^{-3}\\ \\text{m}$ (about $1.9\\ \\text{mm}$)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 8.11",
+    "tags": [
+      "vertical circle",
+      "tension",
+      "elongation"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-017",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Bulk modulus",
+    "level": "Medium",
+    "prompt": "Compute the bulk modulus of water from the following data: initial volume $100.0\\ \\text{litre}$, pressure increase $100.0\\ \\text{atm}$ ($1\\ \\text{atm}=1.013\\times10^{5}\\ \\text{Pa}$), volume decreases by $0.5\\ \\text{litre}$. Compare with the bulk modulus of air at constant temperature ($\\approx1.0\\times10^{5}\\ \\text{Pa}$) and explain why the ratio is so large.",
+    "steps": [
+      "Pressure increase $p=100\\times1.013\\times10^{5}=1.013\\times10^{7}\\ \\text{Pa}$; fractional volume change $\\dfrac{|\\Delta V|}{V}=\\dfrac{0.5}{100}=5.0\\times10^{-3}$.",
+      "$B_{\\text{water}}=\\dfrac{p}{|\\Delta V|/V}=\\dfrac{1.013\\times10^{7}}{5.0\\times10^{-3}}\\approx2.0\\times10^{9}\\ \\text{Pa}$.",
+      "Ratio $\\dfrac{B_{\\text{water}}}{B_{\\text{air}}}\\approx\\dfrac{2.0\\times10^{9}}{1.0\\times10^{5}}=2\\times10^{4}$.",
+      "The ratio is large because molecules in a liquid are close together and strongly attracting, so water resists compression, whereas gas molecules are far apart and air compresses easily."
+    ],
+    "answer": "$B_{\\text{water}}\\approx2.0\\times10^{9}\\ \\text{Pa}$, about $2\\times10^{4}$ times $B_{\\text{air}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 8.12",
+    "tags": [
+      "bulk modulus",
+      "water vs air"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-018",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Bulk modulus - density",
+    "level": "Medium",
+    "prompt": "What is the density of water at a depth where the pressure is $80.0\\ \\text{atm}$, given that its density at the surface is $1.03\\times10^{3}\\ \\text{kg m}^{-3}$? (Bulk modulus of water $B=2.2\\times10^{9}\\ \\text{Pa}$, $1\\ \\text{atm}=1.013\\times10^{5}\\ \\text{Pa}$)",
+    "steps": [
+      "Fractional decrease in volume $\\dfrac{|\\Delta V|}{V}=\\dfrac{p}{B}=\\dfrac{80\\times1.013\\times10^{5}}{2.2\\times10^{9}}=3.7\\times10^{-3}$.",
+      "Mass is unchanged, so density rises in inverse proportion to volume: $\\rho'=\\dfrac{\\rho}{1-|\\Delta V|/V}=\\dfrac{1.03\\times10^{3}}{1-0.0037}\\approx1.034\\times10^{3}\\ \\text{kg m}^{-3}$."
+    ],
+    "answer": "$\\rho'\\approx1.034\\times10^{3}\\ \\text{kg m}^{-3}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 8.13",
+    "tags": [
+      "bulk modulus",
+      "density",
+      "depth"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-019",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Strain - midpoint load",
+    "level": "Hard",
+    "prompt": "A mild steel wire of length $2L$ and cross-sectional area $A$ is stretched, well within the elastic limit, horizontally between two pillars. A mass $m$ suspended from the midpoint depresses it by $x$ ($x\\ll L$). Find the strain in the wire.",
+    "steps": [
+      "Each half of the wire, originally $L$, becomes $\\sqrt{L^2+x^2}=L\\sqrt{1+(x/L)^2}\\approx L+\\dfrac{x^2}{2L}$ using the binomial approximation for $x\\ll L$.",
+      "Total new length $\\approx2L+\\dfrac{x^2}{L}$, so the increase in length is $\\dfrac{x^2}{L}$.",
+      "Strain $=\\dfrac{\\text{increase}}{\\text{original length}}=\\dfrac{x^2/L}{2L}=\\dfrac{x^2}{2L^2}$."
+    ],
+    "answer": "Strain $=\\dfrac{x^2}{2L^2}$ (dimensionless)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.6 (old numbering; Fig. 9.1 described in words)",
+    "tags": [
+      "strain",
+      "midpoint",
+      "approximation"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-020",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Elasticity concepts",
+    "level": "Medium",
+    "prompt": "Two cylindrical rods of identical dimensions, one of rubber and one of steel, are fixed at one end to the roof. A mass $M$ is attached to the centre of the free end of each rod. Describe how each rod deforms and explain the difference.",
+    "steps": [
+      "Both rods elongate under the load.",
+      "Steel has a very large Young's modulus, so its elongation is small and there is no perceptible change in the shape of its lower face.",
+      "Rubber has a much smaller modulus and undergoes large strain; the part of the free end near the attached mass is pulled down most, so the bottom edge becomes tapered to a tip at the centre."
+    ],
+    "answer": "Steel: elongates with no perceptible shape change. Rubber: elongates greatly, bottom edge tapered to a tip at the centre.",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.8 (old numbering)",
+    "tags": [
+      "rubber vs steel",
+      "deformation"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-021",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Stress concepts",
+    "level": "Medium",
+    "prompt": "A wire is suspended from the ceiling and stretched by a weight $F$ at its lower end; the ceiling exerts an equal and opposite force on the wire. What are the tension and the tensile stress at a cross-section of area $A$ of the wire? Explain why the stress is not $2F/A$.",
+    "steps": [
+      "Consider the part of the wire below any cross-section: it is in equilibrium under the weight $F$ pulling down and the internal force at the section pulling up, so the tension at every section is $F$.",
+      "Tensile stress $=\\dfrac{\\text{tension}}{\\text{area}}=\\dfrac{F}{A}$.",
+      "The ceiling's force and the weight are the two equal and opposite forces stretching the wire; they do not add at a section, so the stress is $F/A$, not $2F/A$."
+    ],
+    "answer": "Tension $=F$; tensile stress $=F/A$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.10 (old numbering)",
+    "tags": [
+      "tension",
+      "stress",
+      "equilibrium"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-022",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Young's modulus - equal stress/strain",
+    "level": "Hard",
+    "prompt": "A rod of length $l$ and negligible mass is suspended at its two ends by two wires of equal length: steel wire A of cross-sectional area $1.0\\ \\text{mm}^2$ and aluminium wire B of area $2.0\\ \\text{mm}^2$. A mass $m$ hangs from the rod. Where should $m$ be suspended (closer to A or to B) for (a) equal stresses in the two wires, (b) equal strains? ($Y_{\\text{steel}}=2.0\\times10^{11}$, $Y_{\\text{aluminium}}=0.70\\times10^{11}\\ \\text{N m}^{-2}$)",
+    "steps": [
+      "(a) Equal stress means $\\dfrac{T_A}{A_A}=\\dfrac{T_B}{A_B}$, so $\\dfrac{T_B}{T_A}=\\dfrac{A_B}{A_A}=2$: wire B must carry twice the tension, so $m$ should be suspended closer to B.",
+      "(b) Equal strain means $\\dfrac{T_A}{A_AY_A}=\\dfrac{T_B}{A_BY_B}$, so $\\dfrac{T_A}{T_B}=\\dfrac{A_AY_A}{A_BY_B}=\\dfrac{1.0\\times2.0}{2.0\\times0.70}\\approx1.43$: wire A must carry the larger tension, so $m$ should be suspended closer to A."
+    ],
+    "answer": "(a) Closer to B (aluminium) (b) Closer to A (steel)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.11 (old numbering; figure described in words)",
+    "tags": [
+      "equal stress",
+      "equal strain",
+      "torque balance"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-023",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Composite wire",
+    "level": "Medium",
+    "prompt": "A copper wire and a steel wire of the same diameter are connected end to end. A deforming force $F$ applied to this composite wire causes a total elongation of $1\\ \\text{cm}$. Compare the stress and the strain in the two wires.",
+    "steps": [
+      "Connected end to end, both wires carry the same tension $F$ and have the same cross-sectional area, so the stress $F/A$ is the same in both.",
+      "Strain $=\\dfrac{\\text{stress}}{Y}$; since $Y$ differs for copper and steel, the strains are different, the copper (smaller $Y$) straining more."
+    ],
+    "answer": "Same stress, different strain (copper strains more)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.13 (old numbering)",
+    "tags": [
+      "composite wire",
+      "stress",
+      "strain"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-024",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Elastic energy - springs",
+    "level": "Medium",
+    "prompt": "Identical springs made of steel and of copper are stretched by the same amount. On which spring is more work done? Give a reason.",
+    "steps": [
+      "For a spring stretched by $x$, work done $W=\\dfrac{1}{2}kx^2$, and the force constant $k$ is proportional to Young's modulus of the material for identical geometry.",
+      "Steel has the larger Young's modulus, so its spring is stiffer (larger $k$) and needs a larger force for the same stretch.",
+      "Hence more work is done on the steel spring."
+    ],
+    "answer": "More work on the steel spring",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.16 (old numbering)",
+    "tags": [
+      "springs",
+      "work",
+      "Young's modulus"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-025",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Young's modulus - scaling",
+    "level": "Medium",
+    "prompt": "A wire of length $L$ and radius $r$ is clamped at one end; when the other end is pulled by a force $f$, its length increases by $l$. Another wire of the same material, of length $2L$ and radius $2r$, is pulled by a force $2f$. Find the increase in length of this wire.",
+    "steps": [
+      "Elongation $\\Delta L=\\dfrac{FL}{AY}$ with $A=\\pi r^2$, so for the same material $\\Delta L\\propto\\dfrac{FL}{r^2}$.",
+      "Ratio $\\dfrac{\\Delta L_2}{\\Delta L_1}=\\dfrac{(2f)(2L)/(2r)^2}{fL/r^2}=\\dfrac{4}{4}=1$.",
+      "So the second wire also elongates by $l$."
+    ],
+    "answer": "Increase in length $=l$ (the same)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.19 (old numbering)",
+    "tags": [
+      "scaling",
+      "elongation"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-026",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Thermal stress",
+    "level": "Medium",
+    "prompt": "A steel rod of length $1\\ \\text{m}$ and cross-sectional area $1\\ \\text{cm}^2$ is heated from $0^{\\circ}\\text{C}$ to $200^{\\circ}\\text{C}$ without being allowed to extend or bend. What force is produced in the rod? ($Y_{\\text{steel}}=2.0\\times10^{11}\\ \\text{N m}^{-2}$, coefficient of linear expansion $\\alpha=1.0\\times10^{-5}\\ ^{\\circ}\\text{C}^{-1}$)",
+    "steps": [
+      "If free, the rod would expand by $\\Delta L=\\alpha L\\Delta T=1.0\\times10^{-5}\\times1\\times200=2.0\\times10^{-3}\\ \\text{m}$, a strain of $2.0\\times10^{-3}$.",
+      "Preventing this expansion requires a compressive stress $=Y\\times\\text{strain}=2.0\\times10^{11}\\times2.0\\times10^{-3}=4.0\\times10^{8}\\ \\text{N m}^{-2}$.",
+      "Force $=\\text{stress}\\times A=4.0\\times10^{8}\\times1.0\\times10^{-4}=4.0\\times10^{4}\\ \\text{N}$, compressive."
+    ],
+    "answer": "$4.0\\times10^{4}\\ \\text{N}$ (compressive)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.20 (old numbering)",
+    "tags": [
+      "thermal stress",
+      "expansion prevented"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-027",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Bulk modulus - depth",
+    "level": "Medium",
+    "prompt": "To what depth must a rubber ball be taken in the sea so that its volume decreases by $0.1\\%$? (Bulk modulus of rubber $B=9.8\\times10^{8}\\ \\text{N m}^{-2}$, density of sea water $\\rho=1.0\\times10^{3}\\ \\text{kg m}^{-3}$, $g=9.8\\ \\text{m s}^{-2}$)",
+    "steps": [
+      "Fractional volume decrease $\\dfrac{|\\Delta V|}{V}=0.1\\%=1.0\\times10^{-3}$.",
+      "Required pressure increase $p=B\\dfrac{|\\Delta V|}{V}=9.8\\times10^{8}\\times1.0\\times10^{-3}=9.8\\times10^{5}\\ \\text{Pa}$.",
+      "At depth $h$, $p=\\rho gh$, so $h=\\dfrac{9.8\\times10^{5}}{1.0\\times10^{3}\\times9.8}=100\\ \\text{m}$."
+    ],
+    "answer": "$h\\approx100\\ \\text{m}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.21 (old numbering)",
+    "tags": [
+      "bulk modulus",
+      "depth",
+      "rubber ball"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-028",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Stress on inclined plane",
+    "level": "Hard",
+    "prompt": "A long steel bar is under tensile stress due to forces $F$ acting at its ends along its length. Consider a plane inside the bar making an angle $\\theta$ with the length (axis) of the bar. Find the tensile (normal) and shearing stresses on this plane, where $A$ is the cross-sectional area of the bar. For what angles are they maximum?",
+    "steps": [
+      "The area of the inclined plane is $A'=\\dfrac{A}{\\sin\\theta}$.",
+      "Resolve $F$ relative to the plane: component normal to the plane $=F\\sin\\theta$, component parallel to the plane $=F\\cos\\theta$.",
+      "Tensile stress $=\\dfrac{F\\sin\\theta}{A'}=\\dfrac{F}{A}\\sin^2\\theta$, maximum at $\\theta=90^{\\circ}$ (the normal cross-section).",
+      "Shearing stress $=\\dfrac{F\\cos\\theta}{A'}=\\dfrac{F}{A}\\sin\\theta\\cos\\theta=\\dfrac{F}{2A}\\sin2\\theta$, maximum at $\\theta=45^{\\circ}$."
+    ],
+    "answer": "Tensile stress $=\\dfrac{F}{A}\\sin^2\\theta$ (max at $90^{\\circ}$); shearing stress $=\\dfrac{F}{2A}\\sin2\\theta$ (max at $45^{\\circ}$)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.24 (old numbering; figure described in words)",
+    "tags": [
+      "inclined plane",
+      "shear stress",
+      "tensile stress"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-029",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Hanging wire - own weight",
+    "level": "Hard",
+    "prompt": "A steel wire of circular cross-section, radius $0.10\\ \\text{cm}$, is $10\\ \\text{m}$ long when lying horizontal. It hangs from a hook and a mass of $25\\ \\text{kg}$ is hung from its free end. Find the extension of the wire, including the effect of its own weight. If the yield strength of steel is $2.5\\times10^{8}\\ \\text{N m}^{-2}$, what is the maximum mass that can be hung? (Density of steel $7860\\ \\text{kg m}^{-3}$, $Y=2.0\\times10^{11}\\ \\text{N m}^{-2}$, $g=9.8\\ \\text{m s}^{-2}$)",
+    "steps": [
+      "Area $A=\\pi(1.0\\times10^{-3})^2=3.14\\times10^{-6}\\ \\text{m}^2$; mass of wire $=\\rho AL=7860\\times3.14\\times10^{-6}\\times10\\approx0.25\\ \\text{kg}$.",
+      "Extension due to the load: $\\Delta L_1=\\dfrac{MgL}{AY}=\\dfrac{25\\times9.8\\times10}{3.14\\times10^{-6}\\times2.0\\times10^{11}}\\approx3.9\\times10^{-3}\\ \\text{m}$.",
+      "Tension due to own weight varies along the wire, giving half the extension of the same weight hung at the end: $\\Delta L_2=\\dfrac{\\rho gL^2}{2Y}=\\dfrac{7860\\times9.8\\times10^2}{2\\times2.0\\times10^{11}}\\approx1.9\\times10^{-5}\\ \\text{m}$, negligible. Total extension $\\approx3.9\\ \\text{mm}$.",
+      "Tension is maximum at the top: $(M_{\\max}+0.25)g=\\sigma_yA=2.5\\times10^{8}\\times3.14\\times10^{-6}=785\\ \\text{N}$, so $M_{\\max}\\approx80-0.25\\approx80\\ \\text{kg}$."
+    ],
+    "answer": "Extension $\\approx3.9\\times10^{-3}\\ \\text{m}$; maximum hung mass $\\approx80\\ \\text{kg}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.25 (old numbering)",
+    "tags": [
+      "own weight",
+      "yield strength",
+      "extension"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-030",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Rotating rod",
+    "level": "Hard",
+    "prompt": "A steel rod of length $2l$, cross-sectional area $A$ and mass $M$ is rotated in a horizontal plane with angular velocity $\\omega$ about an axis through its centre, perpendicular to the rod. If $Y$ is Young's modulus for steel, find the total extension of the rod.",
+    "steps": [
+      "Consider one half of the rod, of length $l$ and linear density $\\lambda=\\dfrac{M}{2l}$. At distance $r$ from the centre the tension must provide centripetal force for the part beyond $r$: $T(r)=\\int_r^l\\lambda\\omega^2x\\,dx=\\dfrac{M\\omega^2}{4l}(l^2-r^2)$.",
+      "Extension of this half $=\\int_0^l\\dfrac{T(r)}{AY}\\,dr=\\dfrac{M\\omega^2}{4lAY}\\left[l^2r-\\dfrac{r^3}{3}\\right]_0^l=\\dfrac{M\\omega^2l^2}{6AY}$.",
+      "Both halves extend equally, so total extension $=\\dfrac{M\\omega^2l^2}{3AY}$."
+    ],
+    "answer": "Total extension $=\\dfrac{M\\omega^2l^2}{3AY}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.26 (old numbering)",
+    "tags": [
+      "rotating rod",
+      "variable tension",
+      "integration"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-solids-031",
+    "chapter": "Mechanical Properties of Solids",
+    "topic": "Elastic string - energy",
+    "level": "Hard",
+    "prompt": "A stone of mass $m$ is tied to an elastic string of negligible mass, spring constant $k$ and unstretched length $L$, whose other end is fixed at $P$. The stone is dropped from rest at the level of $P$, falling vertically. Find (a) the distance $y$ below $P$ where the stone first comes instantaneously to rest, (b) the maximum velocity during the fall, (c) the nature of the motion afterwards.",
+    "steps": [
+      "(a) At the lowest point the loss of gravitational potential energy equals elastic energy stored: $mgy=\\dfrac{1}{2}k(y-L)^2$. Solving, $y=L+\\dfrac{mg}{k}+\\sqrt{\\left(\\dfrac{mg}{k}\\right)^2+\\dfrac{2mgL}{k}}$.",
+      "(b) Velocity is maximum where acceleration is zero, i.e. where string tension balances weight, at extension $x_0=\\dfrac{mg}{k}$. Energy: $mg(L+x_0)=\\dfrac{1}{2}mv_{\\max}^2+\\dfrac{1}{2}kx_0^2$, giving $v_{\\max}=\\sqrt{2gL+\\dfrac{mg^2}{k}}$.",
+      "(c) The stone then rises and the motion repeats periodically: simple harmonic about the equilibrium position while the string is taut, with free fall while it is slack, so the overall motion is oscillatory but not purely simple harmonic."
+    ],
+    "answer": "(a) $y=L+\\dfrac{mg}{k}+\\sqrt{(mg/k)^2+2mgL/k}$ (b) $v_{\\max}=\\sqrt{2gL+mg^2/k}$ (c) periodic oscillation, SHM only while the string is taut",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Exemplar 9.29 (old numbering; figure described in words)",
+    "tags": [
+      "elastic string",
+      "energy conservation",
+      "oscillation"
+    ]
+  }
+]

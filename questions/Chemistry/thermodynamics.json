@@ -1,0 +1,955 @@
+[
+  {
+    "id": "chem-thermodynamics-001",
+    "chapter": "Thermodynamics",
+    "topic": "Heat capacity",
+    "level": "Medium",
+    "prompt": "Calculate the number of kJ of heat necessary to raise the temperature of 60.0 g of aluminium from $35^{\\circ} C$ to $55^{\\circ} C$. Molar heat capacity of Al is $24\\ J\\ mol^{-1}K^{-1}$ (molar mass of Al $=27\\ g\\ mol^{-1}$).",
+    "steps": [
+      "Amount of Al: $n=60.0/27=2.22\\ mol$",
+      "Temperature rise: $\\Delta T=55-35=20\\ K$",
+      "Heat at constant pressure: $q=nC\\Delta T=(60.0/27)\\times24\\times20\\ J$",
+      "$q=1067\\ J\\approx1.07\\ kJ$"
+    ],
+    "answer": "$q\\approx1.07\\ kJ$ of heat must be supplied.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "slide p.35 (NCERT Exercise 5.9)",
+    "tags": [
+      "heat-capacity",
+      "calorimetry"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-002",
+    "chapter": "Thermodynamics",
+    "topic": "Enthalpy change on freezing",
+    "level": "Hard",
+    "prompt": "Calculate the enthalpy change on freezing of 1.0 mol of water at $10.0^{\\circ} C$ to ice at $-10.0^{\\circ} C$. $\\Delta_{fus}H=6.03\\ kJ\\ mol^{-1}$ at $0^{\\circ} C$, $C_p[H_2O(l)]=75.3\\ J\\ mol^{-1}K^{-1}$, $C_p[H_2O(s)]=36.8\\ J\\ mol^{-1}K^{-1}$.",
+    "steps": [
+      "Enthalpy is a state function, so use a three-step path",
+      "Cool liquid $10\\to0^{\\circ} C$: $\\Delta H_1=1.0\\times75.3\\times(-10)=-753\\ J=-0.753\\ kJ$",
+      "Freeze at $0^{\\circ} C$ (reverse of fusion): $\\Delta H_2=-6.03\\ kJ$",
+      "Cool ice $0\\to-10^{\\circ} C$: $\\Delta H_3=1.0\\times36.8\\times(-10)=-368\\ J=-0.368\\ kJ$",
+      "Total: $\\Delta H=-0.753-6.03-0.368=-7.15\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$\\Delta H=-7.15\\ kJ\\ mol^{-1}$ (heat is released).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "slide p.37 (NCERT Exercise 5.10)",
+    "tags": [
+      "hess-law",
+      "phase-change",
+      "heat-capacity"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-003",
+    "chapter": "Thermodynamics",
+    "topic": "Hess's law: enthalpy of formation",
+    "level": "Hard",
+    "prompt": "Calculate the standard enthalpy of formation of $CH_3OH(l)$ from: $CH_3OH(l)+\\frac{3}{2}O_2(g)\\to CO_2(g)+2H_2O(l)$, $\\Delta_rH^\\ominus=-726\\ kJ\\ mol^{-1}$; $C(graphite)+O_2(g)\\to CO_2(g)$, $\\Delta_cH^\\ominus=-393\\ kJ\\ mol^{-1}$; $H_2(g)+\\frac{1}{2}O_2(g)\\to H_2O(l)$, $\\Delta_fH^\\ominus=-286\\ kJ\\ mol^{-1}$.",
+    "steps": [
+      "Aim: $C(graphite)+2H_2(g)+\\frac{1}{2}O_2(g)\\to CH_3OH(l)$",
+      "Keep the carbon combustion: $-393\\ kJ\\ mol^{-1}$",
+      "Double the water formation: $2H_2(g)+O_2(g)\\to2H_2O(l)$, $\\Delta H=2(-286)=-572\\ kJ\\ mol^{-1}$",
+      "Reverse methanol combustion: $CO_2(g)+2H_2O(l)\\to CH_3OH(l)+\\frac{3}{2}O_2(g)$, $\\Delta H=+726\\ kJ\\ mol^{-1}$",
+      "Add: $CO_2$ and $H_2O$ cancel and $\\frac{1}{2}O_2$ remains on the left",
+      "$\\Delta_fH^\\ominus=-393-572+726=-239\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$\\Delta_fH^\\ominus[CH_3OH(l)]=-239\\ kJ\\ mol^{-1}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "slides pp.41-42 (NCERT Exercise 5.14)",
+    "tags": [
+      "hess-law",
+      "enthalpy-of-formation",
+      "combustion"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-004",
+    "chapter": "Thermodynamics",
+    "topic": "Hess's law: enthalpy of formation",
+    "level": "Hard",
+    "prompt": "The enthalpies of combustion of methane, graphite and dihydrogen at 298 K are $-890.3$, $-393.5$ and $-285.8\\ kJ\\ mol^{-1}$ respectively. Calculate the enthalpy of formation of $CH_4(g)$.",
+    "steps": [
+      "Aim: $C(graphite)+2H_2(g)\\to CH_4(g)$",
+      "Combustion equations: $CH_4(g)+2O_2(g)\\to CO_2(g)+2H_2O(l)$, $-890.3$; $C(graphite)+O_2(g)\\to CO_2(g)$, $-393.5$; $H_2(g)+\\frac{1}{2}O_2(g)\\to H_2O(l)$, $-285.8\\ kJ\\ mol^{-1}$",
+      "By Hess's law take (graphite combustion) $+2\\times$(hydrogen combustion) $-$ (methane combustion) so $CO_2$, $H_2O$ and $O_2$ cancel",
+      "$\\Delta_fH^\\ominus=-393.5+2(-285.8)-(-890.3)$",
+      "$=-393.5-571.6+890.3=-74.8\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$\\Delta_fH^\\ominus[CH_4(g)]=-74.8\\ kJ\\ mol^{-1}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "slides pp.43-44 (NCERT Exercise 5.5)",
+    "tags": [
+      "hess-law",
+      "enthalpy-of-formation",
+      "combustion"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-005",
+    "chapter": "Thermodynamics",
+    "topic": "Entropy change prediction",
+    "level": "Medium",
+    "prompt": "Predict in which of the following entropy increases or decreases: (i) a liquid crystallises into a solid; (ii) temperature of a crystalline solid is raised from 0 K to 115 K; (iii) $2NaHCO_3(s)\\to Na_2CO_3(s)+CO_2(g)+H_2O(g)$; (iv) $H_2(g)\\to2H(g)$.",
+    "steps": [
+      "(i) Molecules attain an ordered lattice arrangement, randomness falls: entropy decreases, $\\Delta S<0$",
+      "(ii) At 0 K particles are static; on warming they oscillate about lattice positions, disorder rises: entropy increases, $\\Delta S>0$",
+      "(iii) A solid gives another solid plus two gases, many more freely moving particles: entropy increases, $\\Delta S>0$",
+      "(iv) One molecule gives two independent atoms, particle number rises: entropy increases, $\\Delta S>0$"
+    ],
+    "answer": "Entropy decreases in (i) and increases in (ii), (iii) and (iv).",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "slide p.48 (NCERT Problem 5.10)",
+    "tags": [
+      "entropy",
+      "spontaneity"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-006",
+    "chapter": "Thermodynamics",
+    "topic": "Signs of enthalpy and entropy change",
+    "level": "Medium",
+    "prompt": "For the reaction $2Cl(g)\\to Cl_2(g)$, what are the signs of $\\Delta H$ and $\\Delta S$? Give reasons.",
+    "steps": [
+      "A Cl-Cl bond is formed and bond formation releases energy (it is the reverse of $Cl_2(g)\\to2Cl(g)$, $\\Delta H\\approx+242\\ kJ\\ mol^{-1}$), so $\\Delta H<0$",
+      "Two moles of gaseous atoms become one mole of gaseous molecules, so randomness decreases and $\\Delta S<0$"
+    ],
+    "answer": "$\\Delta H$ is negative and $\\Delta S$ is negative.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "slide p.49 (NCERT Exercise 5.18)",
+    "tags": [
+      "entropy",
+      "bond-enthalpy",
+      "spontaneity"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-007",
+    "chapter": "Thermodynamics",
+    "topic": "Gibbs energy and spontaneity temperature",
+    "level": "Medium",
+    "prompt": "For the reaction $2A+B\\to C$ at 298 K, $\\Delta H=400\\ kJ\\ mol^{-1}$ and $\\Delta S=0.2\\ kJ\\ K^{-1}mol^{-1}$. At what temperature will the reaction become spontaneous, assuming $\\Delta H$ and $\\Delta S$ stay constant over the temperature range?",
+    "steps": [
+      "Spontaneity needs $\\Delta G=\\Delta H-T\\Delta S<0$",
+      "At the changeover $\\Delta G=0$, so $T=\\Delta H/\\Delta S$",
+      "$T=400/0.2=2000\\ K$",
+      "Above 2000 K, $T\\Delta S>\\Delta H$ and $\\Delta G$ becomes negative"
+    ],
+    "answer": "The reaction becomes spontaneous above 2000 K.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "slide p.53 (NCERT Exercise 5.17)",
+    "tags": [
+      "gibbs-energy",
+      "spontaneity"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-008",
+    "chapter": "Thermodynamics",
+    "topic": "Gibbs energy and equilibrium constant",
+    "level": "Hard",
+    "prompt": "Calculate $\\Delta_rG^\\ominus$ for the conversion of oxygen to ozone, $\\frac{3}{2}O_2(g)\\to O_3(g)$, at 298 K, if $K_p$ for this conversion is $2.47\\times10^{-29}$.",
+    "steps": [
+      "Use $\\Delta_rG^\\ominus=-2.303RT\\log K_p$ with $R=8.314\\ J\\ K^{-1}mol^{-1}$ and $T=298\\ K$",
+      "$\\log K_p=\\log(2.47\\times10^{-29})=0.3927-29=-28.6073$",
+      "$\\Delta_rG^\\ominus=-2.303\\times8.314\\times298\\times(-28.6073)\\ J\\ mol^{-1}$",
+      "$\\Delta_rG^\\ominus\\approx+163228\\ J\\ mol^{-1}\\approx+163.2\\ kJ\\ mol^{-1}$",
+      "The large positive value shows the conversion is highly non-spontaneous under standard conditions"
+    ],
+    "answer": "$\\Delta_rG^\\ominus\\approx+163.2\\ kJ\\ mol^{-1}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "slide p.54 (NCERT Problem 5.12)",
+    "tags": [
+      "gibbs-energy",
+      "equilibrium-constant"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-009",
+    "chapter": "Thermodynamics",
+    "topic": "First law: sign convention cases",
+    "level": "Medium",
+    "prompt": "Express the change in internal energy of a system when: (i) no heat is absorbed from the surroundings but work $w$ is done on the system - what type of wall does the system have? (ii) no work is done on the system but heat $q$ is taken out of the system to the surroundings - what type of wall? (iii) work $w$ is done by the system and heat $q$ is supplied to the system - what type of system is it? Use the convention that $q$ and $w$ are positive when energy is added to the system.",
+    "steps": [
+      "First law: $\\Delta U=q+w$",
+      "(i) $q=0$ and work done on the system is $+w$, so $\\Delta U=w$; no heat flow means an adiabatic wall",
+      "(ii) $w=0$ and heat leaving the system is $-q$, so $\\Delta U=-q$; heat flows across the wall, so it is thermally conducting (diathermic) and rigid",
+      "(iii) Heat supplied is $+q$ and work done by the system is $-w$, so $\\Delta U=q-w$; only energy, not matter, is exchanged, so it is a closed system"
+    ],
+    "answer": "(i) $\\Delta U=w$, adiabatic wall; (ii) $\\Delta U=-q$, diathermic wall; (iii) $\\Delta U=q-w$, closed system.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 5.1",
+    "tags": [
+      "first-law",
+      "sign-convention",
+      "system"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-010",
+    "chapter": "Thermodynamics",
+    "topic": "Free expansion",
+    "level": "Medium",
+    "prompt": "Two litres of an ideal gas at a pressure of 10 atm expands isothermally at $25^{\\circ} C$ into a vacuum until its total volume is 10 litres. How much heat is absorbed and how much work is done in the expansion?",
+    "steps": [
+      "Expansion into vacuum means external pressure $p_{ex}=0$",
+      "Work: $w=-p_{ex}\\Delta V=0$",
+      "For an ideal gas at constant temperature internal energy depends only on temperature, so $\\Delta U=0$",
+      "First law $\\Delta U=q+w$ gives $q=0-0=0$"
+    ],
+    "answer": "$w=0$ and $q=0$; no work is done and no heat is absorbed.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 5.2",
+    "tags": [
+      "work",
+      "free-expansion",
+      "first-law"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-011",
+    "chapter": "Thermodynamics",
+    "topic": "Irreversible expansion work",
+    "level": "Medium",
+    "prompt": "An ideal gas expands isothermally at $25^{\\circ} C$ from 2 L to 10 L against a constant external pressure of 1 atm. Calculate the work done and the heat absorbed. ($1\\ L\\ atm=101.3\\ J$)",
+    "steps": [
+      "Work done on the gas: $w=-p_{ex}(V_f-V_i)=-1\\times(10-2)=-8\\ L\\ atm$",
+      "Convert: $w=-8\\times101.3=-810.4\\ J$ (negative because the gas does the work)",
+      "Isothermal ideal gas: $\\Delta U=0$",
+      "First law: $q=\\Delta U-w=+810.4\\ J$"
+    ],
+    "answer": "$w=-810.4\\ J$ and $q=+810.4\\ J$ absorbed by the gas.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 5.3",
+    "tags": [
+      "work",
+      "first-law",
+      "sign-convention"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-012",
+    "chapter": "Thermodynamics",
+    "topic": "Reversible isothermal work",
+    "level": "Hard",
+    "prompt": "One mole of an ideal gas expands isothermally and reversibly at 298 K from 2 L to 10 L. Calculate the work done and the heat absorbed, and compare the work with expansion against a constant external pressure of 1 atm ($w=-810.4\\ J$).",
+    "steps": [
+      "Reversible isothermal work: $w_{rev}=-2.303nRT\\log(V_f/V_i)$",
+      "Substitute $n=1$, $R=8.314\\ J\\ K^{-1}mol^{-1}$, $T=298\\ K$, $V_f/V_i=10/2=5$",
+      "$w_{rev}=-2.303\\times8.314\\times298\\times\\log5=-2.303\\times8.314\\times298\\times0.6990\\approx-3988\\ J$",
+      "Isothermal ideal gas: $\\Delta U=0$, so $q=-w_{rev}\\approx+3988\\ J$",
+      "Magnitude of reversible work (about 4.0 kJ) is much larger than the irreversible value 810.4 J: reversible expansion gives maximum work"
+    ],
+    "answer": "$w_{rev}\\approx-4.0\\ kJ$, $q\\approx+4.0\\ kJ$; reversible work is greater in magnitude than irreversible work.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 5.4",
+    "tags": [
+      "work",
+      "reversible-process",
+      "first-law"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-013",
+    "chapter": "Thermodynamics",
+    "topic": "Bomb calorimeter enthalpy",
+    "level": "Medium",
+    "prompt": "1 g of graphite is burnt in a bomb calorimeter in excess of oxygen at 298 K and 1 atm: $C(graphite)+O_2(g)\\to CO_2(g)$. The temperature rises from 298 K to 299 K. If the heat capacity of the bomb calorimeter is $20.7\\ kJ\\ K^{-1}$, what is the enthalpy change for the reaction at 298 K and 1 atm?",
+    "steps": [
+      "Heat absorbed by calorimeter: $q=C\\Delta T=20.7\\times1=20.7\\ kJ$, so the reaction of 1 g graphite releases 20.7 kJ at constant volume",
+      "For 1 mol carbon (12 g): $\\Delta U=-20.7\\times12=-248.4\\ kJ\\ mol^{-1}$",
+      "$\\Delta n_g=1-1=0$, so $\\Delta H=\\Delta U+\\Delta n_gRT=\\Delta U$",
+      "$\\Delta H=-248.4\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$\\Delta H=-248.4\\ kJ\\ mol^{-1}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 5.6",
+    "tags": [
+      "calorimetry",
+      "enthalpy",
+      "internal-energy"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-014",
+    "chapter": "Thermodynamics",
+    "topic": "Vapourisation: heat and internal energy",
+    "level": "Medium",
+    "prompt": "A swimmer coming out of a pool is covered with a film of water weighing about 18 g. How much heat must be supplied to evaporate this water at 298 K? Calculate the internal energy of vapourisation at 298 K. $\\Delta_{vap}H^\\ominus$ for water at 298 K is $44.01\\ kJ\\ mol^{-1}$.",
+    "steps": [
+      "18 g water is $18/18=1\\ mol$",
+      "Heat at constant pressure: $q_p=\\Delta_{vap}H^\\ominus=44.01\\ kJ$",
+      "For $H_2O(l)\\to H_2O(g)$, $\\Delta n_g=1$",
+      "$\\Delta U=\\Delta H-\\Delta n_gRT=44.01-(8.314\\times298)/1000$",
+      "$\\Delta U=44.01-2.48=41.53\\ kJ\\ mol^{-1}$ (the difference is the expansion work done against the atmosphere)"
+    ],
+    "answer": "Heat supplied $=44.01\\ kJ$; $\\Delta_{vap}U^\\ominus\\approx41.53\\ kJ\\ mol^{-1}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 5.7",
+    "tags": [
+      "vapourisation",
+      "enthalpy",
+      "internal-energy"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-015",
+    "chapter": "Thermodynamics",
+    "topic": "Phase change internal energy",
+    "level": "Hard",
+    "prompt": "Calculate the internal energy change when 1 mol of liquid water at $100^{\\circ} C$ and 1 bar is converted to ice at $0^{\\circ} C$. Enthalpy of fusion of ice is $6.00\\ kJ\\ mol^{-1}$ and heat capacity of water is $4.2\\ J\\ g^{-1}{}^{\\circ} C^{-1}$.",
+    "steps": [
+      "Step 1, cool liquid water $100\\to0^{\\circ} C$: $\\Delta H_1=18\\times4.2\\times(0-100)=-7560\\ J=-7.56\\ kJ\\ mol^{-1}$",
+      "Step 2, freeze at $0^{\\circ} C$: $\\Delta H_2=-\\Delta_{fus}H=-6.00\\ kJ\\ mol^{-1}$",
+      "Total $\\Delta H=-7.56-6.00=-13.56\\ kJ\\ mol^{-1}$",
+      "Only liquid and solid are involved, so volume change and $p\\Delta V$ work are negligible and $\\Delta U\\approx\\Delta H$"
+    ],
+    "answer": "$\\Delta U\\approx-13.56\\ kJ\\ mol^{-1}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 5.8",
+    "tags": [
+      "phase-change",
+      "internal-energy",
+      "heat-capacity"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-016",
+    "chapter": "Thermodynamics",
+    "topic": "Enthalpy of formation from combustion",
+    "level": "Hard",
+    "prompt": "Combustion of one mole of benzene at 298 K and 1 atm produces $CO_2(g)$ and $H_2O(l)$ and liberates $3267.0\\ kJ$ of heat. Calculate the standard enthalpy of formation of benzene. $\\Delta_fH^\\ominus[CO_2(g)]=-393.5\\ kJ\\ mol^{-1}$ and $\\Delta_fH^\\ominus[H_2O(l)]=-285.83\\ kJ\\ mol^{-1}$.",
+    "steps": [
+      "Combustion: $C_6H_6(l)+\\frac{15}{2}O_2(g)\\to6CO_2(g)+3H_2O(l)$, $\\Delta_cH^\\ominus=-3267.0\\ kJ\\ mol^{-1}$",
+      "$\\Delta_rH^\\ominus=\\sum\\Delta_fH^\\ominus(products)-\\sum\\Delta_fH^\\ominus(reactants)$ and $\\Delta_fH^\\ominus[O_2(g)]=0$",
+      "$-3267.0=[6(-393.5)+3(-285.83)]-\\Delta_fH^\\ominus[C_6H_6(l)]$",
+      "Products sum $=-2361.0-857.49=-3218.49\\ kJ$",
+      "$\\Delta_fH^\\ominus[C_6H_6(l)]=-3218.49+3267.0=+48.51\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$\\Delta_fH^\\ominus[C_6H_6(l)]\\approx+48.5\\ kJ\\ mol^{-1}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 5.9",
+    "tags": [
+      "enthalpy-of-formation",
+      "combustion",
+      "hess-law"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-017",
+    "chapter": "Thermodynamics",
+    "topic": "Entropy of system and surroundings",
+    "level": "Hard",
+    "prompt": "For oxidation of iron, $4Fe(s)+3O_2(g)\\to2Fe_2O_3(s)$, the entropy change of the system is $-549.4\\ J\\ K^{-1}mol^{-1}$ at 298 K and $\\Delta_rH^\\ominus=-1648\\times10^3\\ J\\ mol^{-1}$. In spite of the negative entropy change of the system, why is the reaction spontaneous?",
+    "steps": [
+      "Spontaneity depends on total entropy: $\\Delta S_{total}=\\Delta S_{sys}+\\Delta S_{surr}$",
+      "Heat released to surroundings gives $\\Delta S_{surr}=-\\Delta_rH^\\ominus/T$",
+      "$\\Delta S_{surr}=1648000/298\\approx+5530\\ J\\ K^{-1}mol^{-1}$",
+      "$\\Delta S_{total}\\approx5530-549.4\\approx+4981\\ J\\ K^{-1}mol^{-1}>0$",
+      "The surroundings gain far more entropy from the heat released than the system loses, so the reaction is spontaneous"
+    ],
+    "answer": "$\\Delta S_{total}\\approx+4.98\\times10^3\\ J\\ K^{-1}mol^{-1}>0$, so the reaction is spontaneous.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 5.11",
+    "tags": [
+      "entropy",
+      "spontaneity",
+      "second-law"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-018",
+    "chapter": "Thermodynamics",
+    "topic": "Gibbs energy and equilibrium constant",
+    "level": "Hard",
+    "prompt": "Find the equilibrium constant at 298 K for $2NH_3(g)+CO_2(g)\\rightleftharpoons NH_2CONH_2(aq)+H_2O(l)$, given $\\Delta_rG^\\ominus=-13.6\\ kJ\\ mol^{-1}$ at 298 K.",
+    "steps": [
+      "Use $\\Delta_rG^\\ominus=-2.303RT\\log K$",
+      "$\\log K=-\\Delta_rG^\\ominus/(2.303RT)=13600/(2.303\\times8.314\\times298)$",
+      "$\\log K=13600/5705.8\\approx2.383$",
+      "$K=10^{2.383}\\approx2.42\\times10^2$"
+    ],
+    "answer": "$K\\approx2.42\\times10^2$ at 298 K.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 5.13",
+    "tags": [
+      "gibbs-energy",
+      "equilibrium-constant"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-019",
+    "chapter": "Thermodynamics",
+    "topic": "Gibbs energy from dissociation",
+    "level": "Hard",
+    "prompt": "At $60^{\\circ} C$, dinitrogen tetroxide is 50 per cent dissociated: $N_2O_4(g)\\rightleftharpoons2NO_2(g)$. Calculate the standard Gibbs energy change at this temperature and 1 atm total pressure.",
+    "steps": [
+      "Start with 1 mol $N_2O_4$ and degree of dissociation $\\alpha=0.5$: at equilibrium $N_2O_4=0.5$ mol, $NO_2=1.0$ mol, total $=1.5$ mol",
+      "Mole fractions: $x(N_2O_4)=1/3$, $x(NO_2)=2/3$, so at 1 atm partial pressures are $1/3$ atm and $2/3$ atm",
+      "$K_p=(2/3)^2/(1/3)=4/3\\approx1.333$",
+      "$T=333\\ K$ and $\\Delta_rG^\\ominus=-2.303RT\\log K_p=-2.303\\times8.314\\times333\\times\\log(1.333)$",
+      "$\\Delta_rG^\\ominus\\approx-797\\ J\\ mol^{-1}\\approx-0.80\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$K_p=4/3$ and $\\Delta_rG^\\ominus\\approx-0.80\\ kJ\\ mol^{-1}$ at 333 K.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 5.14",
+    "tags": [
+      "gibbs-energy",
+      "equilibrium-constant",
+      "dissociation"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-020",
+    "chapter": "Thermodynamics",
+    "topic": "Hess's law cycle",
+    "level": "Medium",
+    "prompt": "Using Hess's law, calculate $\\Delta H$ for $C(graphite)+\\frac{1}{2}O_2(g)\\to CO(g)$ from: $C(graphite)+O_2(g)\\to CO_2(g)$, $\\Delta H=-393.5\\ kJ\\ mol^{-1}$; $CO(g)+\\frac{1}{2}O_2(g)\\to CO_2(g)$, $\\Delta H=-283.0\\ kJ\\ mol^{-1}$. Why is this indirect route needed?",
+    "steps": [
+      "Direct formation of CO cannot be measured cleanly because carbon burning gives a mixture of CO and $CO_2$, so Hess's law is used",
+      "Reverse the CO combustion: $CO_2(g)\\to CO(g)+\\frac{1}{2}O_2(g)$, $\\Delta H=+283.0\\ kJ\\ mol^{-1}$",
+      "Add carbon combustion: $C(graphite)+O_2(g)\\to CO_2(g)$, $\\Delta H=-393.5\\ kJ\\ mol^{-1}$",
+      "$CO_2$ cancels and $\\frac{1}{2}O_2$ remains on the left: $\\Delta H=-393.5+283.0=-110.5\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$\\Delta H=-110.5\\ kJ\\ mol^{-1}$ for formation of CO(g); Hess's law gives enthalpies that cannot be measured directly.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Section 5.4 Hess's law worked example",
+    "tags": [
+      "hess-law",
+      "enthalpy-of-formation"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-021",
+    "chapter": "Thermodynamics",
+    "topic": "Bond enthalpy reaction enthalpy",
+    "level": "Medium",
+    "prompt": "Estimate $\\Delta_rH^\\ominus$ for $H_2(g)+Cl_2(g)\\to2HCl(g)$ using bond enthalpies H-H $=435$, Cl-Cl $=242$ and H-Cl $=431\\ kJ\\ mol^{-1}$. Hence estimate $\\Delta_fH^\\ominus$ of HCl(g).",
+    "steps": [
+      "Bonds broken in reactants: one H-H and one Cl-Cl, costing $435+242=677\\ kJ$",
+      "Bonds formed in products: two H-Cl, releasing $2\\times431=862\\ kJ$",
+      "$\\Delta_rH^\\ominus=\\sum bond\\ enthalpies(reactants)-\\sum bond\\ enthalpies(products)=677-862=-185\\ kJ$ for 2 mol HCl",
+      "Per mole HCl: $\\Delta_fH^\\ominus\\approx-185/2=-92.5\\ kJ\\ mol^{-1}$, close to the experimental $-92.32\\ kJ\\ mol^{-1}$ (mean bond enthalpies give an estimate)"
+    ],
+    "answer": "$\\Delta_rH^\\ominus\\approx-185\\ kJ$ for the equation as written; $\\Delta_fH^\\ominus[HCl(g)]\\approx-92.5\\ kJ\\ mol^{-1}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Section 5.5 bond enthalpy worked example",
+    "tags": [
+      "bond-enthalpy",
+      "reaction-enthalpy"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-022",
+    "chapter": "Thermodynamics",
+    "topic": "Born-Haber cycle: lattice enthalpy",
+    "level": "Hard",
+    "prompt": "Calculate the lattice enthalpy of NaCl(s) from a Born-Haber cycle using (kJ mol$^{-1}$): sublimation of Na $+108.4$, ionisation of Na(g) $+496$, half the Cl-Cl bond dissociation enthalpy $+121$, electron gain enthalpy of Cl $-348.6$, and $\\Delta_fH^\\ominus[NaCl(s)]=-411.2$. Also find $\\Delta_{sol}H^\\ominus$ if hydration enthalpy of the ions totals $-784\\ kJ\\ mol^{-1}$.",
+    "steps": [
+      "Lattice enthalpy is for $NaCl(s)\\to Na^+(g)+Cl^-(g)$ and cannot be measured directly",
+      "Route elements to gaseous ions: $108.4+496+121-348.6=+376.8\\ kJ\\ mol^{-1}$",
+      "Route elements to solid then to ions: $-411.2+\\Delta_{lattice}H^\\ominus$",
+      "Hess's law equates the routes: $-411.2+\\Delta_{lattice}H^\\ominus=376.8$",
+      "$\\Delta_{lattice}H^\\ominus=376.8+411.2=+788\\ kJ\\ mol^{-1}$",
+      "Solution: $\\Delta_{sol}H^\\ominus=\\Delta_{lattice}H^\\ominus+\\Delta_{hyd}H^\\ominus=788-784=+4\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$\\Delta_{lattice}H^\\ominus=+788\\ kJ\\ mol^{-1}$ and $\\Delta_{sol}H^\\ominus=+4\\ kJ\\ mol^{-1}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Section 5.5 Born-Haber cycle (Fig. 5.9)",
+    "tags": [
+      "born-haber",
+      "lattice-enthalpy",
+      "hess-law"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-023",
+    "chapter": "Thermodynamics",
+    "topic": "Comparing enthalpy and internal energy",
+    "level": "Medium",
+    "prompt": "$\\Delta U^\\ominus$ of combustion of methane is $-X\\ kJ\\ mol^{-1}$. Compare $\\Delta H^\\ominus$ with $\\Delta U^\\ominus$ and justify using the combustion equation.",
+    "steps": [
+      "Combustion: $CH_4(g)+2O_2(g)\\to CO_2(g)+2H_2O(l)$",
+      "Only gases count: $\\Delta n_g=1-(1+2)=-2$",
+      "$\\Delta H^\\ominus=\\Delta U^\\ominus+\\Delta n_gRT=-X-2RT$",
+      "Since $2RT>0$, $\\Delta H^\\ominus$ is more negative than $\\Delta U^\\ominus$"
+    ],
+    "answer": "$\\Delta H^\\ominus<\\Delta U^\\ominus$ (by $2RT$).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 5.4",
+    "tags": [
+      "enthalpy",
+      "internal-energy",
+      "delta-ng"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-024",
+    "chapter": "Thermodynamics",
+    "topic": "Spontaneity at all temperatures",
+    "level": "Medium",
+    "prompt": "A reaction $A+B\\to C+D+q$ is found to have a positive entropy change. At what temperatures is the reaction possible? Justify.",
+    "steps": [
+      "Heat $q$ on the product side means the reaction is exothermic, so $\\Delta H<0$",
+      "Given $\\Delta S>0$",
+      "$\\Delta G=\\Delta H-T\\Delta S$: first term negative and $-T\\Delta S$ also negative at every $T>0$",
+      "Hence $\\Delta G<0$ at all temperatures"
+    ],
+    "answer": "The reaction is spontaneous (possible) at any temperature.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 5.6",
+    "tags": [
+      "gibbs-energy",
+      "spontaneity",
+      "entropy"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-025",
+    "chapter": "Thermodynamics",
+    "topic": "Bomb calorimeter: enthalpy from internal energy",
+    "level": "Medium",
+    "prompt": "The reaction of cyanamide, $NH_2CN(s)$, with dioxygen was carried out in a bomb calorimeter and $\\Delta U$ was found to be $-742.7\\ kJ\\ mol^{-1}$ at 298 K. Calculate the enthalpy change at 298 K for $NH_2CN(s)+\\frac{3}{2}O_2(g)\\to N_2(g)+CO_2(g)+H_2O(l)$.",
+    "steps": [
+      "Bomb calorimeter works at constant volume, so measured heat gives $\\Delta U=-742.7\\ kJ\\ mol^{-1}$",
+      "Count only gases (solid cyanamide and liquid water excluded): $\\Delta n_g=(1+1)-\\frac{3}{2}=+\\frac{1}{2}$",
+      "$\\Delta H=\\Delta U+\\Delta n_gRT=-742.7+\\frac{1}{2}(8.314\\times10^{-3})(298)$",
+      "$\\Delta H=-742.7+1.24=-741.5\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$\\Delta H\\approx-741.5\\ kJ\\ mol^{-1}$ at 298 K.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 5.8",
+    "tags": [
+      "calorimetry",
+      "enthalpy",
+      "internal-energy",
+      "delta-ng"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-026",
+    "chapter": "Thermodynamics",
+    "topic": "Reaction enthalpy from formation enthalpies",
+    "level": "Medium",
+    "prompt": "Enthalpies of formation of $CO(g)$, $CO_2(g)$, $N_2O(g)$ and $N_2O_4(g)$ are $-110$, $-393$, $81$ and $9.7\\ kJ\\ mol^{-1}$ respectively. Find $\\Delta_rH$ for $N_2O_4(g)+3CO(g)\\to N_2O(g)+3CO_2(g)$.",
+    "steps": [
+      "Use $\\Delta_rH=\\sum\\Delta_fH(products)-\\sum\\Delta_fH(reactants)$ with stoichiometric coefficients",
+      "Products: $81+3(-393)=81-1179=-1098\\ kJ$",
+      "Reactants: $9.7+3(-110)=9.7-330=-320.3\\ kJ$",
+      "$\\Delta_rH=-1098-(-320.3)=-777.7\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$\\Delta_rH=-777.7\\ kJ\\ mol^{-1}$ (exothermic).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 5.12",
+    "tags": [
+      "enthalpy-of-formation",
+      "reaction-enthalpy"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-027",
+    "chapter": "Thermodynamics",
+    "topic": "Standard enthalpy of formation per mole",
+    "level": "Medium",
+    "prompt": "Given $N_2(g)+3H_2(g)\\to2NH_3(g)$ with $\\Delta_rH^\\ominus=-92.4\\ kJ\\ mol^{-1}$, what is the standard enthalpy of formation of $NH_3(g)$?",
+    "steps": [
+      "Standard enthalpy of formation is for forming exactly 1 mol of compound from its elements in reference states",
+      "The given equation forms 2 mol $NH_3$, so divide the equation and its enthalpy by 2",
+      "$\\frac{1}{2}N_2(g)+\\frac{3}{2}H_2(g)\\to NH_3(g)$",
+      "$\\Delta_fH^\\ominus[NH_3(g)]=-92.4/2=-46.2\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$\\Delta_fH^\\ominus[NH_3(g)]=-46.2\\ kJ\\ mol^{-1}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 5.13",
+    "tags": [
+      "enthalpy-of-formation"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-028",
+    "chapter": "Thermodynamics",
+    "topic": "Bond enthalpy from atomisation cycle",
+    "level": "Hard",
+    "prompt": "Calculate the enthalpy change for $CCl_4(g)\\to C(g)+4Cl(g)$ and the mean C-Cl bond enthalpy in $CCl_4(g)$, given $\\Delta_{vap}H^\\ominus(CCl_4)=30.5$, $\\Delta_fH^\\ominus(CCl_4)=-135.5$, $\\Delta_aH^\\ominus(C)=715.0$ and $\\Delta_aH^\\ominus(Cl_2)=242\\ kJ\\ mol^{-1}$.",
+    "steps": [
+      "$\\Delta_fH^\\ominus$ refers to liquid $CCl_4$, so build a Hess path from $CCl_4(g)$ to atoms",
+      "$CCl_4(g)\\to CCl_4(l)$: $-30.5\\ kJ\\ mol^{-1}$",
+      "$CCl_4(l)\\to C(graphite)+2Cl_2(g)$ (reverse formation): $+135.5\\ kJ\\ mol^{-1}$",
+      "$C(graphite)\\to C(g)$: $+715.0\\ kJ\\ mol^{-1}$",
+      "$2Cl_2(g)\\to4Cl(g)$: $2\\times242=+484\\ kJ\\ mol^{-1}$",
+      "Add: $-30.5+135.5+715.0+484=+1304\\ kJ\\ mol^{-1}$",
+      "Four C-Cl bonds are broken, so mean bond enthalpy $=1304/4=326\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "Atomisation enthalpy $=+1304\\ kJ\\ mol^{-1}$; mean C-Cl bond enthalpy $=326\\ kJ\\ mol^{-1}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 5.15",
+    "tags": [
+      "bond-enthalpy",
+      "atomisation",
+      "hess-law"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-029",
+    "chapter": "Thermodynamics",
+    "topic": "Entropy of isolated system",
+    "level": "Medium",
+    "prompt": "For an isolated system $\\Delta U=0$. What will be $\\Delta S$ for a spontaneous change, and at equilibrium? Explain.",
+    "steps": [
+      "An isolated system exchanges neither matter nor energy, so $q=0$, $w=0$ and $\\Delta U=0$ for every change; $\\Delta U$ cannot decide spontaneity",
+      "There are no surroundings to exchange with, so $\\Delta S_{total}=\\Delta S_{system}$",
+      "Second law: $\\Delta S_{total}>0$ for a spontaneous change, e.g. two gases mixing in an isolated box",
+      "At equilibrium $\\Delta S=0$, and entropy of an isolated system can never decrease"
+    ],
+    "answer": "$\\Delta S>0$ for a spontaneous change in an isolated system; $\\Delta S=0$ at equilibrium.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 5.16",
+    "tags": [
+      "entropy",
+      "second-law",
+      "isolated-system"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-030",
+    "chapter": "Thermodynamics",
+    "topic": "Gibbs energy from internal energy and entropy",
+    "level": "Hard",
+    "prompt": "For $2A(g)+B(g)\\to2D(g)$, $\\Delta U^\\ominus=-10.5\\ kJ$ and $\\Delta S^\\ominus=-44.1\\ J\\ K^{-1}$ at 298 K. Calculate $\\Delta G^\\ominus$ and predict whether the reaction may occur spontaneously.",
+    "steps": [
+      "First find $\\Delta H^\\ominus$: $\\Delta n_g=2-(2+1)=-1$",
+      "$\\Delta H^\\ominus=\\Delta U^\\ominus+\\Delta n_gRT=-10.5-(8.314\\times10^{-3})(298)=-10.5-2.48=-12.98\\ kJ$",
+      "Convert entropy: $\\Delta S^\\ominus=-0.0441\\ kJ\\ K^{-1}$",
+      "$\\Delta G^\\ominus=\\Delta H^\\ominus-T\\Delta S^\\ominus=-12.98-298(-0.0441)=-12.98+13.14=+0.16\\ kJ$",
+      "Positive $\\Delta G^\\ominus$ means non-spontaneous under standard conditions at 298 K, despite being exothermic, because entropy decreases"
+    ],
+    "answer": "$\\Delta G^\\ominus\\approx+0.16\\ kJ$; the reaction is not spontaneous at 298 K under standard conditions.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 5.19",
+    "tags": [
+      "gibbs-energy",
+      "spontaneity",
+      "delta-ng"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-031",
+    "chapter": "Thermodynamics",
+    "topic": "Thermodynamic stability",
+    "level": "Medium",
+    "prompt": "Comment on the thermodynamic stability of $NO(g)$, given $\\frac{1}{2}N_2(g)+\\frac{1}{2}O_2(g)\\to NO(g)$, $\\Delta_rH^\\ominus=+90\\ kJ\\ mol^{-1}$, and $NO(g)+\\frac{1}{2}O_2(g)\\to NO_2(g)$, $\\Delta_rH^\\ominus=-74\\ kJ\\ mol^{-1}$.",
+    "steps": [
+      "Formation of NO is strongly endothermic ($+90\\ kJ\\ mol^{-1}$), so NO lies higher in enthalpy than its elements and tends to decompose back to them",
+      "Conversion of NO to $NO_2$ releases energy ($-74\\ kJ\\ mol^{-1}$), so NO readily combines with oxygen to form the more stable $NO_2$",
+      "Adding the equations: $\\frac{1}{2}N_2(g)+O_2(g)\\to NO_2(g)$, $\\Delta_fH^\\ominus=90-74=+16\\ kJ\\ mol^{-1}$, still above elements but far below NO"
+    ],
+    "answer": "NO(g) is thermodynamically unstable: it tends to decompose to its elements and to oxidise to $NO_2$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 5.21",
+    "tags": [
+      "enthalpy-of-formation",
+      "stability",
+      "hess-law"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-032",
+    "chapter": "Thermodynamics",
+    "topic": "Entropy change of surroundings",
+    "level": "Medium",
+    "prompt": "Calculate the entropy change of the surroundings when 1.00 mol of $H_2O(l)$ is formed under standard conditions at 298 K. $\\Delta_fH^\\ominus=-286\\ kJ\\ mol^{-1}$.",
+    "steps": [
+      "Formation $H_2(g)+\\frac{1}{2}O_2(g)\\to H_2O(l)$ releases 286 kJ to the surroundings",
+      "Heat absorbed by surroundings: $q_{surr}=-\\Delta H_{sys}=+286000\\ J$",
+      "$\\Delta S_{surr}=q_{surr}/T=-\\Delta H_{sys}/T=286000/298$",
+      "$\\Delta S_{surr}\\approx+960\\ J\\ K^{-1}$ for 1.00 mol formed"
+    ],
+    "answer": "$\\Delta S_{surr}\\approx+960\\ J\\ K^{-1}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 5.22",
+    "tags": [
+      "entropy",
+      "surroundings"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-033",
+    "chapter": "Thermodynamics",
+    "topic": "Enthalpy of formation concept",
+    "level": "Medium",
+    "prompt": "Standard molar enthalpy of formation is a special case of enthalpy of reaction. Is $\\Delta_rH^\\ominus$ for $CaO(s)+CO_2(g)\\to CaCO_3(s)$, $\\Delta H=-178.3\\ kJ\\ mol^{-1}$, the same as $\\Delta_fH^\\ominus[CaCO_3(s)]$? Give a reason.",
+    "steps": [
+      "$\\Delta_fH^\\ominus$ is the enthalpy change when 1 mol of a compound is formed from its constituent elements in their reference states",
+      "Here $CaCO_3$ is formed from compounds CaO and $CO_2$, not from Ca, C and $O_2$",
+      "So $-178.3\\ kJ\\ mol^{-1}$ is an enthalpy of reaction, not the standard enthalpy of formation of $CaCO_3$"
+    ],
+    "answer": "No; formation enthalpy requires formation from the elements in their reference states.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Short Answer Q22 (overall Q22)",
+    "tags": [
+      "enthalpy-of-formation"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-034",
+    "chapter": "Thermodynamics",
+    "topic": "Mean bond enthalpy",
+    "level": "Medium",
+    "prompt": "The enthalpy of atomisation for $CH_4(g)\\to C(g)+4H(g)$ is $1665\\ kJ\\ mol^{-1}$. What is the mean C-H bond enthalpy in methane, and why is a mean value used?",
+    "steps": [
+      "Atomisation breaks all four C-H bonds, but successive bond-breaking steps have different enthalpies because each step starts from a different fragment",
+      "Mean bond enthalpy is the total shared equally over the four equivalent bonds",
+      "Mean C-H bond enthalpy $=1665/4\\approx416\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "Mean C-H bond enthalpy $\\approx416\\ kJ\\ mol^{-1}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Short Answer Q25",
+    "tags": [
+      "bond-enthalpy",
+      "atomisation"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-035",
+    "chapter": "Thermodynamics",
+    "topic": "Born-Haber cycle: lattice enthalpy",
+    "level": "Hard",
+    "prompt": "Use the following data to calculate $\\Delta_{lattice}H^\\ominus$ for NaBr: $\\Delta_{sub}H^\\ominus$ of Na $=108.4$, ionisation enthalpy of Na $=496$, electron gain enthalpy of Br $=-325$, bond dissociation enthalpy of $Br_2=192$, and $\\Delta_fH^\\ominus[NaBr(s)]=-360.1\\ kJ\\ mol^{-1}$.",
+    "steps": [
+      "Born-Haber route from elements to gaseous ions: sublimation $+108.4$, ionisation $+496$, half $Br_2$ dissociation $\\frac{1}{2}\\times192=+96$, electron gain $-325\\ kJ\\ mol^{-1}$",
+      "Sum to ions: $108.4+496+96-325=+375.4\\ kJ\\ mol^{-1}$",
+      "Route via solid: $\\Delta_fH^\\ominus+\\Delta_{lattice}H^\\ominus=-360.1+\\Delta_{lattice}H^\\ominus$",
+      "Equate by Hess's law: $-360.1+\\Delta_{lattice}H^\\ominus=375.4$",
+      "$\\Delta_{lattice}H^\\ominus=375.4+360.1=+735.5\\ kJ\\ mol^{-1}$"
+    ],
+    "answer": "$\\Delta_{lattice}H^\\ominus[NaBr]=+735.5\\ kJ\\ mol^{-1}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Short Answer Q26",
+    "tags": [
+      "born-haber",
+      "lattice-enthalpy",
+      "hess-law"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-036",
+    "chapter": "Thermodynamics",
+    "topic": "Entropy-driven spontaneity",
+    "level": "Medium",
+    "prompt": "Given that $\\Delta H=0$ for mixing of two gases, explain whether diffusion of the gases into each other in a closed container is spontaneous or not.",
+    "steps": [
+      "Mixing increases randomness as each gas spreads through the whole volume, so $\\Delta S_{sys}>0$",
+      "With $\\Delta H=0$, $\\Delta G=\\Delta H-T\\Delta S=-T\\Delta S<0$ at any $T>0$",
+      "Equivalently total entropy increases, satisfying the second law"
+    ],
+    "answer": "Diffusion is spontaneous; it is driven by entropy increase even though $\\Delta H=0$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Short Answer Q27",
+    "tags": [
+      "entropy",
+      "spontaneity",
+      "gibbs-energy"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-037",
+    "chapter": "Thermodynamics",
+    "topic": "Spontaneity from equilibrium constant",
+    "level": "Medium",
+    "prompt": "At 298 K, $K_p$ for $N_2O_4(g)\\rightleftharpoons2NO_2(g)$ is 0.98. Predict whether the reaction is spontaneous under standard conditions.",
+    "steps": [
+      "Use $\\Delta_rG^\\ominus=-2.303RT\\log K_p$",
+      "$\\log0.98\\approx-0.0088$, which is negative",
+      "$\\Delta_rG^\\ominus=-2.303\\times8.314\\times298\\times(-0.0088)\\approx+50\\ J\\ mol^{-1}$",
+      "$\\Delta_rG^\\ominus>0$ (and $K_p<1$), so the forward reaction is not spontaneous under standard conditions; equilibrium lies slightly to the left"
+    ],
+    "answer": "Not spontaneous under standard conditions at 298 K ($\\Delta_rG^\\ominus\\approx+0.05\\ kJ\\ mol^{-1}$).",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Short Answer Q30",
+    "tags": [
+      "gibbs-energy",
+      "equilibrium-constant",
+      "spontaneity"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-038",
+    "chapter": "Thermodynamics",
+    "topic": "Gibbs energy at equilibrium",
+    "level": "Medium",
+    "prompt": "Which quantity out of $\\Delta_rG$ and $\\Delta_rG^\\ominus$ is zero at equilibrium? Explain.",
+    "steps": [
+      "$\\Delta_rG$ is the Gibbs energy change at the actual composition; at equilibrium there is no net driving force, so $\\Delta_rG=0$",
+      "$\\Delta_rG^\\ominus$ refers to standard states and equals $-RT\\ln K$, which is zero only if $K=1$",
+      "The link is $\\Delta_rG=\\Delta_rG^\\ominus+RT\\ln Q$, and at equilibrium $Q=K$ gives $\\Delta_rG=0$"
+    ],
+    "answer": "$\\Delta_rG=0$ at equilibrium; $\\Delta_rG^\\ominus$ is generally not zero.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Short Answer Q35",
+    "tags": [
+      "gibbs-energy",
+      "equilibrium"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-039",
+    "chapter": "Thermodynamics",
+    "topic": "Heat as state function under conditions",
+    "level": "Medium",
+    "prompt": "Although heat is a path function, heat absorbed by a system under certain specific conditions is independent of path. What are those conditions? Explain.",
+    "steps": [
+      "At constant volume no pressure-volume work is done, $w=0$, so first law gives $q_V=\\Delta U$, a state function",
+      "At constant pressure (only pressure-volume work), $q_p=\\Delta U+p\\Delta V=\\Delta H$, also a state function",
+      "In both cases the measured heat equals the change in a state function, so it depends only on initial and final states"
+    ],
+    "answer": "$q_V=\\Delta U$ at constant volume and $q_p=\\Delta H$ at constant pressure are path-independent.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Short Answer Q37",
+    "tags": [
+      "first-law",
+      "enthalpy",
+      "state-function"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-040",
+    "chapter": "Thermodynamics",
+    "topic": "Heat capacities Cp and Cv",
+    "level": "Medium",
+    "prompt": "The difference between $C_p$ and $C_V$ can be derived using $H=U+pV$. Calculate $C_p-C_V$ for 10 moles of an ideal gas. ($R=8.314\\ J\\ K^{-1}mol^{-1}$)",
+    "steps": [
+      "For 1 mol ideal gas, Mayer's relation is $C_p-C_V=R$",
+      "Heat capacities scale with amount of gas",
+      "For 10 mol: $C_p-C_V=10R=10\\times8.314=83.14\\ J\\ K^{-1}$"
+    ],
+    "answer": "$C_p-C_V=83.14\\ J\\ K^{-1}$ for 10 mol ideal gas.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Short Answer Q40",
+    "tags": [
+      "heat-capacity",
+      "mayer-relation"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-041",
+    "chapter": "Thermodynamics",
+    "topic": "Bond enthalpy reaction enthalpy",
+    "level": "Medium",
+    "prompt": "Calculate the enthalpy change for $H_2(g)+Br_2(g)\\to2HBr(g)$ given bond enthalpies H-H $=435$, Br-Br $=192$ and H-Br $=368\\ kJ\\ mol^{-1}$.",
+    "steps": [
+      "Bonds broken: H-H and Br-Br cost $435+192=627\\ kJ$",
+      "Bonds formed: two H-Br release $2\\times368=736\\ kJ$",
+      "$\\Delta_rH=\\sum bond\\ enthalpies(reactants)-\\sum bond\\ enthalpies(products)=627-736=-109\\ kJ$ for the equation as written"
+    ],
+    "answer": "$\\Delta_rH=-109\\ kJ$ (exothermic) for formation of 2 mol HBr(g).",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Short Answer Q42",
+    "tags": [
+      "bond-enthalpy",
+      "reaction-enthalpy"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-042",
+    "chapter": "Thermodynamics",
+    "topic": "Vapourisation heat for a given mass",
+    "level": "Medium",
+    "prompt": "The enthalpy of vapourisation of $CCl_4$ is $30.5\\ kJ\\ mol^{-1}$. Calculate the heat required for vapourisation of 284 g of $CCl_4$ at constant pressure. (Molar mass of $CCl_4=154\\ g\\ mol^{-1}$)",
+    "steps": [
+      "Amount: $n=284/154\\approx1.844\\ mol$",
+      "At constant pressure heat absorbed equals enthalpy change: $q_p=n\\Delta_{vap}H$",
+      "$q_p=1.844\\times30.5\\approx56.2\\ kJ$"
+    ],
+    "answer": "About $56.2\\ kJ$ of heat is required.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Short Answer Q43",
+    "tags": [
+      "vapourisation",
+      "enthalpy"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-043",
+    "chapter": "Thermodynamics",
+    "topic": "Irreversible expansion work",
+    "level": "Medium",
+    "prompt": "An ideal gas is allowed to expand against a constant pressure of 2 bar from 10 L to 50 L in one step. Calculate the work done by the gas. If the same expansion were carried out reversibly, would the work done be higher or lower? ($1\\ L\\ bar=100\\ J$)",
+    "steps": [
+      "Work done on the gas: $w=-p_{ex}\\Delta V=-2\\times(50-10)=-80\\ L\\ bar$",
+      "Convert: $w=-80\\times100=-8000\\ J=-8.0\\ kJ$; negative sign means the gas does 8.0 kJ work on surroundings",
+      "In reversible expansion external pressure stays just below internal pressure at every step, so the area under the p-V curve is larger",
+      "Reversible work done by the gas would be higher in magnitude (maximum work)"
+    ],
+    "answer": "$w=-8.0\\ kJ$ (gas does 8.0 kJ work); reversible expansion would give more work.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Short Answer Q50",
+    "tags": [
+      "work",
+      "reversible-process"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-044",
+    "chapter": "Thermodynamics",
+    "topic": "Derivation: enthalpy and internal energy",
+    "level": "Hard",
+    "prompt": "Derive the relationship between $\\Delta H$ and $\\Delta U$ for an ideal gas reaction and explain each term.",
+    "steps": [
+      "By definition $H=U+pV$, so at constant pressure $\\Delta H=\\Delta U+p\\Delta V$",
+      "For gaseous reactants and products behaving ideally, $p\\Delta V=\\Delta n_gRT$ at constant temperature, where $\\Delta n_g$ is moles of gaseous products minus moles of gaseous reactants (solids and liquids excluded)",
+      "Hence $\\Delta H=\\Delta U+\\Delta n_gRT$",
+      "If $\\Delta n_g>0$ then $\\Delta H>\\Delta U$ because the system does expansion work; if $\\Delta n_g<0$ then $\\Delta H<\\Delta U$; if $\\Delta n_g=0$ they are equal"
+    ],
+    "answer": "$\\Delta H=\\Delta U+\\Delta n_gRT$, with $\\Delta n_g$ counting only gaseous species.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Long Answer Q58",
+    "tags": [
+      "enthalpy",
+      "internal-energy",
+      "derivation"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-045",
+    "chapter": "Thermodynamics",
+    "topic": "Extensive and intensive properties",
+    "level": "Medium",
+    "prompt": "Classify as extensive or intensive: mass, internal energy, pressure, heat capacity, molar heat capacity, density, mole fraction, specific heat, temperature and molarity. Give the criterion.",
+    "steps": [
+      "Extensive properties depend on the amount of matter; intensive properties do not",
+      "Extensive: mass, internal energy, heat capacity",
+      "Intensive: pressure, molar heat capacity (per mole), density, mole fraction, specific heat (per gram), temperature, molarity",
+      "Dividing an extensive property by amount or mass, as in molar heat capacity and specific heat, makes it intensive"
+    ],
+    "answer": "Extensive: mass, internal energy, heat capacity. Intensive: pressure, molar heat capacity, density, mole fraction, specific heat, temperature, molarity.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Long Answer Q59",
+    "tags": [
+      "extensive-intensive",
+      "state-function"
+    ]
+  },
+  {
+    "id": "chem-thermodynamics-046",
+    "chapter": "Thermodynamics",
+    "topic": "Gibbs energy as free energy",
+    "level": "Hard",
+    "prompt": "$\\Delta G$ is the net energy available to do useful work and is thus a measure of free energy. Show this mathematically, give the unit of $\\Delta G$, and state the condition for spontaneity when $\\Delta H>0$ and $\\Delta S>0$.",
+    "steps": [
+      "At constant temperature, $\\Delta G=\\Delta H-T\\Delta S$",
+      "With $\\Delta H=\\Delta U+p\\Delta V$ and first law $\\Delta U=q+w$, separating pressure-volume work from useful (non-expansion) work gives $-\\Delta G$ equal to the maximum useful work obtainable at constant temperature and pressure",
+      "Unit of $\\Delta G$ is joule (per mole, $J\\ mol^{-1}$, for a reaction as written)",
+      "If $\\Delta H>0$ and $\\Delta S>0$, spontaneity needs $\\Delta G<0$, i.e. $T\\Delta S>\\Delta H$, so the reaction is spontaneous only above $T=\\Delta H/\\Delta S$"
+    ],
+    "answer": "$-\\Delta G$ is the maximum useful work at constant T and p; unit $J\\ mol^{-1}$; for $\\Delta H>0,\\Delta S>0$ spontaneous only at high temperature, $T>\\Delta H/\\Delta S$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Ch.6 Long Answer Q61",
+    "tags": [
+      "gibbs-energy",
+      "spontaneity",
+      "derivation"
+    ]
+  }
+]

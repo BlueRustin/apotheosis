@@ -1,0 +1,1696 @@
+[
+  {
+    "id": "phy-laws-of-motion-001",
+    "chapter": "Laws of Motion",
+    "topic": "Conservation of momentum",
+    "level": "Medium",
+    "prompt": "State the law of conservation of momentum and prove it for two colliding bodies of masses $m_1$ and $m_2$ with initial velocities $u_1,u_2$ and final velocities $v_1,v_2$, assuming no external force acts.",
+    "steps": [
+      "Let $F_1$ be the force on body 1 by body 2 and $F_2$ the force on body 2 by body 1 during the common contact time $\\Delta t$. By Newton's third law, $F_1=-F_2$.",
+      "By Newton's second law, $F_1=\\dfrac{\\Delta p_1}{\\Delta t}=\\dfrac{m_1v_1-m_1u_1}{\\Delta t}$ and $F_2=\\dfrac{m_2v_2-m_2u_2}{\\Delta t}$.",
+      "Using $F_1=-F_2$: $m_1v_1-m_1u_1=-(m_2v_2-m_2u_2)$.",
+      "Rearranging, $m_1u_1+m_2u_2=m_1v_1+m_2v_2$: total momentum before collision equals total momentum after collision."
+    ],
+    "answer": "$m_1u_1+m_2u_2=m_1v_1+m_2v_2$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 19-20",
+    "tags": [
+      "Derivation",
+      "Third law",
+      "Collision"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-002",
+    "chapter": "Laws of Motion",
+    "topic": "Newton's second law",
+    "level": "Medium",
+    "prompt": "Show that Newton's first and third laws are contained in the second law, so that the second law is called the real law of motion.",
+    "steps": [
+      "Second law: $\\vec F=m\\vec a$. If the net external force $F_{ext}=0$, then $ma=0$, so $a=0$.",
+      "Zero acceleration means a body at rest stays at rest and a moving body keeps the same velocity — this is the first law.",
+      "For two interacting bodies, $\\Delta p_1=F_1\\Delta t$ and $\\Delta p_2=F_2\\Delta t$ by the second law.",
+      "Conservation of total momentum gives $\\Delta p_1+\\Delta p_2=0$, so $F_1\\Delta t=-F_2\\Delta t$, i.e. $F_1=-F_2$ — equal and opposite action and reaction, the third law."
+    ],
+    "answer": "$F_{ext}=0\\Rightarrow a=0$ (first law) and $F_1=-F_2$ (third law)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 21-22",
+    "tags": [
+      "Derivation",
+      "Real law"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-003",
+    "chapter": "Laws of Motion",
+    "topic": "Apparent weight in a lift",
+    "level": "Medium",
+    "prompt": "A person of mass $m$ stands on a weighing scale in a lift. Derive the scale reaction $R$ when the lift is (i) at rest or moving with constant velocity, (ii) accelerating upward with acceleration $a$, (iii) accelerating downward with acceleration $a$, (iv) in free fall, and (v) accelerating downward with $a>g$.",
+    "steps": [
+      "Forces on the person: weight $mg$ downward and normal reaction $R$ of the scale upward. The scale reading is $R$ (in kg, $R/g$).",
+      "(i) $a=0$: $R-mg=0$, so $R=mg$; apparent weight equals actual weight.",
+      "(ii) Upward $a$: net force upward, $R-mg=ma$, so $R=m(g+a)>mg$; the person feels heavier.",
+      "(iii) Downward $a$: net force downward, $mg-R=ma$, so $R=m(g-a)<mg$; the person feels lighter.",
+      "(iv) Free fall, $a=g$: $R=m(g-g)=0$, weightlessness. (v) $a>g$ downward gives $R=m(g-a)<0$, impossible for a floor that can only push; the person would lose contact with the floor."
+    ],
+    "answer": "$R=mg$; $R=m(g+a)$ up; $R=m(g-a)$ down; $R=0$ in free fall",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 23-24",
+    "tags": [
+      "Derivation",
+      "Lift cases",
+      "Apparent weight"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-004",
+    "chapter": "Laws of Motion",
+    "topic": "Impulse-momentum theorem",
+    "level": "Medium",
+    "prompt": "State and prove the impulse-momentum theorem.",
+    "steps": [
+      "Impulse is $I=F\\Delta t$, the product of force and the short time for which it acts.",
+      "By Newton's second law, $F=\\dfrac{\\Delta p}{\\Delta t}$, so $\\Delta p=F\\Delta t$.",
+      "Comparing the two, $I=\\Delta p$.",
+      "For a body of mass $m$ whose velocity changes from $u$ to $v$, $I=mv-mu$."
+    ],
+    "answer": "$I=\\Delta p=mv-mu$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 26",
+    "tags": [
+      "Derivation",
+      "Impulse"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-005",
+    "chapter": "Laws of Motion",
+    "topic": "Angle of friction and angle of repose",
+    "level": "Medium",
+    "prompt": "Define the angle of friction and the angle of repose, and prove that both satisfy $\\tan\\theta=\\mu$, where $\\mu$ is the coefficient of friction. Hence show the two angles are equal.",
+    "steps": [
+      "Angle of friction: at limiting friction, the resultant of normal reaction $R$ and limiting friction $f_r=\\mu R$ makes angle $\\theta$ with $R$, so $\\tan\\theta=\\dfrac{f_r}{R}=\\dfrac{\\mu R}{R}=\\mu$, i.e. $\\theta=\\tan^{-1}\\mu$.",
+      "Angle of repose $\\alpha$: the inclination of a rough plane at which a block just begins to slide. Resolving weight along and perpendicular to the plane, $R=mg\\cos\\alpha$ and $mg\\sin\\alpha=f_r=\\mu R$.",
+      "Thus $mg\\sin\\alpha=\\mu mg\\cos\\alpha$, giving $\\tan\\alpha=\\mu$ and $\\alpha=\\tan^{-1}\\mu$.",
+      "Both angles equal $\\tan^{-1}\\mu$, so the angle of repose equals the angle of friction."
+    ],
+    "answer": "$\\theta=\\alpha=\\tan^{-1}\\mu$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 32-33",
+    "tags": [
+      "Derivation",
+      "Friction",
+      "Angle of repose"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-006",
+    "chapter": "Laws of Motion",
+    "topic": "Rough inclined plane",
+    "level": "Medium",
+    "prompt": "Derive the acceleration of a block sliding down a rough inclined plane of angle $\\theta$ with coefficient of friction $\\mu$.",
+    "steps": [
+      "Resolve the weight: $mg\\sin\\theta$ down the plane and $mg\\cos\\theta$ into the plane, so the normal reaction is $R=mg\\cos\\theta$.",
+      "Friction $f_r=\\mu R=\\mu mg\\cos\\theta$ acts up the plane, opposing the sliding.",
+      "Net force down the plane: $ma=mg\\sin\\theta-\\mu mg\\cos\\theta$.",
+      "Cancelling $m$, $a=g(\\sin\\theta-\\mu\\cos\\theta)$, which is less than $g$ and needs $\\tan\\theta>\\mu$ for sliding to occur."
+    ],
+    "answer": "$a=g(\\sin\\theta-\\mu\\cos\\theta)$ down the plane",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 34",
+    "tags": [
+      "Derivation",
+      "Inclined plane",
+      "Kinetic friction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-007",
+    "chapter": "Laws of Motion",
+    "topic": "Car on a level road",
+    "level": "Medium",
+    "prompt": "Derive the maximum speed with which a car can take a turn of radius $r$ on a level (unbanked) road without skidding, if the coefficient of friction between tyres and road is $\\mu$.",
+    "steps": [
+      "On a level road $R=mg$, and static friction $f\\le\\mu R=\\mu mg$ is the only horizontal force, so friction must provide the centripetal force.",
+      "For no skidding, $\\dfrac{mv^2}{r}\\le\\mu mg$.",
+      "Cancelling $m$ gives $v^2\\le\\mu gr$.",
+      "Hence $v_{max}=\\sqrt{\\mu gr}$, independent of the mass of the car."
+    ],
+    "answer": "$v_{max}=\\sqrt{\\mu gr}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 35",
+    "tags": [
+      "Derivation",
+      "Circular motion",
+      "Skidding"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-008",
+    "chapter": "Laws of Motion",
+    "topic": "Banking of roads",
+    "level": "Hard",
+    "prompt": "Derive the maximum safe speed of a car on a road banked at angle $\\theta$ with radius of curve $r$ and coefficient of friction $\\mu$. Also give the optimum (no-friction) speed.",
+    "steps": [
+      "At maximum speed the car tends to slip outward, so friction $f_r=\\mu R$ acts down the slope. Resolve $R$ and $f_r$ vertically and horizontally.",
+      "Vertical balance: $R\\cos\\theta=mg+f_r\\sin\\theta=mg+\\mu R\\sin\\theta$, so $R=\\dfrac{mg}{\\cos\\theta-\\mu\\sin\\theta}$.",
+      "Horizontal components provide centripetal force: $R\\sin\\theta+f_r\\cos\\theta=\\dfrac{mv^2}{r}$, i.e. $R(\\sin\\theta+\\mu\\cos\\theta)=\\dfrac{mv^2}{r}$.",
+      "Substituting $R$ and dividing numerator and denominator by $\\cos\\theta$: $\\dfrac{v^2}{r}=g\\,\\dfrac{\\mu+\\tan\\theta}{1-\\mu\\tan\\theta}$, so $v_{max}=\\sqrt{rg\\,\\dfrac{\\mu+\\tan\\theta}{1-\\mu\\tan\\theta}}$.",
+      "With $\\mu=0$ this reduces to the optimum speed $v_0=\\sqrt{rg\\tan\\theta}$, at which no friction is needed."
+    ],
+    "answer": "$v_{max}=\\sqrt{rg\\,\\dfrac{\\mu+\\tan\\theta}{1-\\mu\\tan\\theta}}$; $v_0=\\sqrt{rg\\tan\\theta}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides 36-38",
+    "tags": [
+      "Derivation",
+      "Banking",
+      "Circular motion"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-009",
+    "chapter": "Laws of Motion",
+    "topic": "Conservation of momentum",
+    "level": "Medium",
+    "prompt": "A shell of mass $10\\ \\mathrm{kg}$ is moving with velocity $10\\ \\mathrm{m\\,s^{-1}}$ when it blasts into two parts of masses $9\\ \\mathrm{kg}$ and $1\\ \\mathrm{kg}$. If the $9\\ \\mathrm{kg}$ part is stationary after the blast, find the velocity of the $1\\ \\mathrm{kg}$ part.",
+    "steps": [
+      "No external impulse acts during the blast, so momentum is conserved: $Mu=m_1v_1+m_2v_2$.",
+      "$10\\times10=(9\\times0)+(1\\times v_2)$.",
+      "$100=v_2$."
+    ],
+    "answer": "$100\\ \\mathrm{m\\,s^{-1}}$ in the original direction",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 39",
+    "tags": [
+      "Explosion",
+      "Momentum conservation"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-010",
+    "chapter": "Laws of Motion",
+    "topic": "Conservation of momentum",
+    "level": "Medium",
+    "prompt": "A bullet of mass $10\\ \\mathrm{g}$ moving with $300\\ \\mathrm{m\\,s^{-1}}$ hits a block of ice of mass $5\\ \\mathrm{kg}$ at rest and drops dead (comes to rest). Find the velocity of the ice.",
+    "steps": [
+      "Bullet mass $m_1=0.01\\ \\mathrm{kg}$, $u_1=300\\ \\mathrm{m\\,s^{-1}}$, $v_1=0$; ice $m_2=5\\ \\mathrm{kg}$, $u_2=0$.",
+      "Conservation of momentum: $m_1u_1+m_2u_2=m_1v_1+m_2v_2$, so $(0.01\\times300)+0=0+5v_2$.",
+      "$3=5v_2$, giving $v_2=0.6\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "$0.6\\ \\mathrm{m\\,s^{-1}}=60\\ \\mathrm{cm\\,s^{-1}}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 40",
+    "tags": [
+      "Momentum conservation",
+      "Collision"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-011",
+    "chapter": "Laws of Motion",
+    "topic": "Momentum as a vector",
+    "level": "Medium",
+    "prompt": "A cricket ball of mass $150\\ \\mathrm{g}$ has initial velocity $\\vec u=(3\\hat i+4\\hat j)\\ \\mathrm{m\\,s^{-1}}$ and final velocity $\\vec v=-(3\\hat i+4\\hat j)\\ \\mathrm{m\\,s^{-1}}$ after being hit. Find the change in momentum (final minus initial).",
+    "steps": [
+      "$m=0.15\\ \\mathrm{kg}$ and $\\Delta\\vec p=m(\\vec v-\\vec u)$.",
+      "$\\vec v-\\vec u=-(3\\hat i+4\\hat j)-(3\\hat i+4\\hat j)=-6\\hat i-8\\hat j$.",
+      "$\\Delta\\vec p=0.15(-6\\hat i-8\\hat j)=-(0.9\\hat i+1.2\\hat j)\\ \\mathrm{kg\\,m\\,s^{-1}}$."
+    ],
+    "answer": "$-(0.9\\hat i+1.2\\hat j)\\ \\mathrm{kg\\,m\\,s^{-1}}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 42",
+    "tags": [
+      "Vector momentum",
+      "Impulse"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-012",
+    "chapter": "Laws of Motion",
+    "topic": "Force as a vector",
+    "level": "Medium",
+    "prompt": "A body of mass $5\\ \\mathrm{kg}$ is acted upon by a force $\\vec F=(-3\\hat i+4\\hat j)\\ \\mathrm{N}$. Its initial velocity at $t=0$ is $\\vec v=(6\\hat i+12\\hat j)\\ \\mathrm{m\\,s^{-1}}$. Find the time at which its velocity is along the $y$-axis.",
+    "steps": [
+      "Velocity along the $y$-axis means $v_x=0$. Only the $x$-component is needed.",
+      "$a_x=\\dfrac{F_x}{m}=\\dfrac{-3}{5}\\ \\mathrm{m\\,s^{-2}}$ and $u_x=6\\ \\mathrm{m\\,s^{-1}}$.",
+      "$v_x=u_x+a_xt$ gives $0=6-\\dfrac{3}{5}t$.",
+      "$t=\\dfrac{6\\times5}{3}=10\\ \\mathrm{s}$."
+    ],
+    "answer": "$10\\ \\mathrm{s}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 43",
+    "tags": [
+      "Vector force",
+      "Components"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-013",
+    "chapter": "Laws of Motion",
+    "topic": "Apparent weight in a lift",
+    "level": "Medium",
+    "prompt": "A person of mass $50\\ \\mathrm{kg}$ stands on a weighing scale in a lift descending with downward acceleration $9\\ \\mathrm{m\\,s^{-2}}$. What is the reading of the scale? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "For downward acceleration, $R=m(g-a)$.",
+      "$R=50(10-9)=50\\ \\mathrm{N}$.",
+      "A scale marked in kilograms reads $R/g=50/10=5\\ \\mathrm{kg}$."
+    ],
+    "answer": "$50\\ \\mathrm{N}$, i.e. a reading of $5\\ \\mathrm{kg}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 44",
+    "tags": [
+      "Lift",
+      "Apparent weight"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-014",
+    "chapter": "Laws of Motion",
+    "topic": "Connected bodies with friction",
+    "level": "Hard",
+    "prompt": "A $20\\ \\mathrm{kg}$ trolley on a horizontal surface is connected by a light string over a smooth pulley to a hanging $3\\ \\mathrm{kg}$ block. The coefficient of kinetic friction between trolley and surface is $0.04$. Find the acceleration of the system and the tension in the string. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "The string is inextensible, so both bodies have acceleration of the same magnitude $a$. For the hanging block, taking downward as positive: $30-T=3a$.",
+      "For the trolley, $R=20\\times10=200\\ \\mathrm{N}$, so friction $f_k=0.04\\times200=8\\ \\mathrm{N}$ opposes motion: $T-8=20a$.",
+      "Adding the equations: $22=23a$, so $a=\\dfrac{22}{23}\\approx0.96\\ \\mathrm{m\\,s^{-2}}$.",
+      "From $T=8+20a=8+20(0.96)\\approx27.1\\ \\mathrm{N}$."
+    ],
+    "answer": "$a\\approx0.96\\ \\mathrm{m\\,s^{-2}}$, $T\\approx27.1\\ \\mathrm{N}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 45",
+    "tags": [
+      "Pulley",
+      "Kinetic friction",
+      "Free-body diagram"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-015",
+    "chapter": "Laws of Motion",
+    "topic": "Impulse from force-time graph",
+    "level": "Medium",
+    "prompt": "The force on a particle varies with time as follows: from $t=0$ to $2\\ \\mathrm{s}$ it rises linearly from $0$ to $6\\ \\mathrm{N}$; from $2$ to $4\\ \\mathrm{s}$ it is constant at $-3\\ \\mathrm{N}$; from $4$ to $8\\ \\mathrm{s}$ it is constant at $+3\\ \\mathrm{N}$. Find the change in momentum of the particle from $t=0$ to $8\\ \\mathrm{s}$.",
+    "steps": [
+      "Change in momentum equals the signed area under the $F$-$t$ graph.",
+      "Triangle $0$–$2\\ \\mathrm{s}$: $\\dfrac12\\times2\\times6=6\\ \\mathrm{N\\,s}$. Rectangle $2$–$4\\ \\mathrm{s}$: $2\\times(-3)=-6\\ \\mathrm{N\\,s}$. Rectangle $4$–$8\\ \\mathrm{s}$: $4\\times3=12\\ \\mathrm{N\\,s}$.",
+      "Total $\\Delta p=6-6+12=12\\ \\mathrm{N\\,s}$."
+    ],
+    "answer": "$12\\ \\mathrm{N\\,s}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 46",
+    "tags": [
+      "Impulse",
+      "Graph area"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-016",
+    "chapter": "Laws of Motion",
+    "topic": "Variable force",
+    "level": "Hard",
+    "prompt": "An object of mass $3\\ \\mathrm{kg}$ is at rest. A force $\\vec F=(6t^2\\hat i+4t\\hat j)\\ \\mathrm{N}$ is applied on it. Find its velocity at $t=3\\ \\mathrm{s}$.",
+    "steps": [
+      "$\\vec a=\\dfrac{\\vec F}{m}=\\left(2t^2\\hat i+\\dfrac{4}{3}t\\hat j\\right)\\ \\mathrm{m\\,s^{-2}}$.",
+      "Starting from rest, $\\vec v=\\int_0^t\\vec a\\,dt=\\int_0^t2t^2dt\\,\\hat i+\\int_0^t\\dfrac{4}{3}t\\,dt\\,\\hat j=2\\left[\\dfrac{t^3}{3}\\right]\\hat i+\\dfrac{4}{3}\\left[\\dfrac{t^2}{2}\\right]\\hat j$.",
+      "At $t=3\\ \\mathrm{s}$: $\\vec v=2\\times9\\,\\hat i+\\dfrac{12}{2}\\hat j=(18\\hat i+6\\hat j)\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "$(18\\hat i+6\\hat j)\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 47",
+    "tags": [
+      "Variable force",
+      "Integration"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-017",
+    "chapter": "Laws of Motion",
+    "topic": "Impulse at a wall",
+    "level": "Hard",
+    "prompt": "A body of mass $3\\ \\mathrm{kg}$ moving at $10\\ \\mathrm{m\\,s^{-1}}$ hits a vertical wall, its velocity making $60^{\\circ}$ with the wall, and rebounds at the same speed and angle. The impact lasts $0.2\\ \\mathrm{s}$. Find the average force exerted on the wall.",
+    "steps": [
+      "Only the component normal to the wall reverses. The velocity makes $30^{\\circ}$ with the normal, so the normal component is $v\\cos30^{\\circ}$ before impact and $-v\\cos30^{\\circ}$ after; the component parallel to the wall is unchanged.",
+      "Change in momentum (normal direction): $\\Delta p=-2mv\\cos30^{\\circ}=-2(3)(10)\\left(\\dfrac{\\sqrt3}{2}\\right)=-30\\sqrt3\\ \\mathrm{kg\\,m\\,s^{-1}}$.",
+      "Average force on the body $=\\dfrac{\\Delta p}{\\Delta t}=\\dfrac{-30\\sqrt3}{0.2}=-150\\sqrt3\\ \\mathrm{N}$; the minus sign means it acts away from the wall.",
+      "By Newton's third law the force on the wall is equal and opposite: $150\\sqrt3\\ \\mathrm{N}$ into the wall."
+    ],
+    "answer": "$150\\sqrt3\\ \\mathrm{N}\\approx260\\ \\mathrm{N}$ into the wall",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 48",
+    "tags": [
+      "Impulse",
+      "Components",
+      "Third law"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-018",
+    "chapter": "Laws of Motion",
+    "topic": "Static friction and pulley",
+    "level": "Medium",
+    "prompt": "Block $A$ of mass $2\\ \\mathrm{kg}$ rests on a horizontal table with coefficient of static friction $\\mu_s=0.2$. It is connected by a light string over a smooth massless pulley at the edge of the table to a hanging block $B$. Find the maximum mass of $B$ for which the blocks do not move. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "In equilibrium the tension equals the weight of $B$: $T=m_Bg$, and this tension must be balanced by static friction on $A$.",
+      "Maximum static friction on $A$ is $\\mu_s m_Ag=0.2\\times2\\times10=4\\ \\mathrm{N}$.",
+      "At the point of slipping, $m_Bg=4\\ \\mathrm{N}$, so $m_B=0.4\\ \\mathrm{kg}$."
+    ],
+    "answer": "$0.4\\ \\mathrm{kg}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 49",
+    "tags": [
+      "Limiting friction",
+      "Pulley",
+      "Equilibrium"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-019",
+    "chapter": "Laws of Motion",
+    "topic": "Equilibrium of concurrent forces",
+    "level": "Hard",
+    "prompt": "Three forces act at a point: $1\\ \\mathrm{N}$ at $60^{\\circ}$ above the positive $x$-axis; $4\\ \\mathrm{N}$ at $30^{\\circ}$ from the positive $y$-axis towards negative $x$; and $2\\ \\mathrm{N}$ at $30^{\\circ}$ from the negative $y$-axis towards positive $x$. Find the magnitude of the minimum additional force needed so that the resultant is only along the $y$-direction.",
+    "steps": [
+      "Resolve along $x$: $1\\cos60^{\\circ}=0.5\\ \\mathrm{N}$; $-4\\sin30^{\\circ}=-2\\ \\mathrm{N}$; $+2\\sin30^{\\circ}=+1\\ \\mathrm{N}$.",
+      "Net $x$-component $=0.5-2+1=-0.5\\ \\mathrm{N}$.",
+      "To make the resultant purely along $y$, the additional force must cancel this $x$-component; the minimum such force is $0.5\\ \\mathrm{N}$ along positive $x$ (any $y$-component would only increase its magnitude)."
+    ],
+    "answer": "$0.5\\ \\mathrm{N}$ along the positive $x$-direction",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 53",
+    "tags": [
+      "Resolution of forces",
+      "Equilibrium"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-020",
+    "chapter": "Laws of Motion",
+    "topic": "Tension limit",
+    "level": "Medium",
+    "prompt": "A monkey of mass $20\\ \\mathrm{kg}$ holds a vertical rope. The rope will not break when a mass of $25\\ \\mathrm{kg}$ is suspended from it, but will break if the suspended mass exceeds $25\\ \\mathrm{kg}$. What is the maximum acceleration with which the monkey can climb up the rope? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Maximum tension the rope can bear is $T_{max}=25g=250\\ \\mathrm{N}$.",
+      "Climbing up with acceleration $a$, the tension is $T=mg+ma=20(10)+20a$.",
+      "At the limit, $250=200+20a$, so $a=\\dfrac{50}{20}=2.5\\ \\mathrm{m\\,s^{-2}}$."
+    ],
+    "answer": "$2.5\\ \\mathrm{m\\,s^{-2}}$ upward",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 56",
+    "tags": [
+      "Tension",
+      "Apparent weight"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-021",
+    "chapter": "Laws of Motion",
+    "topic": "Rate of change of momentum",
+    "level": "Medium",
+    "prompt": "A machine gun fires bullets of mass $40\\ \\mathrm{g}$ with velocity $1200\\ \\mathrm{m\\,s^{-1}}$. The man holding it can exert a maximum force of $144\\ \\mathrm{N}$ on the gun. How many bullets can be fired per second at most?",
+    "steps": [
+      "Each bullet gains momentum $\\Delta p=mv-0=0.040\\times1200=48\\ \\mathrm{kg\\,m\\,s^{-1}}$.",
+      "If $n$ bullets are fired per second, the average force needed is $F=n\\Delta p$ per second $=48n\\ \\mathrm{N}$.",
+      "Setting $48n=144$ gives $n=3$."
+    ],
+    "answer": "$3$ bullets per second",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 57",
+    "tags": [
+      "Impulse",
+      "Machine gun"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-022",
+    "chapter": "Laws of Motion",
+    "topic": "Banking of roads",
+    "level": "Medium",
+    "prompt": "What is meant by banking of roads? What is the need for banking of a road? Derive the expression for the angle of banking, ignoring friction between the tyres and the road.",
+    "steps": [
+      "Banking means raising the outer edge of a curved road above the inner edge so the road surface is inclined at angle $\\theta$ to the horizontal. It is needed so that a component of the normal reaction, not friction alone, provides the centripetal force, reducing skidding and tyre wear.",
+      "For a car of mass $m$ at speed $v$ on a curve of radius $r$ with no friction, resolve the normal reaction $R$: vertical component $R\\cos\\theta$ balances weight, $R\\cos\\theta=mg$.",
+      "The horizontal component provides centripetal force: $R\\sin\\theta=\\dfrac{mv^2}{r}$.",
+      "Dividing, $\\tan\\theta=\\dfrac{v^2}{rg}$, so the banking angle is $\\theta=\\tan^{-1}\\left(\\dfrac{v^2}{rg}\\right)$ and the safe speed is $v=\\sqrt{rg\\tan\\theta}$."
+    ],
+    "answer": "$\\tan\\theta=\\dfrac{v^2}{rg}$",
+    "source": "KVS Session Ending Examination 2024-25 Class XI Physics",
+    "sourceRef": "Q22 (3 marks)",
+    "tags": [
+      "Derivation",
+      "Banking",
+      "PYQ"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-023",
+    "chapter": "Laws of Motion",
+    "topic": "Newton's second law",
+    "level": "Medium",
+    "prompt": "A bullet of mass $0.04\\ \\mathrm{kg}$ moving with speed $90\\ \\mathrm{m\\,s^{-1}}$ enters a heavy wooden block and is stopped after a distance of $60\\ \\mathrm{cm}$. What is the average resistive force exerted by the block on the bullet?",
+    "steps": [
+      "Assuming constant retardation, $v^2=u^2+2as$ gives $0=90^2+2a(0.6)$, so $a=-\\dfrac{8100}{1.2}=-6750\\ \\mathrm{m\\,s^{-2}}$.",
+      "Resistive force $=m|a|=0.04\\times6750=270\\ \\mathrm{N}$, opposite to the motion.",
+      "This is an average; the actual resistive force need not be uniform."
+    ],
+    "answer": "$270\\ \\mathrm{N}$ opposite to the motion",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 4.2",
+    "tags": [
+      "Retardation",
+      "Average force"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-024",
+    "chapter": "Laws of Motion",
+    "topic": "Impulse and third law",
+    "level": "Hard",
+    "prompt": "Two identical billiard balls strike a rigid wall with the same speed $u$ and rebound without any change in speed: ball (a) along the normal to the wall, ball (b) at $30^{\\circ}$ to the normal. (i) What is the direction of the force on the wall due to each ball? (ii) What is the ratio of the magnitudes of the impulses imparted to the balls by the wall?",
+    "steps": [
+      "Find the impulse on the ball first, then use the third law. Take $x$ normal to the wall (outward) and $y$ along the wall.",
+      "Case (a): $p_x$ changes from $-mu$ to $+mu$, so impulse $=2mu$ along $+x$; $p_y$ stays zero.",
+      "Case (b): $p_x$ changes from $-mu\\cos30^{\\circ}$ to $+mu\\cos30^{\\circ}$, impulse $=2mu\\cos30^{\\circ}$ along $+x$; $p_y=-mu\\sin30^{\\circ}$ is unchanged, so there is no impulse along the wall.",
+      "(i) In both cases the force on the ball is normal to the wall, so by the third law the force on the wall is also normal to the wall (into it), not inclined at $30^{\\circ}$. (ii) Ratio $=\\dfrac{2mu}{2mu\\cos30^{\\circ}}=\\dfrac{2}{\\sqrt3}\\approx1.2$."
+    ],
+    "answer": "(i) Normal to the wall in both cases; (ii) ratio $\\approx1.2:1$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 4.5",
+    "tags": [
+      "Impulse",
+      "Components",
+      "Third law"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-025",
+    "chapter": "Laws of Motion",
+    "topic": "Equilibrium of a particle",
+    "level": "Medium",
+    "prompt": "A mass of $6\\ \\mathrm{kg}$ is suspended by a rope of length $2\\ \\mathrm{m}$ from the ceiling. A horizontal force of $50\\ \\mathrm{N}$ is applied at the midpoint $P$ of the rope. What angle does the upper part of the rope make with the vertical in equilibrium? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$, neglect the mass of the rope.)",
+    "steps": [
+      "For the weight in equilibrium, tension in the lower part $T_2=mg=6\\times10=60\\ \\mathrm{N}$.",
+      "At point $P$, three forces act: $T_2$ downward, $50\\ \\mathrm{N}$ horizontal, and tension $T_1$ in the upper part at angle $\\theta$ to the vertical.",
+      "Resolving at $P$: $T_1\\cos\\theta=T_2=60\\ \\mathrm{N}$ and $T_1\\sin\\theta=50\\ \\mathrm{N}$.",
+      "Dividing, $\\tan\\theta=\\dfrac{50}{60}=\\dfrac56$, so $\\theta=\\tan^{-1}(5/6)\\approx40^{\\circ}$, independent of the rope length."
+    ],
+    "answer": "$\\theta\\approx40^{\\circ}$ with the vertical",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 4.6",
+    "tags": [
+      "Equilibrium",
+      "Free-body diagram"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-026",
+    "chapter": "Laws of Motion",
+    "topic": "Static friction",
+    "level": "Medium",
+    "prompt": "Determine the maximum acceleration of a train in which a box lying on its floor will remain stationary relative to the train, given that the coefficient of static friction between the box and the train's floor is $0.15$. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "The only horizontal force on the box is static friction, which must provide its acceleration: $ma=f_s$.",
+      "Static friction is self-adjusting up to $f_s\\le\\mu_sN=\\mu_smg$, so $ma\\le\\mu_smg$.",
+      "Hence $a\\le\\mu_sg=0.15\\times10=1.5\\ \\mathrm{m\\,s^{-2}}$."
+    ],
+    "answer": "$a_{max}=1.5\\ \\mathrm{m\\,s^{-2}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 4.7",
+    "tags": [
+      "Static friction",
+      "Self-adjusting friction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-027",
+    "chapter": "Laws of Motion",
+    "topic": "Angle of repose",
+    "level": "Medium",
+    "prompt": "A mass of $4\\ \\mathrm{kg}$ rests on a horizontal plane. The plane is gradually inclined until, at an angle $\\theta=15^{\\circ}$ with the horizontal, the mass just begins to slide. What is the coefficient of static friction between the block and the surface?",
+    "steps": [
+      "On the incline, $N=mg\\cos\\theta$ and static friction $f_s=mg\\sin\\theta$ balances the component of weight down the plane.",
+      "At the point of sliding $f_s$ is limiting: $mg\\sin\\theta=\\mu_sN=\\mu_smg\\cos\\theta$.",
+      "Thus $\\mu_s=\\tan\\theta=\\tan15^{\\circ}\\approx0.27$, independent of the mass."
+    ],
+    "answer": "$\\mu_s\\approx0.27$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 4.8",
+    "tags": [
+      "Angle of repose",
+      "Limiting friction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-028",
+    "chapter": "Laws of Motion",
+    "topic": "Car on a level road",
+    "level": "Medium",
+    "prompt": "A cyclist speeding at $18\\ \\mathrm{km\\,h^{-1}}$ on a level road takes a sharp circular turn of radius $3\\ \\mathrm{m}$ without reducing speed. The coefficient of static friction between tyres and road is $0.1$. Will the cyclist slip? (Take $g=9.8\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "On an unbanked road friction alone provides centripetal force; no slipping needs $v^2\\le\\mu_sRg$.",
+      "$v=18\\ \\mathrm{km\\,h^{-1}}=5\\ \\mathrm{m\\,s^{-1}}$, so $v^2=25\\ \\mathrm{m^2\\,s^{-2}}$.",
+      "$\\mu_sRg=0.1\\times3\\times9.8=2.94\\ \\mathrm{m^2\\,s^{-2}}$, far smaller than $v^2$.",
+      "The condition fails, so the cyclist will slip."
+    ],
+    "answer": "Yes, the cyclist will slip ($v^2=25>\\mu_sRg=2.94\\ \\mathrm{m^2\\,s^{-2}}$)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 4.10",
+    "tags": [
+      "Circular motion",
+      "Skidding"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-029",
+    "chapter": "Laws of Motion",
+    "topic": "Banking of roads",
+    "level": "Hard",
+    "prompt": "A circular racetrack of radius $300\\ \\mathrm{m}$ is banked at an angle of $15^{\\circ}$. The coefficient of friction between the wheels of a race car and the road is $0.2$. Find (a) the optimum speed to avoid wear and tear on the tyres, and (b) the maximum permissible speed to avoid slipping. (Take $g=9.8\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "(a) At the optimum speed no friction is needed: $v_0=\\sqrt{Rg\\tan\\theta}=\\sqrt{300\\times9.8\\times\\tan15^{\\circ}}$.",
+      "$v_0=\\sqrt{300\\times9.8\\times0.268}\\approx28.1\\ \\mathrm{m\\,s^{-1}}$.",
+      "(b) Maximum speed with friction: $v_{max}=\\sqrt{Rg\\,\\dfrac{\\mu_s+\\tan\\theta}{1-\\mu_s\\tan\\theta}}=\\sqrt{300\\times9.8\\times\\dfrac{0.2+0.268}{1-0.2\\times0.268}}$.",
+      "$v_{max}\\approx38.1\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "(a) $28.1\\ \\mathrm{m\\,s^{-1}}$; (b) $38.1\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 4.11",
+    "tags": [
+      "Banking",
+      "Optimum speed"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-030",
+    "chapter": "Laws of Motion",
+    "topic": "Free-body diagrams and third law",
+    "level": "Hard",
+    "prompt": "A wooden block of mass $2\\ \\mathrm{kg}$ rests on a soft horizontal floor. When an iron cylinder of mass $25\\ \\mathrm{kg}$ is placed on top of the block, the floor yields steadily and the block and cylinder together go down with acceleration $0.1\\ \\mathrm{m\\,s^{-2}}$. What is the action of the block on the floor (a) before and (b) after the floor yields? Identify the action-reaction pairs. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "(a) Block at rest: weight $2\\times10=20\\ \\mathrm{N}$ down, normal force $R$ up; net force zero gives $R=20\\ \\mathrm{N}$. By the third law the block pushes the floor with $20\\ \\mathrm{N}$ downward.",
+      "(b) Take block + cylinder as one system: weight $27\\times10=270\\ \\mathrm{N}$ down, normal force $R'$ up, accelerating down at $0.1\\ \\mathrm{m\\,s^{-2}}$: $270-R'=27\\times0.1$, so $R'=267.3\\ \\mathrm{N}$.",
+      "By the third law the system pushes the floor with $267.3\\ \\mathrm{N}$ downward.",
+      "Action-reaction pairs: gravity on the body by Earth with gravity on Earth by the body; force on floor by body with force on body by floor; and in (b) force on block by cylinder with force on cylinder by block. Weight and normal force on the same body are not an action-reaction pair."
+    ],
+    "answer": "(a) $20\\ \\mathrm{N}$ downward; (b) $267.3\\ \\mathrm{N}$ downward",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 4.12",
+    "tags": [
+      "Free-body diagram",
+      "Action-reaction pairs"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-031",
+    "chapter": "Laws of Motion",
+    "topic": "Newton's first law",
+    "level": "Medium",
+    "prompt": "Give the magnitude and direction of the net force acting on (a) a drop of rain falling down with constant speed, (b) a cork of mass $10\\ \\mathrm{g}$ floating on water, (c) a kite skilfully held stationary in the sky, (d) a car moving with constant velocity $30\\ \\mathrm{km\\,h^{-1}}$ on a rough road, (e) a high-speed electron in space far from all material objects and free of electric and magnetic fields.",
+    "steps": [
+      "In (a)-(d) the velocity is constant (zero in (b) and (c)), so acceleration is zero and by the second law the net force is zero; individual forces balance: weight with air resistance in (a), weight with upthrust in (b), weight with string tension and wind force in (c), and driving force with friction in (d).",
+      "In (e) no agency exerts any force on the electron, so the net force is again zero and it moves with constant velocity."
+    ],
+    "answer": "Net force is zero in all five cases (no direction)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.1",
+    "tags": [
+      "First law",
+      "Equilibrium"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-032",
+    "chapter": "Laws of Motion",
+    "topic": "Newton's first law",
+    "level": "Medium",
+    "prompt": "Give the magnitude and direction of the net force acting on a stone of mass $0.1\\ \\mathrm{kg}$ (a) just after it is dropped from the window of a stationary train, (b) just after it is dropped from the window of a train running at constant velocity $36\\ \\mathrm{km\\,h^{-1}}$, (c) just after it is dropped from the window of a train accelerating at $1\\ \\mathrm{m\\,s^{-2}}$, (d) lying on the floor of a train accelerating at $1\\ \\mathrm{m\\,s^{-2}}$, the stone being at rest relative to the train. Neglect air resistance. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Once dropped, the stone is no longer in contact with the train; the only force is gravity. Force is not 'carried' from the train's motion.",
+      "(a), (b), (c): net force $=mg=0.1\\times10=1\\ \\mathrm{N}$ vertically downward in each case, whatever the train was doing.",
+      "(d) The stone accelerates with the train, so net force $=ma=0.1\\times1=0.1\\ \\mathrm{N}$ in the direction of the train's acceleration, provided by friction from the floor (vertically, weight and normal force balance)."
+    ],
+    "answer": "(a)-(c) $1\\ \\mathrm{N}$ vertically down; (d) $0.1\\ \\mathrm{N}$ in the direction of acceleration",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.3",
+    "tags": [
+      "First law",
+      "Local nature of force"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-033",
+    "chapter": "Laws of Motion",
+    "topic": "Circular motion",
+    "level": "Medium",
+    "prompt": "One end of a string of length $\\ell$ is connected to a particle of mass $m$ and the other to a small peg on a smooth horizontal table. The particle moves in a circle with speed $v$. The net force on the particle, directed towards the centre, is (i) $T$, (ii) $T-\\dfrac{mv^2}{\\ell}$, (iii) $T+\\dfrac{mv^2}{\\ell}$, or (iv) $0$, where $T$ is the tension in the string. Choose the correct alternative and justify it.",
+    "steps": [
+      "Vertically, weight and normal force from the table cancel. Horizontally, the only force is the tension $T$ towards the peg.",
+      "Centripetal force is not an extra force; it is the name for whatever real force provides the inward acceleration. Here tension alone does so.",
+      "Hence net force towards the centre is $T$, and $T=\\dfrac{mv^2}{\\ell}$."
+    ],
+    "answer": "(i) $T$, with $T=\\dfrac{mv^2}{\\ell}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.4",
+    "tags": [
+      "Centripetal force",
+      "Tension"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-034",
+    "chapter": "Laws of Motion",
+    "topic": "Force as a vector",
+    "level": "Medium",
+    "prompt": "A body of mass $5\\ \\mathrm{kg}$ is acted upon by two perpendicular forces of $8\\ \\mathrm{N}$ and $6\\ \\mathrm{N}$. Give the magnitude and direction of the acceleration of the body.",
+    "steps": [
+      "Resultant force $F=\\sqrt{8^2+6^2}=10\\ \\mathrm{N}$, at angle $\\tan^{-1}(6/8)\\approx37^{\\circ}$ to the $8\\ \\mathrm{N}$ force.",
+      "Acceleration $a=\\dfrac{F}{m}=\\dfrac{10}{5}=2\\ \\mathrm{m\\,s^{-2}}$, in the direction of the resultant."
+    ],
+    "answer": "$2\\ \\mathrm{m\\,s^{-2}}$ at $37^{\\circ}$ to the $8\\ \\mathrm{N}$ force",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.7",
+    "tags": [
+      "Resultant force",
+      "Vector law"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-035",
+    "chapter": "Laws of Motion",
+    "topic": "Newton's second law",
+    "level": "Medium",
+    "prompt": "A rocket with lift-off mass $20{,}000\\ \\mathrm{kg}$ is blasted upwards with an initial acceleration of $5.0\\ \\mathrm{m\\,s^{-2}}$. Calculate the initial thrust of the blast. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Forces on the rocket: thrust $F$ upward, weight $mg$ downward. Net force upward gives the acceleration: $F-mg=ma$.",
+      "$F=m(g+a)=20{,}000\\times(10+5.0)=3.0\\times10^5\\ \\mathrm{N}$ upward."
+    ],
+    "answer": "$3.0\\times10^5\\ \\mathrm{N}$ upward",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.9",
+    "tags": [
+      "Thrust",
+      "Second law"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-036",
+    "chapter": "Laws of Motion",
+    "topic": "Newton's second law",
+    "level": "Hard",
+    "prompt": "A body of mass $0.40\\ \\mathrm{kg}$ moving initially with constant speed $10\\ \\mathrm{m\\,s^{-1}}$ to the north is subjected to a constant force of $8.0\\ \\mathrm{N}$ directed towards the south for $30\\ \\mathrm{s}$. Take the instant the force is applied as $t=0$ and the position then as $x=0$ (north positive). Predict its position at $t=-5\\ \\mathrm{s}$, $25\\ \\mathrm{s}$ and $100\\ \\mathrm{s}$.",
+    "steps": [
+      "Acceleration while the force acts: $a=-\\dfrac{8.0}{0.40}=-20\\ \\mathrm{m\\,s^{-2}}$ for $0\\le t\\le30\\ \\mathrm{s}$; before and after, $a=0$ and velocity is constant.",
+      "$t=-5\\ \\mathrm{s}$: moving at constant $10\\ \\mathrm{m\\,s^{-1}}$, so $x=10\\times(-5)=-50\\ \\mathrm{m}$ (i.e. $50\\ \\mathrm{m}$ south of the origin).",
+      "$t=25\\ \\mathrm{s}$: $x=ut+\\dfrac12at^2=10\\times25-\\dfrac12\\times20\\times25^2=250-6250=-6000\\ \\mathrm{m}$.",
+      "At $t=30\\ \\mathrm{s}$: $x=10\\times30-10\\times30^2=-8700\\ \\mathrm{m}$ and $v=10-20\\times30=-590\\ \\mathrm{m\\,s^{-1}}$. After that velocity stays $-590\\ \\mathrm{m\\,s^{-1}}$, so at $t=100\\ \\mathrm{s}$, $x=-8700-590\\times70=-50{,}000\\ \\mathrm{m}=-50\\ \\mathrm{km}$."
+    ],
+    "answer": "$x=-50\\ \\mathrm{m}$ at $-5\\ \\mathrm{s}$; $-6.0\\ \\mathrm{km}$ at $25\\ \\mathrm{s}$; $-50\\ \\mathrm{km}$ at $100\\ \\mathrm{s}$ (negative = south)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.10",
+    "tags": [
+      "Second law",
+      "Kinematics"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-037",
+    "chapter": "Laws of Motion",
+    "topic": "Projectile motion and force",
+    "level": "Hard",
+    "prompt": "A truck starts from rest and accelerates uniformly at $2.0\\ \\mathrm{m\\,s^{-2}}$. At $t=10\\ \\mathrm{s}$, a stone is dropped by a person standing on top of the truck, $6\\ \\mathrm{m}$ above the ground. What are (a) the velocity and (b) the acceleration of the stone at $t=11\\ \\mathrm{s}$? Neglect air resistance. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "At $t=10\\ \\mathrm{s}$ the truck's velocity is $2.0\\times10=20\\ \\mathrm{m\\,s^{-1}}$, so the stone starts its fall with horizontal velocity $20\\ \\mathrm{m\\,s^{-1}}$, which stays constant as no horizontal force acts after release.",
+      "In $1\\ \\mathrm{s}$ of fall it gains vertical velocity $gt=10\\ \\mathrm{m\\,s^{-1}}$ downward and falls $\\dfrac12gt^2=5\\ \\mathrm{m}$, so it is still in the air.",
+      "(a) Speed $=\\sqrt{20^2+10^2}\\approx22.4\\ \\mathrm{m\\,s^{-1}}$, at $\\tan^{-1}(10/20)\\approx26.6^{\\circ}$ below the horizontal.",
+      "(b) The only force is gravity, so acceleration is $10\\ \\mathrm{m\\,s^{-2}}$ vertically downward; the truck's acceleration no longer affects it."
+    ],
+    "answer": "(a) $22.4\\ \\mathrm{m\\,s^{-1}}$ at $26.6^{\\circ}$ below horizontal; (b) $10\\ \\mathrm{m\\,s^{-2}}$ vertically down",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.11",
+    "tags": [
+      "Projectile",
+      "First law"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-038",
+    "chapter": "Laws of Motion",
+    "topic": "Circular motion",
+    "level": "Medium",
+    "prompt": "A bob of mass $0.1\\ \\mathrm{kg}$ hung from the ceiling by a string $2\\ \\mathrm{m}$ long is set into oscillation. The speed of the bob at its mean position is $1\\ \\mathrm{m\\,s^{-1}}$. What is the trajectory of the bob if the string is cut when the bob is (a) at one of its extreme positions, (b) at its mean position?",
+    "steps": [
+      "(a) At an extreme position the bob is momentarily at rest. With the string cut, only gravity acts, so it falls vertically downward in a straight line.",
+      "(b) At the mean position it has horizontal velocity $1\\ \\mathrm{m\\,s^{-1}}$. After the cut this horizontal velocity stays constant while gravity accelerates it downward, so the trajectory is a parabola (projectile motion)."
+    ],
+    "answer": "(a) Straight line vertically down; (b) parabola",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.12",
+    "tags": [
+      "First law",
+      "Projectile"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-039",
+    "chapter": "Laws of Motion",
+    "topic": "Apparent weight in a lift",
+    "level": "Medium",
+    "prompt": "A man of mass $70\\ \\mathrm{kg}$ stands on a weighing scale in a lift moving (a) upwards with uniform speed $10\\ \\mathrm{m\\,s^{-1}}$, (b) downwards with uniform acceleration $5\\ \\mathrm{m\\,s^{-2}}$, (c) upwards with uniform acceleration $5\\ \\mathrm{m\\,s^{-2}}$. What are the scale readings? (d) What if the lift falls freely under gravity? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "The scale reads the normal reaction $R$; in kilograms the reading is $R/g$.",
+      "(a) $a=0$: $R=mg=700\\ \\mathrm{N}$, reading $70\\ \\mathrm{kg}$, whatever the uniform speed.",
+      "(b) $R=m(g-a)=70(10-5)=350\\ \\mathrm{N}$, reading $35\\ \\mathrm{kg}$. (c) $R=m(g+a)=70(10+5)=1050\\ \\mathrm{N}$, reading $105\\ \\mathrm{kg}$.",
+      "(d) Free fall $a=g$: $R=m(g-g)=0$; the man is weightless."
+    ],
+    "answer": "(a) $70\\ \\mathrm{kg}$; (b) $35\\ \\mathrm{kg}$; (c) $105\\ \\mathrm{kg}$; (d) zero",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.13",
+    "tags": [
+      "Lift",
+      "Apparent weight"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-040",
+    "chapter": "Laws of Motion",
+    "topic": "Impulse from position-time graph",
+    "level": "Medium",
+    "prompt": "The position-time graph of a particle of mass $4\\ \\mathrm{kg}$ in one-dimensional motion is: $x=0$ for $t<0$; $x$ rises uniformly from $0$ to $3\\ \\mathrm{m}$ between $t=0$ and $t=4\\ \\mathrm{s}$; $x=3\\ \\mathrm{m}$ constant for $t>4\\ \\mathrm{s}$. Find (a) the force on the particle for $t<0$, $0<t<4\\ \\mathrm{s}$ and $t>4\\ \\mathrm{s}$, and (b) the impulse at $t=0$ and $t=4\\ \\mathrm{s}$.",
+    "steps": [
+      "Velocity is the slope of the $x$-$t$ graph: $0$ for $t<0$, $\\dfrac{3}{4}\\ \\mathrm{m\\,s^{-1}}$ for $0<t<4\\ \\mathrm{s}$, and $0$ for $t>4\\ \\mathrm{s}$.",
+      "(a) In each interval velocity is constant, so acceleration and hence force are zero.",
+      "(b) At $t=0$ velocity jumps $0\\to\\dfrac34\\ \\mathrm{m\\,s^{-1}}$: impulse $=m\\Delta v=4\\times\\dfrac34=+3\\ \\mathrm{kg\\,m\\,s^{-1}}$. At $t=4\\ \\mathrm{s}$ it jumps $\\dfrac34\\to0$: impulse $=4\\times\\left(-\\dfrac34\\right)=-3\\ \\mathrm{kg\\,m\\,s^{-1}}$."
+    ],
+    "answer": "(a) Force zero in all three intervals; (b) $+3\\ \\mathrm{kg\\,m\\,s^{-1}}$ at $t=0$, $-3\\ \\mathrm{kg\\,m\\,s^{-1}}$ at $t=4\\ \\mathrm{s}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.14",
+    "tags": [
+      "Impulse",
+      "Graph slope"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-041",
+    "chapter": "Laws of Motion",
+    "topic": "Connected bodies",
+    "level": "Medium",
+    "prompt": "Two bodies $A$ ($10\\ \\mathrm{kg}$) and $B$ ($20\\ \\mathrm{kg}$) on a smooth horizontal surface are tied to the ends of a light string. A horizontal force $F=600\\ \\mathrm{N}$ is applied along the string to (i) $A$, (ii) $B$. What is the tension in the string in each case?",
+    "steps": [
+      "In both cases the system acceleration is $a=\\dfrac{F}{m_A+m_B}=\\dfrac{600}{30}=20\\ \\mathrm{m\\,s^{-2}}$.",
+      "(i) Pulling $A$: the string must accelerate $B$ alone, so $T=m_Ba=20\\times20=400\\ \\mathrm{N}$.",
+      "(ii) Pulling $B$: the string must accelerate $A$ alone, so $T=m_Aa=10\\times20=200\\ \\mathrm{N}$. Tension depends on which body is behind."
+    ],
+    "answer": "(i) $400\\ \\mathrm{N}$; (ii) $200\\ \\mathrm{N}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.15",
+    "tags": [
+      "Tension",
+      "Connected bodies"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-042",
+    "chapter": "Laws of Motion",
+    "topic": "Atwood machine",
+    "level": "Medium",
+    "prompt": "Two masses $8\\ \\mathrm{kg}$ and $12\\ \\mathrm{kg}$ are connected at the ends of a light inextensible string over a frictionless pulley. Find the acceleration of the masses and the tension in the string when released. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "The $12\\ \\mathrm{kg}$ mass goes down and the $8\\ \\mathrm{kg}$ mass up with the same acceleration $a$.",
+      "For $12\\ \\mathrm{kg}$: $120-T=12a$. For $8\\ \\mathrm{kg}$: $T-80=8a$.",
+      "Adding: $40=20a$, so $a=2\\ \\mathrm{m\\,s^{-2}}$. Then $T=80+8\\times2=96\\ \\mathrm{N}$."
+    ],
+    "answer": "$a=2\\ \\mathrm{m\\,s^{-2}}$, $T=96\\ \\mathrm{N}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.16",
+    "tags": [
+      "Pulley",
+      "Atwood machine"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-043",
+    "chapter": "Laws of Motion",
+    "topic": "Conservation of momentum",
+    "level": "Medium",
+    "prompt": "A nucleus is at rest in the laboratory frame. Show that if it disintegrates into two smaller nuclei, the products must move in opposite directions.",
+    "steps": [
+      "Initial total momentum is zero and no external force acts during disintegration, so total momentum stays zero.",
+      "If the products have masses $m_1,m_2$ and velocities $\\vec v_1,\\vec v_2$, then $m_1\\vec v_1+m_2\\vec v_2=0$.",
+      "Thus $\\vec v_1=-\\dfrac{m_2}{m_1}\\vec v_2$; the minus sign shows the velocities are in opposite directions (speeds in inverse ratio of masses)."
+    ],
+    "answer": "$\\vec v_1=-\\dfrac{m_2}{m_1}\\vec v_2$: opposite directions",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.17",
+    "tags": [
+      "Momentum conservation",
+      "Proof"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-044",
+    "chapter": "Laws of Motion",
+    "topic": "Impulse as a vector",
+    "level": "Hard",
+    "prompt": "A batsman deflects a ball of mass $0.15\\ \\mathrm{kg}$ without changing its speed of $54\\ \\mathrm{km\\,h^{-1}}$. The incoming path and the outgoing path make an angle of $45^{\\circ}$ with each other at the bat, so each path makes $22.5^{\\circ}$ with the bisector of the angle between them. What is the impulse imparted to the ball?",
+    "steps": [
+      "Speed $v=54\\ \\mathrm{km\\,h^{-1}}=15\\ \\mathrm{m\\,s^{-1}}$ before and after; only the direction changes.",
+      "Resolve velocity along and perpendicular to the bisector: the perpendicular component $v\\sin22.5^{\\circ}$ is unchanged, while the component along the bisector, $v\\cos22.5^{\\circ}$, is reversed.",
+      "Impulse $=$ change in momentum along the bisector $=mv\\cos22.5^{\\circ}-(-mv\\cos22.5^{\\circ})=2mv\\cos22.5^{\\circ}$.",
+      "Impulse $=2\\times0.15\\times15\\times0.924\\approx4.2\\ \\mathrm{kg\\,m\\,s^{-1}}$, along the bisector away from the bat."
+    ],
+    "answer": "$\\approx4.2\\ \\mathrm{N\\,s}$ along the bisector of the two paths, away from the bat",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.20",
+    "tags": [
+      "Impulse",
+      "Vector change"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-045",
+    "chapter": "Laws of Motion",
+    "topic": "Circular motion",
+    "level": "Medium",
+    "prompt": "A stone of mass $0.25\\ \\mathrm{kg}$ tied to the end of a string is whirled in a horizontal circle of radius $1.5\\ \\mathrm{m}$ at $40\\ \\mathrm{rev\\,min^{-1}}$. What is the tension in the string? What is the maximum speed if the string can withstand a maximum tension of $200\\ \\mathrm{N}$?",
+    "steps": [
+      "Angular speed $\\omega=40\\times\\dfrac{2\\pi}{60}\\approx4.19\\ \\mathrm{rad\\,s^{-1}}$. Tension provides centripetal force: $T=m\\omega^2R$.",
+      "$T=0.25\\times(4.19)^2\\times1.5\\approx6.6\\ \\mathrm{N}$.",
+      "At maximum tension, $T_{max}=\\dfrac{mv_{max}^2}{R}$, so $v_{max}=\\sqrt{\\dfrac{T_{max}R}{m}}=\\sqrt{\\dfrac{200\\times1.5}{0.25}}=\\sqrt{1200}\\approx34.6\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "$T\\approx6.6\\ \\mathrm{N}$; $v_{max}\\approx35\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.21",
+    "tags": [
+      "Centripetal force",
+      "Tension"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-046",
+    "chapter": "Laws of Motion",
+    "topic": "Explaining with Newton's laws",
+    "level": "Medium",
+    "prompt": "Explain why (a) a horse cannot pull a cart and run in empty space, (b) passengers are thrown forward from their seats when a speeding bus stops suddenly, (c) it is easier to pull a lawn mower than to push it, (d) a cricketer moves his hands backwards while holding a catch.",
+    "steps": [
+      "(a) The horse pushes the ground backwards and the ground's friction pushes horse and cart forward. In empty space there is no ground and no external force; horse-cart forces are internal and cancel, so the system cannot accelerate.",
+      "(b) The passengers' feet stop with the bus floor, but the upper body continues forward by inertia (first law) until a force stops it.",
+      "(c) Pushing at angle $\\theta$ below horizontal adds $F\\sin\\theta$ to the weight, so $N=mg+F\\sin\\theta$ and friction $\\mu N$ grows. Pulling at angle $\\theta$ above horizontal lifts partly, $N=mg-F\\sin\\theta$, friction falls, so pulling is easier.",
+      "(d) The change in momentum of the ball is fixed; moving hands back increases the stopping time $\\Delta t$, so the force $F=\\Delta p/\\Delta t$ on the hands is smaller."
+    ],
+    "answer": "(a) No external force without ground; (b) inertia of motion; (c) pull reduces $N$ and friction, push increases them; (d) longer $\\Delta t$ means smaller force",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 4.23",
+    "tags": [
+      "First law",
+      "Friction",
+      "Impulse"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-047",
+    "chapter": "Laws of Motion",
+    "topic": "Static friction",
+    "level": "Medium",
+    "prompt": "A man of mass $65\\ \\mathrm{kg}$ stands stationary relative to a horizontal conveyor belt accelerating at $1\\ \\mathrm{m\\,s^{-2}}$. What is the net force on the man? If the coefficient of static friction between his shoes and the belt is $0.2$, up to what acceleration of the belt can he remain stationary relative to the belt? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "The man accelerates with the belt, so net force $=ma=65\\times1=65\\ \\mathrm{N}$ in the direction of acceleration, provided by static friction from the belt.",
+      "Static friction can supply at most $\\mu_smg$, so $ma_{max}=\\mu_smg$ and $a_{max}=\\mu_sg=0.2\\times10=2\\ \\mathrm{m\\,s^{-2}}$."
+    ],
+    "answer": "Net force $65\\ \\mathrm{N}$ (friction); maximum belt acceleration $2\\ \\mathrm{m\\,s^{-2}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.25 (pre-rationalisation numbering)",
+    "tags": [
+      "Static friction",
+      "Self-adjusting friction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-048",
+    "chapter": "Laws of Motion",
+    "topic": "Vertical circle",
+    "level": "Medium",
+    "prompt": "A stone of mass $m$ tied to a string revolves in a vertical circle of radius $R$. Let $T_L,v_L$ be the tension and speed at the lowest point and $T_H,v_H$ at the highest point. Write the net force at each point, taking vertically downward as positive, and explain why the net force is not simply $mg+T$ or $mg-T$ with an extra centripetal term added.",
+    "steps": [
+      "At the lowest point tension acts up and weight down, so net force downward $=mg-T_L$. This net force points towards the centre (upward) in reality, so $T_L-mg=\\dfrac{mv_L^2}{R}$.",
+      "At the highest point both weight and tension act downward, towards the centre, so net force downward $=mg+T_H=\\dfrac{mv_H^2}{R}$.",
+      "Centripetal force $\\dfrac{mv^2}{R}$ is the net force itself, not an additional force to add to $mg$ and $T$; adding it again double-counts."
+    ],
+    "answer": "Lowest: $mg-T_L$ (downward positive), i.e. $T_L-mg=\\dfrac{mv_L^2}{R}$; highest: $mg+T_H=\\dfrac{mv_H^2}{R}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.26 (pre-rationalisation numbering)",
+    "tags": [
+      "Vertical circle",
+      "Centripetal force"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-049",
+    "chapter": "Laws of Motion",
+    "topic": "Rate of change of momentum",
+    "level": "Hard",
+    "prompt": "A stream of water flowing horizontally with speed $15\\ \\mathrm{m\\,s^{-1}}$ gushes out of a tube of cross-sectional area $10^{-2}\\ \\mathrm{m^2}$ and hits a vertical wall nearby. What force is exerted on the wall by the impact of the water, assuming it does not rebound? (Density of water $=1000\\ \\mathrm{kg\\,m^{-3}}$.)",
+    "steps": [
+      "Volume of water hitting the wall per second $=Av=10^{-2}\\times15=0.15\\ \\mathrm{m^3\\,s^{-1}}$, so mass per second $=\\rho Av=1000\\times0.15=150\\ \\mathrm{kg\\,s^{-1}}$.",
+      "This mass loses its horizontal momentum $150\\times15\\ \\mathrm{kg\\,m\\,s^{-1}}$ every second, since it does not rebound.",
+      "Force on the water $=$ rate of change of momentum $=2250\\ \\mathrm{N}$ away from the wall; by the third law the force on the wall is $2250\\ \\mathrm{N}$ into the wall."
+    ],
+    "answer": "$2250\\ \\mathrm{N}$ into the wall",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.28 (pre-rationalisation numbering)",
+    "tags": [
+      "Momentum flux",
+      "Second law"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-050",
+    "chapter": "Laws of Motion",
+    "topic": "Newton's third law",
+    "level": "Medium",
+    "prompt": "Ten one-rupee coins, each of mass $m$, are stacked on a table. Give the magnitude and direction of (a) the force on the 7th coin (counted from the bottom) due to all the coins on top of it, (b) the force on the 7th coin by the 8th coin, (c) the reaction of the 6th coin on the 7th coin. (Take $g$ as given.)",
+    "steps": [
+      "Above the 7th coin are the 8th, 9th and 10th coins: three coins of total weight $3mg$.",
+      "(a) Force due to all coins on top $=3mg$ vertically downward. (b) This whole force is transmitted through the 8th coin in contact, so the force by the 8th coin is also $3mg$ downward.",
+      "(c) The 7th coin is in equilibrium: downward forces are its own weight $mg$ plus $3mg$ from above, so the 6th coin must push up with $4mg$."
+    ],
+    "answer": "(a) $3mg$ down; (b) $3mg$ down; (c) $4mg$ up",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.29 (pre-rationalisation numbering)",
+    "tags": [
+      "Normal reaction",
+      "Equilibrium"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-051",
+    "chapter": "Laws of Motion",
+    "topic": "Banking of roads",
+    "level": "Hard",
+    "prompt": "A train runs along an unbanked circular track of radius $30\\ \\mathrm{m}$ at speed $54\\ \\mathrm{km\\,h^{-1}}$. The mass of the train is $10^6\\ \\mathrm{kg}$. What provides the centripetal force required — the engine or the rails? What angle of banking is required to prevent wearing out of the rails? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Speed $v=54\\ \\mathrm{km\\,h^{-1}}=15\\ \\mathrm{m\\,s^{-1}}$. The engine provides forward thrust along the track; the sideways centripetal force $\\dfrac{mv^2}{R}$ must come from the rails, through lateral thrust of the outer rail flange on the wheels — which is what wears the rails.",
+      "With banking angle $\\theta$ and no reliance on lateral thrust, $\\tan\\theta=\\dfrac{v^2}{Rg}=\\dfrac{15^2}{30\\times10}=\\dfrac{225}{300}=0.75$.",
+      "$\\theta=\\tan^{-1}(0.75)\\approx36.9^{\\circ}$, the same for any mass."
+    ],
+    "answer": "Centripetal force is provided by the rails (lateral thrust), not the engine; banking angle $\\approx36.9^{\\circ}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.31 (pre-rationalisation numbering)",
+    "tags": [
+      "Banking",
+      "Centripetal force"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-052",
+    "chapter": "Laws of Motion",
+    "topic": "Newton's third law",
+    "level": "Medium",
+    "prompt": "A block of mass $25\\ \\mathrm{kg}$ is raised at constant speed by a man of mass $50\\ \\mathrm{kg}$ in two ways: (a) lifting it directly upward with his hands, (b) pulling down on a rope passing over a pulley so the block rises. What is the action on the floor by the man in the two cases? If the floor yields at a normal force of $700\\ \\mathrm{N}$, which mode should he adopt? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "To raise the block at constant speed the man must exert $25\\times10=250\\ \\mathrm{N}$ on it; his own weight is $500\\ \\mathrm{N}$.",
+      "(a) Lifting directly, the block pushes down on his hands with $250\\ \\mathrm{N}$ (third law), so action on floor $=500+250=750\\ \\mathrm{N}$.",
+      "(b) Pulling down on the rope, the rope pulls up on his hands with $250\\ \\mathrm{N}$, so action on floor $=500-250=250\\ \\mathrm{N}$.",
+      "Mode (a) exceeds the $700\\ \\mathrm{N}$ limit, so he should adopt mode (b), the pulley."
+    ],
+    "answer": "(a) $750\\ \\mathrm{N}$; (b) $250\\ \\mathrm{N}$; use the pulley mode (b)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.32 (pre-rationalisation numbering)",
+    "tags": [
+      "Third law",
+      "Normal reaction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-053",
+    "chapter": "Laws of Motion",
+    "topic": "Tension limit",
+    "level": "Medium",
+    "prompt": "A monkey of mass $40\\ \\mathrm{kg}$ climbs on a rope that can stand a maximum tension of $600\\ \\mathrm{N}$. In which cases will the rope break: (a) climbs up with acceleration $6\\ \\mathrm{m\\,s^{-2}}$, (b) climbs down with acceleration $4\\ \\mathrm{m\\,s^{-2}}$, (c) climbs up with uniform speed $5\\ \\mathrm{m\\,s^{-1}}$, (d) falls down the rope nearly freely under gravity? Ignore the mass of the rope. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Tension when accelerating up with $a$ is $T=m(g+a)$; accelerating down, $T=m(g-a)$; uniform speed, $T=mg$.",
+      "(a) $T=40(10+6)=640\\ \\mathrm{N}>600\\ \\mathrm{N}$: rope breaks.",
+      "(b) $T=40(10-4)=240\\ \\mathrm{N}$: safe. (c) $T=40\\times10=400\\ \\mathrm{N}$: safe, speed does not matter. (d) Near free fall $a\\approx g$, so $T\\approx0$: safe."
+    ],
+    "answer": "Rope breaks only in case (a)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.33 (pre-rationalisation numbering)",
+    "tags": [
+      "Tension",
+      "Apparent weight"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-054",
+    "chapter": "Laws of Motion",
+    "topic": "Friction and contact forces",
+    "level": "Hard",
+    "prompt": "Two bodies $A$ ($5\\ \\mathrm{kg}$) and $B$ ($10\\ \\mathrm{kg}$) in contact rest on a table against a rigid wall, $B$ touching the wall. The coefficient of friction between the bodies and the table is $0.15$. A horizontal force of $200\\ \\mathrm{N}$ is applied to $A$ towards $B$. Find (a) the reaction of the wall, (b) the action-reaction forces between $A$ and $B$. What happens when the wall is removed — does the answer to (b) change? Ignore the difference between static and kinetic friction. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Friction forces opposing the push: on $A$, $0.15\\times5\\times10=7.5\\ \\mathrm{N}$; on $B$, $0.15\\times10\\times10=15\\ \\mathrm{N}$; total $22.5\\ \\mathrm{N}$.",
+      "(a) With the wall present the system is at rest, so wall reaction $=200-22.5=177.5\\ \\mathrm{N}$.",
+      "(b) For $B$ in equilibrium: contact force from $A$ balances wall reaction plus friction on $B$: $C=177.5+15=192.5\\ \\mathrm{N}$. So $A$ pushes $B$ with $192.5\\ \\mathrm{N}$ and $B$ pushes $A$ back with $192.5\\ \\mathrm{N}$.",
+      "Wall removed: the bodies accelerate together, $a=\\dfrac{200-22.5}{15}\\approx11.8\\ \\mathrm{m\\,s^{-2}}$. For $B$: $C-15=10a\\approx118\\ \\mathrm{N}$, so $C\\approx133\\ \\mathrm{N}$. Yes, the contact force changes (decreases) once they move."
+    ],
+    "answer": "(a) $177.5\\ \\mathrm{N}$; (b) $192.5\\ \\mathrm{N}$ with wall, $\\approx133\\ \\mathrm{N}$ without wall",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.34 (pre-rationalisation numbering)",
+    "tags": [
+      "Friction",
+      "Contact force",
+      "Free-body diagram"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-055",
+    "chapter": "Laws of Motion",
+    "topic": "Static friction",
+    "level": "Hard",
+    "prompt": "A block of mass $15\\ \\mathrm{kg}$ is placed on a long trolley. The coefficient of static friction between block and trolley is $0.18$. The trolley accelerates from rest with $0.5\\ \\mathrm{m\\,s^{-2}}$ for $20\\ \\mathrm{s}$ and then moves with uniform velocity. Discuss the motion of the block as viewed by (a) a stationary observer on the ground, (b) an observer moving with the trolley. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Maximum acceleration friction can give the block is $\\mu_sg=0.18\\times10=1.8\\ \\mathrm{m\\,s^{-2}}$, greater than the trolley's $0.5\\ \\mathrm{m\\,s^{-2}}$, so the block does not slip; static friction of $15\\times0.5=7.5\\ \\mathrm{N}$ accelerates it with the trolley.",
+      "(a) Ground observer: block accelerates at $0.5\\ \\mathrm{m\\,s^{-2}}$ for $20\\ \\mathrm{s}$, reaching $10\\ \\mathrm{m\\,s^{-1}}$, then moves with uniform velocity $10\\ \\mathrm{m\\,s^{-1}}$ (friction then zero).",
+      "(b) Trolley observer: the block stays at rest relative to the trolley throughout; during acceleration a pseudo-force $ma$ backward is balanced by static friction forward."
+    ],
+    "answer": "Block never slips: accelerates with trolley to $10\\ \\mathrm{m\\,s^{-1}}$, then uniform motion; at rest relative to trolley",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.35 (pre-rationalisation numbering)",
+    "tags": [
+      "Static friction",
+      "Frames of reference"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-056",
+    "chapter": "Laws of Motion",
+    "topic": "Kinetic friction and relative motion",
+    "level": "Hard",
+    "prompt": "The rear side of a truck is open and a box of mass $40\\ \\mathrm{kg}$ is placed $5\\ \\mathrm{m}$ from the open end. The coefficient of friction between box and truck floor is $0.15$. On a straight road the truck starts from rest and accelerates at $2\\ \\mathrm{m\\,s^{-2}}$. At what distance from the starting point does the box fall off the truck? Ignore the size of the box. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Friction can accelerate the box at most $\\mu g=0.15\\times10=1.5\\ \\mathrm{m\\,s^{-2}}$, less than the truck's $2\\ \\mathrm{m\\,s^{-2}}$, so the box slips backward relative to the truck.",
+      "Relative acceleration of box w.r.t. truck $=2-1.5=0.5\\ \\mathrm{m\\,s^{-2}}$ towards the open end. To slide $5\\ \\mathrm{m}$ relatively: $5=\\dfrac12(0.5)t^2$, so $t^2=20\\ \\mathrm{s^2}$.",
+      "In this time the truck travels $\\dfrac12\\times2\\times t^2=20\\ \\mathrm{m}$ from the starting point, and then the box falls off."
+    ],
+    "answer": "$20\\ \\mathrm{m}$ from the starting point",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.36 (pre-rationalisation numbering)",
+    "tags": [
+      "Kinetic friction",
+      "Relative acceleration"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-057",
+    "chapter": "Laws of Motion",
+    "topic": "Circular motion and friction",
+    "level": "Medium",
+    "prompt": "A disc revolves at $33\\frac13\\ \\mathrm{rev\\,min^{-1}}$ and has radius $15\\ \\mathrm{cm}$. Two coins are placed at $4\\ \\mathrm{cm}$ and $14\\ \\mathrm{cm}$ from the centre. If the coefficient of friction between coins and disc is $0.15$, which coin will revolve with the disc? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Angular speed $\\omega=33\\frac13\\times\\dfrac{2\\pi}{60}\\approx3.49\\ \\mathrm{rad\\,s^{-1}}$. Friction must provide centripetal force: $m\\omega^2r\\le\\mu mg$, so $r\\le\\dfrac{\\mu g}{\\omega^2}$.",
+      "$r_{max}=\\dfrac{0.15\\times10}{(3.49)^2}\\approx0.123\\ \\mathrm{m}=12.3\\ \\mathrm{cm}$.",
+      "The coin at $4\\ \\mathrm{cm}$ is within this limit and revolves with the disc; the coin at $14\\ \\mathrm{cm}$ slips off."
+    ],
+    "answer": "Coin at $4\\ \\mathrm{cm}$ revolves; coin at $14\\ \\mathrm{cm}$ slips",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.37 (pre-rationalisation numbering)",
+    "tags": [
+      "Centripetal force",
+      "Static friction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-058",
+    "chapter": "Laws of Motion",
+    "topic": "Vertical circle",
+    "level": "Medium",
+    "prompt": "In a circus, a motorcyclist drives in vertical loops inside a 'death well' (a hollow spherical chamber). Explain why the motorcyclist does not drop down at the uppermost point, with no support from below. What is the minimum speed at the uppermost position if the radius of the chamber is $25\\ \\mathrm{m}$? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "At the top, weight $mg$ and normal reaction $N$ from the chamber both act downward, towards the centre, and together provide centripetal force: $mg+N=\\dfrac{mv^2}{R}$. The rider is pressed against the surface; there is no need for support from below as long as contact is maintained, $N\\ge0$.",
+      "Minimum speed is when $N=0$: $mg=\\dfrac{mv_{min}^2}{R}$, so $v_{min}=\\sqrt{gR}=\\sqrt{10\\times25}\\approx15.8\\ \\mathrm{m\\,s^{-1}}$."
+    ],
+    "answer": "$v_{min}=\\sqrt{gR}\\approx15.8\\ \\mathrm{m\\,s^{-1}}$ at the top",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.38 (pre-rationalisation numbering)",
+    "tags": [
+      "Vertical circle",
+      "Normal reaction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-059",
+    "chapter": "Laws of Motion",
+    "topic": "Circular motion and friction",
+    "level": "Hard",
+    "prompt": "A $70\\ \\mathrm{kg}$ man stands in contact against the inner wall of a hollow cylindrical drum of radius $3\\ \\mathrm{m}$ rotating about its vertical axis at $200\\ \\mathrm{rev\\,min^{-1}}$. The coefficient of friction between the wall and his clothing is $0.15$. What is the minimum rotational speed of the cylinder to enable the man to remain stuck to the wall when the floor is suddenly removed? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "The wall's normal reaction provides centripetal force: $N=m\\omega^2r$. Friction $\\mu N$ upward must balance weight: $\\mu m\\omega^2r\\ge mg$.",
+      "Minimum $\\omega=\\sqrt{\\dfrac{g}{\\mu r}}=\\sqrt{\\dfrac{10}{0.15\\times3}}=\\sqrt{22.2}\\approx4.71\\ \\mathrm{rad\\,s^{-1}}$.",
+      "In revolutions per minute: $\\dfrac{4.71\\times60}{2\\pi}\\approx45\\ \\mathrm{rev\\,min^{-1}}$, well below the given $200\\ \\mathrm{rev\\,min^{-1}}$, so he stays stuck. The mass cancels."
+    ],
+    "answer": "$\\approx45\\ \\mathrm{rev\\,min^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Additional Exercise 5.39 (pre-rationalisation numbering)",
+    "tags": [
+      "Centripetal force",
+      "Friction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-060",
+    "chapter": "Laws of Motion",
+    "topic": "Momentum as a vector",
+    "level": "Medium",
+    "prompt": "A hockey player is moving northward and suddenly turns westward with the same speed to avoid an opponent. What force acts on the player, and in which direction?",
+    "steps": [
+      "Momentum changes from $\\vec p_{north}$ to $\\vec p_{west}$; $\\Delta\\vec p=\\vec p_{west}-\\vec p_{north}$ points west plus south, i.e. south-west.",
+      "Force is in the direction of $\\Delta\\vec p$. Muscle force is internal and cannot change the player's momentum; the external horizontal force is friction of the ground on his shoes.",
+      "Hence a frictional force acts along the south-west direction."
+    ],
+    "answer": "Frictional force along south-west",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ 6",
+    "tags": [
+      "Vector momentum",
+      "External force"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-061",
+    "chapter": "Laws of Motion",
+    "topic": "Force from position function",
+    "level": "Medium",
+    "prompt": "A body of mass $2\\ \\mathrm{kg}$ travels according to $x(t)=pt+qt^2+rt^3$, where $p=3\\ \\mathrm{m\\,s^{-1}}$, $q=4\\ \\mathrm{m\\,s^{-2}}$ and $r=5\\ \\mathrm{m\\,s^{-3}}$. Find the force acting on the body at $t=2\\ \\mathrm{s}$.",
+    "steps": [
+      "$v=\\dfrac{dx}{dt}=p+2qt+3rt^2$ and $a=\\dfrac{dv}{dt}=2q+6rt$.",
+      "At $t=2\\ \\mathrm{s}$: $a=2(4)+6(5)(2)=8+60=68\\ \\mathrm{m\\,s^{-2}}$.",
+      "$F=ma=2\\times68=136\\ \\mathrm{N}$ (68 is the acceleration, not the force)."
+    ],
+    "answer": "$136\\ \\mathrm{N}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ 7",
+    "tags": [
+      "Differentiation",
+      "Second law"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-062",
+    "chapter": "Laws of Motion",
+    "topic": "Friction as external force",
+    "level": "Medium",
+    "prompt": "A car of mass $m$ starts from rest and acquires velocity $\\vec v=v\\hat i$ ($v>0$, eastward) in two seconds, moving with uniform acceleration. What force is exerted on the car, and by what agency?",
+    "steps": [
+      "Acceleration $a=\\dfrac{v-0}{2}=\\dfrac{v}{2}$ eastward, so net force $F=ma=\\dfrac{mv}{2}$ eastward.",
+      "The engine's force is internal to the car system. The external horizontal force is friction of the road on the tyres, acting forward on the driving wheels (the tyres push the road backward; the road pushes the car forward)."
+    ],
+    "answer": "$\\dfrac{mv}{2}$ eastward, exerted by friction of the road on the tyres",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ 9",
+    "tags": [
+      "External force",
+      "Friction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-063",
+    "chapter": "Laws of Motion",
+    "topic": "Impulse and variable force",
+    "level": "Hard",
+    "prompt": "The motion of a particle of mass $m$ is $x=0$ for $t<0$, $x(t)=A\\sin4\\pi t$ for $0<t<\\dfrac14\\ \\mathrm{s}$ ($A>0$), and $x=0$ for $t>\\dfrac14\\ \\mathrm{s}$. Find (a) the force at $t=\\dfrac18\\ \\mathrm{s}$, (b) whether the force is constant, and (c) the impulse at $t=0$ and $t=\\dfrac14\\ \\mathrm{s}$.",
+    "steps": [
+      "For $0<t<\\dfrac14\\ \\mathrm{s}$: $v=4\\pi A\\cos4\\pi t$ and $a=-16\\pi^2A\\sin4\\pi t$, so $F=-16\\pi^2mA\\sin4\\pi t$.",
+      "(a) At $t=\\dfrac18\\ \\mathrm{s}$, $\\sin\\dfrac{\\pi}{2}=1$, so $F=-16\\pi^2Am$. (b) $F$ varies with time, so the particle is not acted on by a constant force.",
+      "(c) At $t=0$ velocity jumps from $0$ to $4\\pi A$: impulse $=4\\pi Am$. At $t=\\dfrac14\\ \\mathrm{s}$ velocity jumps from $-4\\pi A$ to $0$: impulse $=4\\pi Am$ in magnitude."
+    ],
+    "answer": "(a) $-16\\pi^2Am$; (b) force is not constant; (c) impulse $4\\pi Am$ at each end",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ 10 (more than one option)",
+    "tags": [
+      "Differentiation",
+      "Impulse"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-064",
+    "chapter": "Laws of Motion",
+    "topic": "Stacked blocks and friction",
+    "level": "Hard",
+    "prompt": "Block $A$ of mass $m/2$ rests on block $B$ of mass $m$ on a floor. The coefficient of friction between floor and $B$ is $0.1$ and between $A$ and $B$ is $0.2$. A horizontal force $F$ is applied to $B$. Determine, with reasons: (i) are the bodies at rest if $F=0.1mg$? (ii) do they move together if $F=0.25mg$? (iii) does $A$ slip on $B$ if $F=0.5mg$? (iv) the maximum $F$ for which they move together.",
+    "steps": [
+      "Limiting friction from floor: $f_1=0.1\\left(m+\\dfrac m2\\right)g=0.15mg$. Limiting friction between $A$ and $B$: $f_2=0.2\\times\\dfrac m2g=0.1mg$.",
+      "(i) Motion needs $F>f_1=0.15mg$; at $F=0.1mg$ the bodies remain at rest.",
+      "$A$ is dragged only by friction from $B$, so its maximum acceleration is $\\dfrac{f_2}{m/2}=0.2g$. For common motion, $F_{max}-f_1=\\dfrac{3m}{2}(0.2g)$, giving (iv) $F_{max}=0.15mg+0.3mg=0.45mg$.",
+      "(ii) $0.15mg<0.25mg\\le0.45mg$, so they move together. (iii) $0.5mg>0.45mg$, so $A$ slips relative to $B$."
+    ],
+    "answer": "(i) At rest; (ii) move together; (iii) $A$ slips; (iv) $F_{max}=0.45mg$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ 11 (more than one option)",
+    "tags": [
+      "Limiting friction",
+      "Stacked blocks"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-065",
+    "chapter": "Laws of Motion",
+    "topic": "Incline with pulley",
+    "level": "Hard",
+    "prompt": "Mass $m_1$ rests on a slope making angle $\\theta$ with the horizontal and is attached to a hanging mass $m_2$ by a string over a frictionless pulley at the top of the slope. The coefficient of friction between $m_1$ and the slope is $\\mu$. Find the conditions on $m_2$ for $m_1$ to move (a) up the plane and (b) down the plane.",
+    "steps": [
+      "Normal reaction on $m_1$ is $m_1g\\cos\\theta$, so limiting friction is $\\mu m_1g\\cos\\theta$; component of weight down the slope is $m_1g\\sin\\theta$; tension equals $m_2g$.",
+      "(a) Moving up, friction acts down the slope: need $m_2g>m_1g\\sin\\theta+\\mu m_1g\\cos\\theta$, i.e. $m_2>m_1(\\sin\\theta+\\mu\\cos\\theta)$.",
+      "(b) Moving down, friction acts up the slope: need $m_1g\\sin\\theta-\\mu m_1g\\cos\\theta>m_2g$, i.e. $m_2<m_1(\\sin\\theta-\\mu\\cos\\theta)$.",
+      "Between these limits the system stays at rest, friction adjusting itself."
+    ],
+    "answer": "(a) $m_2>m_1(\\sin\\theta+\\mu\\cos\\theta)$ up; (b) $m_2<m_1(\\sin\\theta-\\mu\\cos\\theta)$ down",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ 12 (more than one option)",
+    "tags": [
+      "Inclined plane",
+      "Pulley",
+      "Friction direction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-066",
+    "chapter": "Laws of Motion",
+    "topic": "Two inclines with pulley",
+    "level": "Hard",
+    "prompt": "Body $A$ of mass $m$ slides on a plane inclined at $\\theta_1$ to the horizontal, with coefficient of friction $\\mu$ between $A$ and the plane. $A$ is connected by a light string over a frictionless pulley to body $B$, also of mass $m$, on a frictionless plane inclined at $\\theta_2$ on the other side. Find the condition for $A$ to just start moving up its plane, and show $\\theta_2>\\theta_1$ is necessary.",
+    "steps": [
+      "When $A$ is about to move up, friction on $A$ acts down its plane. Along the planes, driving force from $B$ is $mg\\sin\\theta_2$; opposing forces are $mg\\sin\\theta_1$ and friction $\\mu mg\\cos\\theta_1$.",
+      "At the point of moving: $mg\\sin\\theta_2=mg\\sin\\theta_1+\\mu mg\\cos\\theta_1$, so $\\mu=\\dfrac{\\sin\\theta_2-\\sin\\theta_1}{\\cos\\theta_1}$.",
+      "Since $\\mu\\ge0$, this needs $\\sin\\theta_2>\\sin\\theta_1$, i.e. $\\theta_2>\\theta_1$ for angles between $0$ and $90^{\\circ}$."
+    ],
+    "answer": "$\\mu=\\dfrac{\\sin\\theta_2-\\sin\\theta_1}{\\cos\\theta_1}$, requiring $\\theta_2>\\theta_1$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ 13 (more than one option)",
+    "tags": [
+      "Inclined plane",
+      "Pulley"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-067",
+    "chapter": "Laws of Motion",
+    "topic": "Impulse in collision",
+    "level": "Medium",
+    "prompt": "Two billiard balls $A$ and $B$, each of mass $50\\ \\mathrm{g}$ and moving in opposite directions with speed $5\\ \\mathrm{m\\,s^{-1}}$ each, collide and rebound with the same speed. The collision lasts $10^{-3}\\ \\mathrm{s}$. Find the impulse imparted to each ball and the average force on each ball.",
+    "steps": [
+      "Each ball reverses velocity from $+5$ to $-5\\ \\mathrm{m\\,s^{-1}}$ (or the reverse), so $\\Delta v$ has magnitude $10\\ \\mathrm{m\\,s^{-1}}$.",
+      "Impulse $=m|\\Delta v|=0.05\\times10=0.5\\ \\mathrm{N\\,s}$ on each ball, in opposite directions.",
+      "Average force $=\\dfrac{\\text{impulse}}{\\Delta t}=\\dfrac{0.5}{10^{-3}}=500\\ \\mathrm{N}$ on each ball, equal and opposite by the third law."
+    ],
+    "answer": "Impulse $0.5\\ \\mathrm{N\\,s}$ and force $500\\ \\mathrm{N}$ on each ball, opposite in direction",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ 14 (more than one option)",
+    "tags": [
+      "Impulse",
+      "Collision"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-068",
+    "chapter": "Laws of Motion",
+    "topic": "Conservation of momentum",
+    "level": "Medium",
+    "prompt": "A girl riding a bicycle along a straight road at $5\\ \\mathrm{m\\,s^{-1}}$ throws a stone of mass $0.5\\ \\mathrm{kg}$ forward; the stone has speed $15\\ \\mathrm{m\\,s^{-1}}$ with respect to the ground along her direction of motion. The mass of girl and bicycle is $50\\ \\mathrm{kg}$. Does the speed of the bicycle change? By how much?",
+    "steps": [
+      "Before throwing, total mass $50.5\\ \\mathrm{kg}$ moves at $5\\ \\mathrm{m\\,s^{-1}}$. No external horizontal impulse acts during the throw, so momentum is conserved. The stone's speed is already w.r.t. the ground, so no relative-velocity correction is needed.",
+      "$50.5\\times5=0.5\\times15+50v$, i.e. $252.5=7.5+50v$.",
+      "$v=\\dfrac{245}{50}=4.9\\ \\mathrm{m\\,s^{-1}}$: the bicycle slows by $0.1\\ \\mathrm{m\\,s^{-1}}$ (recoil)."
+    ],
+    "answer": "Yes: speed falls from $5$ to $4.9\\ \\mathrm{m\\,s^{-1}}$, a change of $0.1\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer 16",
+    "tags": [
+      "Momentum conservation",
+      "Recoil"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-069",
+    "chapter": "Laws of Motion",
+    "topic": "Force from velocity function",
+    "level": "Medium",
+    "prompt": "The velocity of a body of mass $2\\ \\mathrm{kg}$ as a function of time is $\\vec v(t)=(2t\\hat i+t^2\\hat j)\\ \\mathrm{m\\,s^{-1}}$. Find the momentum and the force acting on it at $t=2\\ \\mathrm{s}$.",
+    "steps": [
+      "At $t=2\\ \\mathrm{s}$: $\\vec v=(4\\hat i+4\\hat j)\\ \\mathrm{m\\,s^{-1}}$, so $\\vec p=m\\vec v=(8\\hat i+8\\hat j)\\ \\mathrm{kg\\,m\\,s^{-1}}$.",
+      "Differentiate before substituting: $\\vec a=\\dfrac{d\\vec v}{dt}=(2\\hat i+2t\\hat j)$, so at $t=2\\ \\mathrm{s}$, $\\vec a=(2\\hat i+4\\hat j)\\ \\mathrm{m\\,s^{-2}}$.",
+      "$\\vec F=m\\vec a=(4\\hat i+8\\hat j)\\ \\mathrm{N}$."
+    ],
+    "answer": "$\\vec p=(8\\hat i+8\\hat j)\\ \\mathrm{kg\\,m\\,s^{-1}}$; $\\vec F=(4\\hat i+8\\hat j)\\ \\mathrm{N}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer 20",
+    "tags": [
+      "Differentiation",
+      "Vector force"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-070",
+    "chapter": "Laws of Motion",
+    "topic": "Friction graph",
+    "level": "Medium",
+    "prompt": "A block on a rough horizontal surface is pulled by a horizontal force $F$ that is gradually increased. Let $f$ be the friction force applied by the surface on the block. Describe the graph of $f$ versus $F$, labelling the static region, limiting friction and kinetic region.",
+    "steps": [
+      "While the block is at rest, static friction adjusts itself to equal the applied force, $f=F$: the graph is a straight line of slope $1$ from the origin.",
+      "At the peak, $f$ reaches limiting friction $f_{s,max}=\\mu_sN$ and the block is just about to move.",
+      "Once sliding, friction drops slightly to the kinetic value $f_k=\\mu_kN$ (with $\\mu_k<\\mu_s$) and stays nearly constant however large $F$ becomes: a horizontal line.",
+      "So the graph rises with slope $1$, peaks at $\\mu_sN$, drops to $\\mu_kN$, then runs horizontal."
+    ],
+    "answer": "$f=F$ up to $\\mu_sN$, then drops to constant $\\mu_kN$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer 21",
+    "tags": [
+      "Static friction",
+      "Graph"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-071",
+    "chapter": "Laws of Motion",
+    "topic": "Impulse",
+    "level": "Medium",
+    "prompt": "A woman throws an object of mass $500\\ \\mathrm{g}$ with speed $25\\ \\mathrm{m\\,s^{-1}}$ from rest. (a) What is the impulse imparted to the object? (b) If the object hits a wall and rebounds with half its original speed, what is the change in momentum of the object?",
+    "steps": [
+      "$m=0.5\\ \\mathrm{kg}$. Take the throwing direction as positive.",
+      "(a) Impulse $=\\Delta p=m(v-u)=0.5(25-0)=12.5\\ \\mathrm{N\\,s}$.",
+      "(b) Rebound velocity is $-12.5\\ \\mathrm{m\\,s^{-1}}$, so $\\Delta p=m(v'-v)=0.5(-12.5-25)=-18.75\\ \\mathrm{kg\\,m\\,s^{-1}}$, magnitude $18.75\\ \\mathrm{kg\\,m\\,s^{-1}}$ opposite to the original motion."
+    ],
+    "answer": "(a) $12.5\\ \\mathrm{N\\,s}$; (b) $-18.75\\ \\mathrm{kg\\,m\\,s^{-1}}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer 24",
+    "tags": [
+      "Impulse",
+      "Rebound"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-072",
+    "chapter": "Laws of Motion",
+    "topic": "Friction on an incline",
+    "level": "Medium",
+    "prompt": "Why are mountain roads generally made winding upwards rather than going straight up?",
+    "steps": [
+      "On a slope of angle $\\theta$, normal reaction is $mg\\cos\\theta$, so available friction is $f=\\mu mg\\cos\\theta$, while the component of weight pulling the vehicle down the slope is $mg\\sin\\theta$.",
+      "A winding road climbs with a small $\\theta$: $\\cos\\theta$ is large so friction (grip) is large, and $mg\\sin\\theta$ is small so less engine effort is needed and skidding is less likely.",
+      "A straight road up would have large $\\theta$, small grip and a large down-slope component."
+    ],
+    "answer": "Winding keeps $\\theta$ small, so friction $\\mu mg\\cos\\theta$ stays large and the vehicle does not skid",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer 25",
+    "tags": [
+      "Inclined plane",
+      "Friction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-073",
+    "chapter": "Laws of Motion",
+    "topic": "Tension and inertia",
+    "level": "Medium",
+    "prompt": "A mass of $2\\ \\mathrm{kg}$ is suspended by thread $AB$ from a support. Thread $CD$ of the same type is attached to the lower end of the mass. (a) The lower thread is pulled gradually harder and harder downward. Which thread breaks, and why? (b) What happens if the lower thread is pulled with a sudden jerk?",
+    "steps": [
+      "(a) Pulling gradually, the system is in equilibrium at each stage. Tension in $CD$ equals the applied pull $F$; tension in $AB$ is $F+mg$, always larger by the weight. So $AB$ reaches breaking tension first and breaks.",
+      "(b) With a sudden jerk, the pull acts for a very short time and the mass, by inertia, does not move down at once, so the extra tension is not transmitted to $AB$. Tension in $CD$ becomes very large and $CD$ breaks first."
+    ],
+    "answer": "(a) Upper thread $AB$ breaks; (b) lower thread $CD$ breaks",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Answer 26-27",
+    "tags": [
+      "Tension",
+      "Inertia"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-074",
+    "chapter": "Laws of Motion",
+    "topic": "Connected bodies in a lift-like system",
+    "level": "Medium",
+    "prompt": "Two masses of $5\\ \\mathrm{kg}$ (upper) and $3\\ \\mathrm{kg}$ (lower) are suspended one below the other by massless inextensible strings: string 1 supports the $5\\ \\mathrm{kg}$ mass, string 2 connects the $5\\ \\mathrm{kg}$ mass to the $3\\ \\mathrm{kg}$ mass below it. Calculate tensions $T_1$ and $T_2$ when the whole system accelerates upward at $2\\ \\mathrm{m\\,s^{-2}}$. (Take $g=9.8\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Start from the lower block: $T_2-3g=3a$, so $T_2=3(g+a)=3(9.8+2)=35.4\\ \\mathrm{N}$.",
+      "For the upper block: $T_1-T_2-5g=5a$, so $T_1=T_2+5(g+a)=35.4+5(11.8)=94.4\\ \\mathrm{N}$.",
+      "Check: $T_1$ supports both masses, $T_1=(5+3)(g+a)=8\\times11.8=94.4\\ \\mathrm{N}$."
+    ],
+    "answer": "$T_1=94.4\\ \\mathrm{N}$, $T_2=35.4\\ \\mathrm{N}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer 28",
+    "tags": [
+      "Tension",
+      "Free-body diagram"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-075",
+    "chapter": "Laws of Motion",
+    "topic": "Incline equilibrium",
+    "level": "Medium",
+    "prompt": "Block $A$ of weight $100\\ \\mathrm{N}$ rests on a frictionless inclined plane of slope angle $30^{\\circ}$. A flexible cord attached to $A$ passes over a frictionless pulley at the top of the plane and is connected to a hanging block $B$ of weight $w$. Find $w$ for equilibrium.",
+    "steps": [
+      "For $B$ in equilibrium, tension $T=w$.",
+      "For $A$, the component of weight along the plane must balance tension: $T=100\\sin30^{\\circ}$ (normal reaction balances the perpendicular component and does not enter).",
+      "$w=100\\times\\dfrac12=50\\ \\mathrm{N}$."
+    ],
+    "answer": "$w=50\\ \\mathrm{N}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer 29",
+    "tags": [
+      "Inclined plane",
+      "Equilibrium"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-076",
+    "chapter": "Laws of Motion",
+    "topic": "Friction against a wall",
+    "level": "Medium",
+    "prompt": "A block of mass $M$ is held against a rough vertical wall by pressing it horizontally with a finger. The coefficient of friction between block and wall is $\\mu$. Calculate the minimum horizontal force the finger must apply to hold the block.",
+    "steps": [
+      "Let the finger apply horizontal force $F$. Horizontally, normal reaction from the wall $N=F$. Vertically, friction $f$ upward must balance weight: $f=Mg$.",
+      "Friction can be at most $\\mu N=\\mu F$. For the minimum $F$, friction is limiting: $\\mu F=Mg$.",
+      "Hence $F_{min}=\\dfrac{Mg}{\\mu}$; pressing harder increases $N$ and therefore the available friction."
+    ],
+    "answer": "$F_{min}=\\dfrac{Mg}{\\mu}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer 30",
+    "tags": [
+      "Limiting friction",
+      "Normal reaction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-077",
+    "chapter": "Laws of Motion",
+    "topic": "Recoil and projectile",
+    "level": "Hard",
+    "prompt": "A $100\\ \\mathrm{kg}$ gun at the top of a cliff of height $500\\ \\mathrm{m}$ fires a ball of mass $1\\ \\mathrm{kg}$ horizontally. The ball lands on the ground at a distance of $400\\ \\mathrm{m}$ from the bottom of the cliff. Find the recoil velocity of the gun. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Time of fall: $h=\\dfrac12gt^2$ gives $500=5t^2$, so $t=10\\ \\mathrm{s}$ (no initial vertical velocity).",
+      "Horizontal speed of ball: $u=\\dfrac{400}{10}=40\\ \\mathrm{m\\,s^{-1}}$.",
+      "Conservation of momentum from rest: $100\\,v=1\\times40$, so recoil speed $v=0.4\\ \\mathrm{m\\,s^{-1}}$, opposite to the ball."
+    ],
+    "answer": "$0.4\\ \\mathrm{m\\,s^{-1}}$ opposite to the ball",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer 31",
+    "tags": [
+      "Projectile",
+      "Recoil"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-078",
+    "chapter": "Laws of Motion",
+    "topic": "Force from position-time graphs",
+    "level": "Medium",
+    "prompt": "A particle of mass $500\\ \\mathrm{g}$ moves in two dimensions. Its $x$-$t$ graph is a straight line $x=t$ (metres, seconds) and its $y$-$t$ graph is the parabola $y=t^2$. Find the magnitude and direction of the force acting on the particle.",
+    "steps": [
+      "$v_x=\\dfrac{dx}{dt}=1\\ \\mathrm{m\\,s^{-1}}$ constant, so $a_x=0$ and $F_x=0$.",
+      "$v_y=\\dfrac{dy}{dt}=2t$ and $a_y=\\dfrac{d^2y}{dt^2}=2\\ \\mathrm{m\\,s^{-2}}$, so $F_y=ma_y=0.5\\times2=1\\ \\mathrm{N}$.",
+      "Net force is $1\\ \\mathrm{N}$ along the positive $y$-axis."
+    ],
+    "answer": "$1\\ \\mathrm{N}$ along positive $y$-axis",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer 32",
+    "tags": [
+      "Graph slope",
+      "Components"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-079",
+    "chapter": "Laws of Motion",
+    "topic": "Motion in an accelerating lift",
+    "level": "Medium",
+    "prompt": "A person in an elevator accelerating upward at $2\\ \\mathrm{m\\,s^{-2}}$ tosses a coin vertically upward with speed $20\\ \\mathrm{m\\,s^{-1}}$ relative to the elevator. After how much time will the coin fall back into his hand? (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Work in the elevator frame: the coin starts at $20\\ \\mathrm{m\\,s^{-1}}$ upward and has effective downward acceleration $g+a=10+2=12\\ \\mathrm{m\\,s^{-2}}$.",
+      "Time to reach the top: $0=20-12t$, so $t=\\dfrac{20}{12}=\\dfrac53\\ \\mathrm{s}$; descent takes the same time.",
+      "Total time $=\\dfrac{10}{3}\\ \\mathrm{s}\\approx3.33\\ \\mathrm{s}$, sooner than in a stationary lift because effective gravity is larger."
+    ],
+    "answer": "$\\dfrac{10}{3}\\ \\mathrm{s}\\approx3.33\\ \\mathrm{s}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Answer 33",
+    "tags": [
+      "Effective gravity",
+      "Frames"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-080",
+    "chapter": "Laws of Motion",
+    "topic": "Rough inclined plane",
+    "level": "Hard",
+    "prompt": "When a body slides down from rest along a smooth inclined plane at $45^{\\circ}$ to the horizontal through a certain distance, it takes time $T$. Along a rough plane at the same angle, through the same distance from rest, it takes time $pT$ with $p>1$. Calculate the coefficient of friction between body and rough plane.",
+    "steps": [
+      "Smooth plane: $a_1=g\\sin45^{\\circ}=\\dfrac{g}{\\sqrt2}$, and distance $s=\\dfrac12a_1T^2=\\dfrac{gT^2}{2\\sqrt2}$.",
+      "Rough plane: $a_2=g(\\sin45^{\\circ}-\\mu\\cos45^{\\circ})=\\dfrac{g(1-\\mu)}{\\sqrt2}$, and $s=\\dfrac12a_2(pT)^2=\\dfrac{g(1-\\mu)p^2T^2}{2\\sqrt2}$.",
+      "Equating the two expressions for $s$: $1=(1-\\mu)p^2$, so $\\mu=1-\\dfrac{1}{p^2}$ (check: $p=1$ gives $\\mu=0$)."
+    ],
+    "answer": "$\\mu=1-\\dfrac{1}{p^2}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 35",
+    "tags": [
+      "Inclined plane",
+      "Kinetic friction"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-081",
+    "chapter": "Laws of Motion",
+    "topic": "Force from velocity-time graphs",
+    "level": "Hard",
+    "prompt": "A body of unit mass ($1\\ \\mathrm{kg}$) has velocity components given by graphs: $v_x$ rises linearly from $0$ to $2\\ \\mathrm{m\\,s^{-1}}$ in $0<t<1\\ \\mathrm{s}$, falls linearly back to $0$ in $1<t<2\\ \\mathrm{s}$, and is $0$ for $t>2\\ \\mathrm{s}$; $v_y$ rises linearly from $0$ to $1\\ \\mathrm{m\\,s^{-1}}$ in $0<t<1\\ \\mathrm{s}$ and stays $1\\ \\mathrm{m\\,s^{-1}}$ for $t>1\\ \\mathrm{s}$. Find the force as a function of time.",
+    "steps": [
+      "Force components are mass times slopes of the velocity graphs; mass is $1\\ \\mathrm{kg}$, so $F$ equals slope numerically.",
+      "$F_x$: slope $+2$ for $0<t<1\\ \\mathrm{s}$, slope $-2$ for $1<t<2\\ \\mathrm{s}$, $0$ after. $F_y$: slope $+1$ for $0<t<1\\ \\mathrm{s}$, $0$ after.",
+      "Combining $\\vec F=F_x\\hat i+F_y\\hat j$: $(2\\hat i+\\hat j)\\ \\mathrm{N}$ for $0<t<1\\ \\mathrm{s}$; $-2\\hat i\\ \\mathrm{N}$ for $1<t<2\\ \\mathrm{s}$; zero for $t>2\\ \\mathrm{s}$."
+    ],
+    "answer": "$\\vec F=(2\\hat i+\\hat j)\\ \\mathrm{N}$ ($0<t<1\\ \\mathrm{s}$); $-2\\hat i\\ \\mathrm{N}$ ($1<t<2\\ \\mathrm{s}$); $0$ ($t>2\\ \\mathrm{s}$)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 36",
+    "tags": [
+      "Graph slope",
+      "Vector force"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-082",
+    "chapter": "Laws of Motion",
+    "topic": "Circular motion and friction",
+    "level": "Hard",
+    "prompt": "A racing car travels on an unbanked track: arc $ABC$ is three-quarters of a circle of radius $2R$, straights $CD$ and $FA$ are each of length $R$, and arc $DEF$ is a quarter of a circle of radius $R=100\\ \\mathrm{m}$. The coefficient of friction is $\\mu=0.1$ and the car's maximum speed is $50\\ \\mathrm{m\\,s^{-1}}$. Find the minimum time for one round. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "On a level curve friction provides centripetal force, so $v_{max}=\\sqrt{\\mu gr}$ on each arc.",
+      "Arc $ABC$: $r=200\\ \\mathrm{m}$, $v_1=\\sqrt{0.1\\times10\\times200}\\approx14.14\\ \\mathrm{m\\,s^{-1}}$; length $\\dfrac34(2\\pi\\times200)=300\\pi\\ \\mathrm{m}$; time $=\\dfrac{300\\pi}{14.14}\\approx66.6\\ \\mathrm{s}$.",
+      "Arc $DEF$: $r=100\\ \\mathrm{m}$, $v_2=\\sqrt{0.1\\times10\\times100}=10\\ \\mathrm{m\\,s^{-1}}$; length $\\dfrac14(2\\pi\\times100)=50\\pi\\ \\mathrm{m}$; time $=5\\pi\\approx15.7\\ \\mathrm{s}$.",
+      "Straights: $200\\ \\mathrm{m}$ at top speed $50\\ \\mathrm{m\\,s^{-1}}$ takes $4\\ \\mathrm{s}$. Total $\\approx66.6+15.7+4\\approx86.3\\ \\mathrm{s}$."
+    ],
+    "answer": "$\\approx86.3\\ \\mathrm{s}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 37",
+    "tags": [
+      "Level road",
+      "Skidding limit"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-083",
+    "chapter": "Laws of Motion",
+    "topic": "Force from position function",
+    "level": "Hard",
+    "prompt": "The displacement of a particle of mass $m$ is $\\vec r(t)=A\\cos\\omega t\\,\\hat i+B\\sin\\omega t\\,\\hat j$. (a) Show the trajectory is an ellipse. (b) Show that $\\vec F=-m\\omega^2\\vec r$.",
+    "steps": [
+      "(a) $x=A\\cos\\omega t$ and $y=B\\sin\\omega t$, so $\\dfrac{x}{A}=\\cos\\omega t$ and $\\dfrac{y}{B}=\\sin\\omega t$. Squaring and adding: $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=\\cos^2\\omega t+\\sin^2\\omega t=1$, the equation of an ellipse.",
+      "(b) $\\vec v=\\dfrac{d\\vec r}{dt}=-A\\omega\\sin\\omega t\\,\\hat i+B\\omega\\cos\\omega t\\,\\hat j$.",
+      "$\\vec a=\\dfrac{d\\vec v}{dt}=-A\\omega^2\\cos\\omega t\\,\\hat i-B\\omega^2\\sin\\omega t\\,\\hat j=-\\omega^2\\vec r$.",
+      "Hence $\\vec F=m\\vec a=-m\\omega^2\\vec r$, always directed towards the origin."
+    ],
+    "answer": "(a) $\\dfrac{x^2}{A^2}+\\dfrac{y^2}{B^2}=1$; (b) $\\vec F=-m\\omega^2\\vec r$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 38",
+    "tags": [
+      "Differentiation",
+      "Ellipse"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-084",
+    "chapter": "Laws of Motion",
+    "topic": "Projectile motion and force",
+    "level": "Medium",
+    "prompt": "A cricket bowler releases the ball from height $H$ in two ways with the same release speed $v_s$: (a) velocity purely horizontal, (b) velocity with a horizontal component and a small downward component, total speed still $v_s$. Which ball has the greater speed on hitting the ground? Neglect air resistance.",
+    "steps": [
+      "Horizontal component of velocity never changes; vertical component grows under gravity. In both cases the initial speed is $v_s$ and the ball falls through the same height $H$.",
+      "(a) $v_x=v_s$, $v_y^2=2gH$, so speed at ground $=\\sqrt{v_s^2+2gH}$.",
+      "(b) If downward component is $u$, horizontal component is $\\sqrt{v_s^2-u^2}$ (total speed is still $v_s$), and $v_y^2=u^2+2gH$. Speed squared $=(v_s^2-u^2)+(u^2+2gH)=v_s^2+2gH$, exactly as in (a).",
+      "Both hit the ground with the same speed $\\sqrt{v_s^2+2gH}$; case (b) only arrives sooner."
+    ],
+    "answer": "Equal speeds, $\\sqrt{v_s^2+2gH}$ in both cases",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 39",
+    "tags": [
+      "Projectile",
+      "Components"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-085",
+    "chapter": "Laws of Motion",
+    "topic": "Equilibrium of concurrent forces",
+    "level": "Hard",
+    "prompt": "Four forces act at a point $P$ which is at rest: a $2\\ \\mathrm{N}$ force directed up and to the left, making $45^{\\circ}$ with the vertical; a $1\\ \\mathrm{N}$ force directed up and to the right, making $45^{\\circ}$ with the vertical; a force $F_1$ vertically downward; and a force $F_2$ horizontally to the right. Find $F_1$ and $F_2$.",
+    "steps": [
+      "Resolve the $2\\ \\mathrm{N}$ force: $(-2\\sin45^{\\circ},\\,+2\\cos45^{\\circ})=(-\\sqrt2,\\,\\sqrt2)\\ \\mathrm{N}$. Resolve the $1\\ \\mathrm{N}$ force: $\\left(\\dfrac{1}{\\sqrt2},\\,\\dfrac{1}{\\sqrt2}\\right)\\ \\mathrm{N}$.",
+      "Point at rest, so net force zero in each direction. Along $x$: $F_2-\\sqrt2+\\dfrac{1}{\\sqrt2}=0$, giving $F_2=\\dfrac{1}{\\sqrt2}\\approx0.71\\ \\mathrm{N}$.",
+      "Along $y$: $\\sqrt2+\\dfrac{1}{\\sqrt2}-F_1=0$, giving $F_1=\\dfrac{3}{\\sqrt2}\\approx2.12\\ \\mathrm{N}$."
+    ],
+    "answer": "$F_1=\\dfrac{3}{\\sqrt2}\\approx2.12\\ \\mathrm{N}$ downward; $F_2=\\dfrac{1}{\\sqrt2}\\approx0.71\\ \\mathrm{N}$ to the right",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 40",
+    "tags": [
+      "Resolution of forces",
+      "Equilibrium"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-086",
+    "chapter": "Laws of Motion",
+    "topic": "Rough inclined plane",
+    "level": "Hard",
+    "prompt": "A box of mass $m$ lies on a rough inclined plane with coefficient of friction $\\mu$. (a) At what angle of inclination $\\theta$ will the box just start to slide down? (b) If the angle is increased to $\\alpha>\\theta$, what is the net force on the box down the plane? (c) What force applied up the plane at angle $\\alpha$ makes the box just move up with uniform speed? (d) What force up the plane makes it move up with acceleration $a$?",
+    "steps": [
+      "On the plane $N=mg\\cos(\\text{angle})$ and limiting friction is $\\mu mg\\cos(\\text{angle})$; component of weight down the plane is $mg\\sin(\\text{angle})$.",
+      "(a) Just sliding: $mg\\sin\\theta=\\mu mg\\cos\\theta$, so $\\tan\\theta=\\mu$ and $\\theta=\\tan^{-1}\\mu$ (angle of repose).",
+      "(b) Sliding down at angle $\\alpha$, friction acts up the plane: net force down $=mg\\sin\\alpha-\\mu mg\\cos\\alpha=mg(\\sin\\alpha-\\mu\\cos\\alpha)$.",
+      "(c) Moving up at uniform speed, friction acts down the plane, so applied force $F=mg\\sin\\alpha+\\mu mg\\cos\\alpha=mg(\\sin\\alpha+\\mu\\cos\\alpha)$.",
+      "(d) Accelerating up: $F-mg\\sin\\alpha-\\mu mg\\cos\\alpha=ma$, so $F=mg(\\sin\\alpha+\\mu\\cos\\alpha)+ma$."
+    ],
+    "answer": "(a) $\\theta=\\tan^{-1}\\mu$; (b) $mg(\\sin\\alpha-\\mu\\cos\\alpha)$; (c) $mg(\\sin\\alpha+\\mu\\cos\\alpha)$; (d) $mg(\\sin\\alpha+\\mu\\cos\\alpha)+ma$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 41",
+    "tags": [
+      "Inclined plane",
+      "Friction direction",
+      "Angle of repose"
+    ]
+  },
+  {
+    "id": "phy-laws-of-motion-087",
+    "chapter": "Laws of Motion",
+    "topic": "Newton's third law",
+    "level": "Hard",
+    "prompt": "A helicopter of mass $2000\\ \\mathrm{kg}$ rises with vertical acceleration $15\\ \\mathrm{m\\,s^{-2}}$. The total mass of crew and passengers is $500\\ \\mathrm{kg}$. Give magnitude and direction of (a) the force on the floor of the helicopter by the crew and passengers, (b) the action of the rotor on the surrounding air, (c) the force on the helicopter due to the surrounding air. (Take $g=10\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "(a) The floor pushes the people up with $m_2(g+a)=500(10+15)=12{,}500\\ \\mathrm{N}$; by the third law the people push the floor down with $12{,}500\\ \\mathrm{N}$.",
+      "(c) The air must accelerate the whole mass $2500\\ \\mathrm{kg}$ upward: force on helicopter by air $=(2000+500)(g+a)=2500\\times25=62{,}500\\ \\mathrm{N}$ upward.",
+      "(b) By the third law the rotor pushes the surrounding air with $62{,}500\\ \\mathrm{N}$ downward."
+    ],
+    "answer": "(a) $12{,}500\\ \\mathrm{N}$ downward on the floor; (b) $62{,}500\\ \\mathrm{N}$ downward on the air; (c) $62{,}500\\ \\mathrm{N}$ upward on the helicopter",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Answer 42",
+    "tags": [
+      "Third law",
+      "Apparent weight"
+    ]
+  }
+]

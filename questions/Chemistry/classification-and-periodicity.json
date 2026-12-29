@@ -1,0 +1,662 @@
+[
+  {
+    "id": "chem-classification-and-periodicity-001",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Periodic law",
+    "level": "Medium",
+    "prompt": "Mendeleev arranged elements mainly by atomic mass, yet he placed iodine after tellurium despite iodine having the smaller atomic mass. Explain this decision, and state how the modern periodic law removes such anomalies.",
+    "steps": [
+      "Mendeleev's main basis was increasing atomic mass, but he also grouped elements by similarity of properties and of the formulae of their oxides and hydrides.",
+      "Tellurium resembles sulphur and selenium, while iodine resembles the halogens $\\mathrm{F, Cl, Br}$. Placing them strictly by mass would put each in the wrong family, so Mendeleev reversed the mass order to keep similar elements together.||He likewise left gaps for undiscovered elements such as eka-aluminium and eka-silicon.",
+      "The modern periodic law states that properties are a periodic function of atomic number $Z$, not atomic mass. Since $Z$ fixes the electronic configuration, tellurium ($Z=52$) naturally precedes iodine ($Z=53$), and anomalies such as $\\mathrm{Ar/K}$ and $\\mathrm{Te/I}$ disappear."
+    ],
+    "answer": "Properties took priority over strict mass order for Mendeleev; the modern law uses atomic number, which determines electronic configuration.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.2 and Q3.3",
+    "tags": [
+      "Mendeleev",
+      "Modern periodic law",
+      "Atomic number"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-002",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Periods and quantum numbers",
+    "level": "Medium",
+    "prompt": "On the basis of quantum numbers, justify that the sixth period of the periodic table should have $32$ elements.",
+    "steps": [
+      "The sixth period begins when the $n=6$ shell starts filling. By increasing energy, the subshells filled are $6s$, $4f$, $5d$ and $6p$.",
+      "Numbers of orbitals are: $6s:1$, $4f:7$, $5d:5$ and $6p:3$, giving $1+7+5+3=16$ orbitals in total.",
+      "Each orbital holds at most $2$ electrons, so $16\\times2=32$ electrons are accommodated.||Each successive element adds one electron, hence the period contains $32$ elements, from $\\mathrm{Cs}\\ (Z=55)$ to $\\mathrm{Rn}\\ (Z=86)$."
+    ],
+    "answer": "$6s,4f,5d,6p$ give $16$ orbitals $\\times 2 = 32$ elements.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.4",
+    "tags": [
+      "Quantum numbers",
+      "Sixth period",
+      "Aufbau"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-003",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Position from atomic number",
+    "level": "Medium",
+    "prompt": "Place the elements with $Z=117$ and $Z=120$ in the periodic table: give the group or family and the electronic configuration of each. ($Z=117$ is now known as tennessine; $Z=120$ is still undiscovered.)",
+    "steps": [
+      "The seventh period ends at the noble gas $\\mathrm{Og}\\ (Z=118)$, whose configuration ends in $7s^2 7p^6$.",
+      "$Z=117$ is one electron short of $\\mathrm{Og}$: $[\\mathrm{Rn}]\\,5f^{14}6d^{10}7s^2 7p^5$. The $7p^5$ ending is the halogen pattern $ns^2np^5$, so it belongs to group $17$.",
+      "$Z=120$ has two electrons beyond $\\mathrm{Og}$, which start the next shell: $[\\mathrm{Og}]\\,8s^2$.||The $ns^2$ ending places it in group $2$, the alkaline earth metals, in period $8$."
+    ],
+    "answer": "$Z=117$: group $17$, $[\\mathrm{Rn}]5f^{14}6d^{10}7s^2 7p^5$; $Z=120$: group $2$, $[\\mathrm{Og}]8s^2$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "In-text Problem 3.3",
+    "tags": [
+      "Position",
+      "Electronic configuration",
+      "Halogens"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-004",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Isoelectronic species and ionic radius",
+    "level": "Medium",
+    "prompt": "The species $\\mathrm{N^{3-}, O^{2-}, F^-, Na^+, Mg^{2+}}$ and $\\mathrm{Al^{3+}}$ are given. (a) What is common to all of them? (b) Arrange them in order of increasing ionic radius and justify the order.",
+    "steps": [
+      "Count electrons: $\\mathrm{N^{3-}}:7+3=10$, $\\mathrm{O^{2-}}:8+2=10$, $\\mathrm{F^-}:9+1=10$, $\\mathrm{Na^+}:11-1=10$, $\\mathrm{Mg^{2+}}:12-2=10$, $\\mathrm{Al^{3+}}:13-3=10$. All are isoelectronic, with the neon configuration.",
+      "The electron count and shells are the same, so only the nuclear charge differs: $\\mathrm{Al^{3+}}$ has $Z=13$ pulling on $10$ electrons, while $\\mathrm{N^{3-}}$ has only $Z=7$ for the same $10$ electrons.",
+      "Greater nuclear charge pulls the same electron cloud in more strongly, so radius decreases as $Z$ increases.||Hence $\\mathrm{Al^{3+}<Mg^{2+}<Na^+<F^-<O^{2-}<N^{3-}}$."
+    ],
+    "answer": "All have $10$ electrons; increasing radius: $\\mathrm{Al^{3+}<Mg^{2+}<Na^+<F^-<O^{2-}<N^{3-}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.12",
+    "tags": [
+      "Isoelectronic",
+      "Ionic radius",
+      "Nuclear charge"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-005",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Ionic radius",
+    "level": "Medium",
+    "prompt": "Explain why cations are smaller and anions are larger in radius than their parent atoms. Illustrate with sodium and chlorine.",
+    "steps": [
+      "A cation has fewer electrons than the parent atom but the same nuclear charge, so the attraction per electron increases and the cloud contracts. Often the entire outer shell is also lost.",
+      "Sodium, $[\\mathrm{Ne}]3s^1$ (about $186\\ \\mathrm{pm}$), loses its $3s$ electron to give $\\mathrm{Na^+}$ with the neon configuration (about $95\\ \\mathrm{pm}$).",
+      "An anion has extra electrons for the same nuclear charge: electron-electron repulsion increases and the effective pull per electron falls, so the cloud expands.||Chlorine (about $99\\ \\mathrm{pm}$) gains an electron to give the larger $\\mathrm{Cl^-}$ (about $181\\ \\mathrm{pm}$)."
+    ],
+    "answer": "Cations contract (same charge, fewer electrons, often one shell lost); anions expand (same charge, more electrons and more repulsion).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.13",
+    "tags": [
+      "Cation",
+      "Anion",
+      "Ionic radius"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-006",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Ionisation enthalpy",
+    "level": "Medium",
+    "prompt": "The energy of the electron in the ground state of a hydrogen atom is $-2.18\\times10^{-18}\\ \\mathrm{J}$. Calculate the ionisation enthalpy of atomic hydrogen in $\\mathrm{J\\,mol^{-1}}$.",
+    "steps": [
+      "Ionisation removes the electron to infinity, where its energy is taken as zero: $\\mathrm{H(g)\\rightarrow H^+(g)+e^-}$.",
+      "Energy needed per atom $=0-(-2.18\\times10^{-18})=2.18\\times10^{-18}\\ \\mathrm{J}$.",
+      "For one mole, multiply by Avogadro's number: $2.18\\times10^{-18}\\times6.022\\times10^{23}=1.31\\times10^{6}\\ \\mathrm{J\\,mol^{-1}}$.||That is about $1312\\ \\mathrm{kJ\\,mol^{-1}}$."
+    ],
+    "answer": "$1.31\\times10^{6}\\ \\mathrm{J\\,mol^{-1}}$ (about $1312\\ \\mathrm{kJ\\,mol^{-1}}$).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.15",
+    "tags": [
+      "Ionisation enthalpy",
+      "Calculation",
+      "Hydrogen"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-007",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Ionisation enthalpy exceptions",
+    "level": "Hard",
+    "prompt": "Explain why (i) beryllium has a higher first ionisation enthalpy than boron, and (ii) oxygen has a lower first ionisation enthalpy than both nitrogen and fluorine, although ionisation enthalpy generally increases across a period.",
+    "steps": [
+      "Configurations: $\\mathrm{Be}:1s^2 2s^2$, $\\mathrm{B}:1s^2 2s^2 2p^1$, $\\mathrm{N}:1s^2 2s^2 2p^3$, $\\mathrm{O}:1s^2 2s^2 2p^4$, $\\mathrm{F}:1s^2 2s^2 2p^5$.",
+      "(i) Be loses a $2s$ electron from a filled subshell; B loses its $2p$ electron. A $2s$ electron penetrates closer to the nucleus (penetration $s>p$) and is held more strongly, while the $2p$ electron of B is shielded by the $2s^2$ pair. So $\\Delta_iH(\\mathrm{Be})>\\Delta_iH(\\mathrm{B})$ ($899>801\\ \\mathrm{kJ\\,mol^{-1}}$).",
+      "(ii) Nitrogen has the extra-stable half-filled $2p^3$ arrangement. In oxygen, $2p^4$, two electrons share one orbital and repel each other, so one is removed more easily and the product $\\mathrm{O^+}$ reaches $2p^3$; hence $\\mathrm{O<N}$ ($1314<1402$).||In fluorine the nuclear charge is two units higher than in nitrogen and the atom is smaller, which outweighs the pairing effect, so $\\mathrm{F}$ ($1681$) exceeds both."
+    ],
+    "answer": "$\\mathrm{Be>B}$ by $2s$ penetration and filled-subshell stability; $\\mathrm{O<N}$ by half-filled $2p^3$ stability and pairing repulsion in O, while higher nuclear charge makes $\\mathrm{F}$ highest of the three.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.16",
+    "tags": [
+      "Ionisation enthalpy",
+      "Penetration",
+      "Half-filled subshell"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-008",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Successive ionisation enthalpies",
+    "level": "Medium",
+    "prompt": "The first ionisation enthalpy of sodium is lower than that of magnesium, but its second ionisation enthalpy is higher than that of magnesium. Explain both facts.",
+    "steps": [
+      "$\\mathrm{Na}:[\\mathrm{Ne}]3s^1$ and $\\mathrm{Mg}:[\\mathrm{Ne}]3s^2$ both lose a $3s$ electron first. Magnesium has the higher nuclear charge and smaller size, so its electron is held more tightly: $\\Delta_iH_1(\\mathrm{Na})=496<\\Delta_iH_1(\\mathrm{Mg})=738\\ \\mathrm{kJ\\,mol^{-1}}$.",
+      "After the first loss, $\\mathrm{Na^+}$ has the noble-gas configuration of neon. Its second electron must come from the inner $2p$ shell, much closer to the nucleus, so a very large energy is needed.",
+      "$\\mathrm{Mg^+}$ is $[\\mathrm{Ne}]3s^1$ and still has a valence electron to lose, so its second ionisation is comparatively easy.||Hence $\\Delta_iH_2(\\mathrm{Na})=4562>\\Delta_iH_2(\\mathrm{Mg})=1451\\ \\mathrm{kJ\\,mol^{-1}}$."
+    ],
+    "answer": "$\\Delta_iH_1$: $\\mathrm{Na<Mg}$ (higher nuclear charge in Mg); $\\Delta_iH_2$: $\\mathrm{Na>Mg}$ ($\\mathrm{Na^+}$ has a noble-gas core).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.17",
+    "tags": [
+      "Successive ionisation",
+      "Noble-gas core",
+      "Sodium magnesium"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-009",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Ionisation enthalpy in group 13",
+    "level": "Hard",
+    "prompt": "The first ionisation enthalpies of group 13 elements are $\\mathrm{B}:801$, $\\mathrm{Al}:577$, $\\mathrm{Ga}:579$, $\\mathrm{In}:558$ and $\\mathrm{Tl}:589\\ \\mathrm{kJ\\,mol^{-1}}$. Ionisation enthalpy generally decreases down a group, yet Ga is slightly above Al and Tl is above In. Explain this deviation.",
+    "steps": [
+      "The fall from B to Al is the normal group trend: a new shell is added, size increases, shielding increases, and the outer electron is held less tightly.",
+      "Gallium, however, follows the ten $3d$ electrons, and thallium follows fourteen $4f$ and ten $5d$ electrons. Electrons in $d$ and especially $f$ orbitals shield the nucleus poorly (screening order $s>p>d>f$).",
+      "The outer electrons of Ga and Tl therefore feel a higher effective nuclear charge than the simple size trend predicts, so they are held more tightly than expected.||This poor shielding raises $\\Delta_iH$ of Ga just above Al and of Tl above In, breaking the smooth decrease."
+    ],
+    "answer": "Poor shielding by $3d$ electrons in Ga and by $4f/5d$ electrons in Tl raises their effective nuclear charge and hence their ionisation enthalpies.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.19",
+    "tags": [
+      "Group 13",
+      "Poor shielding",
+      "d and f electrons"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-010",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Electron gain enthalpy",
+    "level": "Medium",
+    "prompt": "Which element in each pair has the more negative electron gain enthalpy, and why? (i) O or F (ii) F or Cl",
+    "steps": [
+      "(i) F. Both are in period 2, but fluorine has the higher nuclear charge and smaller size, and gaining one electron completes its octet ($2p^6$). Oxygen needs two electrons to complete its octet, so its electron gain enthalpy ($-141\\ \\mathrm{kJ\\,mol^{-1}}$) is much less negative than that of F ($-328$).",
+      "(ii) Cl, despite fluorine being above it in group 17. Fluorine is so small that the incoming electron enters a compact $2p$ subshell and suffers strong repulsion from the electrons already there.",
+      "In chlorine the electron enters the larger $3p$ subshell, where repulsion is much less, so more energy is released.||Thus $\\Delta_{eg}H(\\mathrm{Cl})=-349$ is more negative than $\\Delta_{eg}H(\\mathrm{F})=-328\\ \\mathrm{kJ\\,mol^{-1}}$."
+    ],
+    "answer": "(i) F more negative than O; (ii) Cl more negative than F because of crowding in fluorine's small $2p$ subshell.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.20",
+    "tags": [
+      "Electron gain enthalpy",
+      "Fluorine anomaly",
+      "Repulsion"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-011",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Electron gain enthalpy",
+    "level": "Medium",
+    "prompt": "Would you expect the second electron gain enthalpy of oxygen to be positive, more negative, or less negative than the first? Justify your answer.",
+    "steps": [
+      "First step: $\\mathrm{O(g)+e^-\\rightarrow O^-(g)}$, $\\Delta_{eg}H\\approx-141\\ \\mathrm{kJ\\,mol^{-1}}$; energy is released as the electron is attracted by the neutral atom.",
+      "Second step: $\\mathrm{O^-(g)+e^-\\rightarrow O^{2-}(g)}$. The incoming electron is now being forced onto an already negative ion, so it is strongly repelled.",
+      "Energy must be supplied to overcome this repulsion, about $+780\\ \\mathrm{kJ\\,mol^{-1}}$.||The second electron gain enthalpy is therefore positive, even though $\\mathrm{O^{2-}}$ has the neon configuration."
+    ],
+    "answer": "Positive: adding an electron to $\\mathrm{O^-}$ requires energy to overcome repulsion.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.21",
+    "tags": [
+      "Second electron gain",
+      "Oxide ion",
+      "Repulsion"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-012",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Electronegativity",
+    "level": "Medium",
+    "prompt": "A student claims that the electronegativity of nitrogen on the Pauling scale is $3.0$ in all nitrogen compounds. Is this strictly correct? Explain.",
+    "steps": [
+      "Electronegativity is the tendency of an atom in a bond to attract the shared electron pair; it is a relative, dimensionless scale value, not a fixed atomic constant.",
+      "It depends on the hybridisation and oxidation state of the atom and on the atoms bonded to it. An $sp$-hybridised nitrogen, as in a nitrile, has greater $s$-character, holds electrons closer to the nucleus, and is more electronegative than an $sp^3$ nitrogen as in ammonia.",
+      "The tabulated $3.0$ is only an average guide value.||So the claim is not strictly correct; nitrogen's effective electronegativity varies from compound to compound."
+    ],
+    "answer": "Not strictly correct: electronegativity varies with hybridisation, oxidation state and bonded atoms; $3.0$ is an average.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.23",
+    "tags": [
+      "Electronegativity",
+      "Pauling scale",
+      "Hybridisation"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-013",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Reactivity trends",
+    "level": "Medium",
+    "prompt": "Reactivity increases down group 1, $\\mathrm{Li<Na<K<Rb<Cs}$, but decreases down group 17, $\\mathrm{F>Cl>Br>I}$. Explain why the two groups show opposite orders.",
+    "steps": [
+      "Group 1 metals react by losing their single $ns^1$ electron. Down the group the atom gets larger, shielding increases and ionisation enthalpy falls, so the electron is lost ever more easily and reactivity rises from Li to Cs.",
+      "Group 17 elements react by gaining an electron to complete the octet. Fluorine is the smallest and most electronegative halogen, so it attracts an electron most strongly and is the strongest oxidising agent.",
+      "Down group 17 the size increases and electronegativity falls, so the tendency to accept an electron weakens.||Hence halogen reactivity falls from F to I, opposite to group 1, because one group loses electrons and the other gains them."
+    ],
+    "answer": "Group 1 reactivity (electron loss) rises as ionisation enthalpy falls down the group; group 17 reactivity (electron gain) falls as size rises and electronegativity falls.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.28",
+    "tags": [
+      "Reactivity",
+      "Group 1",
+      "Group 17"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-014",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Position from configuration",
+    "level": "Medium",
+    "prompt": "Assign the period, group and block of the elements with these outer electronic configurations: (i) $ns^2np^4$ with $n=3$ (ii) $(n-1)d^2ns^2$ with $n=4$ (iii) $(n-2)f^7(n-1)d^1ns^2$ with $n=6$.",
+    "steps": [
+      "Period equals the highest principal quantum number $n$; the block is named by the subshell receiving the last electron. For $p$-block, group $=10+$ valence electrons; for $d$-block, group $=(n-1)d$ electrons $+ns$ electrons.",
+      "(i) $3s^2 3p^4$: period $3$, $p$-block, group $10+6=16$ (sulphur). (ii) $3d^2 4s^2$: period $4$, $d$-block, group $2+2=4$ (titanium).",
+      "(iii) $4f^7 5d^1 6s^2$: period $6$, $f$-block (a lanthanoid, gadolinium, $Z=64$), conventionally placed with group $3$.||The half-filled $4f^7$ arrangement is the reason gadolinium keeps one $5d$ electron."
+    ],
+    "answer": "(i) Period 3, group 16, $p$-block; (ii) period 4, group 4, $d$-block; (iii) period 6, $f$-block lanthanoid (group 3).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.30",
+    "tags": [
+      "Position",
+      "Block",
+      "Group"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-015",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Identifying elements from data",
+    "level": "Hard",
+    "prompt": "First and second ionisation enthalpies and electron gain enthalpies ($\\mathrm{kJ\\,mol^{-1}}$) of six elements are: I: $520, 7300, -60$; II: $419, 3051, -48$; III: $1681, 3374, -328$; IV: $1008, 1846, -295$; V: $2372, 5251, +48$; VI: $738, 1451, -40$. Identify which element is likely to be (a) the least reactive element (b) the most reactive metal (c) the most reactive non-metal (d) the least reactive non-metal (e) a metal forming a stable $\\mathrm{MX_2}$ halide (f) a metal forming a predominantly covalent $\\mathrm{MX}$ halide.",
+    "steps": [
+      "(a) V: very high ionisation enthalpies and a positive electron gain enthalpy mean it neither loses nor gains electrons readily - a noble gas (helium). (b) II: the lowest first ionisation enthalpy with a huge second value means it loses one electron very easily and then resists losing another - a reactive alkali metal (potassium).",
+      "(c) III: high ionisation enthalpy and the most negative electron gain enthalpy ($-328$) - it gains an electron eagerly, the most reactive non-metal (fluorine). (d) IV: a non-metal, but with lower ionisation enthalpy and less negative electron gain enthalpy than III, so less reactive (iodine).",
+      "(e) VI: first and second ionisation enthalpies are both low and fairly close ($738$, $1451$), so it loses two electrons and forms $\\mathrm{MX_2}$ (magnesium).||(f) I: an alkali metal, but with a relatively high first ionisation enthalpy ($520$) for its group - lithium, whose small ion polarises halide ions, giving its halides covalent character."
+    ],
+    "answer": "(a) V (b) II (c) III (d) IV (e) VI (f) I.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.31",
+    "tags": [
+      "Data interpretation",
+      "Ionisation enthalpy",
+      "Electron gain enthalpy"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-016",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Valence and formulae",
+    "level": "Medium",
+    "prompt": "Predict the formulae of the stable binary compounds formed by these pairs of elements, using their positions in the periodic table: (a) Li and O (b) Mg and N (c) Al and I (d) Si and O (e) P and F (f) element $71$ and F.",
+    "steps": [
+      "Valencies from group: Li $1$, O $2$; Mg $2$, N $3$; Al $3$, I $1$; Si $4$, O $2$; P $3$ or $5$, F $1$. Cross the valencies so total positive and negative valencies balance.",
+      "(a) $\\mathrm{Li_2O}$ (b) $\\mathrm{Mg_3N_2}$ (c) $\\mathrm{AlI_3}$ (d) $\\mathrm{SiO_2}$ (e) $\\mathrm{PF_3}$ and also $\\mathrm{PF_5}$, since phosphorus shows valencies $3$ and $5$.",
+      "(f) Element $71$ is lutetium, the last lanthanoid, with valency $3$ like other group 3 elements.||With fluorine (valency $1$) it forms $\\mathrm{LuF_3}$."
+    ],
+    "answer": "(a) $\\mathrm{Li_2O}$ (b) $\\mathrm{Mg_3N_2}$ (c) $\\mathrm{AlI_3}$ (d) $\\mathrm{SiO_2}$ (e) $\\mathrm{PF_3}$/$\\mathrm{PF_5}$ (f) $\\mathrm{LuF_3}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.32",
+    "tags": [
+      "Valence",
+      "Binary compounds",
+      "Formulae"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-017",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Oxidation state and covalency",
+    "level": "Medium",
+    "prompt": "Are the oxidation state and the covalency of aluminium in $[\\mathrm{AlCl(H_2O)_5}]^{2+}$ the same? Calculate each.",
+    "steps": [
+      "Let the oxidation state of Al be $x$. Chloride contributes $-1$ and each water molecule is neutral, and the oxidation states must sum to the charge on the ion.",
+      "$x+(-1)+5(0)=+2$, so $x=+3$.",
+      "Covalency counts the number of bonds formed by Al: one bond to Cl and five bonds to the five water molecules, total $6$.||Oxidation state ($+3$) counts formal charge, covalency ($6$) counts bonds, so they are not the same."
+    ],
+    "answer": "No: oxidation state of Al is $+3$, covalency is $6$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "In-text Problem 3.9",
+    "tags": [
+      "Oxidation state",
+      "Covalency",
+      "Aluminium"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-018",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Oxides: acidic and basic",
+    "level": "Medium",
+    "prompt": "Show by chemical reactions with water that $\\mathrm{Na_2O}$ is a basic oxide and $\\mathrm{Cl_2O_7}$ is an acidic oxide, and relate this to their positions in period 3.",
+    "steps": [
+      "Sodium is a highly electropositive metal at the left of period 3; its oxide contains oxide ions that accept protons from water: $\\mathrm{Na_2O+H_2O\\rightarrow 2NaOH}$, a strong alkali. So $\\mathrm{Na_2O}$ is basic.",
+      "Chlorine is a highly electronegative non-metal at the right of period 3, in its highest oxidation state $+7$ in $\\mathrm{Cl_2O_7}$; with water it gives a strong acid: $\\mathrm{Cl_2O_7+H_2O\\rightarrow 2HClO_4}$ (perchloric acid).",
+      "Across a period, metallic character and basicity of oxides decrease while non-metallic character and acidity increase: $\\mathrm{Na_2O}$ (strongly basic) $\\rightarrow$ $\\mathrm{Al_2O_3}$ (amphoteric) $\\rightarrow$ $\\mathrm{Cl_2O_7}$ (strongly acidic).||The two reactions with water display the two extremes."
+    ],
+    "answer": "$\\mathrm{Na_2O+H_2O\\rightarrow2NaOH}$ (basic); $\\mathrm{Cl_2O_7+H_2O\\rightarrow2HClO_4}$ (acidic).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "In-text Problem 3.10",
+    "tags": [
+      "Oxides",
+      "Acidic basic",
+      "Period 3"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-019",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Anomalous second-period elements",
+    "level": "Hard",
+    "prompt": "The first element of each $s$- and $p$-block group behaves anomalously, and lithium resembles magnesium while beryllium resembles aluminium (diagonal relationship). Explain the causes of the anomaly and of the diagonal resemblance, with examples.",
+    "steps": [
+      "First members (Li, Be, B to F) differ because of their small size, large charge-to-radius ratio, high electronegativity, and the absence of $d$ orbitals in the valence shell: they have only four valence orbitals ($2s$ and three $2p$), while the next member has nine ($3s,3p,3d$).",
+      "Hence maximum covalency of a second-period element is $4$: boron forms only $[\\mathrm{BF_4}]^-$, whereas aluminium can expand its valence shell and forms $[\\mathrm{AlF_6}]^{3-}$. Small $2p$ orbitals also overlap well, giving strong $p\\pi$-$p\\pi$ multiple bonds such as $\\mathrm{C=C}$, $\\mathrm{N\\equiv N}$ and $\\mathrm{C=O}$, uncommon for heavier members.",
+      "Moving one step right shrinks the atom and raises charge density; moving one step down enlarges it. Going diagonally down-right, the two effects nearly cancel, so Li and Mg, and Be and Al, have similar charge-to-radius ratios and electronegativities.||Thus Li compounds show covalent character like those of Mg, and Be and Al both form amphoteric oxides and covalent, hydrolysable chlorides."
+    ],
+    "answer": "Small size, high charge/radius ratio, high electronegativity and only four valence orbitals cause the anomaly (max covalency 4, $p\\pi$-$p\\pi$ bonds); similar charge density diagonally gives Li-Mg and Be-Al resemblance.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Section 3.7.2(b) Anomalous properties of second period elements",
+    "tags": [
+      "Diagonal relationship",
+      "Anomalous behaviour",
+      "Covalency"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-020",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Metallic and non-metallic character",
+    "level": "Hard",
+    "prompt": "Arrange in order, with reasons: (i) B, Al, Mg and K by decreasing metallic character; (ii) B, C, N, F and Si by decreasing non-metallic character.",
+    "steps": [
+      "Metallic character increases down a group and decreases across a period (ionisation enthalpy falls down a group and rises across a period, so electron loss gets easier down and harder across).",
+      "(i) K is a group 1 metal low in its group, Mg is group 2 period 3, Al is group 13 period 3, and B is a metalloid in period 2. Hence decreasing metallic character: $\\mathrm{K>Mg>Al>B}$.",
+      "(ii) Non-metallic character increases across a period and decreases down a group. In period 2, $\\mathrm{B<C<N<F}$; Si is below C in group 14, so it is less non-metallic than C, and also less than B.||Hence $\\mathrm{F>N>C>B>Si}$."
+    ],
+    "answer": "(i) $\\mathrm{K>Mg>Al>B}$ (ii) $\\mathrm{F>N>C>B>Si}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.38 and Q3.39",
+    "tags": [
+      "Metallic character",
+      "Non-metallic character",
+      "Trends"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-021",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Oxidising power",
+    "level": "Medium",
+    "prompt": "Arrange F, Cl, O and N in order of decreasing oxidising power (chemical reactivity as oxidising agents) and justify the order.",
+    "steps": [
+      "An oxidising agent gains electrons, so oxidising power broadly follows electronegativity and the tendency to accept an electron: F $4.0$, O $3.5$, Cl $3.0$, N $3.0$ on the Pauling scale.",
+      "Fluorine, the most electronegative element, is the strongest oxidant, followed by oxygen.",
+      "Chlorine and nitrogen have similar electronegativity, but chlorine gains an electron far more readily (electron gain enthalpy about $-349\\ \\mathrm{kJ\\,mol^{-1}}$), whereas nitrogen has a positive electron gain enthalpy and the very strong $\\mathrm{N\\equiv N}$ triple bond makes $\\mathrm{N_2}$ unreactive.||Hence $\\mathrm{F>O>Cl>N}$."
+    ],
+    "answer": "$\\mathrm{F>O>Cl>N}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise Q3.40",
+    "tags": [
+      "Oxidising power",
+      "Electronegativity",
+      "Reactivity"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-022",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Ionisation enthalpy exceptions",
+    "level": "Medium",
+    "prompt": "Arrange Na, Mg, Al and Si in order of increasing first ionisation enthalpy, explaining any break in the general period trend.",
+    "steps": [
+      "Configurations: $\\mathrm{Na}:[\\mathrm{Ne}]3s^1$, $\\mathrm{Mg}:[\\mathrm{Ne}]3s^2$, $\\mathrm{Al}:[\\mathrm{Ne}]3s^2 3p^1$, $\\mathrm{Si}:[\\mathrm{Ne}]3s^2 3p^2$. Ionisation enthalpy generally rises across period 3 as nuclear charge increases and size falls.",
+      "But Mg loses an electron from the filled $3s^2$ subshell, which penetrates close to the nucleus, whereas Al loses its $3p$ electron, which is shielded by the $3s^2$ pair and held less strongly.",
+      "So Al dips below Mg, and the order is $\\mathrm{Na<Mg>Al<Si}$ in sequence, i.e. increasing values Na ($496$) $<$ Al ($578$) $<$ Mg ($738$) $<$ Si ($786\\ \\mathrm{kJ\\,mol^{-1}}$).||This is the period-3 analogue of the Be $>$ B exception."
+    ],
+    "answer": "Na $<$ Al $<$ Mg $<$ Si ($496<578<738<786\\ \\mathrm{kJ\\,mol^{-1}}$); Mg exceeds Al because of its filled $3s^2$ subshell.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "MCQ Q4 (converted to open-ended)",
+    "tags": [
+      "Ionisation enthalpy",
+      "Mg Al exception",
+      "Penetration"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-023",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Electron gain enthalpy",
+    "level": "Hard",
+    "prompt": "Formation of $\\mathrm{O^{2-}(g)}$ from $\\mathrm{O(g)}$ involves $\\mathrm{O(g)+e^-\\rightarrow O^-(g)}$, $\\Delta_{eg}H=-141\\ \\mathrm{kJ\\,mol^{-1}}$, followed by $\\mathrm{O^-(g)+e^-\\rightarrow O^{2-}(g)}$, $\\Delta_{eg}H=+780\\ \\mathrm{kJ\\,mol^{-1}}$. The overall gas-phase formation is unfavourable even though $\\mathrm{O^{2-}}$ is isoelectronic with neon. Explain, and state why oxide ions nevertheless exist in solid oxides.",
+    "steps": [
+      "Adding the steps, $\\mathrm{O(g)+2e^-\\rightarrow O^{2-}(g)}$ has $\\Delta H=-141+780=+639\\ \\mathrm{kJ\\,mol^{-1}}$, so energy must be supplied overall.",
+      "The second electron is forced onto the negatively charged $\\mathrm{O^-}$ ion; the repulsion between the incoming electron and the ion outweighs the stability gained by reaching the noble-gas configuration of neon.",
+      "In a solid oxide such as $\\mathrm{MgO}$, the large lattice enthalpy released when gaseous ions pack into the crystal more than compensates for this $+639\\ \\mathrm{kJ\\,mol^{-1}}$.||So $\\mathrm{O^{2-}}$ is unfavourable in the gas phase but stable in ionic lattices."
+    ],
+    "answer": "Electron repulsion in the second step outweighs noble-gas stability ($\\Delta H$ overall $+639\\ \\mathrm{kJ\\,mol^{-1}}$); lattice enthalpy stabilises $\\mathrm{O^{2-}}$ in solids.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "MCQ Q11 (converted to open-ended)",
+    "tags": [
+      "Electron gain enthalpy",
+      "Oxide ion",
+      "Lattice enthalpy"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-024",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Electron gain tendency",
+    "level": "Medium",
+    "prompt": "Four elements have configurations A: $1s^2 2s^2 2p^6$; B: $1s^2 2s^2 2p^4$; C: $1s^2 2s^2 2p^6 3s^1$; D: $1s^2 2s^2 2p^5$. Arrange them in order of increasing tendency to gain an electron, with reasons.",
+    "steps": [
+      "Identify them: A is Ne (noble gas), B is O, C is Na, D is F.",
+      "Neon has a complete octet and essentially no tendency to gain an electron (positive electron gain enthalpy). Sodium, an alkali metal, gains an electron only slightly favourably (about $-53\\ \\mathrm{kJ\\,mol^{-1}}$), since it would rather lose its $3s$ electron.",
+      "Oxygen gains an electron releasing $141\\ \\mathrm{kJ\\,mol^{-1}}$, while fluorine needs just one electron to complete its octet and releases $328\\ \\mathrm{kJ\\,mol^{-1}}$.||Increasing tendency: $\\mathrm{A<C<B<D}$."
+    ],
+    "answer": "$\\mathrm{A\\ (Ne)<C\\ (Na)<B\\ (O)<D\\ (F)}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "MCQ Q13 (converted to open-ended)",
+    "tags": [
+      "Electron gain",
+      "Configuration",
+      "Identification"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-025",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Covalency and second period",
+    "level": "Medium",
+    "prompt": "Which of Be, B, P and S can show covalency greater than $4$? Explain using the orbitals available in the valence shell, with one example compound each.",
+    "steps": [
+      "Be and B are second-period elements. Their valence shell contains only $2s$ and three $2p$ orbitals - four orbitals in all - so they can form at most four covalent bonds; maximum covalency is $4$, as in $[\\mathrm{BF_4}]^-$.",
+      "P and S are third-period elements with vacant $3d$ orbitals available in addition to $3s$ and $3p$, so they can expand the octet.",
+      "Examples: phosphorus forms $\\mathrm{PCl_5}$ (covalency $5$) and sulphur forms $\\mathrm{SF_6}$ (covalency $6$).||Hence P and S, but not Be and B, can exceed covalency $4$."
+    ],
+    "answer": "P and S (vacant $3d$ orbitals, e.g. $\\mathrm{PCl_5}$, $\\mathrm{SF_6}$); Be and B are limited to covalency $4$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "MCQ Q14, more than one correct (converted to open-ended)",
+    "tags": [
+      "Covalency",
+      "Octet expansion",
+      "Second period"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-026",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "d-block and transition elements",
+    "level": "Medium",
+    "prompt": "All transition elements are $d$-block elements, but all $d$-block elements are not transition elements. Explain, naming the exceptions.",
+    "steps": [
+      "$d$-block elements are those in which the last electron enters a $d$ orbital; general configuration $(n-1)d^{1-10}ns^{0-2}$, groups $3$ to $12$.",
+      "A transition element is defined more strictly: it must have an incompletely filled $d$ subshell in its atom or in at least one of its common oxidation states, which gives variable oxidation states, coloured ions and complex formation.",
+      "Zn, Cd and Hg have configuration $(n-1)d^{10}ns^2$; the $d$ subshell is completely filled in the atom and in their common $+2$ state ($d^{10}$), so they show few transition properties.||They are $d$-block but not transition elements, while every true transition element lies in the $d$-block."
+    ],
+    "answer": "Zn, Cd and Hg are $d$-block ($d^{10}$) but not transition elements because their $d$ subshell is never incomplete.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q25",
+    "tags": [
+      "d-block",
+      "Transition elements",
+      "Zinc cadmium mercury"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-027",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Position from atomic number",
+    "level": "Medium",
+    "prompt": "An element has atomic number $119$. Predict its group, valency, outermost electronic configuration and the general formula of its oxide.",
+    "steps": [
+      "The seventh period ends at $Z=118$, a noble gas with a complete $7s^2 7p^6$ valence shell.",
+      "The $119$th electron must start a new shell, entering the $8s$ orbital: outermost configuration $8s^1$, i.e. $[118]\\,8s^1$, beginning period $8$.",
+      "One valence electron in an $s$ orbital means group $1$ (alkali-metal family) and valency $1$, forming $\\mathrm{M^+}$ ions.||With oxide ($\\mathrm{O^{2-}}$), charge balance gives the oxide formula $\\mathrm{M_2O}$, which should be strongly basic."
+    ],
+    "answer": "Group $1$, valency $1$, $[118]8s^1$, oxide $\\mathrm{M_2O}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q26",
+    "tags": [
+      "Prediction",
+      "Group 1",
+      "Oxide formula"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-028",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Ionisation enthalpy and metallic character",
+    "level": "Medium",
+    "prompt": "Among B, Al, C and Si: (a) which element has the highest first ionisation enthalpy? (b) which has the most metallic character? Justify each answer from their positions.",
+    "steps": [
+      "Positions: B (period 2, group 13) and Al (period 3, group 13); C (period 2, group 14) and Si (period 3, group 14). Ionisation enthalpy rises across a period and falls down a group; metallic character does the opposite.",
+      "(a) Carbon is to the right of boron in period 2 and above silicon in group 14, so it is the smallest with the strongest hold on its electrons. Carbon has the highest first ionisation enthalpy ($1086$, against B $801$, Si $787$, Al $577\\ \\mathrm{kJ\\,mol^{-1}}$).",
+      "(b) Aluminium is below boron and to the left of silicon, i.e. furthest in the down-left direction where metallic character is greatest.||Aluminium is the most metallic of the four."
+    ],
+    "answer": "(a) Carbon (b) Aluminium.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q28",
+    "tags": [
+      "Ionisation enthalpy",
+      "Metallic character",
+      "Position"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-029",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Atomic radius of noble gases",
+    "level": "Medium",
+    "prompt": "The atomic radii quoted for fluorine and neon are $72\\ \\mathrm{pm}$ and $160\\ \\mathrm{pm}$ respectively, although neon comes after fluorine in period 2 where radius generally decreases. Explain this apparent contradiction.",
+    "steps": [
+      "Fluorine forms covalent bonds, so its radius is the covalent radius: half the distance between the nuclei of two bonded F atoms in $\\mathrm{F_2}$, about $72\\ \\mathrm{pm}$.",
+      "Neon is monatomic and forms no bonds, so only a van der Waals radius can be measured: half the distance between nuclei of two non-bonded Ne atoms in contact, about $160\\ \\mathrm{pm}$.",
+      "A van der Waals radius is always much larger than a covalent radius for the same element, because non-bonded atoms are not pulled together by a bond.||The two values measure different things, so neon does not really break the period trend; noble-gas radii must be compared with van der Waals radii of other elements."
+    ],
+    "answer": "F $72\\ \\mathrm{pm}$ is a covalent radius, Ne $160\\ \\mathrm{pm}$ a van der Waals radius; the two are not directly comparable.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q30",
+    "tags": [
+      "Atomic radius",
+      "Van der Waals radius",
+      "Noble gases"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-030",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Nitrogen and oxygen anomalies",
+    "level": "Hard",
+    "prompt": "Nitrogen has a positive electron gain enthalpy whereas oxygen has a negative one; however, oxygen has a lower first ionisation enthalpy than nitrogen. Explain both observations together.",
+    "steps": [
+      "Nitrogen is $1s^2 2s^2 2p^3$ with one electron in each $2p$ orbital - an exactly half-filled, extra-stable arrangement. Adding an electron would pair it up and disturb this stability, so energy must be supplied: electron gain enthalpy is positive (about $+7\\ \\mathrm{kJ\\,mol^{-1}}$).",
+      "Oxygen is $1s^2 2s^2 2p^4$; adding an electron takes it towards the complete octet ($2p^5$), releasing energy, so its electron gain enthalpy is negative ($-141\\ \\mathrm{kJ\\,mol^{-1}}$).",
+      "For ionisation, removing an electron from oxygen gives $\\mathrm{O^+}$ with the stable half-filled $2p^3$ arrangement, and the paired electrons in O repel each other, so removal is relatively easy. Removing an electron from nitrogen destroys its half-filled stability, costing more.||Hence $\\Delta_iH(\\mathrm{O})=1314<\\Delta_iH(\\mathrm{N})=1402\\ \\mathrm{kJ\\,mol^{-1}}$, the same half-filled stability explaining both facts."
+    ],
+    "answer": "Half-filled $2p^3$ stability makes N resist both gaining and losing an electron; O gains readily but loses easily to reach $2p^3$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q32",
+    "tags": [
+      "Half-filled subshell",
+      "Electron gain enthalpy",
+      "Ionisation enthalpy"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-031",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "p-block oxides",
+    "level": "Hard",
+    "prompt": "$p$-block elements form acidic, basic and amphoteric oxides. Explain each type with two examples, giving reactions with water where they occur, and state the trends in oxide character.",
+    "steps": [
+      "Across a period, as electronegativity rises, oxides change from basic through amphoteric to acidic: in period 3, $\\mathrm{Na_2O}$ basic, $\\mathrm{Al_2O_3}$ amphoteric, $\\mathrm{SiO_2}$, $\\mathrm{P_4O_{10}}$, $\\mathrm{SO_3}$, $\\mathrm{Cl_2O_7}$ increasingly acidic. Down a group, acidic character decreases and basic character increases; a higher oxidation state of the same element gives a more acidic oxide ($\\mathrm{SO_3>SO_2}$).",
+      "Acidic oxides react with water to give acids: $\\mathrm{P_4O_{10}+6H_2O\\rightarrow4H_3PO_4}$ and $\\mathrm{Cl_2O_7+H_2O\\rightarrow2HClO_4}$. Basic $p$-block oxides occur at the bottom of groups, e.g. $\\mathrm{Tl_2O}$ and $\\mathrm{In_2O_3}$; $\\mathrm{Tl_2O+H_2O\\rightarrow2TlOH}$, an alkali.",
+      "Amphoteric oxides such as $\\mathrm{Al_2O_3}$ and $\\mathrm{Ga_2O_3}$ are insoluble in water but react with both acids and bases: $\\mathrm{Al_2O_3+6HCl\\rightarrow2AlCl_3+3H_2O}$ and $\\mathrm{Al_2O_3+2NaOH\\rightarrow2NaAlO_2+H_2O}$.||Their position between metals and non-metals in the period explains this dual behaviour."
+    ],
+    "answer": "Acidic (e.g. $\\mathrm{P_4O_{10}}$, $\\mathrm{Cl_2O_7}$), amphoteric (e.g. $\\mathrm{Al_2O_3}$, $\\mathrm{Ga_2O_3}$) and basic (e.g. $\\mathrm{Tl_2O}$, $\\mathrm{In_2O_3}$) oxides follow period, group and oxidation-state trends.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q34",
+    "tags": [
+      "p-block oxides",
+      "Amphoteric",
+      "Acidic basic"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-032",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Ordering by trends",
+    "level": "Hard",
+    "prompt": "Arrange N, P, O and S in order of (i) increasing first ionisation enthalpy and (ii) increasing non-metallic character, giving reasons.",
+    "steps": [
+      "Positions: N and O are period 2 (groups 15, 16); P and S are period 3 (groups 15, 16). Ionisation enthalpy generally rises across a period and falls down a group, but N and P have half-filled $p^3$ subshells.",
+      "(i) Down each group the value falls (N $>$ P, O $>$ S), and the half-filled stability makes N $>$ O and P $>$ S despite the period trend. Combining: $\\mathrm{S<P<O<N}$ ($1000<1012<1314<1402\\ \\mathrm{kJ\\,mol^{-1}}$). Note how close S and P are - the half-filled effect just reverses them.",
+      "(ii) Non-metallic character rises across a period and falls down a group, with no half-filled exception. P is down-left, O is up-right.||Hence $\\mathrm{P<S<N<O}$, matching electronegativities $2.1<2.5<3.0<3.5$."
+    ],
+    "answer": "(i) $\\mathrm{S<P<O<N}$ (ii) $\\mathrm{P<S<N<O}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q37",
+    "tags": [
+      "Ionisation enthalpy",
+      "Non-metallic character",
+      "Half-filled subshell"
+    ]
+  },
+  {
+    "id": "chem-classification-and-periodicity-033",
+    "chapter": "Classification of Elements and Periodicity in Properties",
+    "topic": "Atomic radius",
+    "level": "Medium",
+    "prompt": "Assign the atomic radii $74$, $88$, $111$, $77$ and $66\\ \\mathrm{pm}$ to the elements Be, B, C, N and O, and justify the assignment.",
+    "steps": [
+      "All five elements lie in period 2, in the order Be, B, C, N, O with increasing atomic number.",
+      "Across a period electrons enter the same shell while nuclear charge rises, so effective nuclear charge increases and atomic radius decreases steadily.",
+      "Therefore radius falls in the order $\\mathrm{Be>B>C>N>O}$, and the given values in decreasing order $111>88>77>74>66\\ \\mathrm{pm}$ assign as: Be $111$, B $88$, C $77$, N $74$, O $66\\ \\mathrm{pm}$.||The decrease slows towards the end of the period because of increasing electron-electron repulsion."
+    ],
+    "answer": "Be $111$, B $88$, C $77$, N $74$, O $66\\ \\mathrm{pm}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Matching Q43 (converted to open-ended)",
+    "tags": [
+      "Atomic radius",
+      "Period trend",
+      "Effective nuclear charge"
+    ]
+  }
+]

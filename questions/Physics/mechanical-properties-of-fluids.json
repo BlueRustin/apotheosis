@@ -1,0 +1,969 @@
+[
+  {
+    "id": "phy-mechanical-properties-of-fluids-001",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Pressure variation with depth",
+    "level": "Medium",
+    "prompt": "Derive the variation of pressure with depth in a liquid of density $\\rho$ at rest. Hence write the absolute pressure at depth $h$ below a surface open to the atmosphere.",
+    "steps": [
+      "Consider a vertical cylinder of liquid of cross-sectional area $A$ and height $h$, at rest inside the liquid.",
+      "Forces on it: $F_1=P_1A$ downward on the top face, $F_2=P_2A$ upward on the bottom face, and weight $mg=\\rho Ahg$ downward.",
+      "Equilibrium (net force zero): $F_2=F_1+mg$, i.e. $P_2A=P_1A+\\rho Ahg$.",
+      "Cancelling $A$: $P_2-P_1=\\rho gh$, so pressure increases linearly with depth.",
+      "If the top is the free surface, $P_1=P_a$ (atmospheric pressure), giving $P=P_a+\\rho gh$; the excess $\\rho gh$ is the gauge pressure."
+    ],
+    "answer": "$P_2-P_1=\\rho gh$; absolute pressure $P=P_a+\\rho gh$ (Pa)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.6 (Variation of pressure with depth)",
+    "tags": [
+      "derivation",
+      "hydrostatic-pressure",
+      "gauge-pressure"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-002",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Hydrostatic paradox",
+    "level": "Medium",
+    "prompt": "Three vessels of very different shapes contain the same liquid to the same height $h$. Compare the pressure at the bottom of each vessel and explain the hydrostatic paradox.",
+    "steps": [
+      "Pressure at depth $h$ in a liquid at rest is $P=P_a+\\rho gh$.",
+      "It depends only on $\\rho$, $g$ and $h$, not on the shape of the vessel or the total weight of liquid in it.",
+      "Hence all three vessels have the same bottom pressure.",
+      "The apparent paradox is resolved because the vessel walls exert forces with vertical components: in a vessel widening upward the walls support part of the liquid's weight, and in one narrowing upward they push down on it, so the bottom force need not equal the liquid's weight."
+    ],
+    "answer": "Same bottom pressure $P_a+\\rho gh$ in all three vessels",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.7 (Hydrostatic paradox)",
+    "tags": [
+      "conceptual",
+      "hydrostatic-paradox"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-003",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Hydraulic lift",
+    "level": "Medium",
+    "prompt": "Explain the working of a hydraulic lift using Pascal's law. Two pistons of areas $a$ and $A$ ($a\\\\ll A$) close two cylinders connected by an incompressible liquid. Find the force obtained at the large piston when force $F_1$ is applied to the small piston.",
+    "steps": [
+      "Pascal's law: pressure applied to an enclosed liquid at rest is transmitted undiminished to every point of the liquid and the walls.",
+      "Pressure produced by the small piston: $P_1=F_1/a$.",
+      "The same pressure acts on the large piston: $P_2=F_2/A$, and $P_1=P_2$.",
+      "Hence $F_1/a=F_2/A$, so $F_2=F_1(A/a)$.",
+      "Since $A\\\\gg a$, $F_2\\\\gg F_1$: force is multiplied by the ratio of areas (mechanical advantage).",
+      "No energy is gained: the large piston moves a proportionally smaller distance, since the volume displaced $a\\\\,x_1=A\\\\,x_2$ is the same on both sides."
+    ],
+    "answer": "$F_2=F_1\\\\dfrac{A}{a}$, force multiplied by $A/a$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.9-10 (Hydraulic lift)",
+    "tags": [
+      "derivation",
+      "pascal-law",
+      "hydraulic-lift"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-004",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Surface energy",
+    "level": "Medium",
+    "prompt": "A liquid film on a rectangular frame has a movable side of length $l$. Derive the relation between surface tension $S$ and surface energy, showing that $S$ is the energy per unit area of the surface.",
+    "steps": [
+      "Surface tension is force per unit length, so the film pulls the movable side with force $F=Sl$.",
+      "Move the side slowly outward by $\\\\Delta x$ against this force; work done $\\\\Delta W=F\\\\,\\\\Delta x=Sl\\\\,\\\\Delta x$.",
+      "The increase in surface area is $\\\\Delta A=l\\\\,\\\\Delta x$.",
+      "Hence $\\\\Delta W=S\\\\,\\\\Delta A$, and this work is stored as surface energy: $\\\\Delta E=S\\\\,\\\\Delta A$.",
+      "Therefore $S=\\\\Delta E/\\\\Delta A$: surface tension equals surface energy per unit area (units $\\mathrm{N\\\\,m^{-1}}=\\mathrm{J\\\\,m^{-2}}$)."
+    ],
+    "answer": "$\\\\Delta E=S\\\\,\\\\Delta A$; $S$ is surface energy per unit area",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.19 (Surface energy)",
+    "tags": [
+      "derivation",
+      "surface-tension",
+      "surface-energy"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-005",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Excess pressure in a drop",
+    "level": "Hard",
+    "prompt": "Derive the excess pressure inside a spherical liquid drop of radius $R$ and surface tension $S$.",
+    "steps": [
+      "Let the excess pressure inside the drop be $P$ (inside minus outside). Imagine the drop expanding slowly so its radius increases by $\\\\Delta R$.",
+      "Work done by the excess pressure: $\\\\Delta W=(PA)\\\\,\\\\Delta R=P(4\\\\pi R^2)\\\\Delta R$.",
+      "This work increases the surface energy: $\\\\Delta W=S\\\\,\\\\Delta A=S[4\\\\pi(R+\\\\Delta R)^2-4\\\\pi R^2]=4\\\\pi S(2R\\\\Delta R+\\\\Delta R^2)$.",
+      "For small $\\\\Delta R$, neglect $\\\\Delta R^2$: $\\\\Delta W=8\\\\pi RS\\\\,\\\\Delta R$.",
+      "Equating the two expressions: $4\\\\pi R^2P\\\\,\\\\Delta R=8\\\\pi RS\\\\,\\\\Delta R$, giving $P=2S/R$.",
+      "The excess pressure is larger for smaller drops."
+    ],
+    "answer": "Excess pressure $P=\\\\dfrac{2S}{R}$ (Pa)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.22 (Excess pressure inside a liquid drop)",
+    "tags": [
+      "derivation",
+      "excess-pressure",
+      "drop"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-006",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Excess pressure in a soap bubble",
+    "level": "Hard",
+    "prompt": "Derive the excess pressure inside a soap bubble of radius $R$ and surface tension $S$, and explain why it differs from that of a liquid drop of the same radius.",
+    "steps": [
+      "A soap bubble is a thin film with two free surfaces (inner and outer), unlike a drop which has one.",
+      "Let the radius increase slowly by $\\\\Delta R$ under excess pressure $P$; work done $\\\\Delta W=P(4\\\\pi R^2)\\\\Delta R$.",
+      "Surface area increases on both surfaces: $\\\\Delta A_{total}=2\\\\times 8\\\\pi R\\\\Delta R=16\\\\pi R\\\\Delta R$ (neglecting $\\\\Delta R^2$).",
+      "Work stored as surface energy: $\\\\Delta W=S\\\\,\\\\Delta A_{total}=16\\\\pi RS\\\\,\\\\Delta R$.",
+      "Equating: $4\\\\pi R^2P=16\\\\pi RS$, so $P=4S/R$.",
+      "It is double the drop value $2S/R$ because of the two surfaces."
+    ],
+    "answer": "Excess pressure $P=\\\\dfrac{4S}{R}$ (Pa), twice that of a drop",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.23-24 (Excess pressure inside a soap bubble, H.W.)",
+    "tags": [
+      "derivation",
+      "excess-pressure",
+      "soap-bubble"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-007",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Capillary rise",
+    "level": "Hard",
+    "prompt": "Derive the ascent formula for the height to which a liquid of density $\\\\rho$ and surface tension $S$ rises in a capillary tube of radius $r$, the angle of contact being $\\\\theta$.",
+    "steps": [
+      "The meniscus is concave with radius of curvature $R$ related to the tube radius by $r=R\\\\cos\\\\theta$, i.e. $R=r/\\\\cos\\\\theta$.",
+      "Pressure just below the concave meniscus is less than atmospheric by the excess-pressure amount $2S/R$.",
+      "At the level of the outside liquid surface, pressure inside the tube must equal atmospheric pressure, so the liquid column of height $h$ supplies $\\\\rho gh=2S/R$.",
+      "Substituting $R=r/\\\\cos\\\\theta$: $\\\\rho gh=2S\\\\cos\\\\theta/r$.",
+      "Hence $h=2S\\\\cos\\\\theta/(\\\\rho gr)$. For $\\\\theta<90^{\\circ}$ the liquid rises; for $\\\\theta>90^{\\circ}$ (mercury on glass) $\\\\cos\\\\theta<0$ and the liquid is depressed."
+    ],
+    "answer": "$h=\\\\dfrac{2S\\\\cos\\\\theta}{\\\\rho gr}$ (m)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.27 (Rise of liquid in a capillary tube, ascent formula)",
+    "tags": [
+      "derivation",
+      "capillarity",
+      "angle-of-contact"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-008",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Capillary tube of insufficient length",
+    "level": "Medium",
+    "prompt": "A capillary tube shorter than the normal rise height $h$ is dipped in a liquid that wets it. Will the liquid overflow from the top? Explain what happens to the meniscus.",
+    "steps": [
+      "No overflow occurs.",
+      "The rise is governed by $h=2S\\\\cos\\\\theta/(\\\\rho gr)$, equivalently the product of height and meniscus radius of curvature is fixed: $hR=2S/(\\\\rho g)=$ constant.",
+      "If the tube length available is $h'<h$, the liquid rises to the top and the meniscus flattens, i.e. its radius of curvature $R$ increases so that $h'R$ stays constant.",
+      "The angle of contact effectively increases towards $90^{\\circ}$ at the rim, reducing the upward pull until it balances the shorter column.",
+      "A fountain would need a continuous supply of energy, which surface tension cannot provide."
+    ],
+    "answer": "No overflow; meniscus flattens (radius of curvature increases) so $h'R=$ constant",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.28 (Rise of liquid in a tube of insufficient length)",
+    "tags": [
+      "conceptual",
+      "capillarity"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-009",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Stokes law by dimensions",
+    "level": "Medium",
+    "prompt": "Using dimensional analysis, obtain the form of the viscous drag force $F$ on a small sphere of radius $r$ moving with speed $v$ through a fluid of viscosity $\\\\eta$ (Stokes' law).",
+    "steps": [
+      "Assume $F=k\\\\,\\\\eta^x r^y v^z$ with $k$ dimensionless.",
+      "Dimensions: $[F]=[MLT^{-2}]$, $[\\\\eta]=[ML^{-1}T^{-1}]$, $[r]=[L]$, $[v]=[LT^{-1}]$.",
+      "So $[MLT^{-2}]=[M^xL^{-x+y+z}T^{-x-z}]$.",
+      "Comparing powers: $x=1$ (mass); $-x-z=-2$ gives $z=1$ (time); $-x+y+z=1$ gives $y=1$ (length).",
+      "Hence $F=k\\\\eta rv$. Experiment gives $k=6\\\\pi$, so $F=6\\\\pi\\\\eta rv$, acting opposite to the motion."
+    ],
+    "answer": "$F=6\\\\pi\\\\eta rv$ (N), opposite to velocity",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.30-31 (Stokes law, dimensional derivation)",
+    "tags": [
+      "derivation",
+      "stokes-law",
+      "dimensions"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-010",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Critical velocity and Reynolds number",
+    "level": "Medium",
+    "prompt": "Using dimensional analysis, find how the critical velocity $v_c$ for streamline flow through a tube depends on the viscosity $\\\\eta$, density $\\\\rho$ of the liquid and radius $r$ of the tube. Define the Reynolds number.",
+    "steps": [
+      "Assume $v_c=k\\\\,\\\\eta^x\\\\rho^y r^z$.",
+      "Dimensions: $[v_c]=[LT^{-1}]$, $[\\\\eta]=[ML^{-1}T^{-1}]$, $[\\\\rho]=[ML^{-3}]$, $[r]=[L]$.",
+      "So $[LT^{-1}]=[M^{x+y}L^{-x-3y+z}T^{-x}]$.",
+      "Comparing: $x+y=0$; $-x=-1$ gives $x=1$, hence $y=-1$; $-x-3y+z=1$ gives $-1+3+z=1$, so $z=-1$.",
+      "Thus $v_c=k\\\\eta/(\\\\rho r)$, where $k$ is the Reynolds number (with diameter $d=2r$, $R_e=\\\\rho v d/\\\\eta$).",
+      "Flow is streamline for $R_e$ below about $2000$ and turbulent above about $3000$."
+    ],
+    "answer": "$v_c=k\\\\dfrac{\\\\eta}{\\\\rho r}$; $R_e=\\\\dfrac{\\\\rho v d}{\\\\eta}$ dimensionless",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.36-37 (Critical velocity)",
+    "tags": [
+      "derivation",
+      "reynolds-number",
+      "dimensions"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-011",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Equation of continuity",
+    "level": "Medium",
+    "prompt": "Derive the equation of continuity for the steady flow of an incompressible liquid through a tube of varying cross-section.",
+    "steps": [
+      "Consider sections of areas $a_1$ and $a_2$ where liquid speeds are $v_1$ and $v_2$.",
+      "In time $t$, volume entering at section 1 is $a_1v_1t$ and volume leaving at section 2 is $a_2v_2t$.",
+      "For an incompressible liquid with no source or sink in the tube, these volumes are equal: $a_1v_1t=a_2v_2t$.",
+      "Hence $a_1v_1=a_2v_2$, i.e. $av=$ constant along the tube.",
+      "The liquid moves faster where the tube is narrower; this expresses conservation of mass."
+    ],
+    "answer": "$a_1v_1=a_2v_2$; volume flow rate $av$ is constant ($\\mathrm{m^3\\\\,s^{-1}}$)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.38-39 (Equation of continuity)",
+    "tags": [
+      "derivation",
+      "continuity"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-012",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Bernoulli theorem",
+    "level": "Hard",
+    "prompt": "State and derive Bernoulli's theorem for the streamline flow of an incompressible, non-viscous liquid.",
+    "steps": [
+      "Consider liquid flowing through a tube from section 1 (area $a_1$, speed $v_1$, pressure $P_1$, height $h_1$) to section 2 ($a_2,v_2,P_2,h_2$). In time $t$ a volume $V=a_1v_1t=a_2v_2t$ of mass $m=\\\\rho V$ moves from 1 to 2.",
+      "Work done by pressure forces: $\\\\Delta W=P_1V-P_2V$.",
+      "Change in kinetic energy: $\\\\Delta K=\\\\tfrac12mv_2^2-\\\\tfrac12mv_1^2$. Change in potential energy: $\\\\Delta U=mgh_2-mgh_1$.",
+      "By conservation of energy, $\\\\Delta W=\\\\Delta K+\\\\Delta U$: $(P_1-P_2)V=\\\\tfrac12m(v_2^2-v_1^2)+mg(h_2-h_1)$.",
+      "Dividing by $V$ and using $m/V=\\\\rho$: $P_1+\\\\tfrac12\\\\rho v_1^2+\\\\rho gh_1=P_2+\\\\tfrac12\\\\rho v_2^2+\\\\rho gh_2$.",
+      "Hence $P+\\\\tfrac12\\\\rho v^2+\\\\rho gh=$ constant along a streamline: pressure energy, kinetic energy and potential energy per unit volume sum to a constant. Fast-moving fluid has low pressure."
+    ],
+    "answer": "$P+\\\\dfrac12\\\\rho v^2+\\\\rho gh=$ constant along a streamline",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.40-42 (Bernoulli theorem derivation)",
+    "tags": [
+      "derivation",
+      "bernoulli"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-013",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Torricelli law",
+    "level": "Medium",
+    "prompt": "Using Bernoulli's theorem, derive the speed of efflux of liquid from a small hole at depth $h$ below the free surface of an open tank (Torricelli's law).",
+    "steps": [
+      "Apply Bernoulli between a point on the free surface (pressure $P_a$, speed nearly zero for a wide tank, height $h$ above the hole) and the hole (pressure $P_a$, speed $v$, height zero).",
+      "$P_a+0+\\\\rho gh=P_a+\\\\tfrac12\\\\rho v^2+0$.",
+      "Cancelling $P_a$ and $\\\\rho$: $gh=v^2/2$.",
+      "Hence $v=\\\\sqrt{2gh}$, the speed a body gains falling freely through height $h$.",
+      "This holds when the hole area is much smaller than the tank's surface area."
+    ],
+    "answer": "$v=\\\\sqrt{2gh}$ ($\\mathrm{m\\\\,s^{-1}}$)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.44 (Velocity of efflux)",
+    "tags": [
+      "derivation",
+      "torricelli",
+      "bernoulli"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-014",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Pascal law proof",
+    "level": "Medium",
+    "prompt": "Prove Pascal's law: the pressure at a point in a fluid at rest is the same in all directions. Use a small prism-shaped fluid element.",
+    "steps": [
+      "Consider a right-angled prism of fluid at rest with faces of areas $A_a$, $A_b$, $A_c$ and pressures $P_a$, $P_b$, $P_c$ acting normally on them.",
+      "For equilibrium, horizontal and vertical components of the pressure forces must balance (weight of the tiny element is negligible).",
+      "Resolving: $P_bA_b\\\\sin\\\\theta=P_cA_c$ and $P_bA_b\\\\cos\\\\theta=P_aA_a$.",
+      "Geometry gives $A_c=A_b\\\\sin\\\\theta$ and $A_a=A_b\\\\cos\\\\theta$.",
+      "Substituting gives $P_b=P_c$ and $P_b=P_a$.",
+      "Hence pressure is the same on faces of every orientation: it is isotropic and a scalar."
+    ],
+    "answer": "$P_a=P_b=P_c$; pressure at a point is the same in all directions",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 9.2, Pascal law proof (Fig. 9.2)",
+    "tags": [
+      "derivation",
+      "pascal-law"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-015",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Terminal velocity derivation",
+    "level": "Hard",
+    "prompt": "Derive the terminal velocity of a small sphere of radius $a$ and density $\\\\rho$ falling through a viscous fluid of density $\\\\sigma$ and viscosity $\\\\eta$.",
+    "steps": [
+      "Forces on the falling sphere: weight $\\\\tfrac43\\\\pi a^3\\\\rho g$ downward, buoyant force $\\\\tfrac43\\\\pi a^3\\\\sigma g$ upward, and Stokes drag $6\\\\pi\\\\eta av$ upward, growing with speed.",
+      "Initially drag is small and the sphere accelerates; as $v$ rises, drag rises until net force is zero.",
+      "At terminal velocity $v_t$: $6\\\\pi\\\\eta av_t=\\\\tfrac43\\\\pi a^3(\\\\rho-\\\\sigma)g$.",
+      "Solving: $v_t=2a^2(\\\\rho-\\\\sigma)g/(9\\\\eta)$.",
+      "Terminal speed is proportional to $a^2$, which is why tiny cloud droplets fall very slowly and raindrops do not strike with lethal speed."
+    ],
+    "answer": "$v_t=\\\\dfrac{2a^2(\\\\rho-\\\\sigma)g}{9\\\\eta}$ ($\\mathrm{m\\\\,s^{-1}}$), proportional to $a^2$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 9.5, Stokes law and terminal velocity",
+    "tags": [
+      "derivation",
+      "terminal-velocity",
+      "stokes-law"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-016",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Pressure and atmosphere concepts",
+    "level": "Medium",
+    "prompt": "Explain why: (a) blood pressure is greater at the feet than at the brain; (b) atmospheric pressure at about $6\\\\ \\mathrm{km}$ height is nearly half its sea-level value though the atmosphere extends beyond $100\\\\ \\mathrm{km}$; (c) hydrostatic pressure is a scalar though pressure is force divided by area.",
+    "steps": [
+      "(a) Pressure in a fluid increases with depth as $\\\\rho gh$; standing, the feet are about $1.5\\\\ \\mathrm{m}$ below the brain, so the blood column adds extra pressure at the feet.",
+      "(b) Air is compressible: density is greatest near the ground and falls rapidly with height, so about half the mass of the atmosphere lies below $6\\\\ \\mathrm{km}$; pressure, being the weight of air above per unit area, halves there even though thin air extends far higher.",
+      "(c) At a point in a fluid at rest pressure acts equally in all directions; the force on any surface is normal to that surface, its direction coming from the surface, not the pressure. Pressure has magnitude only, so it is a scalar."
+    ],
+    "answer": "(a) Extra $\\\\rho gh$ of blood column; (b) air density falls rapidly with height; (c) pressure is isotropic, hence scalar",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.1",
+    "tags": [
+      "conceptual",
+      "pressure"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-017",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Angle of contact concepts",
+    "level": "Medium",
+    "prompt": "Explain why: (a) the angle of contact of mercury with glass is obtuse while that of water with glass is acute; (b) water spreads on clean glass while mercury forms drops; (c) surface tension is independent of the area of the surface; (d) water with detergent should have a small angle of contact; (e) a free liquid drop is spherical.",
+    "steps": [
+      "(a) For water, adhesion to glass exceeds cohesion among water molecules, so the surface meets glass at an acute angle; for mercury cohesion is far stronger than adhesion, giving an obtuse angle (about $140^{\\circ}$).",
+      "(b) Same reason: water wets glass and spreads to increase contact, mercury minimises contact and pulls into drops.",
+      "(c) Surface tension is force per unit length (energy per unit area); enlarging the surface brings more molecules to it but does not change the pull per unit length.",
+      "(d) Detergent lowers surface tension and the contact angle, so the solution wets fibres and penetrates fine gaps, lifting dirt.",
+      "(e) With no external forces the drop minimises surface energy, i.e. area for given volume; a sphere has the least area for its volume."
+    ],
+    "answer": "(a) Adhesion vs cohesion; (b) wetting vs non-wetting; (c) force per unit length; (d) detergent lowers contact angle; (e) minimum surface area",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.2",
+    "tags": [
+      "conceptual",
+      "surface-tension",
+      "angle-of-contact"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-018",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Bernoulli and continuity applications",
+    "level": "Hard",
+    "prompt": "Explain: (a) to keep a sheet of paper horizontal, blow over it, not under it; (b) partly closing a tap with fingers gives fast jets; (c) needle size controls flow in a syringe better than thumb pressure; (d) liquid jetting from a small hole gives the vessel a backward thrust; (e) a spinning cricket ball does not follow a parabolic path.",
+    "steps": [
+      "(a) Fast air above the paper has lower pressure (Bernoulli); higher pressure below holds it up.",
+      "(b) By continuity $Av=$ constant, the small total area of the gaps forces a large speed.",
+      "(c) Flow through a tube follows Poiseuille's law $Q\\\\propto r^4\\\\Delta P$: flow depends on the fourth power of needle radius but only first power of pressure, so needle size dominates.",
+      "(d) The jet carries momentum away in one direction; by conservation of momentum the vessel recoils oppositely.",
+      "(e) The spinning ball drags air around; air speed differs on the two sides, giving a pressure difference and sideways Magnus force, curving the path from a parabola."
+    ],
+    "answer": "(a) Bernoulli lift; (b) continuity; (c) $Q\\\\propto r^4$; (d) momentum conservation; (e) Magnus effect",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.4",
+    "tags": [
+      "conceptual",
+      "bernoulli",
+      "continuity",
+      "poiseuille"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-019",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Wine barometer",
+    "level": "Medium",
+    "prompt": "Torricelli's barometer used mercury. Pascal duplicated it using French wine of density $984\\\\ \\mathrm{kg\\\\,m^{-3}}$. Determine the height of the wine column for normal atmospheric pressure ($1.013\\\\times10^5\\\\ \\mathrm{Pa}$, $g=9.8\\\\ \\mathrm{m\\\\,s^{-2}}$).",
+    "steps": [
+      "For a barometer, $\\\\rho gh=P_a$.",
+      "$h=P_a/(\\\\rho g)=1.013\\\\times10^5/(984\\\\times9.8)$.",
+      "$h\\\\approx10.5\\\\ \\mathrm{m}$, which is why mercury (13.6 times denser) with its $0.76\\\\ \\mathrm{m}$ column is used instead."
+    ],
+    "answer": "$h\\\\approx10.5\\\\ \\mathrm{m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.6",
+    "tags": [
+      "numerical",
+      "barometer",
+      "pressure"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-020",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Hydraulic lift numerical",
+    "level": "Medium",
+    "prompt": "A hydraulic automobile lift is designed to lift cars of maximum mass $3000\\\\ \\mathrm{kg}$. The area of cross-section of the piston carrying the load is $425\\\\ \\mathrm{cm^2}$. What maximum pressure would the smaller piston have to bear? ($g=9.8\\\\ \\mathrm{m\\\\,s^{-2}}$)",
+    "steps": [
+      "By Pascal's law the pressure is the same throughout the liquid, so the small piston bears the same pressure as the large piston.",
+      "$P=mg/A=3000\\\\times9.8/(425\\\\times10^{-4})$.",
+      "$P\\\\approx6.9\\\\times10^5\\\\ \\mathrm{Pa}$ (about $6.8$ atm)."
+    ],
+    "answer": "$P\\\\approx6.9\\\\times10^5\\\\ \\mathrm{Pa}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.8",
+    "tags": [
+      "numerical",
+      "pascal-law",
+      "hydraulic-lift"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-021",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "U-tube specific gravity",
+    "level": "Medium",
+    "prompt": "A U-tube contains water and methylated spirit separated by mercury. The mercury columns in the two arms are at the same level when the water column is $10.0\\\\ \\mathrm{cm}$ and the spirit column is $12.5\\\\ \\mathrm{cm}$. What is the specific gravity of spirit?",
+    "steps": [
+      "Mercury levels are equal, so pressures at that level from the two arms are equal: $\\\\rho_wgh_w=\\\\rho_sgh_s$.",
+      "$\\\\rho_s/\\\\rho_w=h_w/h_s=10.0/12.5=0.80$.",
+      "Specific gravity of spirit is $0.80$."
+    ],
+    "answer": "Specific gravity $=0.80$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.9",
+    "tags": [
+      "numerical",
+      "u-tube",
+      "pressure"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-022",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "U-tube mercury difference",
+    "level": "Hard",
+    "prompt": "In the U-tube of the previous question, a further $15.0\\\\ \\mathrm{cm}$ of water and $15.0\\\\ \\mathrm{cm}$ of spirit (specific gravity $0.80$) are poured into the respective arms. What is the difference in mercury levels in the two arms? Specific gravity of mercury is $13.6$.",
+    "steps": [
+      "Now water column is $25.0\\\\ \\mathrm{cm}$ and spirit column is $27.5\\\\ \\mathrm{cm}$.",
+      "In cm of water, pressures are $25.0$ (water side) and $0.80\\\\times27.5=22.0$ (spirit side).",
+      "The water side is heavier by $3.0\\\\ \\mathrm{cm}$ of water, pushing mercury up on the spirit side by $h_{Hg}$ with $13.6\\\\,h_{Hg}=3.0$.",
+      "$h_{Hg}=3.0/13.6\\\\approx0.22\\\\ \\mathrm{cm}$, higher in the spirit arm."
+    ],
+    "answer": "Mercury stands about $0.22\\\\ \\mathrm{cm}$ higher in the spirit arm",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.10",
+    "tags": [
+      "numerical",
+      "u-tube"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-023",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Bernoulli conditions",
+    "level": "Medium",
+    "prompt": "(a) Can Bernoulli's equation describe the flow of water through a rapid in a river? (b) Does it matter if gauge pressure is used instead of absolute pressure in Bernoulli's equation? Explain.",
+    "steps": [
+      "(a) No. Bernoulli's equation needs steady, streamline flow of a non-viscous, incompressible fluid. A rapid is turbulent: velocity at a point keeps changing and energy is lost to viscous friction.",
+      "(b) No, provided atmospheric pressure is the same at both points compared. Gauge pressure is absolute minus atmospheric, so the same constant is subtracted from both sides and the equation is unchanged."
+    ],
+    "answer": "(a) No, flow is turbulent; (b) No, same constant subtracted both sides",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercises 9.11 and 9.12",
+    "tags": [
+      "conceptual",
+      "bernoulli"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-024",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Poiseuille glycerine flow",
+    "level": "Hard",
+    "prompt": "Glycerine of density $1.3\\\\times10^3\\\\ \\mathrm{kg\\\\,m^{-3}}$ and viscosity $0.83\\\\ \\mathrm{Pa\\\\,s}$ flows steadily through a horizontal tube $1.5\\\\ \\mathrm{m}$ long and $1.0\\\\ \\mathrm{cm}$ in radius. The amount collected per second at one end is $4.0\\\\times10^{-3}\\\\ \\mathrm{kg\\\\,s^{-1}}$. What is the pressure difference between the ends? Check whether the flow is laminar.",
+    "steps": [
+      "Volume flow rate $Q=4.0\\\\times10^{-3}/(1.3\\\\times10^3)=3.08\\\\times10^{-6}\\\\ \\mathrm{m^3\\\\,s^{-1}}$.",
+      "Poiseuille's formula $Q=\\\\pi\\\\Delta P r^4/(8\\\\eta L)$ gives $\\\\Delta P=8\\\\eta LQ/(\\\\pi r^4)$.",
+      "$\\\\Delta P=8\\\\times0.83\\\\times1.5\\\\times3.08\\\\times10^{-6}/(\\\\pi\\\\times(0.010)^4)\\\\approx9.8\\\\times10^2\\\\ \\mathrm{Pa}$.",
+      "Mean speed $v=Q/(\\\\pi r^2)\\\\approx9.8\\\\times10^{-3}\\\\ \\mathrm{m\\\\,s^{-1}}$; Reynolds number $R_e=\\\\rho vd/\\\\eta=1.3\\\\times10^3\\\\times9.8\\\\times10^{-3}\\\\times0.020/0.83\\\\approx0.3$.",
+      "$R_e\\\\ll2000$, so the flow is laminar and Poiseuille's formula is valid."
+    ],
+    "answer": "$\\\\Delta P\\\\approx9.8\\\\times10^2\\\\ \\mathrm{Pa}$; $R_e\\\\approx0.3$, flow is laminar",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.13",
+    "tags": [
+      "numerical",
+      "poiseuille",
+      "reynolds-number"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-025",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Dynamic lift numerical",
+    "level": "Medium",
+    "prompt": "Air of density $1.3\\\\ \\mathrm{kg\\\\,m^{-3}}$ flows over the wings of an aeroplane at $70\\\\ \\mathrm{m\\\\,s^{-1}}$ over the top and $63\\\\ \\mathrm{m\\\\,s^{-1}}$ under the bottom. Each wing has area $2.5\\\\ \\mathrm{m^2}$. Find the lift on the wing.",
+    "steps": [
+      "By Bernoulli, pressure below exceeds pressure above by $\\\\Delta P=\\\\tfrac12\\\\rho(v_{top}^2-v_{bottom}^2)$.",
+      "$\\\\Delta P=\\\\tfrac12\\\\times1.3\\\\times(70^2-63^2)=\\\\tfrac12\\\\times1.3\\\\times931\\\\approx605\\\\ \\mathrm{Pa}$.",
+      "Lift $=\\\\Delta P\\\\times A=605\\\\times2.5\\\\approx1.5\\\\times10^3\\\\ \\mathrm{N}$ upward."
+    ],
+    "answer": "Lift $\\\\approx1.5\\\\times10^3\\\\ \\mathrm{N}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.14",
+    "tags": [
+      "numerical",
+      "bernoulli",
+      "dynamic-lift"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-026",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Constriction pressure tubes",
+    "level": "Medium",
+    "prompt": "A non-viscous liquid flows steadily through a horizontal pipe that narrows in the middle. Vertical tubes above the wide and narrow parts show liquid levels. In one diagram the level above the narrow part is higher than above the wide part; in the other it is lower. Which diagram is incorrect, and why?",
+    "steps": [
+      "By continuity, speed is greatest at the constriction where area is smallest.",
+      "By Bernoulli at the same height, $P+\\\\tfrac12\\\\rho v^2=$ constant, so pressure is least where speed is greatest.",
+      "Hence liquid in the tube above the narrow part must stand lower.",
+      "The diagram showing it higher is incorrect."
+    ],
+    "answer": "Diagram with higher level over the narrow part is incorrect; pressure there is lowest",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.15 (Fig. 9.20)",
+    "tags": [
+      "conceptual",
+      "bernoulli",
+      "continuity"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-027",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Spray pump continuity",
+    "level": "Medium",
+    "prompt": "The cylindrical tube of a spray pump has cross-section $8.0\\\\ \\mathrm{cm^2}$, one end having $40$ fine holes each of diameter $1.0\\\\ \\mathrm{mm}$. Liquid flows in the tube at $1.5\\\\ \\mathrm{m\\\\,min^{-1}}$. What is the speed of ejection through the holes?",
+    "steps": [
+      "Speed in tube $v_1=1.5/60=0.025\\\\ \\mathrm{m\\\\,s^{-1}}$.",
+      "Total hole area $A_2=40\\\\times\\\\pi(0.5\\\\times10^{-3})^2=3.14\\\\times10^{-5}\\\\ \\mathrm{m^2}$.",
+      "Continuity: $A_1v_1=A_2v_2$, so $v_2=8.0\\\\times10^{-4}\\\\times0.025/(3.14\\\\times10^{-5})$.",
+      "$v_2\\\\approx0.64\\\\ \\mathrm{m\\\\,s^{-1}}$."
+    ],
+    "answer": "$v_2\\\\approx0.64\\\\ \\mathrm{m\\\\,s^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.16",
+    "tags": [
+      "numerical",
+      "continuity"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-028",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Soap film frames",
+    "level": "Medium",
+    "prompt": "A liquid film on a frame with a movable slider of length $40\\\\ \\mathrm{cm}$ supports a weight of $4.5\\\\times10^{-2}\\\\ \\mathrm{N}$. What weight is supported by films of the same liquid at the same temperature on frames of different shapes but with the same slider length? Explain.",
+    "steps": [
+      "The film has two surfaces, each pulling the slider with force $S\\\\times L$, so total upward force is $2SL$.",
+      "This depends only on surface tension and slider length, not on the height or shape of the film.",
+      "Hence each frame supports the same weight $4.5\\\\times10^{-2}\\\\ \\mathrm{N}$."
+    ],
+    "answer": "Same weight $4.5\\\\times10^{-2}\\\\ \\mathrm{N}$ for every shape",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.18 (Fig. 9.21)",
+    "tags": [
+      "conceptual",
+      "surface-tension"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-029",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Mercury drop pressure",
+    "level": "Medium",
+    "prompt": "What is the pressure inside a drop of mercury of radius $3.00\\\\ \\mathrm{mm}$ at $20^{\\circ}\\mathrm{C}$? Surface tension of mercury is $4.65\\\\times10^{-1}\\\\ \\mathrm{N\\\\,m^{-1}}$ and atmospheric pressure is $1.01\\\\times10^5\\\\ \\mathrm{Pa}$. Also give the excess pressure.",
+    "steps": [
+      "A drop has one surface, so excess pressure $=2S/r$.",
+      "Excess $=2\\\\times0.465/(3.00\\\\times10^{-3})=310\\\\ \\mathrm{Pa}$.",
+      "Pressure inside $=1.01\\\\times10^5+310\\\\approx1.013\\\\times10^5\\\\ \\mathrm{Pa}$."
+    ],
+    "answer": "Excess pressure $310\\\\ \\mathrm{Pa}$; inside pressure $\\\\approx1.013\\\\times10^5\\\\ \\mathrm{Pa}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.19",
+    "tags": [
+      "numerical",
+      "excess-pressure",
+      "drop"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-030",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Soap bubble and air bubble",
+    "level": "Hard",
+    "prompt": "Find the excess pressure inside a soap bubble of radius $5.00\\\\ \\mathrm{mm}$ (surface tension $2.50\\\\times10^{-2}\\\\ \\mathrm{N\\\\,m^{-1}}$). An air bubble of the same size is formed $40.0\\\\ \\mathrm{cm}$ deep in the soap solution (relative density $1.20$); what is the pressure inside it? Atmospheric pressure is $1.01\\\\times10^5\\\\ \\mathrm{Pa}$, $g=9.8\\\\ \\mathrm{m\\\\,s^{-2}}$.",
+    "steps": [
+      "Soap bubble has two surfaces: excess pressure $=4S/r=4\\\\times2.50\\\\times10^{-2}/(5.00\\\\times10^{-3})=20.0\\\\ \\mathrm{Pa}$.",
+      "Air bubble in liquid has one surface: excess $=2S/r=10.0\\\\ \\mathrm{Pa}$ above the surrounding liquid pressure.",
+      "Liquid pressure at $0.400\\\\ \\mathrm{m}$ depth: $P_a+\\\\rho gh=1.01\\\\times10^5+1.20\\\\times10^3\\\\times9.8\\\\times0.400=1.01\\\\times10^5+4704\\\\ \\mathrm{Pa}$.",
+      "Pressure inside air bubble $\\\\approx1.01\\\\times10^5+4704+10\\\\approx1.06\\\\times10^5\\\\ \\mathrm{Pa}$."
+    ],
+    "answer": "Soap bubble excess $20.0\\\\ \\mathrm{Pa}$; air bubble inside pressure $\\\\approx1.06\\\\times10^5\\\\ \\mathrm{Pa}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 9.20",
+    "tags": [
+      "numerical",
+      "excess-pressure",
+      "soap-bubble"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-031",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Pebble in viscous oil graph",
+    "level": "Medium",
+    "prompt": "A tall cylinder is filled with viscous oil and a round pebble is dropped from the top with zero initial velocity. Describe the velocity-time graph of the pebble and explain its shape.",
+    "steps": [
+      "Forces: weight and buoyancy (constant) and Stokes drag $6\\\\pi\\\\eta rv$ opposing motion, growing with $v$.",
+      "At release $v=0$, drag is zero and acceleration is maximum, so the graph starts with steepest slope.",
+      "As $v$ increases, drag increases, net force and acceleration fall, so slope decreases and the curve bends over (concave down).",
+      "When drag balances the effective weight, acceleration is zero and the pebble moves at constant terminal velocity; the graph becomes horizontal.",
+      "The speed can never exceed terminal velocity."
+    ],
+    "answer": "Velocity rises with decreasing slope and saturates at terminal velocity",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.1 (MCQ I)",
+    "tags": [
+      "conceptual",
+      "terminal-velocity",
+      "graph"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-032",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Continuity diameter ratio",
+    "level": "Medium",
+    "prompt": "An ideal fluid flows through a pipe made of two sections with diameters $2.5\\\\ \\mathrm{cm}$ and $3.75\\\\ \\mathrm{cm}$. Find the ratio of velocities in the two sections.",
+    "steps": [
+      "Continuity: $A_1v_1=A_2v_2$ with $A\\\\propto d^2$.",
+      "$v_1/v_2=(d_2/d_1)^2=(3.75/2.5)^2=(1.5)^2=2.25$.",
+      "Ratio (narrow : wide) $=9:4$."
+    ],
+    "answer": "$v_1:v_2=9:4$ (narrow section faster)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.4 (MCQ I)",
+    "tags": [
+      "numerical",
+      "continuity"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-033",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Surface molecule energy",
+    "level": "Medium",
+    "prompt": "For a molecule in the surface of a liquid, discuss: (a) net force on it; (b) its potential energy compared with a molecule inside the liquid.",
+    "steps": [
+      "(a) A molecule settled in the surface is in equilibrium, so the net force on it is zero.",
+      "(b) Work must be done against cohesive attraction to bring a molecule from inside to the surface, where it has fewer neighbours.",
+      "Hence a surface molecule has more potential energy than an interior molecule.",
+      "This extra energy is the surface energy; minimising area minimises it."
+    ],
+    "answer": "(a) Net force zero; (b) potential energy greater than inside",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.6 (MCQ II)",
+    "tags": [
+      "conceptual",
+      "surface-energy"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-034",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Coin on floating block",
+    "level": "Hard",
+    "prompt": "A wooden block with a coin on its top floats in water in a vessel. The submerged depth of the block is $l$ and the water level in the vessel is at height $h$. The coin falls into the water and sinks. What happens to $l$ and $h$?",
+    "steps": [
+      "With the coin on top, the block displaces water of weight equal to block plus coin.",
+      "After the coin sinks, the block supports only itself, displaces less water and rises: $l$ decreases.",
+      "The sunken coin displaces only its own volume $m/\\\\rho_{coin}$, which is less than the volume $m/\\\\rho_w$ it displaced while riding on the block, since $\\\\rho_{coin}>\\\\rho_w$.",
+      "Total displaced water decreases, so the water level falls: $h$ decreases."
+    ],
+    "answer": "Both $l$ and $h$ decrease",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.8 (MCQ II, Fig. 10.3)",
+    "tags": [
+      "conceptual",
+      "buoyancy",
+      "floatation"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-035",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Streamline flow conditions",
+    "level": "Medium",
+    "prompt": "Streamline flow is more likely for liquids with high or low density and high or low viscosity? Justify using the Reynolds number.",
+    "steps": [
+      "Reynolds number $R_e=\\\\rho vd/\\\\eta$ decides the flow regime; small $R_e$ favours streamline flow.",
+      "High viscosity $\\\\eta$ (denominator) lowers $R_e$.",
+      "Low density $\\\\rho$ (numerator) also lowers $R_e$.",
+      "Hence streamline flow is more likely for liquids of high viscosity and low density."
+    ],
+    "answer": "High viscosity and low density favour streamline flow",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.10 (MCQ II)",
+    "tags": [
+      "conceptual",
+      "reynolds-number"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-036",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Iceberg submerged fraction",
+    "level": "Medium",
+    "prompt": "An iceberg floats in water with part submerged. What fraction of its volume is submerged if the density of ice is $0.917\\\\ \\mathrm{g\\\\,cm^{-3}}$? Density of water is $1.0\\\\ \\mathrm{g\\\\,cm^{-3}}$.",
+    "steps": [
+      "Floating equilibrium: weight of iceberg $=$ weight of water displaced by submerged fraction $x$ of volume $V$.",
+      "$\\\\rho_iVg=\\\\rho_wxVg$, so $x=\\\\rho_i/\\\\rho_w$.",
+      "$x=0.917/1.0=0.917$.",
+      "About $91.7\\\\%$ is submerged and only $8.3\\\\%$ shows above water."
+    ],
+    "answer": "Fraction submerged $0.917$ (about $91.7\\\\%$)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.13 (VSA)",
+    "tags": [
+      "numerical",
+      "buoyancy",
+      "floatation"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-037",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Weighing pan and submerged block",
+    "level": "Hard",
+    "prompt": "A vessel filled with water is on a weighing pan, the scale adjusted to zero. A block of mass $M$ and density $\\\\rho$ suspended from a spring is submerged in the water without touching the vessel. What is the reading of the scale? Density of water is $\\\\rho_w$.",
+    "steps": [
+      "The water exerts buoyant force $\\\\rho_wVg$ upward on the block, where $V=M/\\\\rho$.",
+      "By Newton's third law the block pushes down on the water with the same force $\\\\rho_wVg$.",
+      "The spring carries the block's weight and does not act on the pan.",
+      "Since the pan was zeroed with vessel and water, the new reading is this extra downward force: $\\\\rho_wVg=M\\\\rho_wg/\\\\rho$, the weight of water displaced."
+    ],
+    "answer": "Reading $=M\\\\rho_wg/\\\\rho$ (weight of displaced water)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.14 (VSA)",
+    "tags": [
+      "conceptual",
+      "buoyancy"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-038",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Floating block in accelerating elevator",
+    "level": "Medium",
+    "prompt": "A cubical block of density $\\\\rho$ floats on water with fraction $x$ of its height submerged. The vessel is in an elevator accelerating upward with acceleration $a$. What is the fraction immersed?",
+    "steps": [
+      "In the elevator frame effective gravity is $g'=g+a$.",
+      "Weight of block $=\\\\rho L^3(g+a)$ and buoyant force $=\\\\rho_wxL^3(g+a)$.",
+      "Equating for floating, $(g+a)$ cancels: $x=\\\\rho/\\\\rho_w$.",
+      "The immersed fraction is the same as at rest, independent of $a$, because buoyancy is itself a gravitational effect."
+    ],
+    "answer": "$x=\\\\rho/\\\\rho_w$, unchanged by the acceleration",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.15 (VSA)",
+    "tags": [
+      "conceptual",
+      "buoyancy",
+      "floatation"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-039",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Sap capillary rise",
+    "level": "Medium",
+    "prompt": "Sap rises in trees through capillaries of radius $2.5\\\\times10^{-5}\\\\ \\mathrm{m}$. Surface tension of sap is $7.28\\\\times10^{-2}\\\\ \\mathrm{N\\\\,m^{-1}}$, angle of contact $0^{\\circ}$, density about $10^3\\\\ \\mathrm{kg\\\\,m^{-3}}$. Does surface tension alone account for supply of water to the top of all trees? ($g=9.8\\\\ \\mathrm{m\\\\,s^{-2}}$)",
+    "steps": [
+      "Capillary rise $h=2S\\\\cos\\\\theta/(\\\\rho gr)$ with $\\\\cos0^{\\circ}=1$.",
+      "$h=2\\\\times7.28\\\\times10^{-2}/(10^3\\\\times9.8\\\\times2.5\\\\times10^{-5})=0.1456/0.245\\\\approx0.59\\\\ \\mathrm{m}$.",
+      "Trees are tens of metres tall, far more than $0.6\\\\ \\mathrm{m}$.",
+      "Surface tension alone cannot supply the tops; root pressure and transpiration pull are needed."
+    ],
+    "answer": "$h\\\\approx0.6\\\\ \\mathrm{m}$; no, surface tension alone is insufficient",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.16 (SA)",
+    "tags": [
+      "numerical",
+      "capillarity"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-040",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Oil tanker accelerating surface",
+    "level": "Hard",
+    "prompt": "The free surface of oil in a tanker at rest is horizontal. The tanker accelerates horizontally with acceleration $a$ and the surface tilts by angle $\\\\theta$. Find the slope of the free surface.",
+    "steps": [
+      "In the tanker frame, a fluid parcel feels gravity $g$ downward and pseudo-force per unit mass $a$ backward.",
+      "A free surface can support no force along itself, so components along the tilted surface must balance.",
+      "Component of weight along surface $\\\\propto g\\\\sin\\\\theta$; component of pseudo-force along surface $\\\\propto a\\\\cos\\\\theta$.",
+      "Equating: $g\\\\sin\\\\theta=a\\\\cos\\\\theta$, so $\\\\tan\\\\theta=a/g$.",
+      "The surface is perpendicular to effective gravity."
+    ],
+    "answer": "Slope $\\\\tan\\\\theta=a/g$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.17 (SA)",
+    "tags": [
+      "derivation",
+      "pressure",
+      "pseudo-force"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-041",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Merging mercury droplets",
+    "level": "Hard",
+    "prompt": "Two mercury droplets of radii $0.1\\\\ \\mathrm{cm}$ and $0.2\\\\ \\mathrm{cm}$ collapse into one drop. What energy is released? Surface tension of mercury is $435.5\\\\times10^{-3}\\\\ \\mathrm{N\\\\,m^{-1}}$.",
+    "steps": [
+      "Volume conservation: $R^3=r_1^3+r_2^3=0.001+0.008=0.009\\\\ \\mathrm{cm^3}$, so $R\\\\approx0.208\\\\ \\mathrm{cm}$.",
+      "Initial area $=4\\\\pi(r_1^2+r_2^2)=4\\\\pi(0.05)\\\\ \\mathrm{cm^2}$; final area $=4\\\\pi R^2=4\\\\pi(0.0433)\\\\ \\mathrm{cm^2}$.",
+      "Area lost $\\\\approx0.085\\\\ \\mathrm{cm^2}=8.5\\\\times10^{-6}\\\\ \\mathrm{m^2}$.",
+      "Energy released $=S\\\\times$ area lost $=0.4355\\\\times8.5\\\\times10^{-6}\\\\approx3.7\\\\times10^{-6}\\\\ \\mathrm{J}$."
+    ],
+    "answer": "Energy released $\\\\approx3.7\\\\times10^{-6}\\\\ \\mathrm{J}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.18 (SA)",
+    "tags": [
+      "numerical",
+      "surface-energy"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-042",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Drop breaking temperature fall",
+    "level": "Hard",
+    "prompt": "A drop of radius $R$ breaks into $N$ small droplets each of radius $r$, and the extra surface energy is drawn from the liquid's internal energy, lowering its temperature. Estimate the temperature drop, given surface tension $T$, density $\\\\rho$ and specific heat $s$ of the liquid.",
+    "steps": [
+      "Volume conservation: $R^3=Nr^3$.",
+      "Extra surface energy: $\\\\Delta U=T(4\\\\pi Nr^2-4\\\\pi R^2)=4\\\\pi T(Nr^2-R^2)$.",
+      "Mass $m=\\\\tfrac43\\\\pi R^3\\\\rho$; heat lost $=ms\\\\Delta\\\\theta$.",
+      "Equating: $\\\\Delta\\\\theta=4\\\\pi T(Nr^2-R^2)/(\\\\tfrac43\\\\pi R^3\\\\rho s)=\\\\dfrac{3T}{\\\\rho s}\\\\left(\\\\dfrac{Nr^2}{R^3}-\\\\dfrac1R\\\\right)$.",
+      "Using $N=R^3/r^3$, $Nr^2/R^3=1/r$, so $\\\\Delta\\\\theta=\\\\dfrac{3T}{\\\\rho s}\\\\left(\\\\dfrac1r-\\\\dfrac1R\\\\right)$, positive since $r<R$."
+    ],
+    "answer": "$\\\\Delta\\\\theta=\\\\dfrac{3T}{\\\\rho s}\\\\left(\\\\dfrac1r-\\\\dfrac1R\\\\right)$ (K)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.19 (SA)",
+    "tags": [
+      "derivation",
+      "surface-energy"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-043",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Smallest water droplet",
+    "level": "Medium",
+    "prompt": "Surface tension and vapour pressure of water at $20^{\\circ}\\mathrm{C}$ are $7.28\\\\times10^{-2}\\\\ \\mathrm{N\\\\,m^{-1}}$ and $2.33\\\\times10^3\\\\ \\mathrm{Pa}$. What is the radius of the smallest spherical water droplet that can form without evaporating at $20^{\\circ}\\mathrm{C}$?",
+    "steps": [
+      "Excess pressure inside a drop is $2T/r$.",
+      "The droplet survives only if this does not exceed the vapour pressure $p$; smallest stable droplet has $2T/r=p$.",
+      "$r=2T/p=2\\\\times7.28\\\\times10^{-2}/(2.33\\\\times10^3)$.",
+      "$r\\\\approx6.25\\\\times10^{-5}\\\\ \\mathrm{m}$; smaller droplets evaporate."
+    ],
+    "answer": "$r\\\\approx6.25\\\\times10^{-5}\\\\ \\mathrm{m}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.20 (SA)",
+    "tags": [
+      "numerical",
+      "excess-pressure"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-044",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Exponential atmosphere",
+    "level": "Hard",
+    "prompt": "(a) If air density is $\\\\rho$, what is the change in pressure $dp$ over differential height $dh$? (b) Assuming pressure proportional to density, find pressure $p$ at height $h$ given surface pressure $p_0$. (c) With $p_0=1.013\\\\times10^5\\\\ \\mathrm{Pa}$, $\\\\rho_0=1.29\\\\ \\mathrm{kg\\\\,m^{-3}}$, $g=9.8\\\\ \\mathrm{m\\\\,s^{-2}}$, at what height does pressure fall to one-tenth? (d) What assumption limits the model?",
+    "steps": [
+      "(a) Hydrostatic balance on a thin layer: $dp=-\\\\rho g\\\\,dh$; pressure falls with height.",
+      "(b) With $p\\\\propto\\\\rho$, $\\\\rho=\\\\rho_0p/p_0$, so $dp/p=-(\\\\rho_0g/p_0)dh$. Integrating, $p=p_0\\\\exp(-\\\\rho_0gh/p_0)$.",
+      "(c) Scale height $H=p_0/(\\\\rho_0g)=1.013\\\\times10^5/(1.29\\\\times9.8)\\\\approx8.0\\\\times10^3\\\\ \\mathrm{m}$. For $p=p_0/10$, $h=H\\\\ln10\\\\approx1.85\\\\times10^4\\\\ \\mathrm{m}$, about $18\\\\ \\mathrm{km}$.",
+      "(d) $p\\\\propto\\\\rho$ assumes constant temperature (isothermal atmosphere); real air cools with altitude, so the model works only for small heights."
+    ],
+    "answer": "(a) $dp=-\\\\rho g\\\\,dh$; (b) $p=p_0e^{-\\\\rho_0gh/p_0}$; (c) $h\\\\approx1.8\\\\times10^4\\\\ \\mathrm{m}$; (d) isothermal assumption",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.21 (LA)",
+    "tags": [
+      "derivation",
+      "pressure",
+      "atmosphere"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-045",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Molecular estimate of surface tension",
+    "level": "Hard",
+    "prompt": "Given latent heat of vaporisation of water $L_v=540\\\\ \\mathrm{kcal\\\\,kg^{-1}}$, $J=4.2\\\\ \\mathrm{J\\\\,cal^{-1}}$, density $\\\\rho_w=10^3\\\\ \\mathrm{kg\\\\,m^{-3}}$, Avogadro number $N_A=6.0\\\\times10^{26}$ per kmole and molar mass $M_A=18\\\\ \\mathrm{kg}$ per kmole: (a) estimate energy to evaporate one molecule; (b) show intermolecular distance in liquid is $d=(M_A/(N_A\\\\rho_w))^{1/3}$ and find it; (c) $1\\\\ \\mathrm{g}$ of vapour at $1$ atm occupies $1601\\\\ \\mathrm{cm^3}$; estimate intermolecular distance in vapour; (d) estimate the attractive force $F$ overcome in vaporisation; (e) calculate $F/d$ as a measure of surface tension.",
+    "steps": [
+      "(a) Energy per molecule $u=M_AL_v/N_A=18\\\\times540\\\\times10^3\\\\times4.2/(6.0\\\\times10^{26})\\\\approx6.8\\\\times10^{-20}\\\\ \\mathrm{J}$.",
+      "(b) Volume per molecule $=M_A/(N_A\\\\rho_w)=d^3$, so $d=(18/(6.0\\\\times10^{26}\\\\times10^3))^{1/3}\\\\approx3.1\\\\times10^{-10}\\\\ \\mathrm{m}$.",
+      "(c) In vapour, volume per molecule gives $d'\\\\approx3.6\\\\times10^{-9}\\\\ \\mathrm{m}$ (about $36\\\\times10^{-10}\\\\ \\mathrm{m}$).",
+      "(d) Work against constant force $F$ over $(d'-d)$ equals $u$: $F=u/(d'-d)\\\\approx6.8\\\\times10^{-20}/(3.3\\\\times10^{-9})\\\\approx2.0\\\\times10^{-11}\\\\ \\mathrm{N}$.",
+      "(e) $F/d\\\\approx2.0\\\\times10^{-11}/(3.1\\\\times10^{-10})\\\\approx6.6\\\\times10^{-2}\\\\ \\mathrm{N\\\\,m^{-1}}$, close to measured surface tension of water $7.28\\\\times10^{-2}\\\\ \\mathrm{N\\\\,m^{-1}}$."
+    ],
+    "answer": "(a) $6.8\\\\times10^{-20}\\\\ \\mathrm{J}$; (b) $3.1\\\\times10^{-10}\\\\ \\mathrm{m}$; (c) $3.6\\\\times10^{-9}\\\\ \\mathrm{m}$; (d) $2.0\\\\times10^{-11}\\\\ \\mathrm{N}$; (e) $6.6\\\\times10^{-2}\\\\ \\mathrm{N\\\\,m^{-1}}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.22 (LA)",
+    "tags": [
+      "numerical",
+      "surface-tension",
+      "molecular"
+    ]
+  },
+  {
+    "id": "phy-mechanical-properties-of-fluids-046",
+    "chapter": "Mechanical Properties of Fluids",
+    "topic": "Hot air balloon lift",
+    "level": "Hard",
+    "prompt": "A hot air balloon is a sphere of radius $8\\\\ \\mathrm{m}$. Air inside is at $60^{\\circ}\\mathrm{C}$, outside at $20^{\\circ}\\mathrm{C}$. How large a mass can it lift? Take air as ideal gas, $R=8.314\\\\ \\mathrm{J\\\\,mol^{-1}K^{-1}}$, $1\\\\ \\mathrm{atm}=1.013\\\\times10^5\\\\ \\mathrm{Pa}$, membrane tension $5\\\\ \\mathrm{N\\\\,m^{-1}}$, molar mass of air $0.0288\\\\ \\mathrm{kg\\\\,mol^{-1}}$.",
+    "steps": [
+      "Excess pressure from membrane $2S/r=2\\\\times5/8=1.25\\\\ \\mathrm{Pa}$, negligible beside $1.013\\\\times10^5\\\\ \\mathrm{Pa}$; take inside and outside pressures equal.",
+      "Volume $V=\\\\tfrac43\\\\pi(8)^3\\\\approx2.14\\\\times10^3\\\\ \\mathrm{m^3}$.",
+      "Mass of displaced outside air minus inside air: $\\\\Delta M=(M_APV/R)(1/T_o-1/T_i)$ with $T_o=293\\\\ \\mathrm{K}$, $T_i=333\\\\ \\mathrm{K}$.",
+      "$\\\\Delta M\\\\approx(0.0288\\\\times1.013\\\\times10^5\\\\times2.14\\\\times10^3/8.314)(1/293-1/333)\\\\approx3.1\\\\times10^2\\\\ \\mathrm{kg}$.",
+      "Lift force $\\\\approx3.0\\\\times10^3\\\\ \\mathrm{N}$."
+    ],
+    "answer": "Liftable mass $\\\\approx3.1\\\\times10^2\\\\ \\mathrm{kg}$ (lift about $3.0\\\\times10^3\\\\ \\mathrm{N}$)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Q.9.23 (LA)",
+    "tags": [
+      "numerical",
+      "buoyancy",
+      "ideal-gas"
+    ]
+  }
+]

@@ -1,0 +1,1062 @@
+[
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-001",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Centre of mass of a diatomic molecule",
+    "level": "Medium",
+    "prompt": "Calculate the centre of mass of an HCl molecule if the mass of H is $1\\,\\mathrm{u}$, the mass of Cl is $35.5\\,\\mathrm{u}$ and the distance between them is $2\\,\\text{\\AA}$. (NCERT variant: separation $1.27\\,\\text{\\AA}$.)",
+    "steps": [
+      "Take H at the origin and Cl on the $x$-axis: $m_1=1\\,\\mathrm{u}$, $\\vec r_1=\\vec 0$; $m_2=35.5\\,\\mathrm{u}$, $\\vec r_2=2\\hat i\\,\\text{\\AA}$. || Centre of mass is the mass-weighted mean position.",
+      "$\\vec R=\\dfrac{m_1\\vec r_1+m_2\\vec r_2}{m_1+m_2}=\\dfrac{35.5\\times2}{36.5}\\hat i\\,\\text{\\AA}$",
+      "$\\vec R=\\dfrac{71}{36.5}\\hat i\\,\\text{\\AA}\\approx1.94\\hat i\\,\\text{\\AA}$, i.e. about $0.06\\,\\text{\\AA}$ from the Cl nucleus. || The centre of mass lies very close to the heavier atom.",
+      "Check (NCERT $1.27\\,\\text{\\AA}$): $X=\\dfrac{35.5\\times1.27}{36.5}\\approx1.24\\,\\text{\\AA}$ from H, about $0.03\\,\\text{\\AA}$ from Cl."
+    ],
+    "answer": "$\\vec R\\approx(1.94\\hat i+0\\hat j)\\,\\text{\\AA}$ from H (NCERT $1.27\\,\\text{\\AA}$ variant: $1.24\\,\\text{\\AA}$ from H)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slide p.5; NCERT Exercise 6.2 (1.27 angstrom variant)",
+    "tags": [
+      "Centre of mass formula",
+      "Mass-weighted mean"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-002",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Centre of mass of three particles",
+    "level": "Medium",
+    "prompt": "Three particles of masses $200\\,\\mathrm{g}$, $200\\,\\mathrm{g}$ and $100\\,\\mathrm{g}$ are at the vertices of an equilateral triangle of side $1\\,\\mathrm{m}$, the $100\\,\\mathrm{g}$ mass at the top vertex. Find the centre of mass.",
+    "steps": [
+      "Put the $200\\,\\mathrm{g}$ masses at $(0,0)$ and $(1,0)\\,\\mathrm{m}$. || The top vertex is at $\\left(0.5,\\tfrac{\\sqrt3}{2}\\right)\\approx(0.5,0.86)\\,\\mathrm{m}$.",
+      "$X=\\dfrac{200(0)+200(1)+100(0.5)}{200+200+100}=\\dfrac{250}{500}=0.50\\,\\mathrm{m}$",
+      "$Y=\\dfrac{200(0)+200(0)+100(0.86)}{500}=\\dfrac{86}{500}=0.172\\,\\mathrm{m}$",
+      "So $\\vec R=(0.50\\hat i+0.172\\hat j)\\,\\mathrm{m}$ from the first $200\\,\\mathrm{g}$ mass. || It is shifted towards the heavier base, below the centroid height $0.29\\,\\mathrm{m}$."
+    ],
+    "answer": "$\\vec R=(0.50\\hat i+0.172\\hat j)\\,\\mathrm{m}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slides pp.6-7",
+    "tags": [
+      "Centre of mass formula",
+      "Equilateral triangle coordinates"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-003",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Torque and torque of a couple",
+    "level": "Medium",
+    "prompt": "Derive the magnitude of torque due to a force $\\vec F$ applied at position $\\vec r$ from the axis, and the torque of a couple formed by two equal and opposite forces $F$ whose lines of action are separated by perpendicular distance $r\\sin\\theta$. State the SI unit and dimensions of torque.",
+    "steps": [
+      "Resolve $\\vec F$ at angle $\\theta$ to $\\vec r$ into $F\\cos\\theta$ along $\\vec r$ and $F\\sin\\theta$ perpendicular to $\\vec r$. || Only the perpendicular component turns the body.",
+      "Torque $=$ perpendicular force $\\times$ arm length $= (F\\sin\\theta)r$. || In vector form $\\vec\\tau=\\vec r\\times\\vec F$, directed along the axis by the right-hand rule.",
+      "For a couple, net force is zero, so there is no translational motion. || Torque $=$ either force $\\times$ perpendicular distance between the lines $=F(r\\sin\\theta)=rF\\sin\\theta$.",
+      "SI unit is $\\mathrm{N\\,m}$ (not joule, though dimensions coincide); $[\\tau]=[ML^2T^{-2}]$."
+    ],
+    "answer": "$\\tau=rF\\sin\\theta$, $\\vec\\tau=\\vec r\\times\\vec F$; couple torque $=F\\times$ perpendicular separation; unit $\\mathrm{N\\,m}$, $[ML^2T^{-2}]$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slides pp.8-10",
+    "tags": [
+      "Torque derivation",
+      "Couple",
+      "Perpendicular component"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-004",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Moment of inertia and radius of gyration",
+    "level": "Medium",
+    "prompt": "Define moment of inertia and radius of gyration. Show that for $n$ equal masses $m$ at distances $r_1,r_2,\\ldots$ from an axis, the radius of gyration is the root-mean-square distance, and list $I$ for a rod, disc, ring, hollow cylinder, solid cylinder and solid sphere about their standard axes.",
+    "steps": [
+      "Moment of inertia resists change in rotational motion: for one particle $I=mr^2$; for a system $I=\\sum m_ir_i^2$, unit $\\mathrm{kg\\,m^2}$. || It depends on mass, distribution of mass and the axis chosen.",
+      "Write $I=MK^2$ where $M$ is total mass and $K$ the radius of gyration. || For equal masses, $M=mn$ and $I=m(r_1^2+r_2^2+\\cdots)$.",
+      "$mnK^2=m(r_1^2+r_2^2+\\cdots)\\Rightarrow K=\\sqrt{\\dfrac{r_1^2+r_2^2+\\cdots}{n}}$, the r.m.s. distance. || In general $K=\\sqrt{I/M}$.",
+      "Standard values: rod (perpendicular, midpoint) $ML^2/12$; disc (perpendicular, centre) $MR^2/2$; ring (perpendicular, centre) $MR^2$; hollow cylinder (its axis) $MR^2$; solid cylinder (its axis) $MR^2/2$; solid sphere (diameter) $2MR^2/5$."
+    ],
+    "answer": "$I=\\sum m_ir_i^2=MK^2$, $K=\\sqrt{I/M}$ (r.m.s. distance for equal masses); standard values as listed",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slides pp.13-16; NCERT Table 6.1",
+    "tags": [
+      "Moment of inertia",
+      "Radius of gyration",
+      "Standard moments of inertia"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-005",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Equations of rotational motion",
+    "level": "Medium",
+    "prompt": "Derive the three equations of rotational motion for uniform angular acceleration $\\alpha$, initial angular velocity $\\omega_0$, angular velocity $\\omega$ after time $t$ and angular displacement $\\theta$.",
+    "steps": [
+      "$\\alpha=\\dfrac{d\\omega}{dt}$ with $\\alpha$ constant gives $\\alpha\\,dt=d\\omega$. || Integrate from $0$ to $t$ and $\\omega_0$ to $\\omega$.",
+      "$\\int_{\\omega_0}^{\\omega}d\\omega=\\alpha\\int_0^t dt\\Rightarrow \\omega=\\omega_0+\\alpha t$",
+      "Using $\\omega=\\dfrac{d\\theta}{dt}=(\\omega_0+\\alpha t)$, integrate: $\\theta=\\omega_0t+\\tfrac12\\alpha t^2$ (taking $\\theta=0$ at $t=0$).",
+      "Using $\\alpha=\\dfrac{d\\omega}{dt}=\\dfrac{d\\omega}{d\\theta}\\dfrac{d\\theta}{dt}=\\omega\\dfrac{d\\omega}{d\\theta}$, so $\\alpha\\,d\\theta=\\omega\\,d\\omega$. || Integrating gives $\\omega^2-\\omega_0^2=2\\alpha\\theta$."
+    ],
+    "answer": "$\\omega=\\omega_0+\\alpha t$; $\\theta=\\omega_0t+\\tfrac12\\alpha t^2$; $\\omega^2-\\omega_0^2=2\\alpha\\theta$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slides pp.19-21; NCERT Example 6.10 and Eqs. (6.36)-(6.38)",
+    "tags": [
+      "Rotational kinematics",
+      "Integration",
+      "Uniform angular acceleration"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-006",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Angular momentum and its conservation",
+    "level": "Hard",
+    "prompt": "Define angular momentum, derive $\\dfrac{d\\vec L}{dt}=\\vec\\tau_{\\mathrm{ext}}$ for a particle/system, and state the law of conservation of angular momentum with applications.",
+    "steps": [
+      "Angular momentum about a point is $\\vec L=\\vec r\\times\\vec p$, magnitude $L=rp\\sin\\theta$; for circular motion $L=mvr=mr^2\\omega$. || Unit $\\mathrm{kg\\,m^2\\,s^{-1}}$.",
+      "Differentiate: $\\dfrac{d\\vec L}{dt}=\\dfrac{d\\vec r}{dt}\\times\\vec p+\\vec r\\times\\dfrac{d\\vec p}{dt}=\\vec v\\times(m\\vec v)+\\vec r\\times\\vec F$. || The first term is zero as $\\vec v\\parallel\\vec p$.",
+      "Hence $\\dfrac{d\\vec L}{dt}=\\vec r\\times\\vec F=\\vec\\tau$. || For a system, internal torques cancel in pairs, leaving $\\dfrac{d\\vec L}{dt}=\\vec\\tau_{\\mathrm{ext}}$.",
+      "If $\\vec\\tau_{\\mathrm{ext}}=0$, then $\\vec L=$ constant, e.g. $I\\omega=$ constant for a skater folding arms, a diver's flip, and a planet moving faster near the Sun."
+    ],
+    "answer": "$\\vec L=\\vec r\\times\\vec p$, $d\\vec L/dt=\\vec\\tau_{\\mathrm{ext}}$; $\\vec L$ is conserved if external torque is zero",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slides pp.22-24",
+    "tags": [
+      "Angular momentum derivation",
+      "Conservation of angular momentum"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-007",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Rotational kinetic energy and angular momentum",
+    "level": "Medium",
+    "prompt": "Derive $K=\\tfrac12I\\omega^2$ and $L=I\\omega$ for a rigid body rotating about a fixed axis.",
+    "steps": [
+      "A particle of mass $m_i$ at distance $r_i$ from the axis has speed $v_i=r_i\\omega$ (same $\\omega$ for all particles). || Its kinetic energy is $\\tfrac12m_iv_i^2=\\tfrac12m_ir_i^2\\omega^2$.",
+      "Summing, $K=\\tfrac12\\left(\\sum m_ir_i^2\\right)\\omega^2=\\tfrac12I\\omega^2$, since $I=\\sum m_ir_i^2$.",
+      "Its angular momentum about the axis is $m_iv_ir_i=m_ir_i^2\\omega$. || Summing gives $L=\\left(\\sum m_ir_i^2\\right)\\omega=I\\omega$ (for a body symmetric about the axis, $\\vec L$ is along the axis)."
+    ],
+    "answer": "$K=\\tfrac12I\\omega^2$ and $L=I\\omega$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slide p.25",
+    "tags": [
+      "Rotational kinetic energy",
+      "Angular momentum of rigid body"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-008",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Torque and moment of inertia",
+    "level": "Medium",
+    "prompt": "Derive $\\tau=I\\alpha$, the rotational analogue of Newton's second law, for rotation about a fixed axis.",
+    "steps": [
+      "For a particle at distance $r$ from the axis, tangential force $F=ma_t$ and $a_t=r\\alpha$. || Torque about the axis is $\\tau=rF$.",
+      "$\\tau=r(ma_t)=r(mr\\alpha)=mr^2\\alpha$. || Summing over all particles, $\\tau=\\left(\\sum m_ir_i^2\\right)\\alpha$.",
+      "Since $I=\\sum m_ir_i^2$, $\\tau=I\\alpha$. || Compare $F=ma$: torque plays the role of force and $I$ the role of mass."
+    ],
+    "answer": "$\\tau=I\\alpha$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slide p.26",
+    "tags": [
+      "Torque derivation",
+      "Rotational analogue of Newton second law"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-009",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Motion of centre of mass",
+    "level": "Hard",
+    "prompt": "Derive $M\\vec A=\\vec F_{\\mathrm{ext}}$ for a system of particles and explain why a projectile exploding in mid-air has its centre of mass continuing on the same parabolic path.",
+    "steps": [
+      "From $M\\vec R=\\sum m_i\\vec r_i$, differentiate twice: $M\\vec V=\\sum m_i\\vec v_i$ and $M\\vec A=\\sum m_i\\vec a_i=\\sum\\vec F_i$.",
+      "Forces on each particle include external forces and internal forces from other particles. || Internal forces occur in equal and opposite pairs (Newton's third law) and cancel in the sum.",
+      "Hence $M\\vec A=\\vec F_{\\mathrm{ext}}$: the centre of mass moves as if all mass were concentrated there and all external forces acted there. || No knowledge of internal forces is needed.",
+      "In an explosion the forces are internal; gravity, the only external force, is unchanged. || So the centre of mass of the fragments follows the original parabola."
+    ],
+    "answer": "$M\\vec A=\\vec F_{\\mathrm{ext}}$; centre of mass follows the original parabola after explosion",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Section 6.3, Eq. (6.11) and Fig. 6.12",
+    "tags": [
+      "Centre of mass motion",
+      "Internal forces cancel"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-010",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Centre of mass of a triangular lamina",
+    "level": "Medium",
+    "prompt": "Find the centre of mass of a uniform triangular lamina and show it lies at the centroid.",
+    "steps": [
+      "Divide the lamina into narrow strips parallel to the base. || By symmetry each strip's centre of mass is at its midpoint.",
+      "Joining the midpoints of all strips gives a median of the triangle. || So the centre of mass of the whole lamina must lie on that median.",
+      "Repeating with strips parallel to the other two sides, the centre of mass must also lie on the other two medians.",
+      "Therefore it lies at the point of concurrence of the medians, the centroid $G$, at distance one-third of the median from the base."
+    ],
+    "answer": "At the centroid, the concurrence of the three medians",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Example 6.2",
+    "tags": [
+      "Triangular lamina",
+      "Centroid",
+      "Symmetry strips"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-011",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Centre of mass of an L-shaped lamina",
+    "level": "Hard",
+    "prompt": "Find the centre of mass of a uniform L-shaped lamina of mass $3\\,\\mathrm{kg}$ made of three squares each of side $1\\,\\mathrm{m}$ (two along the base and one above the left square).",
+    "steps": [
+      "Each square has mass $1\\,\\mathrm{kg}$. || Take origin at the bottom-left corner; the squares' centres are $(\\tfrac12,\\tfrac12)$, $(\\tfrac32,\\tfrac12)$ and $(\\tfrac12,\\tfrac32)$ in metres.",
+      "$X=\\dfrac{1(1/2)+1(3/2)+1(1/2)}{3}=\\dfrac{5/2}{3}=\\dfrac56\\,\\mathrm{m}$",
+      "$Y=\\dfrac{1(1/2)+1(1/2)+1(3/2)}{3}=\\dfrac56\\,\\mathrm{m}$",
+      "The centre of mass $(5/6,5/6)\\,\\mathrm{m}$ lies on the line of symmetry of the L-shape, as expected."
+    ],
+    "answer": "$(X,Y)=(5/6,\\,5/6)\\,\\mathrm{m}$ from the bottom-left corner",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Example 6.3",
+    "tags": [
+      "Composite body",
+      "Centre of mass of squares"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-012",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Scalar and vector products",
+    "level": "Medium",
+    "prompt": "Find the scalar and vector products of $\\vec a=3\\hat i-4\\hat j+5\\hat k$ and $\\vec b=-2\\hat i+\\hat j-3\\hat k$.",
+    "steps": [
+      "$\\vec a\\cdot\\vec b=(3)(-2)+(-4)(1)+(5)(-3)=-6-4-15=-25$",
+      "$\\vec a\\times\\vec b=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\3&-4&5\\\\-2&1&-3\\end{vmatrix}$",
+      "$\\vec a\\times\\vec b=\\hat i[(-4)(-3)-5(1)]-\\hat j[3(-3)-5(-2)]+\\hat k[3(1)-(-4)(-2)]=7\\hat i-\\hat j-5\\hat k$",
+      "Note $\\vec b\\times\\vec a=-(\\vec a\\times\\vec b)=-7\\hat i+\\hat j+5\\hat k$."
+    ],
+    "answer": "$\\vec a\\cdot\\vec b=-25$; $\\vec a\\times\\vec b=7\\hat i-\\hat j-5\\hat k$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Example 6.4",
+    "tags": [
+      "Dot product",
+      "Cross product determinant"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-013",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Torque of a force about origin",
+    "level": "Medium",
+    "prompt": "Find the torque about the origin of a force $\\vec F=7\\hat i+3\\hat j-5\\hat k\\,\\mathrm{N}$ acting on a particle at $\\vec r=\\hat i-\\hat j+\\hat k\\,\\mathrm{m}$.",
+    "steps": [
+      "Torque about the origin is $\\vec\\tau=\\vec r\\times\\vec F$.",
+      "$\\vec\\tau=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\1&-1&1\\\\7&3&-5\\end{vmatrix}$",
+      "$\\vec\\tau=\\hat i[(-1)(-5)-1(3)]-\\hat j[1(-5)-1(7)]+\\hat k[1(3)-(-1)(7)]=2\\hat i+12\\hat j+10\\hat k\\ \\mathrm{N\\,m}$"
+    ],
+    "answer": "$\\vec\\tau=(2\\hat i+12\\hat j+10\\hat k)\\,\\mathrm{N\\,m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Example 6.5",
+    "tags": [
+      "Torque cross product",
+      "Determinant"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-014",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Angular momentum of particle with constant velocity",
+    "level": "Medium",
+    "prompt": "Show that the angular momentum about any point of a single particle moving with constant velocity remains constant throughout the motion.",
+    "steps": [
+      "Let the particle have velocity $\\vec v$ and position $\\vec r$ from an arbitrary point $O$. || Angular momentum $\\vec l=\\vec r\\times m\\vec v$, magnitude $mvr\\sin\\theta$.",
+      "$r\\sin\\theta$ is the perpendicular distance from $O$ to the line of motion, which stays constant as the particle moves along the straight line.",
+      "The direction of $\\vec l$ is perpendicular to the plane of $\\vec r$ and $\\vec v$ and also does not change.",
+      "Hence $\\vec l$ is constant in magnitude and direction. || There is no external torque on the particle (no force, since velocity is constant)."
+    ],
+    "answer": "$\\vec l$ remains constant; external torque is zero",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Example 6.6",
+    "tags": [
+      "Angular momentum conservation",
+      "Perpendicular distance"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-015",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Moment of a couple is independent of origin",
+    "level": "Hard",
+    "prompt": "Show that the moment of a couple does not depend on the point about which moments are taken.",
+    "steps": [
+      "Let forces $\\vec F$ and $-\\vec F$ act at points $B$ and $A$ with position vectors $\\vec r_2$ and $\\vec r_1$ from origin $O$.",
+      "Moment about $O$ is $\\vec r_1\\times(-\\vec F)+\\vec r_2\\times\\vec F=(\\vec r_2-\\vec r_1)\\times\\vec F$.",
+      "But $\\vec r_2-\\vec r_1=\\overrightarrow{AB}$, a vector joining the two points, independent of $O$.",
+      "Hence moment of the couple $=\\overrightarrow{AB}\\times\\vec F$, the same about every point. || This is why a couple produces pure rotation."
+    ],
+    "answer": "Moment $=\\overrightarrow{AB}\\times\\vec F$, independent of origin",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Example 6.7",
+    "tags": [
+      "Couple moment",
+      "Origin independence"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-016",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Reactions at knife-edges",
+    "level": "Hard",
+    "prompt": "A metal bar $70\\,\\mathrm{cm}$ long and $4.00\\,\\mathrm{kg}$ in mass is supported on two knife-edges placed $10\\,\\mathrm{cm}$ from each end. A $6.00\\,\\mathrm{kg}$ load is suspended at $30\\,\\mathrm{cm}$ from one end. Find the reactions at the knife-edges. Take $g=9.8\\,\\mathrm{m\\,s^{-2}}$.",
+    "steps": [
+      "The bar's weight acts at its centre $G$, $35\\,\\mathrm{cm}$ from each end; knife-edges $K_1,K_2$ are each $25\\,\\mathrm{cm}$ from $G$; the load $P$ is $5\\,\\mathrm{cm}$ from $G$ on the $K_1$ side.",
+      "Translational equilibrium: $R_1+R_2=4.00g+6.00g=10.00g=98.0\\,\\mathrm{N}$.",
+      "Rotational equilibrium about $G$: $-R_1(0.25)+6.00g(0.05)+R_2(0.25)=0$, so $R_1-R_2=1.2g=11.76\\,\\mathrm{N}$.",
+      "Solving, $R_1=54.88\\,\\mathrm{N}\\approx55\\,\\mathrm{N}$ (nearer the load) and $R_2=43.12\\,\\mathrm{N}\\approx43\\,\\mathrm{N}$."
+    ],
+    "answer": "$R_1\\approx55\\,\\mathrm{N}$, $R_2\\approx43\\,\\mathrm{N}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Example 6.8",
+    "tags": [
+      "Equilibrium",
+      "Principle of moments"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-017",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Ladder against frictionless wall",
+    "level": "Hard",
+    "prompt": "A $3\\,\\mathrm{m}$ long ladder weighing $20\\,\\mathrm{kg}$ leans on a frictionless wall, its feet resting on the floor $1\\,\\mathrm{m}$ from the wall. Find the reaction forces of the wall and the floor. Take $g=9.8\\,\\mathrm{m\\,s^{-2}}$.",
+    "steps": [
+      "Height of the top contact is $\\sqrt{3^2-1^2}=2\\sqrt2\\,\\mathrm{m}$. || Wall reaction $F_1$ is horizontal (frictionless wall); floor reaction has normal $N$ and friction $F$ towards the wall.",
+      "Vertical equilibrium: $N-W=0$, so $N=20g=196\\,\\mathrm{N}$. || Horizontal equilibrium: $F-F_1=0$.",
+      "Moments about the foot: $F_1(2\\sqrt2)-W(\\tfrac12)=0$, since the weight acts at the midpoint, $0.5\\,\\mathrm{m}$ horizontally from the foot. || So $F_1=\\dfrac{196}{4\\sqrt2}\\approx34.6\\,\\mathrm{N}$ and $F=34.6\\,\\mathrm{N}$.",
+      "Floor reaction magnitude $F_2=\\sqrt{N^2+F^2}\\approx199\\,\\mathrm{N}$, at $\\tan^{-1}(N/F)\\approx80^{\\circ}$ to the horizontal."
+    ],
+    "answer": "Wall reaction $\\approx34.6\\,\\mathrm{N}$ horizontal; floor reaction $\\approx199\\,\\mathrm{N}$ at about $80^{\\circ}$ to horizontal",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Example 6.9",
+    "tags": [
+      "Rigid body equilibrium",
+      "Ladder",
+      "Friction direction"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-018",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Motor wheel angular acceleration",
+    "level": "Medium",
+    "prompt": "The angular speed of a motor wheel is increased from $1200\\,\\mathrm{rpm}$ to $3120\\,\\mathrm{rpm}$ in $16\\,\\mathrm{s}$. (i) What is its angular acceleration, assuming it uniform? (ii) How many revolutions does it make during this time?",
+    "steps": [
+      "Convert to rad/s: $\\omega_0=\\dfrac{2\\pi\\times1200}{60}=40\\pi\\,\\mathrm{rad\\,s^{-1}}$, $\\omega=\\dfrac{2\\pi\\times3120}{60}=104\\pi\\,\\mathrm{rad\\,s^{-1}}$.",
+      "(i) $\\alpha=\\dfrac{\\omega-\\omega_0}{t}=\\dfrac{64\\pi}{16}=4\\pi\\,\\mathrm{rad\\,s^{-2}}\\approx12.6\\,\\mathrm{rad\\,s^{-2}}$.",
+      "(ii) $\\theta=\\omega_0t+\\tfrac12\\alpha t^2=40\\pi(16)+\\tfrac12(4\\pi)(16)^2=1152\\pi\\,\\mathrm{rad}$.",
+      "Revolutions $=\\dfrac{1152\\pi}{2\\pi}=576$."
+    ],
+    "answer": "(i) $4\\pi\\,\\mathrm{rad\\,s^{-2}}$ (ii) $576$ revolutions",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Example 6.11",
+    "tags": [
+      "Rotational kinematics",
+      "rpm conversion"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-019",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Flywheel cord pull",
+    "level": "Hard",
+    "prompt": "A cord of negligible mass is wound round the rim of a flywheel of mass $20\\,\\mathrm{kg}$ and radius $20\\,\\mathrm{cm}$ mounted on a horizontal axle with frictionless bearings. A steady pull of $25\\,\\mathrm{N}$ is applied on the cord. (a) Compute the angular acceleration. (b) Find the work done when $2\\,\\mathrm{m}$ of cord is unwound. (c) Find the kinetic energy then, starting from rest. (d) Compare (b) and (c).",
+    "steps": [
+      "(a) Torque $\\tau=FR=25\\times0.20=5.0\\,\\mathrm{N\\,m}$. || Flywheel (disc) $I=\\tfrac12MR^2=\\tfrac12(20)(0.20)^2=0.40\\,\\mathrm{kg\\,m^2}$.",
+      "$\\alpha=\\tau/I=5.0/0.40=12.5\\,\\mathrm{rad\\,s^{-2}}$.",
+      "(b) Work $=F\\times$ distance $=25\\times2=50\\,\\mathrm{J}$. || (c) Angular displacement $\\theta=2/0.20=10\\,\\mathrm{rad}$; $\\omega^2=2\\alpha\\theta=250$, so $K=\\tfrac12I\\omega^2=\\tfrac12(0.40)(250)=50\\,\\mathrm{J}$.",
+      "(d) They are equal: no energy is lost to friction."
+    ],
+    "answer": "(a) $12.5\\,\\mathrm{rad\\,s^{-2}}$ (b) $50\\,\\mathrm{J}$ (c) $50\\,\\mathrm{J}$ (d) equal",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Example 6.12",
+    "tags": [
+      "Torque and angular acceleration",
+      "Work-energy in rotation"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-020",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Child running on trolley",
+    "level": "Medium",
+    "prompt": "A child sits stationary at one end of a long trolley moving uniformly with speed $V$ on a smooth horizontal floor. If the child gets up and runs about on the trolley in any manner, what is the speed of the centre of mass of the (trolley + child) system?",
+    "steps": [
+      "Forces between child and trolley are internal to the system.",
+      "The floor is smooth, so there is no external horizontal force; $M\\vec A=\\vec F_{\\mathrm{ext}}=0$ horizontally.",
+      "Hence the velocity of the centre of mass does not change, whatever the child does. || The trolley's own speed changes, but the centre-of-mass speed stays $V$."
+    ],
+    "answer": "Speed of centre of mass remains $V$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.3",
+    "tags": [
+      "Centre of mass motion",
+      "Internal forces"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-021",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Area of triangle from cross product",
+    "level": "Medium",
+    "prompt": "Show that the area of the triangle contained between vectors $\\vec a$ and $\\vec b$ is one half of the magnitude of $\\vec a\\times\\vec b$.",
+    "steps": [
+      "Draw $\\vec a$ and $\\vec b$ from a common point with angle $\\theta$ between them. || Take $a$ as base; height is $b\\sin\\theta$.",
+      "Area $=\\tfrac12\\times\\text{base}\\times\\text{height}=\\tfrac12 a(b\\sin\\theta)=\\tfrac12ab\\sin\\theta$.",
+      "Since $|\\vec a\\times\\vec b|=ab\\sin\\theta$, area $=\\tfrac12|\\vec a\\times\\vec b|$."
+    ],
+    "answer": "Area $=\\tfrac12|\\vec a\\times\\vec b|$, proved",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.4",
+    "tags": [
+      "Vector product",
+      "Area of triangle"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-022",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Scalar triple product and volume",
+    "level": "Medium",
+    "prompt": "Show that $\\vec a\\cdot(\\vec b\\times\\vec c)$ is equal in magnitude to the volume of the parallelepiped formed on the three vectors $\\vec a,\\vec b,\\vec c$.",
+    "steps": [
+      "$|\\vec b\\times\\vec c|$ equals the area of the parallelogram base formed by $\\vec b$ and $\\vec c$, and $\\vec b\\times\\vec c$ is perpendicular to that base.",
+      "$\\vec a\\cdot(\\vec b\\times\\vec c)=|\\vec a|\\,|\\vec b\\times\\vec c|\\cos\\phi$, where $\\phi$ is the angle between $\\vec a$ and the normal to the base.",
+      "$|\\vec a|\\cos\\phi$ is the height of the parallelepiped above the base.",
+      "Hence $|\\vec a\\cdot(\\vec b\\times\\vec c)|=\\text{base area}\\times\\text{height}=\\text{volume}$."
+    ],
+    "answer": "$|\\vec a\\cdot(\\vec b\\times\\vec c)|$ equals the volume, proved",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.5",
+    "tags": [
+      "Scalar triple product",
+      "Volume"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-023",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Components of angular momentum",
+    "level": "Medium",
+    "prompt": "Find the components along the $x,y,z$ axes of the angular momentum $\\vec l$ of a particle whose position vector is $\\vec r$ with components $x,y,z$ and momentum is $\\vec p$ with components $p_x,p_y,p_z$. Show that if the particle moves only in the $x$-$y$ plane, the angular momentum has only a $z$-component.",
+    "steps": [
+      "$\\vec l=\\vec r\\times\\vec p=\\begin{vmatrix}\\hat i&\\hat j&\\hat k\\\\x&y&z\\\\p_x&p_y&p_z\\end{vmatrix}$",
+      "$l_x=yp_z-zp_y$, $l_y=zp_x-xp_z$, $l_z=xp_y-yp_x$.",
+      "For motion in the $x$-$y$ plane, $z=0$ and $p_z=0$. || Then $l_x=0$, $l_y=0$ and only $l_z=xp_y-yp_x$ remains."
+    ],
+    "answer": "$l_x=yp_z-zp_y$, $l_y=zp_x-xp_z$, $l_z=xp_y-yp_x$; in $x$-$y$ plane only $l_z$ survives",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.6",
+    "tags": [
+      "Angular momentum components",
+      "Cross product"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-024",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Angular momentum of two opposite particles",
+    "level": "Hard",
+    "prompt": "Two particles, each of mass $m$ and speed $v$, travel in opposite directions along parallel lines separated by a distance $d$. Show that the angular momentum vector of the two-particle system is the same whatever be the point about which it is taken.",
+    "steps": [
+      "Take any point $O$; let the perpendicular distances of the two lines from $O$ be $r_1$ and $r_2$. || Angular momentum magnitude for a particle is $mv\\times$ perpendicular distance.",
+      "If $O$ lies outside the strip between the lines, $r_1-r_2=d$ and the two angular momenta are in opposite senses in the subtraction: $L=mvr_1-mvr_2=mv(r_1-r_2)=mvd$.",
+      "If $O$ lies between the lines, $r_1+r_2=d$ and both angular momenta have the same sense: $L=mvr_1+mvr_2=mv(r_1+r_2)=mvd$.",
+      "In both cases $L=mvd$ in the same direction, independent of $O$."
+    ],
+    "answer": "$L=mvd$ about every point, proved",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.7",
+    "tags": [
+      "Angular momentum",
+      "Reference point independence"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-025",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Non-uniform bar suspended by strings",
+    "level": "Hard",
+    "prompt": "A non-uniform bar of weight $W$ and length $2\\,\\mathrm{m}$ is suspended at rest by two strings of negligible weight at its ends, making angles $36.9^{\\circ}$ (left) and $53.1^{\\circ}$ (right) with the vertical. Calculate the distance $d$ of the centre of gravity of the bar from its left end.",
+    "steps": [
+      "Let tensions be $T_1$ (left) and $T_2$ (right). || Horizontal balance: $T_1\\sin36.9^{\\circ}=T_2\\sin53.1^{\\circ}$, i.e. $0.6T_1=0.8T_2$, so $T_1=\\tfrac43T_2$.",
+      "Vertical balance: $T_1\\cos36.9^{\\circ}+T_2\\cos53.1^{\\circ}=W$, i.e. $0.8T_1+0.6T_2=W$. || Substituting $T_1$ gives $T_2=0.6W$ (and $T_1=0.8W$).",
+      "Torques about the left end (only vertical components have moment about it for the horizontal bar): $T_2\\cos53.1^{\\circ}\\times2=Wd$.",
+      "$d=\\dfrac{0.6W\\times0.6\\times2}{W}=0.72\\,\\mathrm{m}$."
+    ],
+    "answer": "$d=0.72\\,\\mathrm{m}$ from the left end",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.8",
+    "tags": [
+      "Equilibrium",
+      "Centre of gravity",
+      "Torque balance"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-026",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Car axle reactions",
+    "level": "Medium",
+    "prompt": "A car of mass $1800\\,\\mathrm{kg}$ has distance between front and back axles $1.8\\,\\mathrm{m}$ and centre of gravity $1.05\\,\\mathrm{m}$ behind the front axle. Determine the force exerted by the level ground on each front wheel and each back wheel. Take $g=9.8\\,\\mathrm{m\\,s^{-2}}$.",
+    "steps": [
+      "Weight $W=1800\\times9.8=17640\\,\\mathrm{N}$. || Let total reactions at front and back axles be $R_f$ and $R_b$.",
+      "Moments about the front axle: $R_b\\times1.8=W\\times1.05$, so $R_b=10290\\,\\mathrm{N}$.",
+      "$R_f=W-R_b=17640-10290=7350\\,\\mathrm{N}$.",
+      "Each front wheel carries $7350/2=3675\\,\\mathrm{N}$; each back wheel $10290/2=5145\\,\\mathrm{N}$. || Back wheels carry more as the centre of gravity is closer to them."
+    ],
+    "answer": "Each front wheel $3675\\,\\mathrm{N}$; each back wheel $5145\\,\\mathrm{N}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.9",
+    "tags": [
+      "Principle of moments",
+      "Centre of gravity"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-027",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Equal torques on hollow cylinder and solid sphere",
+    "level": "Medium",
+    "prompt": "Torques of equal magnitude are applied to a hollow cylinder and a solid sphere, both of the same mass and radius, free to rotate about their symmetry/central axes. Which acquires greater angular speed after a given time?",
+    "steps": [
+      "Angular acceleration $\\alpha=\\tau/I$ for the same torque $\\tau$.",
+      "$I_{\\mathrm{hollow\\ cylinder}}=MR^2$ whereas $I_{\\mathrm{solid\\ sphere}}=\\tfrac25MR^2$. || The sphere's mass is on average closer to the axis, so its $I$ is smaller.",
+      "Hence the sphere has larger $\\alpha$ and, starting from rest, larger $\\omega=\\alpha t$ after the same time (by factor $5/2$)."
+    ],
+    "answer": "The solid sphere acquires greater angular speed",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.10; NCERT Exemplar Very Short Q.15 (same idea)",
+    "tags": [
+      "Moment of inertia comparison",
+      "Angular acceleration"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-028",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Child on turntable",
+    "level": "Hard",
+    "prompt": "(a) A child stands at the centre of a turntable with arms outstretched, rotating at $40\\,\\mathrm{rev/min}$. How much is the angular speed if he folds his arms and reduces his moment of inertia to $2/5$ of the initial value? Assume no friction. (b) Show the new kinetic energy is more than the initial and account for the increase.",
+    "steps": [
+      "(a) No external torque, so angular momentum is conserved: $I_1\\omega_1=I_2\\omega_2$ with $I_2=\\tfrac25I_1$.",
+      "$\\omega_2=\\dfrac{I_1}{I_2}\\omega_1=\\dfrac52\\times40=100\\,\\mathrm{rev/min}$.",
+      "(b) $\\dfrac{K_2}{K_1}=\\dfrac{\\tfrac12I_2\\omega_2^2}{\\tfrac12I_1\\omega_1^2}=\\dfrac25\\left(\\dfrac52\\right)^2=\\dfrac52>1$.",
+      "The extra kinetic energy comes from work done by the child's muscles in pulling the arms inward against the outward tendency."
+    ],
+    "answer": "(a) $100\\,\\mathrm{rev/min}$ (b) kinetic energy becomes $2.5$ times, from muscular work",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.12",
+    "tags": [
+      "Conservation of angular momentum",
+      "Kinetic energy increase"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-029",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Rope wound on hollow cylinder",
+    "level": "Medium",
+    "prompt": "A rope of negligible mass is wound round a hollow cylinder of mass $3\\,\\mathrm{kg}$ and radius $40\\,\\mathrm{cm}$. What is the angular acceleration if the rope is pulled with a force of $30\\,\\mathrm{N}$? What is the linear acceleration of the rope? Assume no slipping.",
+    "steps": [
+      "$I=MR^2=3(0.40)^2=0.48\\,\\mathrm{kg\\,m^2}$. || Torque $\\tau=FR=30\\times0.40=12\\,\\mathrm{N\\,m}$.",
+      "$\\alpha=\\tau/I=12/0.48=25\\,\\mathrm{rad\\,s^{-2}}$.",
+      "Linear (tangential) acceleration of rope $a=\\alpha R=25\\times0.40=10\\,\\mathrm{m\\,s^{-2}}$."
+    ],
+    "answer": "$\\alpha=25\\,\\mathrm{rad\\,s^{-2}}$; $a=10\\,\\mathrm{m\\,s^{-2}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.13",
+    "tags": [
+      "Torque and angular acceleration",
+      "Tangential acceleration"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-030",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Disc with circular hole",
+    "level": "Hard",
+    "prompt": "From a uniform disc of radius $R$, a circular hole of radius $R/2$ is cut out. The centre of the hole is at $R/2$ from the centre of the original disc. Locate the centre of gravity of the resulting flat body.",
+    "steps": [
+      "Use the removed-mass method: full disc mass $M$ at origin $O$; hole is like negative mass. || Area ratio gives hole mass $M/4$, centred at $x=R/2$; remaining mass is $3M/4$ at $\\bar x$.",
+      "Centre of mass of full disc is the weighted mean: $M(0)=\\dfrac M4\\cdot\\dfrac R2+\\dfrac{3M}4\\bar x$.",
+      "$0=\\dfrac{MR}{8}+\\dfrac{3M}{4}\\bar x\\Rightarrow\\bar x=-\\dfrac R6$.",
+      "The centre of gravity is $R/6$ from the original centre, on the side opposite the hole, on the line joining the centres."
+    ],
+    "answer": "$R/6$ from the disc centre, opposite the hole",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.15",
+    "tags": [
+      "Removed mass method",
+      "Centre of gravity"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-031",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Metre stick with coins",
+    "level": "Medium",
+    "prompt": "A metre stick is balanced on a knife edge at its centre. When two coins, each of mass $5\\,\\mathrm{g}$, are put one on top of the other at the $12.0\\,\\mathrm{cm}$ mark, the stick is balanced at $45.0\\,\\mathrm{cm}$. What is the mass of the metre stick?",
+    "steps": [
+      "Let stick mass be $m$; its weight acts at $50.0\\,\\mathrm{cm}$. || Coins total $10\\,\\mathrm{g}$ at $12.0\\,\\mathrm{cm}$; balance point is $45.0\\,\\mathrm{cm}$.",
+      "Moments about the balance point: $10\\,\\mathrm{g}\\times(45.0-12.0)\\,\\mathrm{cm}=m\\times(50.0-45.0)\\,\\mathrm{cm}$.",
+      "$m=\\dfrac{10\\times33.0}{5.0}=66\\,\\mathrm{g}$."
+    ],
+    "answer": "Mass of metre stick $=66\\,\\mathrm{g}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.16",
+    "tags": [
+      "Principle of moments",
+      "Balance point"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-032",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Oxygen molecule angular velocity",
+    "level": "Hard",
+    "prompt": "The oxygen molecule has mass $5.30\\times10^{-26}\\,\\mathrm{kg}$ and moment of inertia $1.94\\times10^{-46}\\,\\mathrm{kg\\,m^2}$ about an axis through its centre perpendicular to the line joining the atoms. Mean speed is $500\\,\\mathrm{m/s}$ and rotational kinetic energy is two-thirds of translational kinetic energy. Find the average angular velocity.",
+    "steps": [
+      "$\\tfrac12I\\omega^2=\\tfrac23\\left(\\tfrac12mv^2\\right)$, so $\\omega=\\sqrt{\\dfrac{2mv^2}{3I}}$.",
+      "$\\omega=\\sqrt{\\dfrac{2(5.30\\times10^{-26})(500)^2}{3(1.94\\times10^{-46})}}\\,\\mathrm{rad\\,s^{-1}}$",
+      "$\\omega\\approx\\sqrt{4.55\\times10^{25}}\\approx6.75\\times10^{12}\\,\\mathrm{rad\\,s^{-1}}$."
+    ],
+    "answer": "$\\omega\\approx6.75\\times10^{12}\\,\\mathrm{rad\\,s^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "NCERT Exercise 6.17",
+    "tags": [
+      "Rotational vs translational kinetic energy"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-033",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Change in angular momentum on elastic bounce",
+    "level": "Medium",
+    "prompt": "A particle of mass $m$ moves in the $y$-$z$ plane with uniform velocity $v$ parallel to the $+y$-axis, its trajectory intersecting the $z$-axis at $z=a$. Find the change in its angular momentum about the origin as it bounces elastically from a wall at $y=$ constant. Options: (a) $mva\\hat e_x$ (b) $2mva\\hat e_x$ (c) $ymv\\hat e_x$ (d) $2ymv\\hat e_x$.",
+    "steps": [
+      "Initially $\\vec v_i=v\\hat e_y$; after elastic bounce $\\vec v_f=-v\\hat e_y$. || At the wall $\\vec r=y\\hat e_y+a\\hat e_z$.",
+      "$\\Delta\\vec L=\\vec r\\times m(\\vec v_f-\\vec v_i)=(y\\hat e_y+a\\hat e_z)\\times(-2mv\\hat e_y)$.",
+      "$\\hat e_y\\times\\hat e_y=0$ and $\\hat e_z\\times\\hat e_y=-\\hat e_x$, so $\\Delta\\vec L=2mva\\hat e_x$. || Only the offset $a$ matters."
+    ],
+    "answer": "(b) $\\Delta\\vec L=2mva\\hat e_x$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar MCQ I Q.3",
+    "tags": [
+      "Angular momentum change",
+      "Cross product"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-034",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Piece moved to centre of plate",
+    "level": "Medium",
+    "prompt": "A uniform square plate has a small piece $Q$ removed from the first quadrant and glued to the centre, leaving a hole. (i) What happens to the moment of inertia about the $z$-axis through the centre perpendicular to the plate? (ii) In which quadrant is the centre of mass now?",
+    "steps": [
+      "(i) $I=\\sum mr^2$ about the $z$-axis. || Piece $Q$ moves from a finite distance from the axis to the axis itself, so its contribution falls to nearly zero.",
+      "Total mass is unchanged but mass is closer to the axis, so $I$ decreases.",
+      "(ii) Removing mass from the first quadrant shifts the centre of mass opposite to $Q$'s original position, i.e. into the third quadrant (by a small amount)."
+    ],
+    "answer": "(i) Moment of inertia decreases (ii) centre of mass in third quadrant",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar MCQ I Q.5-Q.6",
+    "tags": [
+      "Moment of inertia",
+      "Centre of mass shift"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-035",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Centre of mass of non-uniform rod",
+    "level": "Hard",
+    "prompt": "The density of a non-uniform rod of length $1\\,\\mathrm{m}$ is $\\rho(x)=a(1+bx^2)$, $0\\le x\\le1$, where $a,b$ are constants. Find the centre of mass.",
+    "steps": [
+      "$x_{\\mathrm{cm}}=\\dfrac{\\int_0^1x\\rho\\,dx}{\\int_0^1\\rho\\,dx}=\\dfrac{\\int_0^1(x+bx^3)\\,dx}{\\int_0^1(1+bx^2)\\,dx}$ (the constant $a$ and cross-section cancel).",
+      "Numerator $=\\tfrac12+\\tfrac b4=\\dfrac{2+b}{4}$; denominator $=1+\\tfrac b3=\\dfrac{3+b}{3}$.",
+      "$x_{\\mathrm{cm}}=\\dfrac{3(2+b)}{4(3+b)}\\,\\mathrm{m}$. || Check: $b=0$ (uniform rod) gives $x_{\\mathrm{cm}}=1/2\\,\\mathrm{m}$, correct."
+    ],
+    "answer": "$x_{\\mathrm{cm}}=\\dfrac{3(2+b)}{4(3+b)}\\,\\mathrm{m}$ from the $x=0$ end",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar MCQ I Q.7",
+    "tags": [
+      "Centre of mass integral",
+      "Non-uniform density"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-036",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Person jumps off merry-go-round",
+    "level": "Hard",
+    "prompt": "A merry-go-round is a ring-like platform of radius $R$ and mass $M$ revolving with angular speed $\\omega$. A person of mass $M$ standing on it jumps off radially away from the centre (as seen from the round). What is the angular speed of the round afterwards?",
+    "steps": [
+      "The person jumps radially, so the force exerted on the round during the jump is radial. || A radial force has no moment about the axis.",
+      "Hence the round's angular momentum $I\\omega=MR^2\\omega$ and its moment of inertia are unchanged by the jump.",
+      "So its angular speed remains $\\omega$. || The person carries away his own angular momentum; do not simply remove his mass from a combined $I$ and double $\\omega$."
+    ],
+    "answer": "Angular speed remains $\\omega$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar MCQ I Q.8",
+    "tags": [
+      "Conservation of angular momentum",
+      "Radial impulse"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-037",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Angular momentum vs angular velocity",
+    "level": "Medium",
+    "prompt": "Choose the correct alternatives: (a) For general rotational motion, $\\vec L$ and $\\vec\\omega$ need not be parallel. (b) For rotation about a fixed axis, $\\vec L$ and $\\vec\\omega$ are always parallel. (c) For general translational motion, $\\vec p$ and $\\vec v$ are always parallel. (d) For general translational motion, $\\vec a$ and $\\vec v$ are always parallel.",
+    "steps": [
+      "(a) True: only for a symmetric body about a symmetry/principal axis is $\\vec L$ parallel to $\\vec\\omega$; in general $\\vec L$ has a component perpendicular to the axis.",
+      "(b) False for the same reason: the component of $\\vec L$ along a fixed axis is $I\\omega$, but a perpendicular component may exist for an unsymmetric body.",
+      "(c) True: $\\vec p=m\\vec v$. || (d) False: e.g. in projectile or circular motion $\\vec a$ is not parallel to $\\vec v$."
+    ],
+    "answer": "(a) and (c) only",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar MCQ II Q.9",
+    "tags": [
+      "Angular momentum direction",
+      "Momentum vs velocity"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-038",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Angular momentum of two particles about a point",
+    "level": "Hard",
+    "prompt": "Two identical particles of mass $m$ move in opposite directions with speed $v$ along parallel lines. Point $A$ is in their plane, at perpendicular distance $d_1$ from particle 1 (moving right, below $A$) and $d_2>d_1$ from particle 2 (moving left, farther below $A$); slant distances are $r_1,r_2$. Which are correct: (a) $l_1=mvd_1$ out of page (b) $l_2=mvr_2$ (c) total $l=mv(r_1+r_2)$ (d) total $l=mv(d_2-d_1)$ into page?",
+    "steps": [
+      "For straight-line motion $|\\vec l|=mv\\times$ perpendicular distance from $A$, not slant distance. || So $l_1=mvd_1$ and $l_2=mvd_2$; (a) true, (b) and (c) false.",
+      "Particle 1 moving right below $A$ gives angular momentum out of the page; particle 2 moving left farther below gives angular momentum into the page.",
+      "Net magnitude $=mv d_2-mv d_1=mv(d_2-d_1)$, into the page since $d_2>d_1$. || So (d) is true."
+    ],
+    "answer": "(a) and (d) only",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar MCQ II Q.10",
+    "tags": [
+      "Angular momentum of particle",
+      "Perpendicular distance"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-039",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Zero net external torque",
+    "level": "Medium",
+    "prompt": "The net external torque on a system of particles about an axis is zero. Which are compatible: (a) forces acting radially from a point on the axis (b) forces acting on the axis (c) forces acting parallel to the axis (d) torques of some forces equal and opposite to torques of others?",
+    "steps": [
+      "Torque about an axis comes only from the force component perpendicular to the axis whose line of action does not meet the axis, $\\tau=rF\\sin\\theta$ in the relevant plane.",
+      "(a) Radial forces pass through the axis: zero moment. (b) Forces on the axis have zero moment arm. (c) Forces parallel to the axis give no torque about that axis.",
+      "(d) Equal and opposite torques sum to zero. || Zero net torque does not mean no forces act."
+    ],
+    "answer": "All of (a), (b), (c) and (d) are compatible",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar MCQ II Q.11",
+    "tags": [
+      "Zero torque conditions"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-040",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Torque about two parallel axes",
+    "level": "Hard",
+    "prompt": "A lamina lies in the $x$-$y$ plane. Axes $z$ and $z'$ are perpendicular to it; point $P$ lies between them, closer to $z'$, and a force $\\vec F$ along $+y$ acts at $P$ in the plane. Which are true: (a) torque about $z$ is along $-\\hat k$ (b) torque about $z'$ is along $-\\hat k$ (c) torque magnitude about $z$ is greater than about $z'$ (d) total torque is sum of the two?",
+    "steps": [
+      "Torque is $\\vec r\\times\\vec F$ with $\\vec r$ measured from the chosen axis. || From $z$, $P$ is displaced along $+x$, so $\\hat i\\times\\hat j=+\\hat k$: torque about $z$ is along $+\\hat k$, (a) false.",
+      "From $z'$, $P$ is displaced along $-x$, so $(-\\hat i)\\times\\hat j=-\\hat k$: (b) true. || The sense reverses because $P$ is on opposite sides of the two axes.",
+      "Magnitude is $F\\times$ perpendicular distance from axis to line of action; $P$ is closer to $z'$, so torque about $z$ is larger: (c) true. || Torques about different axes cannot be added as a total about one axis: (d) false."
+    ],
+    "answer": "(b) and (c) only",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar MCQ II Q.12",
+    "tags": [
+      "Torque depends on axis",
+      "Right-hand rule"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-041",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Moment of inertia of a cube",
+    "level": "Hard",
+    "prompt": "For a cube of edge $a$ and mass $m$ with centre $O$, $z$ through $O$ perpendicular to a face, $z'$ along an edge parallel to $z$, and $z''$ along a face diagonal. Which are true: (a) $I_z=I_x+I_y$ (b) $I_{z'}=I_z+ma^2/2$ (c) $I_{z''}=I_z+ma^2/2$ (d) $I_x=I_y$?",
+    "steps": [
+      "(a) False: perpendicular axes theorem $I_z=I_x+I_y$ holds only for a plane lamina, not a solid cube.",
+      "(b) True: $z'$ is parallel to $z$ at distance half the face diagonal, $a/\\sqrt2$. || By parallel axes theorem $I_{z'}=I_z+m(a/\\sqrt2)^2=I_z+ma^2/2$.",
+      "(c) False: $z''$ is not parallel to $z$, so parallel axes theorem does not apply. || (d) True by symmetry of the cube."
+    ],
+    "answer": "(b) and (d) only",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar MCQ II Q.13",
+    "tags": [
+      "Parallel axes theorem",
+      "Perpendicular axes theorem conditions"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-042",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Centre of gravity vs centre of mass",
+    "level": "Medium",
+    "prompt": "The centre of gravity coincides with the centre of mass for a 'small' object but may not for an 'extended' object. What do 'small' and 'extended' mean here? For which do they coincide: a building, a pond, a lake, a mountain?",
+    "steps": [
+      "Centre of gravity depends on the gravitational field as well as mass distribution; centre of mass depends only on mass distribution.",
+      "They coincide when $\\vec g$ is effectively the same at every point of the body, i.e. its size is very small compared with Earth's radius: that is 'small'. || 'Extended' means $g$ varies appreciably over the body.",
+      "A building and a pond are small in this sense, so the points coincide. || A large lake and a mountain are extended; $g$ varies over them and the points may differ."
+    ],
+    "answer": "Coincide for building and pond; may differ for lake and mountain",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Very Short Q.14",
+    "tags": [
+      "Centre of gravity",
+      "Uniform gravity condition"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-043",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Cube with vertical force at edge",
+    "level": "Hard",
+    "prompt": "A uniform cube of mass $m$ and side $a$ on a frictionless horizontal surface has a vertical upward force $F$ applied at one top edge, the opposite bottom edge being $A$. Match: (a) $mg/4<F<mg/2$ (b) $F>mg/2$ (c) $F>mg$ (d) $F=mg/4$ with (i) cube moves up (ii) no motion (iii) begins to rotate/slip at $A$ (iv) normal reaction at $a/3$ from $A$, no motion.",
+    "steps": [
+      "Normal reaction $N=mg-F$ acts at distance $x$ from $A$. || Moments about $A$: $Nx+Fa=mg(a/2)$, so $x=\\dfrac{a(mg/2-F)}{mg-F}$.",
+      "$F=mg/4$ gives $x=a/3$: (d)-(iv). || For $mg/4<F<mg/2$, $0<x<a/3$, within the base, so no motion: (a)-(ii).",
+      "For $F>mg/2$, $x$ would be negative, impossible; the cube begins to rotate about $A$: (b)-(iii). || For $F>mg$, net upward force exceeds weight and the cube moves up: (c)-(i)."
+    ],
+    "answer": "(a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Very Short Q.17",
+    "tags": [
+      "Normal reaction shift",
+      "Tipping condition"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-044",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Sphere struck at height h",
+    "level": "Hard",
+    "prompt": "A uniform sphere of mass $m$ and radius $R$ on a rough horizontal surface is struck horizontally at height $h$ from the floor. Match $h=R/2$, $R$, $3R/2$, $7R/5$ with: spins anticlockwise losing energy; only translation losing energy; spins clockwise losing energy; rolls without slipping with no energy loss.",
+    "steps": [
+      "Impulse gives centre-of-mass speed $v$; angular momentum about centre just after strike is $mv(h-R)=I\\omega$ with $I=\\tfrac25mR^2$.",
+      "Pure rolling needs $\\omega=v/R$: $mv(h-R)=\\tfrac25mR^2(v/R)$, giving $h=7R/5$. || This height gives rolling without slipping and no frictional loss.",
+      "$h=R$: impulse through centre, no spin, only translation with slipping loss. || $h=3R/2>R$: clockwise spin exceeding rolling need, slipping loss. $h=R/2<R$: anticlockwise spin, slipping loss."
+    ],
+    "answer": "$R/2$: anticlockwise spin; $R$: translation only; $3R/2$: clockwise spin; $7R/5$: pure rolling",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Very Short Q.18",
+    "tags": [
+      "Impulse and angular momentum",
+      "Rolling without slipping condition"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-045",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Torque zero about one point only",
+    "level": "Hard",
+    "prompt": "The vector sum of a system of non-collinear forces on a rigid body is non-zero, but the sum of torques about a certain point is zero. Is it necessarily zero about any arbitrary point?",
+    "steps": [
+      "Let $\\sum\\vec F_i\\ne0$ and $\\sum\\vec r_i\\times\\vec F_i=0$ about $O$. || About $O'$ displaced by $\\vec a$ from $O$, positions become $\\vec r_i-\\vec a$.",
+      "Torque about $O'$ is $\\sum(\\vec r_i-\\vec a)\\times\\vec F_i=\\sum\\vec r_i\\times\\vec F_i-\\vec a\\times\\sum\\vec F_i=-\\vec a\\times\\sum\\vec F_i$.",
+      "Since $\\sum\\vec F_i\\ne0$, this is generally non-zero. || Only when net force is zero (e.g. a couple) is torque the same about every point."
+    ],
+    "answer": "No, torque need not vanish about an arbitrary point",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Short Q.19",
+    "tags": [
+      "Torque origin dependence",
+      "Net force condition"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-046",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Wheel and half-wheel equilibrium",
+    "level": "Hard",
+    "prompt": "A wheel in uniform rotation about an axis through its centre perpendicular to its plane is in mechanical equilibrium, yet its particles have centripetal acceleration. Reconcile this. How would you set a half-wheel into uniform rotation about an axis through its centre of mass perpendicular to its plane, and are external forces needed to sustain it?",
+    "steps": [
+      "Equilibrium concerns net external force and torque on the whole body. || Centripetal acceleration of each particle is produced by internal cohesive forces, which cancel in equal and opposite pairs.",
+      "So net external force and torque are zero and the wheel as a whole is in equilibrium, though individual particles accelerate.",
+      "For a half-wheel, apply a couple (two equal opposite forces) to give torque with zero net force, so the centre of mass stays at rest while it starts rotating about the axis through it.",
+      "Once rotating uniformly about that principal axis, $\\vec L\\parallel\\vec\\omega$ is constant and centre of mass is at rest, so no external force or torque is needed to sustain the motion (only to start it)."
+    ],
+    "answer": "Internal forces provide centripetal acceleration; half-wheel needs a couple to start, none to sustain",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Short Q.20",
+    "tags": [
+      "Mechanical equilibrium",
+      "Internal forces",
+      "Couple"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-047",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Weight of door and hinge torque",
+    "level": "Medium",
+    "prompt": "A door is hinged at one end and free to rotate about a vertical axis. Does its weight cause any torque about this axis? Give reason.",
+    "steps": [
+      "Weight acts vertically downward at the centre of mass, parallel to the vertical hinge axis.",
+      "Torque $\\vec\\tau=\\vec r\\times\\vec F$ is perpendicular to $\\vec F$, so it lies in a horizontal plane and has no component along the vertical axis.",
+      "Hence weight produces no torque about the hinge axis and cannot open or close the door. || It does produce torque about a horizontal line through the hinges, balanced by hinge reactions."
+    ],
+    "answer": "No torque about the vertical hinge axis",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Short Q.21",
+    "tags": [
+      "Torque about an axis",
+      "Force parallel to axis"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-048",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Masses at vertices of regular polygon",
+    "level": "Hard",
+    "prompt": "$(n-1)$ equal point masses each of mass $m$ are placed at the vertices of a regular $n$-polygon. The vacant vertex has position vector $\\vec a$ with respect to the centre. Find the position vector of the centre of mass.",
+    "steps": [
+      "If all $n$ vertices had mass $m$, centre of mass would be at the centre: $\\sum_{n}m\\vec r_i=0$.",
+      "Hence sum over the $(n-1)$ occupied vertices is $\\sum_{(n-1)}\\vec r_i=-\\vec a$.",
+      "$\\vec r_{\\mathrm{cm}}=\\dfrac{m\\sum_{(n-1)}\\vec r_i}{(n-1)m}=-\\dfrac{\\vec a}{n-1}$, opposite the vacant vertex."
+    ],
+    "answer": "$\\vec r_{\\mathrm{cm}}=-\\vec a/(n-1)$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Short Q.22",
+    "tags": [
+      "Removed mass method",
+      "Regular polygon"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-049",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Centre of mass of half-disc and quarter-disc",
+    "level": "Hard",
+    "prompt": "Find the centre of mass of a uniform (a) half-disc and (b) quarter-disc of radius $R$.",
+    "steps": [
+      "(a) By symmetry centre of mass is on the axis of symmetry. || Divide into semicircular rings radius $r$, thickness $dr$; a semicircular ring's centre of mass is $2r/\\pi$ from the centre along the axis.",
+      "With mass $M$, $dm=\\dfrac{2M}{R^2}r\\,dr$. || $y_{\\mathrm{cm}}=\\dfrac1M\\int_0^R\\dfrac{2r}{\\pi}\\cdot\\dfrac{2M}{R^2}r\\,dr=\\dfrac{4}{\\pi R^2}\\cdot\\dfrac{R^3}{3}=\\dfrac{4R}{3\\pi}\\approx0.424R$ from the centre along the symmetry axis.",
+      "(b) Applying the half-disc result in both directions, quarter-disc centre of mass is at $\\left(\\dfrac{4R}{3\\pi},\\dfrac{4R}{3\\pi}\\right)$ from the centre along the two straight edges."
+    ],
+    "answer": "(a) $4R/(3\\pi)$ from centre on symmetry axis (b) $(4R/(3\\pi),\\,4R/(3\\pi))$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Long Q.23",
+    "tags": [
+      "Centre of mass integral",
+      "Half-disc"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-050",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Two discs brought into contact",
+    "level": "Hard",
+    "prompt": "Two discs of moments of inertia $I_1,I_2$ about their central axes normal to the discs, rotating with angular speeds $\\omega_1,\\omega_2$, are brought into contact face to face with coincident axes. (a) Does conservation of angular momentum apply? (b) Find the common angular speed. (c) Calculate loss in kinetic energy. (d) Account for the loss.",
+    "steps": [
+      "(a) Yes: no net external torque about the axis; friction between discs is internal, and support/gravity forces give no torque about the axis.",
+      "(b) $I_1\\omega_1+I_2\\omega_2=(I_1+I_2)\\omega$, so $\\omega=\\dfrac{I_1\\omega_1+I_2\\omega_2}{I_1+I_2}$.",
+      "(c) $K_i=\\tfrac12I_1\\omega_1^2+\\tfrac12I_2\\omega_2^2$, $K_f=\\dfrac{(I_1\\omega_1+I_2\\omega_2)^2}{2(I_1+I_2)}$. || Loss $=K_i-K_f=\\dfrac{I_1I_2(\\omega_1-\\omega_2)^2}{2(I_1+I_2)}$.",
+      "(d) Loss is work done against friction while surfaces slip until speeds equalise; it appears as heat. || Rotational analogue of perfectly inelastic collision."
+    ],
+    "answer": "$\\omega=(I_1\\omega_1+I_2\\omega_2)/(I_1+I_2)$; loss $=I_1I_2(\\omega_1-\\omega_2)^2/[2(I_1+I_2)]$ as heat",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Long Q.24",
+    "tags": [
+      "Conservation of angular momentum",
+      "Energy loss in inelastic rotation"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-051",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Spinning disc placed on table",
+    "level": "Hard",
+    "prompt": "A disc of radius $R$ rotating with angular speed $\\omega_0$ about a horizontal axis is placed on a horizontal table, coefficient of kinetic friction $\\mu_k$. (a) Velocity of centre of mass before contact? (b) What happens to rim-point linear velocity on contact? (c) What happens to centre-of-mass speed? (d) Which force is responsible? (e) Condition for rolling to begin? (f) Time taken for rolling to begin?",
+    "steps": [
+      "(a) Zero: before contact it only spins. || (b) Contact point slips backwards, kinetic friction opposes slipping, so rim speed relative to table and $\\omega$ decrease. (c) Friction acts forward, so centre-of-mass speed increases from zero. (d) Kinetic friction.",
+      "(e) Rolling without slipping begins when contact point is instantaneously at rest: $v_{\\mathrm{cm}}=\\omega R$.",
+      "(f) $f=\\mu_kmg$, $a=\\mu_kg$, $v_{\\mathrm{cm}}=\\mu_kgt$. || Angular retardation $\\alpha=\\mu_kmgR/I$, $\\omega=\\omega_0-\\mu_kmgRt/I$.",
+      "Setting $v_{\\mathrm{cm}}=\\omega R$ gives $t=\\dfrac{R\\omega_0}{\\mu_kg\\left(1+mR^2/I\\right)}$. || For a uniform disc $I=\\tfrac12mR^2$, $t=\\dfrac{R\\omega_0}{3\\mu_kg}$."
+    ],
+    "answer": "Rolling begins at $v_{\\mathrm{cm}}=\\omega R$ after $t=R\\omega_0/[\\mu_kg(1+mR^2/I)]$ ($R\\omega_0/(3\\mu_kg)$ for uniform disc)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Long Q.25",
+    "tags": [
+      "Rolling with slipping",
+      "Kinetic friction torque"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-052",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Two hollow drums in contact",
+    "level": "Hard",
+    "prompt": "Two cylindrical hollow drums of radii $R$ and $2R$ and common height, axes fixed, parallel and horizontal, separated so they just touch, rotate with angular velocities $\\omega$ anticlockwise (smaller) and $\\omega$ clockwise (larger) respectively. They are brought into contact. (a) Show frictional forces just after contact. (b) Identify external forces and torques just after contact. (c) Ratio of final angular velocities when friction ceases?",
+    "steps": [
+      "(a) At contact, smaller drum surface moves up at $R\\omega$, larger surface moves up at $2R\\omega$; surfaces slip. || Friction on smaller drum acts up (dragged by faster surface), on larger drum down, equal and opposite $F$.",
+      "(b) Fixed-axis supports exert external forces equal and opposite to friction on each drum, net external force zero. || External torque about contact point is $FR+F(2R)=3FR$ anticlockwise, so total angular momentum about that point is not conserved.",
+      "(c) Friction ceases when contact surface speeds are equal: $R\\omega_1=2R\\omega_2$, where $\\omega_1,\\omega_2$ are final angular speeds of smaller and larger drums.",
+      "Hence $\\omega_1/\\omega_2=2$, smaller still anticlockwise and larger clockwise."
+    ],
+    "answer": "Final $\\omega_{\\mathrm{small}}/\\omega_{\\mathrm{large}}=2$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Long Q.26",
+    "tags": [
+      "Friction between rotating drums",
+      "No-slip condition"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-053",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Square vs rectangular plate moments of inertia",
+    "level": "Hard",
+    "prompt": "A uniform square plate $S$ of side $c$ and a uniform rectangular plate $R$ of sides $a$ (along $x$) and $b$ (along $y$), $a>c>b$, have identical areas and masses. Axes $x,y$ are in the plane through the centre and $z$ is perpendicular. Show (i) $I_{xR}/I_{xS}<1$ (ii) $I_{yR}/I_{yS}>1$ (iii) $I_{zR}/I_{zS}>1$.",
+    "steps": [
+      "Equal areas: $c^2=ab$. || For a plate, $I_x=M(\\text{side along }y)^2/12$ and $I_y=M(\\text{side along }x)^2/12$.",
+      "(i) $I_{xR}=Mb^2/12$, $I_{xS}=Mc^2/12$, ratio $b^2/c^2<1$ since $b<c$. || (ii) $I_{yR}=Ma^2/12$, ratio $a^2/c^2>1$ since $a>c$.",
+      "(iii) By perpendicular axes theorem $I_{zR}=M(a^2+b^2)/12$, $I_{zS}=M(2c^2)/12=2Mab/12$.",
+      "$I_{zR}-I_{zS}=\\dfrac{M}{12}(a-b)^2>0$, so $I_{zR}/I_{zS}>1$."
+    ],
+    "answer": "All three inequalities proved",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Long Q.27",
+    "tags": [
+      "Perpendicular axes theorem",
+      "Plate moment of inertia"
+    ]
+  },
+  {
+    "id": "phy-system-of-particles-and-rotational-motion-054",
+    "chapter": "System of Particles and Rotational Motion",
+    "topic": "Disc pulled on table, maximum force for rolling",
+    "level": "Hard",
+    "prompt": "A uniform disc of radius $R$ and mass $M$ rests on its rim on a table, coefficient of friction $\\mu$. It is pulled horizontally through its centre with force $F$. What is the maximum $F$ for which the disc rolls without slipping?",
+    "steps": [
+      "Let centre-of-mass acceleration be $a$ and friction $f$ act backward at contact (it must provide the torque to spin the disc). || Translation: $F-f=Ma$.",
+      "Rotation about centre: $F$ acts through centre, so $fR=I\\alpha=\\tfrac12MR^2(a/R)$ using $a=R\\alpha$ for rolling without slipping. || Hence $f=Ma/2$.",
+      "Then $F-f=2f$, so $f=F/3$. || No slipping requires $f\\le\\mu N=\\mu Mg$.",
+      "$F/3\\le\\mu Mg$, so $F_{\\max}=3\\mu Mg$."
+    ],
+    "answer": "$F_{\\max}=3\\mu Mg$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "NCERT Exemplar Long Q.28",
+    "tags": [
+      "Rolling without slipping",
+      "Limiting friction",
+      "Translation plus rotation"
+    ]
+  }
+]

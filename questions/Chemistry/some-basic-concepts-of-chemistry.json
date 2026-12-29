@@ -1,0 +1,1091 @@
+[
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-001",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Laws of chemical combination",
+    "level": "Medium",
+    "prompt": "Which statement shows the law of multiple proportions? (i) Carbon dioxide from any source has carbon and oxygen in the ratio $1:2$. (ii) Carbon forms $\\mathrm{CO}$ and $\\mathrm{CO_2}$, where the masses of oxygen combining with a fixed mass of carbon are in the ratio $1:2$. (iii) Magnesium taken for burning equals magnesium in the $\\mathrm{MgO}$ formed. (iv) $200\\ \\mathrm{mL}$ hydrogen combines with $100\\ \\mathrm{mL}$ oxygen to give $200\\ \\mathrm{mL}$ water vapour at constant temperature and pressure. Justify, naming the law in each other statement.",
+    "steps": [
+      "Multiple proportions needs two compounds of the same two elements",
+      "In $\\mathrm{CO}$ and $\\mathrm{CO_2}$, for fixed carbon the oxygen masses are $16:32=1:2$",
+      "(i) is definite proportions, (iii) is conservation of mass, (iv) is Gay-Lussac's law of gaseous volumes"
+    ],
+    "answer": "Statement (ii) shows the law of multiple proportions.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.9; also NCERT Exemplar Q.15",
+    "tags": [
+      "laws",
+      "multiple proportions",
+      "reasoning"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-002",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Laws of chemical combination",
+    "level": "Medium",
+    "prompt": "Which reaction, as written, is not correct according to the law of conservation of mass? (i) $2\\mathrm{Mg(s)}+\\mathrm{O_2(g)}\\rightarrow2\\mathrm{MgO(s)}$ (ii) $\\mathrm{C_3H_8(g)}+\\mathrm{O_2(g)}\\rightarrow\\mathrm{CO_2(g)}+\\mathrm{H_2O(g)}$ (iii) $\\mathrm{P_4(s)}+5\\mathrm{O_2(g)}\\rightarrow\\mathrm{P_4O_{10}(s)}$ (iv) $\\mathrm{CH_4(g)}+2\\mathrm{O_2(g)}\\rightarrow\\mathrm{CO_2(g)}+2\\mathrm{H_2O(g)}$. Balance the incorrect one.",
+    "steps": [
+      "Conservation of mass requires equal atoms of every element on both sides",
+      "(i), (iii) and (iv) are balanced",
+      "(ii) has $3$ C and $8$ H on the left but $1$ C and $2$ H on the right, so it is unbalanced",
+      "Balancing propane combustion gives $\\mathrm{C_3H_8}+5\\mathrm{O_2}\\rightarrow3\\mathrm{CO_2}+4\\mathrm{H_2O}$"
+    ],
+    "answer": "Reaction (ii) is incorrect as written; balanced: $\\mathrm{C_3H_8(g)}+5\\mathrm{O_2(g)}\\rightarrow3\\mathrm{CO_2(g)}+4\\mathrm{H_2O(g)}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.10; also NCERT Exemplar Q.14",
+    "tags": [
+      "laws",
+      "conservation of mass",
+      "balancing"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-003",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Mole concept",
+    "level": "Medium",
+    "prompt": "The number of atoms in one mole of an element equals Avogadro's number. Which sample contains the greatest number of atoms: $4\\ \\mathrm{g}$ He, $46\\ \\mathrm{g}$ Na, $0.40\\ \\mathrm{g}$ Ca or $12\\ \\mathrm{g}$ He? (Atomic masses: He $=4$, Na $=23$, Ca $=40$.)",
+    "steps": [
+      "Atoms are proportional to moles, $n=\\dfrac{m}{M}$",
+      "$4\\ \\mathrm{g}$ He: $\\dfrac{4}{4}=1\\ \\mathrm{mol}$; $46\\ \\mathrm{g}$ Na: $\\dfrac{46}{23}=2\\ \\mathrm{mol}$",
+      "$0.40\\ \\mathrm{g}$ Ca: $\\dfrac{0.40}{40}=0.010\\ \\mathrm{mol}$; $12\\ \\mathrm{g}$ He: $\\dfrac{12}{4}=3\\ \\mathrm{mol}$",
+      "Largest moles means largest number of atoms"
+    ],
+    "answer": "$12\\ \\mathrm{g}$ of He, with $3\\ \\mathrm{mol}$ of atoms, contains the greatest number of atoms.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.18; also NCERT Exemplar Q.5",
+    "tags": [
+      "mole",
+      "Avogadro",
+      "comparison"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-004",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Mole concept",
+    "level": "Medium",
+    "prompt": "In three moles of ethane, $\\mathrm{C_2H_6}$, calculate (i) moles of carbon atoms, (ii) moles of hydrogen atoms and (iii) number of molecules of ethane.",
+    "steps": [
+      "One molecule of $\\mathrm{C_2H_6}$ has $2$ C atoms and $6$ H atoms",
+      "(i) Moles of C atoms $=3\\times2=6\\ \\mathrm{mol}$",
+      "(ii) Moles of H atoms $=3\\times6=18\\ \\mathrm{mol}$",
+      "(iii) Molecules $=3\\times6.022\\times10^{23}=1.807\\times10^{24}$"
+    ],
+    "answer": "(i) $6\\ \\mathrm{mol}$ C atoms; (ii) $18\\ \\mathrm{mol}$ H atoms; (iii) $1.807\\times10^{24}$ molecules.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.19; also NCERT Exercise 1.10",
+    "tags": [
+      "mole",
+      "atoms",
+      "molecules"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-005",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Stoichiometry",
+    "level": "Medium",
+    "prompt": "In the reaction of hydrogen with chlorine to form $\\mathrm{HCl}$, find the mass of $\\mathrm{HCl}$ formed if $71\\ \\mathrm{kg}$ of chlorine is used completely. (Molar masses: $\\mathrm{Cl_2}=71$, $\\mathrm{HCl}=36.5\\ \\mathrm{g\\,mol^{-1}}$.)",
+    "steps": [
+      "Balanced equation: $\\mathrm{H_2}+\\mathrm{Cl_2}\\rightarrow2\\mathrm{HCl}$",
+      "Moles of $\\mathrm{Cl_2}=\\dfrac{71000}{71}=1000\\ \\mathrm{mol}$",
+      "Moles of $\\mathrm{HCl}=2\\times1000=2000\\ \\mathrm{mol}$",
+      "Mass of $\\mathrm{HCl}=2000\\times36.5=73000\\ \\mathrm{g}=73\\ \\mathrm{kg}$"
+    ],
+    "answer": "$73\\ \\mathrm{kg}$ of $\\mathrm{HCl}$ is formed.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.21",
+    "tags": [
+      "stoichiometry",
+      "mass-mass"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-006",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Stoichiometry",
+    "level": "Medium",
+    "prompt": "Nitrogen and hydrogen react to form ammonia. Find the moles of hydrogen used and of ammonia formed when $28\\ \\mathrm{g}$ of nitrogen reacts completely.",
+    "steps": [
+      "Balanced equation: $\\mathrm{N_2}+3\\mathrm{H_2}\\rightarrow2\\mathrm{NH_3}$",
+      "Moles of $\\mathrm{N_2}=\\dfrac{28}{28}=1\\ \\mathrm{mol}$",
+      "Moles of $\\mathrm{H_2}$ used $=3\\times1=3\\ \\mathrm{mol}$",
+      "Moles of $\\mathrm{NH_3}$ formed $=2\\times1=2\\ \\mathrm{mol}$"
+    ],
+    "answer": "$3\\ \\mathrm{mol}$ of hydrogen is used and $2\\ \\mathrm{mol}$ of ammonia is formed.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.22 (slide prompt misprints 'oxygen' for nitrogen; equation used)",
+    "tags": [
+      "stoichiometry",
+      "ammonia"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-007",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Stoichiometry",
+    "level": "Medium",
+    "prompt": "Find the mass of water produced when $10\\ \\mathrm{g}$ of hydrogen reacts completely with oxygen.",
+    "steps": [
+      "Balanced equation: $2\\mathrm{H_2}+\\mathrm{O_2}\\rightarrow2\\mathrm{H_2O}$",
+      "Moles of $\\mathrm{H_2}=\\dfrac{10}{2}=5\\ \\mathrm{mol}$",
+      "Moles of $\\mathrm{H_2O}$ formed $=5\\ \\mathrm{mol}$ (ratio $2:2$)",
+      "Mass of water $=5\\times18=90\\ \\mathrm{g}$"
+    ],
+    "answer": "$90\\ \\mathrm{g}$ of water is produced.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.22, handwritten question",
+    "tags": [
+      "stoichiometry",
+      "mass-mass"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-008",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Limiting reagent",
+    "level": "Hard",
+    "prompt": "In a container, $20\\ \\mathrm{g}$ of hydrogen is taken with $80\\ \\mathrm{g}$ of oxygen to form water. Find the limiting reagent, the moles and mass of water formed, and the mass of reactant left over.",
+    "steps": [
+      "Balanced equation: $2\\mathrm{H_2}+\\mathrm{O_2}\\rightarrow2\\mathrm{H_2O}$",
+      "Moles of $\\mathrm{H_2}=\\dfrac{20}{2}=10\\ \\mathrm{mol}$; moles of $\\mathrm{O_2}=\\dfrac{80}{32}=2.5\\ \\mathrm{mol}$",
+      "$2.5\\ \\mathrm{mol}$ $\\mathrm{O_2}$ needs $5\\ \\mathrm{mol}$ $\\mathrm{H_2}$, less than the $10\\ \\mathrm{mol}$ present, so $\\mathrm{O_2}$ is limiting",
+      "Moles of water $=2\\times2.5=5\\ \\mathrm{mol}$; mass $=5\\times18=90\\ \\mathrm{g}$",
+      "$\\mathrm{H_2}$ left $=10-5=5\\ \\mathrm{mol}=10\\ \\mathrm{g}$"
+    ],
+    "answer": "Oxygen is limiting; $5\\ \\mathrm{mol}$ ($90\\ \\mathrm{g}$) of water forms and $10\\ \\mathrm{g}$ of hydrogen remains.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.24",
+    "tags": [
+      "limiting reagent",
+      "excess"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-009",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Limiting reagent",
+    "level": "Hard",
+    "prompt": "Calculate the amount of carbon dioxide that could be produced when (i) $1$ mole of carbon is burnt in air, (ii) $1$ mole of carbon is burnt in $16\\ \\mathrm{g}$ of dioxygen, and (iii) $2$ moles of carbon are burnt in $16\\ \\mathrm{g}$ of dioxygen.",
+    "steps": [
+      "$\\mathrm{C}+\\mathrm{O_2}\\rightarrow\\mathrm{CO_2}$, a $1:1:1$ mole ratio",
+      "(i) In air oxygen is in excess, so $1\\ \\mathrm{mol}$ C gives $1\\ \\mathrm{mol}$ $\\mathrm{CO_2}=44\\ \\mathrm{g}$",
+      "(ii) Moles of $\\mathrm{O_2}=\\dfrac{16}{32}=0.5\\ \\mathrm{mol}$, which is limiting, giving $0.5\\ \\mathrm{mol}$ $\\mathrm{CO_2}=22\\ \\mathrm{g}$",
+      "(iii) Oxygen is again limiting at $0.5\\ \\mathrm{mol}$, so again $0.5\\ \\mathrm{mol}$ $\\mathrm{CO_2}=22\\ \\mathrm{g}$; extra carbon cannot react"
+    ],
+    "answer": "(i) $44\\ \\mathrm{g}$; (ii) $22\\ \\mathrm{g}$; (iii) $22\\ \\mathrm{g}$ of $\\mathrm{CO_2}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.25; also NCERT Exercise 1.4",
+    "tags": [
+      "limiting reagent",
+      "carbon dioxide"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-010",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Limiting reagent",
+    "level": "Medium",
+    "prompt": "For $\\mathrm{N_2}+3\\mathrm{H_2}\\rightarrow2\\mathrm{NH_3}$, $14\\ \\mathrm{g}$ of nitrogen and $10\\ \\mathrm{g}$ of hydrogen are taken. Identify the limiting reagent and calculate the mass of ammonia formed.",
+    "steps": [
+      "Moles of $\\mathrm{N_2}=\\dfrac{14}{28}=0.5\\ \\mathrm{mol}$; moles of $\\mathrm{H_2}=\\dfrac{10}{2}=5\\ \\mathrm{mol}$",
+      "$0.5\\ \\mathrm{mol}$ $\\mathrm{N_2}$ needs $1.5\\ \\mathrm{mol}$ $\\mathrm{H_2}$, far less than $5\\ \\mathrm{mol}$ present, so $\\mathrm{N_2}$ is limiting",
+      "Moles of $\\mathrm{NH_3}=2\\times0.5=1\\ \\mathrm{mol}$",
+      "Mass of $\\mathrm{NH_3}=1\\times17=17\\ \\mathrm{g}$"
+    ],
+    "answer": "Nitrogen is limiting and $17\\ \\mathrm{g}$ of ammonia is formed.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.26, handwritten question",
+    "tags": [
+      "limiting reagent",
+      "ammonia"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-011",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Empirical and molecular formula",
+    "level": "Medium",
+    "prompt": "The molecular mass of an organic compound is $78$ and it contains $92.3\\%$ carbon and $7.7\\%$ hydrogen by mass. Determine its empirical and molecular formulas.",
+    "steps": [
+      "In $100\\ \\mathrm{g}$: C $=92.3\\ \\mathrm{g}$, H $=7.7\\ \\mathrm{g}$",
+      "Moles of C $=\\dfrac{92.3}{12}=7.69$; moles of H $=\\dfrac{7.7}{1}=7.7$",
+      "Ratio C:H $\\approx1:1$, so empirical formula is $\\mathrm{CH}$, empirical mass $=13$",
+      "$n=\\dfrac{78}{13}=6$",
+      "Molecular formula $=(\\mathrm{CH})_6=\\mathrm{C_6H_6}$"
+    ],
+    "answer": "Empirical formula $\\mathrm{CH}$; molecular formula $\\mathrm{C_6H_6}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.28 (slide percentages $94.2/7.6$ corrected to $92.3/7.7$; they summed to $101.8\\%$)",
+    "tags": [
+      "empirical formula",
+      "molecular formula",
+      "percentage composition"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-012",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Empirical and molecular formula",
+    "level": "Medium",
+    "prompt": "Determine the empirical and molecular formulas of an oxide of iron which has $69.9\\%$ iron and $30.1\\%$ oxygen by mass. (Atomic masses: Fe $=55.85$, O $=16.00$.)",
+    "steps": [
+      "In $100\\ \\mathrm{g}$: Fe $=69.9\\ \\mathrm{g}$, O $=30.1\\ \\mathrm{g}$",
+      "Moles of Fe $=\\dfrac{69.9}{55.85}=1.25$; moles of O $=\\dfrac{30.1}{16.00}=1.88$",
+      "Divide by $1.25$: Fe:O $=1:1.5=2:3$, so empirical formula is $\\mathrm{Fe_2O_3}$",
+      "Empirical mass $=2(55.85)+3(16.00)=159.7$, equal to the molar mass of the oxide, so $n=1$"
+    ],
+    "answer": "Empirical and molecular formula are both $\\mathrm{Fe_2O_3}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.29; also NCERT Exercises 1.3 and 1.8",
+    "tags": [
+      "empirical formula",
+      "iron oxide"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-013",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Medium",
+    "prompt": "If $2\\ \\mathrm{g}$ of hydrogen gas is present with $22\\ \\mathrm{g}$ of carbon dioxide, calculate the mole fraction of each gas.",
+    "steps": [
+      "Moles of $\\mathrm{H_2}=\\dfrac{2}{2}=1\\ \\mathrm{mol}$; moles of $\\mathrm{CO_2}=\\dfrac{22}{44}=0.5\\ \\mathrm{mol}$",
+      "Total moles $=1.5\\ \\mathrm{mol}$",
+      "Mole fraction of $\\mathrm{H_2}=\\dfrac{1}{1.5}=\\dfrac{2}{3}\\approx0.67$",
+      "Mole fraction of $\\mathrm{CO_2}=1-\\dfrac{2}{3}=\\dfrac{1}{3}\\approx0.33$"
+    ],
+    "answer": "Mole fraction of $\\mathrm{H_2}$ is $0.67$ and of $\\mathrm{CO_2}$ is $0.33$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.34",
+    "tags": [
+      "mole fraction"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-014",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Reactions in solutions",
+    "level": "Medium",
+    "prompt": "Calcium carbonate reacts with aqueous $\\mathrm{HCl}$: $\\mathrm{CaCO_3(s)}+2\\mathrm{HCl(aq)}\\rightarrow\\mathrm{CaCl_2(aq)}+\\mathrm{CO_2(g)}+\\mathrm{H_2O(l)}$. What mass of $\\mathrm{CaCO_3}$ is required to react completely with $250\\ \\mathrm{mL}$ of $1\\ \\mathrm{M}$ $\\mathrm{HCl}$?",
+    "steps": [
+      "Moles of $\\mathrm{HCl}=$ molarity $\\times$ volume in litres $=1\\times0.250=0.25\\ \\mathrm{mol}$",
+      "From the equation, $2\\ \\mathrm{mol}$ $\\mathrm{HCl}$ reacts with $1\\ \\mathrm{mol}$ $\\mathrm{CaCO_3}$",
+      "Moles of $\\mathrm{CaCO_3}=\\dfrac{0.25}{2}=0.125\\ \\mathrm{mol}$",
+      "Mass $=0.125\\times100=12.5\\ \\mathrm{g}$"
+    ],
+    "answer": "$12.5\\ \\mathrm{g}$ of $\\mathrm{CaCO_3}$ is required.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.38; NCERT Exercise 1.35 variant ($25\\ \\mathrm{mL}$, $0.75\\ \\mathrm{M}$)",
+    "tags": [
+      "molarity",
+      "stoichiometry",
+      "solution reaction"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-015",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Hard",
+    "prompt": "If the density of methanol is $0.793\\ \\mathrm{kg\\,L^{-1}}$, what volume of methanol is needed for making $2.5\\ \\mathrm{L}$ of its $0.25\\ \\mathrm{M}$ solution?",
+    "steps": [
+      "Moles of methanol needed $=0.25\\times2.5=0.625\\ \\mathrm{mol}$",
+      "Molar mass of $\\mathrm{CH_3OH}=32\\ \\mathrm{g\\,mol^{-1}}$, so mass $=0.625\\times32=20\\ \\mathrm{g}=0.020\\ \\mathrm{kg}$",
+      "Volume $=\\dfrac{\\text{mass}}{\\text{density}}=\\dfrac{0.020}{0.793}=0.025\\ \\mathrm{L}$"
+    ],
+    "answer": "About $0.025\\ \\mathrm{L}$ ($25\\ \\mathrm{mL}$) of methanol is needed.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.40; also NCERT Exercise 1.12",
+    "tags": [
+      "molarity",
+      "density"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-016",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Medium",
+    "prompt": "What is the concentration of sugar, $\\mathrm{C_{12}H_{22}O_{11}}$, in $\\mathrm{mol\\,L^{-1}}$ if $20\\ \\mathrm{g}$ of it is dissolved in enough water to make a final volume of $2\\ \\mathrm{L}$?",
+    "steps": [
+      "Molar mass of $\\mathrm{C_{12}H_{22}O_{11}}=12(12)+22(1)+11(16)=342\\ \\mathrm{g\\,mol^{-1}}$",
+      "Moles of sugar $=\\dfrac{20}{342}=0.058\\ \\mathrm{mol}$",
+      "Molarity $=\\dfrac{0.058}{2}=0.029\\ \\mathrm{mol\\,L^{-1}}$"
+    ],
+    "answer": "The concentration is about $0.029\\ \\mathrm{mol\\,L^{-1}}$.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.41; also NCERT Exercise 1.11",
+    "tags": [
+      "molarity",
+      "sugar"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-017",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Empirical and molecular formula",
+    "level": "Hard",
+    "prompt": "A compound contains $4.07\\%$ hydrogen, $24.27\\%$ carbon and $71.65\\%$ chlorine. Its molar mass is $98.96\\ \\mathrm{g\\,mol^{-1}}$. What are its empirical and molecular formulas?",
+    "steps": [
+      "In $100\\ \\mathrm{g}$: moles of H $=\\dfrac{4.07}{1.008}=4.04$, of C $=\\dfrac{24.27}{12.01}=2.02$, of Cl $=\\dfrac{71.65}{35.45}=2.02$",
+      "Divide by $2.02$: H:C:Cl $=2:1:1$, so empirical formula is $\\mathrm{CH_2Cl}$, empirical mass $\\approx49.5$",
+      "$n=\\dfrac{98.96}{49.5}\\approx2$",
+      "Molecular formula $=(\\mathrm{CH_2Cl})_2=\\mathrm{C_2H_4Cl_2}$"
+    ],
+    "answer": "Empirical formula $\\mathrm{CH_2Cl}$; molecular formula $\\mathrm{C_2H_4Cl_2}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "In-text Problem 1.2 (percentage composition)",
+    "tags": [
+      "empirical formula",
+      "molecular formula"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-018",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Stoichiometry",
+    "level": "Medium",
+    "prompt": "(i) Calculate the mass of water produced by combustion of $16\\ \\mathrm{g}$ of methane. (ii) How many moles of methane are required to produce $22\\ \\mathrm{g}$ of $\\mathrm{CO_2}$ on combustion?",
+    "steps": [
+      "$\\mathrm{CH_4}+2\\mathrm{O_2}\\rightarrow\\mathrm{CO_2}+2\\mathrm{H_2O}$",
+      "(i) $16\\ \\mathrm{g}$ $\\mathrm{CH_4}=1\\ \\mathrm{mol}$, giving $2\\ \\mathrm{mol}$ $\\mathrm{H_2O}=2\\times18=36\\ \\mathrm{g}$",
+      "(ii) Moles of $\\mathrm{CO_2}=\\dfrac{22}{44}=0.50\\ \\mathrm{mol}$; ratio $\\mathrm{CH_4}:\\mathrm{CO_2}=1:1$, so $0.50\\ \\mathrm{mol}$ $\\mathrm{CH_4}$ is required"
+    ],
+    "answer": "(i) $36\\ \\mathrm{g}$ of water; (ii) $0.50\\ \\mathrm{mol}$ of methane.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "In-text Problems 1.3 and 1.4 (stoichiometry)",
+    "tags": [
+      "stoichiometry",
+      "combustion"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-019",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Limiting reagent",
+    "level": "Hard",
+    "prompt": "$50.0\\ \\mathrm{kg}$ of $\\mathrm{N_2(g)}$ and $10.0\\ \\mathrm{kg}$ of $\\mathrm{H_2(g)}$ are mixed to produce $\\mathrm{NH_3(g)}$. Calculate the amount of $\\mathrm{NH_3}$ formed and identify the limiting reagent.",
+    "steps": [
+      "$\\mathrm{N_2}+3\\mathrm{H_2}\\rightarrow2\\mathrm{NH_3}$",
+      "Moles of $\\mathrm{N_2}=\\dfrac{50000}{28}=1.79\\times10^{3}$; moles of $\\mathrm{H_2}=\\dfrac{10000}{2}=5.0\\times10^{3}$",
+      "All $\\mathrm{N_2}$ would need $3\\times1.79\\times10^{3}=5.36\\times10^{3}\\ \\mathrm{mol}$ $\\mathrm{H_2}$, more than present, so $\\mathrm{H_2}$ is limiting",
+      "Moles of $\\mathrm{NH_3}=\\dfrac{2}{3}\\times5.0\\times10^{3}=3.33\\times10^{3}\\ \\mathrm{mol}$",
+      "Mass $=3.33\\times10^{3}\\times17\\approx5.7\\times10^{4}\\ \\mathrm{g}\\approx57\\ \\mathrm{kg}$ (about $56\\ \\mathrm{kg}$ with precise atomic masses)"
+    ],
+    "answer": "Hydrogen is limiting; about $3.3\\times10^{3}\\ \\mathrm{mol}$, i.e. about $56\\ \\mathrm{kg}$, of $\\mathrm{NH_3}$ forms.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "In-text Problem 1.5 (limiting reagent)",
+    "tags": [
+      "limiting reagent",
+      "ammonia",
+      "industrial"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-020",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Hard",
+    "prompt": "The density of a $3\\ \\mathrm{M}$ solution of $\\mathrm{NaCl}$ is $1.25\\ \\mathrm{g\\,mL^{-1}}$. Calculate the molality of the solution.",
+    "steps": [
+      "Take $1\\ \\mathrm{L}$ of solution: it contains $3\\ \\mathrm{mol}$ $\\mathrm{NaCl}=3\\times58.5=175.5\\ \\mathrm{g}$",
+      "Mass of $1\\ \\mathrm{L}$ solution $=1000\\times1.25=1250\\ \\mathrm{g}$",
+      "Mass of water $=1250-175.5=1074.5\\ \\mathrm{g}=1.0745\\ \\mathrm{kg}$",
+      "Molality $=\\dfrac{3}{1.0745}=2.79\\ \\mathrm{mol\\,kg^{-1}}$"
+    ],
+    "answer": "The molality is $2.79\\ \\mathrm{mol\\,kg^{-1}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "In-text Problem 1.8 (molarity to molality)",
+    "tags": [
+      "molality",
+      "molarity",
+      "density",
+      "conversion"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-021",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Percentage composition",
+    "level": "Medium",
+    "prompt": "Calculate the mass per cent of different elements present in sodium sulphate, $\\mathrm{Na_2SO_4}$.",
+    "steps": [
+      "Molar mass $=2(23)+32+4(16)=142\\ \\mathrm{g\\,mol^{-1}}$",
+      "Mass $\\%$ Na $=\\dfrac{46}{142}\\times100=32.4\\%$",
+      "Mass $\\%$ S $=\\dfrac{32}{142}\\times100=22.5\\%$",
+      "Mass $\\%$ O $=\\dfrac{64}{142}\\times100=45.1\\%$"
+    ],
+    "answer": "Na $32.4\\%$, S $22.5\\%$, O $45.1\\%$ by mass.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.2",
+    "tags": [
+      "mass percent",
+      "percentage composition"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-022",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Medium",
+    "prompt": "Calculate the mass of sodium acetate, $\\mathrm{CH_3COONa}$, required to make $500\\ \\mathrm{mL}$ of $0.375$ molar aqueous solution. Molar mass of sodium acetate is $82.0245\\ \\mathrm{g\\,mol^{-1}}$.",
+    "steps": [
+      "Moles needed $=$ molarity $\\times$ volume in litres $=0.375\\times0.500=0.1875\\ \\mathrm{mol}$",
+      "Mass $=$ moles $\\times$ molar mass $=0.1875\\times82.0245=15.38\\ \\mathrm{g}$"
+    ],
+    "answer": "About $15.4\\ \\mathrm{g}$ of sodium acetate is required.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.5",
+    "tags": [
+      "molarity",
+      "preparation of solution"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-023",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Hard",
+    "prompt": "Calculate the concentration of nitric acid in moles per litre in a sample which has a density of $1.41\\ \\mathrm{g\\,mL^{-1}}$ and the mass per cent of nitric acid in it is $69\\%$.",
+    "steps": [
+      "Take $1\\ \\mathrm{L}$ ($1000\\ \\mathrm{mL}$) of solution: mass $=1000\\times1.41=1410\\ \\mathrm{g}$",
+      "Mass of $\\mathrm{HNO_3}=69\\%$ of $1410=\\dfrac{69}{100}\\times1410=972.9\\ \\mathrm{g}$",
+      "Moles of $\\mathrm{HNO_3}=\\dfrac{972.9}{63}=15.4\\ \\mathrm{mol}$ in $1\\ \\mathrm{L}$"
+    ],
+    "answer": "The concentration is about $15.4\\ \\mathrm{mol\\,L^{-1}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.6",
+    "tags": [
+      "molarity",
+      "density",
+      "mass percent"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-024",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Percentage composition",
+    "level": "Medium",
+    "prompt": "How much copper can be obtained from $100\\ \\mathrm{g}$ of copper sulphate, $\\mathrm{CuSO_4}$? (Atomic masses: Cu $=63.5$, S $=32$, O $=16$.)",
+    "steps": [
+      "Molar mass of $\\mathrm{CuSO_4}=63.5+32+4(16)=159.5\\ \\mathrm{g\\,mol^{-1}}$",
+      "$159.5\\ \\mathrm{g}$ $\\mathrm{CuSO_4}$ contains $63.5\\ \\mathrm{g}$ Cu",
+      "Copper in $100\\ \\mathrm{g}=\\dfrac{63.5}{159.5}\\times100=39.8\\ \\mathrm{g}$"
+    ],
+    "answer": "About $39.8\\ \\mathrm{g}$ of copper can be obtained.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.7",
+    "tags": [
+      "percentage composition",
+      "extraction"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-025",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Atomic and molecular masses",
+    "level": "Medium",
+    "prompt": "Calculate the average atomic mass of chlorine using the data: $^{35}\\mathrm{Cl}$, $75.77\\%$ abundance, molar mass $34.9689$; $^{37}\\mathrm{Cl}$, $24.23\\%$ abundance, molar mass $36.9659$.",
+    "steps": [
+      "Average atomic mass $=$ sum of (fractional abundance $\\times$ isotopic mass)",
+      "$=0.7577\\times34.9689+0.2423\\times36.9659$",
+      "$=26.50+8.96=35.45\\ \\mathrm{u}$"
+    ],
+    "answer": "The average atomic mass of chlorine is $35.45\\ \\mathrm{u}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.9",
+    "tags": [
+      "average atomic mass",
+      "isotopes"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-026",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Units and measurement",
+    "level": "Medium",
+    "prompt": "Pressure is force per unit area; $1\\ \\mathrm{Pa}=1\\ \\mathrm{N\\,m^{-2}}$. If the mass of air at sea level is $1034\\ \\mathrm{g\\,cm^{-2}}$, calculate the pressure in pascal. (Take $g=9.81\\ \\mathrm{m\\,s^{-2}}$.)",
+    "steps": [
+      "Mass on $1\\ \\mathrm{cm^2}$ is $1034\\ \\mathrm{g}=1.034\\ \\mathrm{kg}$; area $=1\\ \\mathrm{cm^2}=10^{-4}\\ \\mathrm{m^2}$",
+      "Force $=mg=1.034\\times9.81=10.14\\ \\mathrm{N}$",
+      "Pressure $=\\dfrac{10.14}{10^{-4}}=1.01\\times10^{5}\\ \\mathrm{Pa}$"
+    ],
+    "answer": "The pressure is about $1.01\\times10^{5}\\ \\mathrm{Pa}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.13",
+    "tags": [
+      "SI units",
+      "pressure",
+      "conversion"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-027",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Hard",
+    "prompt": "A sample of drinking water was found to be contaminated with chloroform, $\\mathrm{CHCl_3}$, at a level of $15$ ppm by mass. (i) Express this in per cent by mass. (ii) Determine the molality of chloroform in the water sample.",
+    "steps": [
+      "$15$ ppm by mass means $15\\ \\mathrm{g}$ $\\mathrm{CHCl_3}$ in $10^{6}\\ \\mathrm{g}$ of solution",
+      "(i) Per cent by mass $=\\dfrac{15}{10^{6}}\\times100=1.5\\times10^{-3}\\%$",
+      "(ii) Molar mass of $\\mathrm{CHCl_3}=12+1+3(35.5)=119.5\\ \\mathrm{g\\,mol^{-1}}$; moles $=\\dfrac{15}{119.5}=0.126\\ \\mathrm{mol}$",
+      "Solvent mass $\\approx10^{6}\\ \\mathrm{g}=1000\\ \\mathrm{kg}$, so molality $=\\dfrac{0.126}{1000}=1.26\\times10^{-4}\\ \\mathrm{mol\\,kg^{-1}}$"
+    ],
+    "answer": "(i) $1.5\\times10^{-3}\\%$ by mass; (ii) molality $1.26\\times10^{-4}\\ \\mathrm{mol\\,kg^{-1}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.17",
+    "tags": [
+      "ppm",
+      "molality",
+      "mass percent"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-028",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Significant figures",
+    "level": "Medium",
+    "prompt": "(i) How many significant figures are present in $0.0025$, $208$, $5005$, $126000$, $500.0$ and $2.0034$? (ii) Round $34.216$, $10.4107$, $0.04597$ and $2808$ to three significant figures.",
+    "steps": [
+      "Leading zeros are not significant; zeros between non-zero digits are; trailing zeros count only with a decimal point",
+      "(i) $0.0025$: $2$; $208$: $3$; $5005$: $4$; $126000$: $3$; $500.0$: $4$; $2.0034$: $5$",
+      "(ii) Keep three figures, rounding by the next digit: $34.216\\rightarrow34.2$; $10.4107\\rightarrow10.4$; $0.04597\\rightarrow0.0460$; $2808\\rightarrow2.81\\times10^{3}$"
+    ],
+    "answer": "(i) $2,3,4,3,4,5$ significant figures; (ii) $34.2$, $10.4$, $0.0460$, $2.81\\times10^{3}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercises 1.19 and 1.20",
+    "tags": [
+      "significant figures",
+      "rounding"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-029",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Laws of chemical combination",
+    "level": "Medium",
+    "prompt": "Dinitrogen and dioxygen react to form different compounds: (i) $14\\ \\mathrm{g}$ $\\mathrm{N_2}$ with $16\\ \\mathrm{g}$ $\\mathrm{O_2}$; (ii) $14\\ \\mathrm{g}$ with $32\\ \\mathrm{g}$; (iii) $28\\ \\mathrm{g}$ with $32\\ \\mathrm{g}$; (iv) $28\\ \\mathrm{g}$ with $80\\ \\mathrm{g}$. (a) Which law of chemical combination is obeyed? Give its statement. (b) Convert: $1\\ \\mathrm{km}$ to mm and pm; $1\\ \\mathrm{mg}$ to kg and ng; $1\\ \\mathrm{mL}$ to L and $\\mathrm{dm^3}$.",
+    "steps": [
+      "Fix nitrogen at $28\\ \\mathrm{g}$ by doubling (i) and (ii): oxygen masses become $32,64,32,80\\ \\mathrm{g}$",
+      "Ratio $32:64:32:80=2:4:2:5$, a simple whole-number ratio",
+      "This is the law of multiple proportions: masses of one element combining with a fixed mass of the other are in a simple whole-number ratio",
+      "(b) $1\\ \\mathrm{km}=10^{6}\\ \\mathrm{mm}=10^{15}\\ \\mathrm{pm}$; $1\\ \\mathrm{mg}=10^{-6}\\ \\mathrm{kg}=10^{6}\\ \\mathrm{ng}$; $1\\ \\mathrm{mL}=10^{-3}\\ \\mathrm{L}=10^{-3}\\ \\mathrm{dm^3}$"
+    ],
+    "answer": "(a) Law of multiple proportions, oxygen ratio $2:4:2:5$; (b) $10^{6}\\ \\mathrm{mm}$, $10^{15}\\ \\mathrm{pm}$; $10^{-6}\\ \\mathrm{kg}$, $10^{6}\\ \\mathrm{ng}$; $10^{-3}\\ \\mathrm{L}$, $10^{-3}\\ \\mathrm{dm^3}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.21",
+    "tags": [
+      "multiple proportions",
+      "unit conversion"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-030",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Limiting reagent",
+    "level": "Medium",
+    "prompt": "In the reaction $\\mathrm{A}+\\mathrm{B_2}\\rightarrow\\mathrm{AB_2}$, identify the limiting reagent, if any, in: (i) $300$ atoms of A $+$ $200$ molecules of $\\mathrm{B_2}$; (ii) $2\\ \\mathrm{mol}$ A $+$ $3\\ \\mathrm{mol}$ $\\mathrm{B_2}$; (iii) $100$ atoms of A $+$ $100$ molecules of $\\mathrm{B_2}$; (iv) $5\\ \\mathrm{mol}$ A $+$ $2.5\\ \\mathrm{mol}$ $\\mathrm{B_2}$; (v) $2.5\\ \\mathrm{mol}$ A $+$ $5\\ \\mathrm{mol}$ $\\mathrm{B_2}$.",
+    "steps": [
+      "The equation needs A and $\\mathrm{B_2}$ in a $1:1$ ratio; the one present in smaller amount (relative to $1:1$) is limiting",
+      "(i) $200<300$, so $\\mathrm{B_2}$ is limiting",
+      "(ii) $2<3$, so A is limiting",
+      "(iii) Equal amounts: neither is limiting, both are fully consumed",
+      "(iv) $2.5<5$, so $\\mathrm{B_2}$ is limiting",
+      "(v) $2.5<5$, so A is limiting"
+    ],
+    "answer": "(i) $\\mathrm{B_2}$; (ii) A; (iii) neither; (iv) $\\mathrm{B_2}$; (v) A.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.23",
+    "tags": [
+      "limiting reagent",
+      "concept"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-031",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Limiting reagent",
+    "level": "Hard",
+    "prompt": "Dinitrogen and dihydrogen react to produce ammonia: $\\mathrm{N_2(g)}+3\\mathrm{H_2(g)}\\rightarrow2\\mathrm{NH_3(g)}$. (i) Calculate the mass of ammonia produced if $2.00\\times10^{3}\\ \\mathrm{g}$ dinitrogen reacts with $1.00\\times10^{3}\\ \\mathrm{g}$ dihydrogen. (ii) Will any reactant remain unreacted? (iii) If yes, which one and what is its mass?",
+    "steps": [
+      "Moles of $\\mathrm{N_2}=\\dfrac{2000}{28}=71.4$; moles of $\\mathrm{H_2}=\\dfrac{1000}{2}=500$",
+      "$71.4\\ \\mathrm{mol}$ $\\mathrm{N_2}$ needs $3\\times71.4=214\\ \\mathrm{mol}$ $\\mathrm{H_2}$, less than $500$, so $\\mathrm{N_2}$ is limiting",
+      "Moles of $\\mathrm{NH_3}=2\\times71.4=142.8$; mass $=142.8\\times17=2.43\\times10^{3}\\ \\mathrm{g}$",
+      "$\\mathrm{H_2}$ left $=500-214=286\\ \\mathrm{mol}=286\\times2=5.7\\times10^{2}\\ \\mathrm{g}$"
+    ],
+    "answer": "(i) $2.43\\times10^{3}\\ \\mathrm{g}$ $\\mathrm{NH_3}$; (ii) yes; (iii) $5.7\\times10^{2}\\ \\mathrm{g}$ of dihydrogen remains.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.24",
+    "tags": [
+      "limiting reagent",
+      "excess",
+      "ammonia"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-032",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Medium",
+    "prompt": "How are $0.50\\ \\mathrm{mol}$ $\\mathrm{Na_2CO_3}$ and $0.50\\ \\mathrm{M}$ $\\mathrm{Na_2CO_3}$ different?",
+    "steps": [
+      "$0.50\\ \\mathrm{mol}$ is an amount of substance: $0.50\\times106=53\\ \\mathrm{g}$ of $\\mathrm{Na_2CO_3}$, with no volume specified",
+      "$0.50\\ \\mathrm{M}$ is a concentration: $0.50\\ \\mathrm{mol}$ ($53\\ \\mathrm{g}$) of $\\mathrm{Na_2CO_3}$ dissolved in every $1\\ \\mathrm{L}$ of solution",
+      "The amount actually present in a $0.50\\ \\mathrm{M}$ solution depends on the volume taken"
+    ],
+    "answer": "$0.50\\ \\mathrm{mol}$ is an amount; $0.50\\ \\mathrm{M}$ means $0.50\\ \\mathrm{mol\\,L^{-1}}$ of solution.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.25",
+    "tags": [
+      "mol vs molarity",
+      "concept"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-033",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Laws of chemical combination",
+    "level": "Medium",
+    "prompt": "If $10$ volumes of dihydrogen gas react with $5$ volumes of dioxygen gas, how many volumes of water vapour would be produced, all gases at the same temperature and pressure?",
+    "steps": [
+      "$2\\mathrm{H_2(g)}+\\mathrm{O_2(g)}\\rightarrow2\\mathrm{H_2O(g)}$",
+      "By Gay-Lussac's law, gas volumes react in the ratio of coefficients, $2:1:2$",
+      "$10$ volumes $\\mathrm{H_2}$ with $5$ volumes $\\mathrm{O_2}$ is exactly this ratio, giving $10$ volumes of water vapour"
+    ],
+    "answer": "$10$ volumes of water vapour are produced.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.26",
+    "tags": [
+      "Gay-Lussac",
+      "gas volumes"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-034",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Mole concept",
+    "level": "Hard",
+    "prompt": "Which will have the largest number of atoms: (i) $1\\ \\mathrm{g}$ Au(s), (ii) $1\\ \\mathrm{g}$ Na(s), (iii) $1\\ \\mathrm{g}$ Li(s), or (iv) $1\\ \\mathrm{g}$ of $\\mathrm{Cl_2(g)}$? (Atomic masses: Au $=197$, Na $=23$, Li $=6.94$, Cl $=35.5$.)",
+    "steps": [
+      "Moles of atoms in $1\\ \\mathrm{g}$: Au $=\\dfrac{1}{197}=0.0051$; Na $=\\dfrac{1}{23}=0.043$; Li $=\\dfrac{1}{6.94}=0.144$",
+      "For $\\mathrm{Cl_2}$, moles of molecules $=\\dfrac{1}{71}=0.014$, but each molecule has $2$ atoms, so moles of Cl atoms $=0.028$",
+      "Lithium has the most moles of atoms, hence the most atoms"
+    ],
+    "answer": "$1\\ \\mathrm{g}$ of Li has the largest number of atoms.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.28",
+    "tags": [
+      "mole",
+      "atoms",
+      "comparison"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-035",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Hard",
+    "prompt": "Calculate the molarity of a solution of ethanol in water in which the mole fraction of ethanol is $0.040$ (assume the density of water to be $1\\ \\mathrm{g\\,mL^{-1}}$).",
+    "steps": [
+      "Take $1\\ \\mathrm{L}$ of water $=1000\\ \\mathrm{g}$; moles of water $=\\dfrac{1000}{18}=55.5\\ \\mathrm{mol}$",
+      "Let moles of ethanol be $n$; mole fraction $\\dfrac{n}{n+55.5}=0.040$",
+      "Solving, $n=\\dfrac{0.040\\times55.5}{0.960}=2.31\\ \\mathrm{mol}$",
+      "Taking the dilute solution volume as about $1\\ \\mathrm{L}$, molarity $\\approx2.3\\ \\mathrm{mol\\,L^{-1}}$"
+    ],
+    "answer": "The molarity is about $2.3\\ \\mathrm{mol\\,L^{-1}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.29",
+    "tags": [
+      "mole fraction",
+      "molarity",
+      "conversion"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-036",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Significant figures",
+    "level": "Medium",
+    "prompt": "How many significant figures should be present in the answers to: (i) $\\dfrac{0.02856\\times298.15\\times0.112}{0.5785}$, (ii) $5\\times5.364$, and (iii) $0.0125+0.7864+0.0215$?",
+    "steps": [
+      "In multiplication and division, the answer keeps as many significant figures as the least precise factor",
+      "(i) Figures are $4,5,3,4$; least is $3$, so $3$ significant figures",
+      "(ii) $5$ is an exact count with unlimited figures; $5.364$ has $4$, so $4$ significant figures",
+      "(iii) In addition, keep decimal places: all have $4$ decimal places, sum $=0.8204$, which has $4$ significant figures"
+    ],
+    "answer": "(i) $3$; (ii) $4$; (iii) $4$ significant figures.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.31",
+    "tags": [
+      "significant figures",
+      "calculation"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-037",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Atomic and molecular masses",
+    "level": "Medium",
+    "prompt": "Use the data to calculate the molar mass of naturally occurring argon: $^{36}\\mathrm{Ar}$, isotopic molar mass $35.96755\\ \\mathrm{g\\,mol^{-1}}$, abundance $0.337\\%$; $^{38}\\mathrm{Ar}$, $37.96272$, $0.063\\%$; $^{40}\\mathrm{Ar}$, $39.9624$, $99.600\\%$.",
+    "steps": [
+      "Average molar mass $=$ sum of (fractional abundance $\\times$ isotopic molar mass)",
+      "$=0.00337\\times35.96755+0.00063\\times37.96272+0.99600\\times39.9624$",
+      "$=0.121+0.024+39.803=39.948\\ \\mathrm{g\\,mol^{-1}}$"
+    ],
+    "answer": "The molar mass of naturally occurring argon is $39.95\\ \\mathrm{g\\,mol^{-1}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.32",
+    "tags": [
+      "average atomic mass",
+      "isotopes"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-038",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Mole concept",
+    "level": "Hard",
+    "prompt": "Calculate the number of atoms in each of: (i) $52$ moles of Ar, (ii) $52\\ \\mathrm{u}$ of He, (iii) $52\\ \\mathrm{g}$ of He. (Atomic mass of He $=4\\ \\mathrm{u}$.)",
+    "steps": [
+      "(i) Atoms $=52\\times6.022\\times10^{23}=3.13\\times10^{25}$",
+      "(ii) One He atom weighs $4\\ \\mathrm{u}$, so $52\\ \\mathrm{u}$ contains $\\dfrac{52}{4}=13$ atoms",
+      "(iii) Moles of He $=\\dfrac{52}{4}=13\\ \\mathrm{mol}$; atoms $=13\\times6.022\\times10^{23}=7.83\\times10^{24}$"
+    ],
+    "answer": "(i) $3.13\\times10^{25}$ atoms; (ii) $13$ atoms; (iii) $7.83\\times10^{24}$ atoms.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.33",
+    "tags": [
+      "mole",
+      "Avogadro",
+      "u vs gram"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-039",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Empirical and molecular formula",
+    "level": "Hard",
+    "prompt": "A welding fuel gas contains carbon and hydrogen only. Burning a small sample in oxygen gives $3.38\\ \\mathrm{g}$ carbon dioxide, $0.690\\ \\mathrm{g}$ water and no other products. A volume of $10.0\\ \\mathrm{L}$ of this gas at STP weighs $11.6\\ \\mathrm{g}$. Calculate (i) empirical formula, (ii) molar mass of the gas, and (iii) molecular formula. (Molar volume at STP $=22.7\\ \\mathrm{L}$.)",
+    "steps": [
+      "All carbon goes to $\\mathrm{CO_2}$: mass of C $=3.38\\times\\dfrac{12}{44}=0.922\\ \\mathrm{g}$; all hydrogen goes to $\\mathrm{H_2O}$: mass of H $=0.690\\times\\dfrac{2}{18}=0.0767\\ \\mathrm{g}$",
+      "Moles of C $=\\dfrac{0.922}{12}=0.0768$; moles of H $=\\dfrac{0.0767}{1}=0.0767$; ratio $1:1$, so empirical formula is $\\mathrm{CH}$, empirical mass $13$",
+      "Molar mass $=\\dfrac{11.6}{10.0}\\times22.7=26.3\\ \\mathrm{g\\,mol^{-1}}$",
+      "$n=\\dfrac{26.3}{13}\\approx2$, so molecular formula is $\\mathrm{C_2H_2}$"
+    ],
+    "answer": "(i) $\\mathrm{CH}$; (ii) $26.3\\ \\mathrm{g\\,mol^{-1}}$; (iii) $\\mathrm{C_2H_2}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.34",
+    "tags": [
+      "combustion analysis",
+      "empirical formula",
+      "molar mass"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-040",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Stoichiometry",
+    "level": "Medium",
+    "prompt": "Chlorine is prepared in the laboratory by treating manganese dioxide with aqueous hydrochloric acid: $4\\mathrm{HCl(aq)}+\\mathrm{MnO_2(s)}\\rightarrow2\\mathrm{H_2O(l)}+\\mathrm{MnCl_2(aq)}+\\mathrm{Cl_2(g)}$. How many grams of $\\mathrm{HCl}$ react with $5.0\\ \\mathrm{g}$ of manganese dioxide?",
+    "steps": [
+      "Molar mass of $\\mathrm{MnO_2}=55+2(16)=87\\ \\mathrm{g\\,mol^{-1}}$; moles $=\\dfrac{5.0}{87}=0.0575\\ \\mathrm{mol}$",
+      "From the equation, $1\\ \\mathrm{mol}$ $\\mathrm{MnO_2}$ reacts with $4\\ \\mathrm{mol}$ $\\mathrm{HCl}$, so moles of $\\mathrm{HCl}=4\\times0.0575=0.230\\ \\mathrm{mol}$",
+      "Mass of $\\mathrm{HCl}=0.230\\times36.5=8.4\\ \\mathrm{g}$"
+    ],
+    "answer": "$8.4\\ \\mathrm{g}$ of $\\mathrm{HCl}$ reacts.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 1.36",
+    "tags": [
+      "stoichiometry",
+      "mass-mass"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-041",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Units and measurement",
+    "level": "Medium",
+    "prompt": "Two students each record two mass readings; the correct mass is $3.0\\ \\mathrm{g}$. Student A records $3.01\\ \\mathrm{g}$ and $2.99\\ \\mathrm{g}$; student B records $3.05\\ \\mathrm{g}$ and $2.95\\ \\mathrm{g}$. Whose results are precise, whose are accurate, and why?",
+    "steps": [
+      "Accuracy is closeness to the true value; precision is closeness of repeated readings to each other",
+      "Both averages are $3.00\\ \\mathrm{g}$, so both are accurate",
+      "A's readings differ by only $0.02\\ \\mathrm{g}$, so A is also precise",
+      "B's readings differ by $0.10\\ \\mathrm{g}$, so B is not precise"
+    ],
+    "answer": "Both are accurate; only student A is precise.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q.1 (precision and accuracy), options removed",
+    "tags": [
+      "precision",
+      "accuracy",
+      "measurement"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-042",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Medium",
+    "prompt": "If $500\\ \\mathrm{mL}$ of a $5\\ \\mathrm{M}$ solution is diluted to $1500\\ \\mathrm{mL}$, what is the molarity of the solution obtained?",
+    "steps": [
+      "On dilution moles of solute stay constant: $M_1V_1=M_2V_2$",
+      "$5\\times500=M_2\\times1500$",
+      "$M_2=\\dfrac{2500}{1500}=1.67\\ \\mathrm{M}$"
+    ],
+    "answer": "The diluted solution is $1.67\\ \\mathrm{M}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q.4 (dilution), options removed",
+    "tags": [
+      "dilution",
+      "molarity"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-043",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Reactions in solutions",
+    "level": "Hard",
+    "prompt": "Sulphuric acid reacts with sodium hydroxide: $\\mathrm{H_2SO_4}+2\\mathrm{NaOH}\\rightarrow\\mathrm{Na_2SO_4}+2\\mathrm{H_2O}$. When $1\\ \\mathrm{L}$ of $0.1\\ \\mathrm{M}$ sulphuric acid is mixed with $1\\ \\mathrm{L}$ of $0.1\\ \\mathrm{M}$ sodium hydroxide, find the mass of sodium sulphate formed and its molarity in the resulting solution.",
+    "steps": [
+      "Moles of $\\mathrm{H_2SO_4}=0.1\\times1=0.1$; moles of $\\mathrm{NaOH}=0.1\\times1=0.1$",
+      "The ratio needs $2\\ \\mathrm{mol}$ $\\mathrm{NaOH}$ per mole of acid, so $0.1\\ \\mathrm{mol}$ $\\mathrm{NaOH}$ reacts with only $0.05\\ \\mathrm{mol}$ acid: $\\mathrm{NaOH}$ is limiting",
+      "Moles of $\\mathrm{Na_2SO_4}$ formed $=0.05$; mass $=0.05\\times142=7.1\\ \\mathrm{g}$",
+      "Total volume $=2\\ \\mathrm{L}$, so molarity $=\\dfrac{0.05}{2}=0.025\\ \\mathrm{mol\\,L^{-1}}$"
+    ],
+    "answer": "$7.1\\ \\mathrm{g}$ of $\\mathrm{Na_2SO_4}$ forms; its molarity is $0.025\\ \\mathrm{mol\\,L^{-1}}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q.17 (limiting reagent in solution), options removed",
+    "tags": [
+      "limiting reagent",
+      "molarity",
+      "neutralisation"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-044",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Hard",
+    "prompt": "Which of these solutions have the same concentration: (a) $20\\ \\mathrm{g}$ NaOH in $200\\ \\mathrm{mL}$ solution, (b) $0.5\\ \\mathrm{mol}$ KCl in $200\\ \\mathrm{mL}$ solution, (c) $40\\ \\mathrm{g}$ NaOH in $100\\ \\mathrm{mL}$ solution, (d) $20\\ \\mathrm{g}$ KOH in $200\\ \\mathrm{mL}$ solution?",
+    "steps": [
+      "Convert each to molarity",
+      "(a) Moles NaOH $=\\dfrac{20}{40}=0.5$ in $0.2\\ \\mathrm{L}$, so $2.5\\ \\mathrm{M}$",
+      "(b) $\\dfrac{0.5}{0.2}=2.5\\ \\mathrm{M}$",
+      "(c) Moles NaOH $=\\dfrac{40}{40}=1$ in $0.1\\ \\mathrm{L}$, so $10\\ \\mathrm{M}$",
+      "(d) Moles KOH $=\\dfrac{20}{56}=0.36$ in $0.2\\ \\mathrm{L}$, so $1.8\\ \\mathrm{M}$"
+    ],
+    "answer": "Solutions (a) and (b), both $2.5\\ \\mathrm{M}$, have the same concentration.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q.19 (same concentration), options removed",
+    "tags": [
+      "molarity",
+      "comparison"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-045",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Mole concept",
+    "level": "Medium",
+    "prompt": "$16\\ \\mathrm{g}$ of oxygen has the same number of molecules as which of: $16\\ \\mathrm{g}$ of CO, $28\\ \\mathrm{g}$ of $\\mathrm{N_2}$, $14\\ \\mathrm{g}$ of $\\mathrm{N_2}$, or $1.0\\ \\mathrm{g}$ of $\\mathrm{H_2}$? Justify by moles.",
+    "steps": [
+      "Molecules are proportional to moles",
+      "$16\\ \\mathrm{g}$ $\\mathrm{O_2}=\\dfrac{16}{32}=0.5\\ \\mathrm{mol}$",
+      "$16\\ \\mathrm{g}$ CO $=\\dfrac{16}{28}=0.57\\ \\mathrm{mol}$; $28\\ \\mathrm{g}$ $\\mathrm{N_2}=1\\ \\mathrm{mol}$; $14\\ \\mathrm{g}$ $\\mathrm{N_2}=0.5\\ \\mathrm{mol}$; $1.0\\ \\mathrm{g}$ $\\mathrm{H_2}=0.5\\ \\mathrm{mol}$"
+    ],
+    "answer": "$14\\ \\mathrm{g}$ of $\\mathrm{N_2}$ and $1.0\\ \\mathrm{g}$ of $\\mathrm{H_2}$ each contain the same number of molecules as $16\\ \\mathrm{g}$ of oxygen.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Q.20 (equal molecules), options removed",
+    "tags": [
+      "mole",
+      "molecules",
+      "comparison"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-046",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Percentage composition",
+    "level": "Medium",
+    "prompt": "Calculate the mass per cent of calcium, phosphorus and oxygen in calcium phosphate, $\\mathrm{Ca_3(PO_4)_2}$. (Atomic masses: Ca $=40$, P $=31$, O $=16$.)",
+    "steps": [
+      "Molar mass $=3(40)+2(31)+8(16)=120+62+128=310\\ \\mathrm{g\\,mol^{-1}}$",
+      "Mass $\\%$ Ca $=\\dfrac{120}{310}\\times100=38.71\\%$",
+      "Mass $\\%$ P $=\\dfrac{62}{310}\\times100=20.0\\%$",
+      "Mass $\\%$ O $=\\dfrac{128}{310}\\times100=41.29\\%$"
+    ],
+    "answer": "Ca $38.71\\%$, P $20.0\\%$, O $41.29\\%$ by mass.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q.27",
+    "tags": [
+      "mass percent",
+      "percentage composition"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-047",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Laws of chemical combination",
+    "level": "Medium",
+    "prompt": "$45.4\\ \\mathrm{L}$ of dinitrogen reacted with $22.7\\ \\mathrm{L}$ of dioxygen and $45.4\\ \\mathrm{L}$ of nitrous oxide was formed: $2\\mathrm{N_2(g)}+\\mathrm{O_2(g)}\\rightarrow2\\mathrm{N_2O(g)}$. Which law is obeyed? Write the statement of the law.",
+    "steps": [
+      "Volume ratio $\\mathrm{N_2}:\\mathrm{O_2}:\\mathrm{N_2O}=45.4:22.7:45.4=2:1:2$, a simple whole-number ratio",
+      "This is Gay-Lussac's law of gaseous volumes",
+      "Statement: when gases combine or are produced in a chemical reaction, they do so in a simple ratio by volume, provided all gases are at the same temperature and pressure"
+    ],
+    "answer": "Gay-Lussac's law of gaseous volumes is obeyed, with volume ratio $2:1:2$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q.28",
+    "tags": [
+      "Gay-Lussac",
+      "gas volumes",
+      "laws"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-048",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Stoichiometry",
+    "level": "Medium",
+    "prompt": "Hydrogen gas is prepared by reacting dilute $\\mathrm{HCl}$ with granulated zinc: $\\mathrm{Zn}+2\\mathrm{HCl}\\rightarrow\\mathrm{ZnCl_2}+\\mathrm{H_2}$. Calculate the volume of hydrogen gas liberated at STP when $32.65\\ \\mathrm{g}$ of zinc reacts with $\\mathrm{HCl}$. ($1\\ \\mathrm{mol}$ of gas occupies $22.7\\ \\mathrm{L}$ at STP; atomic mass of Zn $=65.3\\ \\mathrm{u}$.)",
+    "steps": [
+      "Moles of Zn $=\\dfrac{32.65}{65.3}=0.5\\ \\mathrm{mol}$",
+      "From the equation, $1\\ \\mathrm{mol}$ Zn gives $1\\ \\mathrm{mol}$ $\\mathrm{H_2}$, so $0.5\\ \\mathrm{mol}$ $\\mathrm{H_2}$ forms",
+      "Volume at STP $=0.5\\times22.7=11.35\\ \\mathrm{L}$"
+    ],
+    "answer": "$11.35\\ \\mathrm{L}$ of hydrogen is liberated at STP.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q.31",
+    "tags": [
+      "stoichiometry",
+      "gas volume",
+      "STP"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-049",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Hard",
+    "prompt": "The density of a $3$ molal solution of $\\mathrm{NaOH}$ is $1.110\\ \\mathrm{g\\,mL^{-1}}$. Calculate the molarity of the solution.",
+    "steps": [
+      "$3$ molal means $3\\ \\mathrm{mol}$ $\\mathrm{NaOH}$ in $1000\\ \\mathrm{g}$ of water",
+      "Mass of $\\mathrm{NaOH}=3\\times40=120\\ \\mathrm{g}$; mass of solution $=1120\\ \\mathrm{g}$",
+      "Volume of solution $=\\dfrac{1120}{1.110}=1009\\ \\mathrm{mL}=1.009\\ \\mathrm{L}$",
+      "Molarity $=\\dfrac{3}{1.009}=2.97\\ \\mathrm{mol\\,L^{-1}}$"
+    ],
+    "answer": "The molarity is about $2.97\\ \\mathrm{mol\\,L^{-1}}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q.32",
+    "tags": [
+      "molality",
+      "molarity",
+      "density",
+      "conversion"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-050",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Concentration of solutions",
+    "level": "Hard",
+    "prompt": "If $4\\ \\mathrm{g}$ of $\\mathrm{NaOH}$ dissolves in $36\\ \\mathrm{g}$ of $\\mathrm{H_2O}$, calculate the mole fraction of each component in the solution. Also determine the molarity of the solution (specific gravity of solution is $1\\ \\mathrm{g\\,mL^{-1}}$).",
+    "steps": [
+      "Moles of $\\mathrm{NaOH}=\\dfrac{4}{40}=0.1$; moles of $\\mathrm{H_2O}=\\dfrac{36}{18}=2$; total $=2.1\\ \\mathrm{mol}$",
+      "Mole fraction of $\\mathrm{NaOH}=\\dfrac{0.1}{2.1}=0.048$; of water $=\\dfrac{2}{2.1}=0.952$",
+      "Mass of solution $=40\\ \\mathrm{g}$; with density $1\\ \\mathrm{g\\,mL^{-1}}$, volume $=40\\ \\mathrm{mL}=0.040\\ \\mathrm{L}$",
+      "Molarity $=\\dfrac{0.1}{0.040}=2.5\\ \\mathrm{mol\\,L^{-1}}$"
+    ],
+    "answer": "Mole fractions: $\\mathrm{NaOH}$ $0.048$, water $0.952$; molarity $2.5\\ \\mathrm{mol\\,L^{-1}}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q.34",
+    "tags": [
+      "mole fraction",
+      "molarity"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-051",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Limiting reagent",
+    "level": "Medium",
+    "prompt": "In the reaction $2\\mathrm{A}+4\\mathrm{B}\\rightarrow3\\mathrm{C}+4\\mathrm{D}$, when $5$ moles of A react with $6$ moles of B, (i) which is the limiting reagent, and (ii) what amount of C is formed?",
+    "steps": [
+      "Divide moles by coefficient: A gives $\\dfrac{5}{2}=2.5$; B gives $\\dfrac{6}{4}=1.5$",
+      "The smaller value, B, is limiting, and reaction extent is $1.5$",
+      "Moles of C formed $=3\\times1.5=4.5\\ \\mathrm{mol}$"
+    ],
+    "answer": "(i) B is limiting; (ii) $4.5\\ \\mathrm{mol}$ of C is formed.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q.35",
+    "tags": [
+      "limiting reagent",
+      "extent"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-052",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Mole concept",
+    "level": "Hard",
+    "prompt": "A vessel contains $1.6\\ \\mathrm{g}$ of dioxygen at STP ($273.15\\ \\mathrm{K}$, $1\\ \\mathrm{atm}$ pressure). The gas is transferred to another vessel at constant temperature, where the pressure becomes half of the original pressure. Calculate (i) the volume of the new vessel and (ii) the number of molecules of dioxygen. (Molar volume at STP $=22.7\\ \\mathrm{L}$.)",
+    "steps": [
+      "Moles of $\\mathrm{O_2}=\\dfrac{1.6}{32}=0.05\\ \\mathrm{mol}$",
+      "Volume at STP $=0.05\\times22.7=1.135\\ \\mathrm{L}$",
+      "At constant temperature, halving pressure doubles volume, so new volume $=2\\times1.135=2.27\\ \\mathrm{L}$",
+      "Molecules $=0.05\\times6.022\\times10^{23}=3.01\\times10^{22}$"
+    ],
+    "answer": "(i) $2.27\\ \\mathrm{L}$; (ii) $3.01\\times10^{22}$ molecules.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q.42",
+    "tags": [
+      "gas volume",
+      "STP",
+      "Avogadro"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-053",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Reactions in solutions",
+    "level": "Hard",
+    "prompt": "Calcium carbonate reacts with aqueous $\\mathrm{HCl}$: $\\mathrm{CaCO_3(s)}+2\\mathrm{HCl(aq)}\\rightarrow\\mathrm{CaCl_2(aq)}+\\mathrm{CO_2(g)}+\\mathrm{H_2O(l)}$. What mass of $\\mathrm{CaCl_2}$ will be formed when $250\\ \\mathrm{mL}$ of $0.76\\ \\mathrm{M}$ $\\mathrm{HCl}$ reacts with $1000\\ \\mathrm{g}$ of $\\mathrm{CaCO_3}$? Name the limiting reagent and calculate the moles of $\\mathrm{CaCl_2}$ formed.",
+    "steps": [
+      "Moles of $\\mathrm{HCl}=0.76\\times0.250=0.19\\ \\mathrm{mol}$; moles of $\\mathrm{CaCO_3}=\\dfrac{1000}{100}=10\\ \\mathrm{mol}$",
+      "$0.19\\ \\mathrm{mol}$ $\\mathrm{HCl}$ needs only $0.095\\ \\mathrm{mol}$ $\\mathrm{CaCO_3}$, so $\\mathrm{HCl}$ is limiting",
+      "Moles of $\\mathrm{CaCl_2}$ formed $=\\dfrac{0.19}{2}=0.095\\ \\mathrm{mol}$",
+      "Mass $=0.095\\times111=10.5\\ \\mathrm{g}$"
+    ],
+    "answer": "$\\mathrm{HCl}$ is limiting; $0.095\\ \\mathrm{mol}$, i.e. about $10.5\\ \\mathrm{g}$, of $\\mathrm{CaCl_2}$ forms.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q.43",
+    "tags": [
+      "limiting reagent",
+      "molarity",
+      "solution reaction"
+    ]
+  },
+  {
+    "id": "chem-some-basic-concepts-of-chemistry-054",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "topic": "Laws of chemical combination",
+    "level": "Medium",
+    "prompt": "A box contains identical red balls labelled A, each weighing $2\\ \\mathrm{g}$. Another box contains identical blue balls labelled B, each weighing $5\\ \\mathrm{g}$. Consider the combinations $\\mathrm{AB}$, $\\mathrm{AB_2}$, $\\mathrm{A_2B}$ and $\\mathrm{A_2B_3}$ and show that the law of multiple proportions is applicable.",
+    "steps": [
+      "Masses: $\\mathrm{AB}$ has A $=2\\ \\mathrm{g}$, B $=5\\ \\mathrm{g}$; $\\mathrm{AB_2}$ has A $=2\\ \\mathrm{g}$, B $=10\\ \\mathrm{g}$; $\\mathrm{A_2B}$ has A $=4\\ \\mathrm{g}$, B $=5\\ \\mathrm{g}$; $\\mathrm{A_2B_3}$ has A $=4\\ \\mathrm{g}$, B $=15\\ \\mathrm{g}$",
+      "Fix mass of A at $4\\ \\mathrm{g}$: B masses are $10,20,5,15\\ \\mathrm{g}$",
+      "Ratio $10:20:5:15=2:4:1:3$, a simple whole-number ratio",
+      "Hence the law of multiple proportions holds"
+    ],
+    "answer": "For fixed A, B masses are in ratio $2:4:1:3$, showing the law of multiple proportions.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q.44",
+    "tags": [
+      "multiple proportions",
+      "reasoning"
+    ]
+  }
+]

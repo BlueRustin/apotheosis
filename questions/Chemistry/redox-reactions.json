@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "chem-redox-reactions-001",
+    "chapter": "Redox Reactions",
+    "topic": "Balancing in basic medium",
+    "level": "Medium",
+    "prompt": "Balance by (i) ion-electron (half-reaction) method and (ii) oxidation number method in basic medium: $\\mathrm{MnO_4^-+I^-\\rightarrow MnO_2+I_2}$. Identify oxidising and reducing agents.",
+    "steps": [
+      "Oxidation numbers: Mn $+7\\rightarrow+4$ (reduction, gain $3e^-$ per Mn); I $-1\\rightarrow0$ (oxidation, loss $1e^-$ per I). || Half-reactions: $\\mathrm{2I^-\\rightarrow I_2+2e^-}$ and $\\mathrm{MnO_4^-+2H_2O+3e^-\\rightarrow MnO_2+4OH^-}$.",
+      "Equalise electrons at $6e^-$: multiply oxidation half by 3 and reduction half by 2, then add and cancel electrons.",
+      "Check atoms and charge: left charge $-2-6=-8$, right $-8$; O: $8+4=4+8$."
+    ],
+    "answer": "$\\mathrm{2MnO_4^-+6I^-+4H_2O\\rightarrow2MnO_2+3I_2+8OH^-}$; $\\mathrm{MnO_4^-}$ is oxidising agent, $\\mathrm{I^-}$ is reducing agent.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slide p.10-14",
+    "tags": [
+      "ion-electron method",
+      "oxidation number method",
+      "basic medium",
+      "half-reactions"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-002",
+    "chapter": "Redox Reactions",
+    "topic": "Balancing in acidic medium",
+    "level": "Medium",
+    "prompt": "Balance by (i) ion-electron method and (ii) oxidation number method in acidic medium: $\\mathrm{Cr_2O_7^{2-}+SO_2\\rightarrow Cr^{3+}+SO_4^{2-}}$.",
+    "steps": [
+      "Cr $+6\\rightarrow+3$: fall of 3 per Cr, 6 per $\\mathrm{Cr_2O_7^{2-}}$. S $+4\\rightarrow+6$: rise of 2 per $\\mathrm{SO_2}$, so take $3\\mathrm{SO_2}$.",
+      "Half-reactions combined: $\\mathrm{Cr_2O_7^{2-}+14H^++6e^-\\rightarrow2Cr^{3+}+7H_2O}$ with $\\mathrm{SO_2+2H_2O\\rightarrow SO_4^{2-}+4H^++2e^-}$ taken thrice; cancel $12\\mathrm{H^+}$ and $6\\mathrm{H_2O}$.",
+      "By oxidation number method the same $1:3$ ratio is fixed first, then charge is balanced with $2\\mathrm{H^+}$ and O/H with $\\mathrm{H_2O}$."
+    ],
+    "answer": "$\\mathrm{Cr_2O_7^{2-}+3SO_2+2H^+\\rightarrow2Cr^{3+}+3SO_4^{2-}+H_2O}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slide p.12, p.15",
+    "tags": [
+      "ion-electron method",
+      "oxidation number method",
+      "acidic medium"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-003",
+    "chapter": "Redox Reactions",
+    "topic": "Disproportionation",
+    "level": "Medium",
+    "prompt": "State the conditions for disproportionation and show, with oxidation numbers and balanced equations, that $\\mathrm{H_2O_2}$ and $\\mathrm{HNO_2}$ disproportionate.",
+    "steps": [
+      "Same element in an intermediate oxidation state is simultaneously oxidised and reduced; it must have at least three oxidation states and must not already be at its minimum or maximum state in the reactant.",
+      "$\\mathrm{H_2O_2}$: O is $-1$, between $-2$ and $0$. || $\\mathrm{2H_2O_2\\rightarrow2H_2O+O_2}$",
+      "$\\mathrm{HNO_2}$: N is $+3$, between $+2$ in $\\mathrm{NO}$ and $+5$ in $\\mathrm{HNO_3}$. || $\\mathrm{3HNO_2\\rightarrow HNO_3+2NO+H_2O}$"
+    ],
+    "answer": "Both disproportionate: O $-1\\rightarrow-2,0$ in peroxide; N $+3\\rightarrow+5,+2$ in nitrous acid.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slide p.16",
+    "tags": [
+      "disproportionation",
+      "oxidation number",
+      "conditions"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-004",
+    "chapter": "Redox Reactions",
+    "topic": "Stock notation",
+    "level": "Medium",
+    "prompt": "Using Stock notation, represent: $\\mathrm{HAuCl_4}$, $\\mathrm{Tl_2O}$, $\\mathrm{FeO}$, $\\mathrm{Fe_2O_3}$, $\\mathrm{CuI}$, $\\mathrm{CuO}$, $\\mathrm{MnO}$, $\\mathrm{MnO_2}$. Show the oxidation number calculation for the metal in each case.",
+    "steps": [
+      "Sum of oxidation numbers $=0$. E.g. $\\mathrm{HAuCl_4}$: $+1+x+4(-1)=0$, so Au $=+3$; $\\mathrm{Tl_2O}$: $2x-2=0$, Tl $=+1$.",
+      "$\\mathrm{FeO}$ Fe $=+2$; $\\mathrm{Fe_2O_3}$ Fe $=+3$; $\\mathrm{CuI}$ Cu $=+1$; $\\mathrm{CuO}$ Cu $=+2$.",
+      "$\\mathrm{MnO}$ Mn $=+2$; $\\mathrm{MnO_2}$ Mn $=+4$. Write this number as a Roman numeral in brackets after the metal symbol."
+    ],
+    "answer": "$\\mathrm{HAu(III)Cl_4}$, $\\mathrm{Tl_2(I)O}$, $\\mathrm{Fe(II)O}$, $\\mathrm{Fe_2(III)O_3}$, $\\mathrm{Cu(I)I}$, $\\mathrm{Cu(II)O}$, $\\mathrm{Mn(II)O}$, $\\mathrm{Mn(IV)O_2}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slide p.17 (NCERT Problem 7.3)",
+    "tags": [
+      "Stock notation",
+      "oxidation number"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-005",
+    "chapter": "Redox Reactions",
+    "topic": "Galvanic cell and salt bridge",
+    "level": "Medium",
+    "prompt": "For the Daniell cell (Zn rod in $\\mathrm{ZnSO_4}$ solution, Cu rod in $\\mathrm{CuSO_4}$ solution, joined by a salt bridge): write anode and cathode reactions, overall reaction, direction of electron flow, electrode signs, and four functions of the salt bridge.",
+    "steps": [
+      "Anode (oxidation, negative): $\\mathrm{Zn(s)\\rightarrow Zn^{2+}(aq)+2e^-}$. Cathode (reduction, positive): $\\mathrm{Cu^{2+}(aq)+2e^-\\rightarrow Cu(s)}$.",
+      "Overall: $\\mathrm{Zn(s)+Cu^{2+}(aq)\\rightarrow Zn^{2+}(aq)+Cu(s)}$. Electrons flow Zn to Cu in the external wire; current flows opposite.",
+      "Salt bridge completes the circuit, keeps both half-cells electrically neutral by ion migration, prevents mixing/diffusion of the two solutions, and minimises liquid-junction potential."
+    ],
+    "answer": "Zn is anode ($-$), Cu is cathode ($+$); salt bridge (e.g. $\\mathrm{KCl}$/$\\mathrm{KNO_3}$ in agar) completes circuit and maintains neutrality.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slide p.25-27",
+    "tags": [
+      "Daniell cell",
+      "salt bridge",
+      "anode cathode",
+      "galvanic cell"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-006",
+    "chapter": "Redox Reactions",
+    "topic": "Standard electrode potential",
+    "level": "Medium",
+    "prompt": "Given $E^{\\circ}$ values (V): $\\mathrm{Zn^{2+}/Zn}=-0.76$, $\\mathrm{Cu^{2+}/Cu}=+0.34$, $\\mathrm{Pb^{2+}/Pb}=-0.13$, $\\mathrm{Sn^{2+}/Sn}=-0.14$. For the pairs Zn/Cu, Zn/Pb and Sn/Cu, identify anode and cathode, write the cell reaction and calculate $E^{\\circ}_{\\mathrm{cell}}$.",
+    "steps": [
+      "Higher reduction potential $=$ cathode; lower $=$ anode. $E^{\\circ}_{\\mathrm{cell}}=E^{\\circ}_{\\mathrm{cathode}}-E^{\\circ}_{\\mathrm{anode}}$ (both as reduction potentials).",
+      "Zn/Cu: $E^{\\circ}_{\\mathrm{cell}}=0.34-(-0.76)=+1.10\\ \\mathrm{V}$; $\\mathrm{Zn+Cu^{2+}\\rightarrow Zn^{2+}+Cu}$.",
+      "Zn/Pb: Pb is cathode, Zn anode; $E^{\\circ}_{\\mathrm{cell}}=-0.13-(-0.76)=+0.63\\ \\mathrm{V}$; $\\mathrm{Zn+Pb^{2+}\\rightarrow Zn^{2+}+Pb}$.",
+      "Sn/Cu: Cu cathode, Sn anode; $E^{\\circ}_{\\mathrm{cell}}=0.34-(-0.14)=+0.48\\ \\mathrm{V}$; $\\mathrm{Sn+Cu^{2+}\\rightarrow Sn^{2+}+Cu}$."
+    ],
+    "answer": "$E^{\\circ}_{\\mathrm{cell}}$: Zn/Cu $+1.10\\ \\mathrm{V}$, Zn/Pb $+0.63\\ \\mathrm{V}$, Sn/Cu $+0.48\\ \\mathrm{V}$; all three reactions are feasible.",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Ashu slide p.31, p.33-34",
+    "tags": [
+      "electrode potential",
+      "Ecell",
+      "anode cathode",
+      "feasibility"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-007",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidising and reducing agents",
+    "level": "Hard",
+    "prompt": "Justify that $\\mathrm{2Cu_2O(s)+Cu_2S(s)\\rightarrow6Cu(s)+SO_2(g)}$ is a redox reaction. Identify the species oxidised and reduced and name the oxidant and reductant.",
+    "steps": [
+      "Cu is $+1$ in both $\\mathrm{Cu_2O}$ and $\\mathrm{Cu_2S}$ and $0$ in Cu metal: Cu(I) is reduced (6 Cu atoms gain $6e^-$ in total).",
+      "S is $-2$ in $\\mathrm{Cu_2S}$ and $+4$ in $\\mathrm{SO_2}$: S is oxidised (loss of $6e^-$), balancing the gain.",
+      "Oxidant is the Cu(I) species, principally $\\mathrm{Cu_2O}$; reductant is sulphide S in $\\mathrm{Cu_2S}$."
+    ],
+    "answer": "Redox: Cu(I) reduced to Cu, S($-2$) oxidised to S($+4$); $\\mathrm{Cu_2O}$ oxidant, $\\mathrm{Cu_2S}$ (its S) reductant.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Problem 7.4",
+    "tags": [
+      "oxidation number",
+      "agents",
+      "metallurgy"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-008",
+    "chapter": "Redox Reactions",
+    "topic": "Disproportionation",
+    "level": "Hard",
+    "prompt": "Which of $\\mathrm{ClO^-}$, $\\mathrm{ClO_2^-}$, $\\mathrm{ClO_3^-}$ and $\\mathrm{ClO_4^-}$ do not show disproportionation, and why? Write balanced disproportionation equations for those that do.",
+    "steps": [
+      "Cl oxidation numbers: $+1$, $+3$, $+5$, $+7$ respectively. Disproportionation needs an intermediate state that can rise and fall.",
+      "$\\mathrm{ClO_4^-}$ has Cl at maximum $+7$, so it cannot be oxidised further and does not disproportionate.",
+      "$\\mathrm{3ClO^-\\rightarrow2Cl^-+ClO_3^-}$ || $\\mathrm{3ClO_2^-\\rightarrow2ClO_3^-+Cl^-}$ || $\\mathrm{4ClO_3^-\\rightarrow Cl^-+3ClO_4^-}$"
+    ],
+    "answer": "Only $\\mathrm{ClO_4^-}$ does not disproportionate; the other three do, as shown.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Problem 7.5",
+    "tags": [
+      "disproportionation",
+      "chlorine oxoanions",
+      "oxidation number"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-009",
+    "chapter": "Redox Reactions",
+    "topic": "Types of redox reactions",
+    "level": "Medium",
+    "prompt": "Classify each redox reaction as combination, decomposition, displacement or disproportionation, justifying with oxidation numbers: (a) $\\mathrm{N_2+O_2\\rightarrow2NO}$ (b) $\\mathrm{2Pb(NO_3)_2\\rightarrow2PbO+4NO_2+O_2}$ (c) $\\mathrm{NaH+H_2O\\rightarrow NaOH+H_2}$ (d) $\\mathrm{2NO_2+2OH^-\\rightarrow NO_2^-+NO_3^-+H_2O}$.",
+    "steps": [
+      "(a) Two elements combine; N $0\\rightarrow+2$, O $0\\rightarrow-2$: combination redox.",
+      "(b) One compound breaks down giving element $\\mathrm{O_2}$; N $+5\\rightarrow+4$, O $-2\\rightarrow0$: decomposition redox.",
+      "(c) H $-1$ in $\\mathrm{NaH}$ and $+1$ in water both go to $0$ in $\\mathrm{H_2}$; hydrogen of water is displaced: displacement redox.",
+      "(d) N $+4$ goes to $+3$ and $+5$: disproportionation."
+    ],
+    "answer": "(a) combination, (b) decomposition, (c) displacement, (d) disproportionation.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Problem 7.6",
+    "tags": [
+      "types of redox",
+      "classification",
+      "disproportionation"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-010",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidising agents",
+    "level": "Hard",
+    "prompt": "$\\mathrm{Pb_3O_4}$ reacts with $\\mathrm{HCl}$ and with $\\mathrm{HNO_3}$ differently: $\\mathrm{Pb_3O_4+8HCl\\rightarrow3PbCl_2+Cl_2+4H_2O}$ and $\\mathrm{Pb_3O_4+4HNO_3\\rightarrow2Pb(NO_3)_2+PbO_2+2H_2O}$. Explain why.",
+    "steps": [
+      "$\\mathrm{Pb_3O_4}$ is $2\\mathrm{PbO}\\cdot\\mathrm{PbO_2}$: two Pb(II) and one Pb(IV). $\\mathrm{PbO}$ is basic and simply reacts with acid.",
+      "$\\mathrm{PbO_2}$ is a strong oxidant (Pb $+4\\rightarrow+2$). With $\\mathrm{HCl}$ it oxidises $\\mathrm{Cl^-}$ ($-1$) to $\\mathrm{Cl_2}$ ($0$), so $\\mathrm{Cl_2}$ is evolved.",
+      "$\\mathrm{HNO_3}$ is itself an oxidant (N already $+5$) and cannot be oxidised by $\\mathrm{PbO_2}$; only the basic $\\mathrm{PbO}$ part reacts, leaving $\\mathrm{PbO_2}$ unchanged."
+    ],
+    "answer": "HCl is oxidised by the $\\mathrm{PbO_2}$ part; $\\mathrm{HNO_3}$ cannot be, so only acid-base reaction of $\\mathrm{PbO}$ occurs.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Problem 7.7",
+    "tags": [
+      "lead oxides",
+      "oxidising agent",
+      "inert pair"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-011",
+    "chapter": "Redox Reactions",
+    "topic": "Balancing in acidic medium",
+    "level": "Medium",
+    "prompt": "Write the balanced net ionic equation for the reaction of potassium dichromate with sodium sulphite in acid solution, by the oxidation number method.",
+    "steps": [
+      "Skeleton: $\\mathrm{Cr_2O_7^{2-}+SO_3^{2-}\\rightarrow Cr^{3+}+SO_4^{2-}}$ (in acid). Cr $+6\\rightarrow+3$, total fall 6; S $+4\\rightarrow+6$, rise 2, so take $3\\mathrm{SO_3^{2-}}$.",
+      "$\\mathrm{Cr_2O_7^{2-}+3SO_3^{2-}\\rightarrow2Cr^{3+}+3SO_4^{2-}}$; balance charge with $8\\mathrm{H^+}$ on the left.",
+      "Balance H and O with $4\\mathrm{H_2O}$ on the right; check charge: $-2-6+8=0$ and $+6-6=0$."
+    ],
+    "answer": "$\\mathrm{Cr_2O_7^{2-}+3SO_3^{2-}+8H^+\\rightarrow2Cr^{3+}+3SO_4^{2-}+4H_2O}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Problem 7.8",
+    "tags": [
+      "oxidation number method",
+      "dichromate",
+      "acidic medium"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-012",
+    "chapter": "Redox Reactions",
+    "topic": "Balancing in basic medium",
+    "level": "Hard",
+    "prompt": "Permanganate ion reacts with bromide ion in basic medium to give manganese dioxide and bromate ion. Balance the ionic equation by the ion-electron method.",
+    "steps": [
+      "Mn $+7\\rightarrow+4$ (gain $3e^-$); Br $-1\\rightarrow+5$ in $\\mathrm{BrO_3^-}$ (loss $6e^-$), so 2 permanganate per bromide.",
+      "Reduction: $\\mathrm{MnO_4^-+2H_2O+3e^-\\rightarrow MnO_2+4OH^-}$ (x2). Oxidation: $\\mathrm{Br^-+6OH^-\\rightarrow BrO_3^-+3H_2O+6e^-}$.",
+      "Add and cancel $6\\mathrm{OH^-}$ and $3\\mathrm{H_2O}$; check charge $-3$ on both sides."
+    ],
+    "answer": "$\\mathrm{2MnO_4^-+Br^-+H_2O\\rightarrow2MnO_2+BrO_3^-+2OH^-}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Problem 7.9",
+    "tags": [
+      "ion-electron method",
+      "basic medium",
+      "permanganate"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-013",
+    "chapter": "Redox Reactions",
+    "topic": "Balancing in acidic medium",
+    "level": "Medium",
+    "prompt": "Balance by the ion-electron method in acidic medium the reaction in which dichromate oxidises iron(II) to iron(III): $\\mathrm{Cr_2O_7^{2-}+Fe^{2+}\\rightarrow Cr^{3+}+Fe^{3+}}$.",
+    "steps": [
+      "Oxidation half: $\\mathrm{Fe^{2+}\\rightarrow Fe^{3+}+e^-}$. Reduction half: $\\mathrm{Cr_2O_7^{2-}+14H^++6e^-\\rightarrow2Cr^{3+}+7H_2O}$.",
+      "Multiply oxidation half by 6 to equalise $6e^-$, add, cancel electrons.",
+      "Check charge: left $-2+12+14=+24$; right $+6+18=+24$."
+    ],
+    "answer": "$\\mathrm{Cr_2O_7^{2-}+6Fe^{2+}+14H^+\\rightarrow2Cr^{3+}+6Fe^{3+}+7H_2O}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT §7.3.2 worked example (ion-electron method)",
+    "tags": [
+      "ion-electron method",
+      "dichromate",
+      "acidic medium",
+      "half-reactions"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-014",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidation number",
+    "level": "Medium",
+    "prompt": "Assign oxidation number to the underlined element in each species: (a) P in $\\mathrm{NaH_2PO_4}$ (b) S in $\\mathrm{NaHSO_4}$ (c) P in $\\mathrm{H_4P_2O_7}$ (d) Mn in $\\mathrm{K_2MnO_4}$ (e) O in $\\mathrm{CaO_2}$ (f) B in $\\mathrm{NaBH_4}$ (g) S in $\\mathrm{H_2S_2O_7}$ (h) S in $\\mathrm{KAl(SO_4)_2\\cdot12H_2O}$.",
+    "steps": [
+      "Sum $=0$ for neutral compound; Na/K/H $+1$, Ca $+2$, Al $+3$, O $-2$ normally. (a) $1+2+x-8=0$, P $=+5$. (b) $1+1+x-8=0$, S $=+6$. (c) $4+2x-14=0$, P $=+5$. (d) $2+x-8=0$, Mn $=+6$.",
+      "(e) $\\mathrm{CaO_2}$ is a peroxide ($\\mathrm{O_2^{2-}}$), so O $=-1$, not $-2$. (f) In $\\mathrm{NaBH_4}$ H is hydridic ($-1$): $1+x+4(-1)=0$, B $=+3$.",
+      "(g) $2+2x-14=0$, S $=+6$. (h) Water of crystallisation is neutral: $1+3+2x-16=0$, S $=+6$."
+    ],
+    "answer": "(a) $+5$ (b) $+6$ (c) $+5$ (d) $+6$ (e) $-1$ (f) $+3$ (g) $+6$ (h) $+6$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q1",
+    "tags": [
+      "oxidation number",
+      "peroxide",
+      "hydride",
+      "exceptions"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-015",
+    "chapter": "Redox Reactions",
+    "topic": "Fractional oxidation number",
+    "level": "Hard",
+    "prompt": "What are the oxidation numbers of the underlined elements and how do you rationalise your results? (a) I in $\\mathrm{KI_3}$ (b) S in $\\mathrm{H_2S_4O_6}$ (c) Fe in $\\mathrm{Fe_3O_4}$ (d) C in $\\mathrm{CH_3CH_2OH}$ (e) C in $\\mathrm{CH_3COOH}$.",
+    "steps": [
+      "Formula method gives an average; structure gives whole numbers. (a) Average I $=-1/3$; actually $\\mathrm{I_3^-}$ is $\\mathrm{I_2}$ joined to $\\mathrm{I^-}$: $0,0,-1$.",
+      "(b) Average S $=+2.5$; two terminal S (bonded to O) are $+5$, two central S (S-S) are $0$. (c) Average Fe $=+8/3$; $\\mathrm{Fe_3O_4=FeO\\cdot Fe_2O_3}$: one Fe $+2$, two Fe $+3$.",
+      "(d) Average C $=-2$; $\\mathrm{CH_3}$ carbon $-3$, $\\mathrm{CH_2OH}$ carbon $-1$. (e) Average C $=0$; $\\mathrm{CH_3}$ carbon $-3$, $\\mathrm{COOH}$ carbon $+3$."
+    ],
+    "answer": "Averages: (a) $-1/3$ (b) $+2.5$ (c) $+8/3$ (d) $-2$ (e) $0$; actual atom values differ as shown because atoms are non-equivalent.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q2",
+    "tags": [
+      "fractional oxidation number",
+      "average oxidation number",
+      "structure"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-016",
+    "chapter": "Redox Reactions",
+    "topic": "Justifying redox reactions",
+    "level": "Hard",
+    "prompt": "Justify that the following are redox reactions: (a) $\\mathrm{CuO+H_2\\rightarrow Cu+H_2O}$ (b) $\\mathrm{Fe_2O_3+3CO\\rightarrow2Fe+3CO_2}$ (c) $\\mathrm{4BCl_3+3LiAlH_4\\rightarrow2B_2H_6+3LiCl+3AlCl_3}$ (d) $\\mathrm{2K+F_2\\rightarrow2K^+F^-}$ (e) $\\mathrm{4NH_3+5O_2\\rightarrow4NO+6H_2O}$.",
+    "steps": [
+      "(a) Cu $+2\\rightarrow0$ reduced; H $0\\rightarrow+1$ oxidised. (b) Fe $+3\\rightarrow0$ reduced; C $+2\\rightarrow+4$ oxidised.",
+      "(c) By NCERT convention H is $-1$ in $\\mathrm{LiAlH_4}$ (hydride) and $+1$ in $\\mathrm{B_2H_6}$, so H is oxidised; B $+3$ in $\\mathrm{BCl_3}$ to $-3$ in $\\mathrm{B_2H_6}$ is reduced.",
+      "(d) K $0\\rightarrow+1$ oxidised; F $0\\rightarrow-1$ reduced. (e) N $-3\\rightarrow+2$ oxidised; O $0\\rightarrow-2$ reduced. In each, one number rises and another falls."
+    ],
+    "answer": "All five involve simultaneous oxidation and reduction, hence are redox reactions.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q3",
+    "tags": [
+      "oxidation number",
+      "justifying redox",
+      "hydride"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-017",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidation number",
+    "level": "Medium",
+    "prompt": "Fluorine reacts with ice: $\\mathrm{H_2O(s)+F_2(g)\\rightarrow HF(g)+HOF(g)}$. Justify that this is a redox reaction.",
+    "steps": [
+      "In $\\mathrm{HOF}$, F is $-1$ (fluorine is always $-1$ in compounds) and H is $+1$, so O is $0$.",
+      "O goes $-2$ in $\\mathrm{H_2O}$ to $0$ in $\\mathrm{HOF}$: oxidised. F goes $0$ in $\\mathrm{F_2}$ to $-1$ in both products: reduced."
+    ],
+    "answer": "Oxidation of O and reduction of F occur together, so it is redox; $\\mathrm{F_2}$ is oxidant, water is reductant.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q4",
+    "tags": [
+      "oxidation number",
+      "fluorine",
+      "hypofluorous acid"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-018",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidation number fallacy",
+    "level": "Hard",
+    "prompt": "Calculate the oxidation number of sulphur, chromium and nitrogen in $\\mathrm{H_2SO_5}$, $\\mathrm{Cr_2O_7^{2-}}$ and $\\mathrm{NO_3^-}$. Suggest structures of these species. Account for the fallacy, if any.",
+    "steps": [
+      "$\\mathrm{Cr_2O_7^{2-}}$: $2x-14=-2$, Cr $=+6$. $\\mathrm{NO_3^-}$: $x-6=-1$, N $=+5$. Both are the group maxima, no fallacy.",
+      "$\\mathrm{H_2SO_5}$ by formula: $2+x-10=0$ gives S $=+8$, impossible (S maximum $+6$).",
+      "Structure has a peroxy linkage $\\mathrm{-O-O-}$: two O are $-1$ each, three O are $-2$. Then $2+x+2(-1)+3(-2)=0$, so S $=+6$. The fallacy is assuming every O is $-2$."
+    ],
+    "answer": "S $=+6$ (not $+8$, peroxy linkage), Cr $=+6$, N $=+5$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q5",
+    "tags": [
+      "peroxy linkage",
+      "oxidation number fallacy",
+      "structure"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-019",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidation states range",
+    "level": "Medium",
+    "prompt": "Suggest a list of substances in which carbon exhibits oxidation states from $-4$ to $+4$ and nitrogen from $-3$ to $+5$, giving the oxidation number in each.",
+    "steps": [
+      "Carbon, verified by sum $=0$: $\\mathrm{CH_4}$ $-4$, $\\mathrm{C_2H_6}$ $-3$ per C, $\\mathrm{C_2H_4}$ $-2$ per C, $\\mathrm{C_2H_2}$ $-1$ per C, $\\mathrm{HCHO}$ $0$, $\\mathrm{CO}$ $+2$, $\\mathrm{CO_2}$ $+4$ (also $\\mathrm{CH_3Cl}$ $-2$, $\\mathrm{CHCl_3}$ $+2$).",
+      "Nitrogen: $\\mathrm{NH_3}$ $-3$, $\\mathrm{N_2H_4}$ $-2$, $\\mathrm{NH_2OH}$ $-1$, $\\mathrm{N_2}$ $0$, $\\mathrm{N_2O}$ $+1$ average, $\\mathrm{NO}$ $+2$, $\\mathrm{HNO_2}$ $+3$, $\\mathrm{NO_2}$ $+4$, $\\mathrm{HNO_3}$ $+5$."
+    ],
+    "answer": "C spans $-4$ to $+4$ and N spans $-3$ to $+5$ in the substances listed.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q7",
+    "tags": [
+      "oxidation states",
+      "carbon",
+      "nitrogen"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-020",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidising and reducing agents",
+    "level": "Medium",
+    "prompt": "While sulphur dioxide and hydrogen peroxide can act as oxidising as well as reducing agents, ozone and nitric acid act only as oxidants. Why?",
+    "steps": [
+      "$\\mathrm{SO_2}$: S is $+4$, intermediate between $-2$ and $+6$, so it can be oxidised to $+6$ or reduced to lower states.",
+      "$\\mathrm{H_2O_2}$: O is $-1$, intermediate between $-2$ and $0$, so it can go either way.",
+      "$\\mathrm{HNO_3}$: N is at maximum $+5$, cannot be oxidised further. $\\mathrm{O_3}$ readily gives an O atom / accepts electrons and is reduced to $\\mathrm{O_2}$; it does not act as reductant in these reactions."
+    ],
+    "answer": "Intermediate oxidation state allows both roles; maximum state (or strong electron-accepting tendency) allows only oxidant role.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q8",
+    "tags": [
+      "intermediate oxidation state",
+      "oxidant reductant",
+      "hydrogen peroxide"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-021",
+    "chapter": "Redox Reactions",
+    "topic": "Isotopic labelling",
+    "level": "Hard",
+    "prompt": "Consider (a) $\\mathrm{6CO_2+6H_2O\\rightarrow C_6H_{12}O_6+6O_2}$ and (b) $\\mathrm{O_3+H_2O_2\\rightarrow H_2O+2O_2}$. Why is it more appropriate to write them as (a) $\\mathrm{6CO_2+12H_2O\\rightarrow C_6H_{12}O_6+6H_2O+6O_2}$ and (b) $\\mathrm{O_3+H_2O_2\\rightarrow H_2O+O_2+O_2}$? Suggest a technique to investigate the path of these reactions.",
+    "steps": [
+      "The expanded forms show the actual origin of O atoms: in photosynthesis the evolved $\\mathrm{O_2}$ comes from water, not from $\\mathrm{CO_2}$; C in $\\mathrm{CO_2}$ ($+4$) is reduced to carbohydrate while O of water ($-2$) is oxidised to $\\mathrm{O_2}$ ($0$).",
+      "In (b) one $\\mathrm{O_2}$ comes from $\\mathrm{O_3}$ and the other from $\\mathrm{H_2O_2}$ (O $-1\\rightarrow0$, oxidised), while $\\mathrm{O_3}$ is reduced to water.",
+      "Use isotopic labelling with $^{18}\\mathrm{O}$ tracer: label water or peroxide and detect where $^{18}\\mathrm{O}$ appears in products."
+    ],
+    "answer": "Expanded equations track atom origin; $^{18}\\mathrm{O}$ isotopic labelling investigates the path.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q9",
+    "tags": [
+      "isotopic labelling",
+      "photosynthesis",
+      "atom origin"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-022",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidising agents",
+    "level": "Medium",
+    "prompt": "The compound $\\mathrm{AgF_2}$ is unstable, but if formed it acts as a very strong oxidising agent. Why?",
+    "steps": [
+      "In $\\mathrm{AgF_2}$, Ag is $+2$, whereas the stable state of silver is $+1$ ($\\mathrm{Ag^+}$ has filled $4d^{10}$).",
+      "$\\mathrm{Ag^{2+}}$ readily gains an electron to become $\\mathrm{Ag^+}$; a species that is itself easily reduced is a strong oxidising agent. Fluorine, the most electronegative element, stabilises this high state enough for the compound to form."
+    ],
+    "answer": "$\\mathrm{Ag(II)}$ is readily reduced to stable $\\mathrm{Ag(I)}$, so $\\mathrm{AgF_2}$ is a very strong oxidant and unstable.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q10",
+    "tags": [
+      "silver fluoride",
+      "oxidising agent",
+      "stability"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-023",
+    "chapter": "Redox Reactions",
+    "topic": "Excess oxidant or reductant",
+    "level": "Hard",
+    "prompt": "Whenever a reaction between an oxidising agent and a reducing agent is carried out, a compound of lower oxidation state is formed if the reducing agent is in excess and a compound of higher oxidation state is formed if the oxidising agent is in excess. Justify with three illustrations.",
+    "steps": [
+      "Carbon and oxygen: excess C (reductant) gives $\\mathrm{CO}$ (C $+2$): $\\mathrm{2C+O_2\\rightarrow2CO}$; excess $\\mathrm{O_2}$ gives $\\mathrm{CO_2}$ (C $+4$): $\\mathrm{C+O_2\\rightarrow CO_2}$.",
+      "Phosphorus and chlorine: excess $\\mathrm{P_4}$ gives $\\mathrm{PCl_3}$ (P $+3$); excess $\\mathrm{Cl_2}$ gives $\\mathrm{PCl_5}$ (P $+5$). || $\\mathrm{P_4+6Cl_2\\rightarrow4PCl_3}$; $\\mathrm{P_4+10Cl_2\\rightarrow4PCl_5}$",
+      "Sodium and oxygen / copper and nitric acid type examples also work; e.g. excess Na gives $\\mathrm{Na_2O}$ (O $-2$) while excess $\\mathrm{O_2}$ gives $\\mathrm{Na_2O_2}$ (O $-1$, higher). The excess reagent drives the other element to the extreme state it can reach."
+    ],
+    "answer": "Excess reductant stops oxidation at a lower state; excess oxidant pushes it to a higher state, as illustrated.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q11",
+    "tags": [
+      "excess reagent",
+      "oxidation state",
+      "illustrations"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-024",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidising agents in practice",
+    "level": "Hard",
+    "prompt": "Account for: (a) Though alkaline and acidic $\\mathrm{KMnO_4}$ are both oxidants, alcoholic $\\mathrm{KMnO_4}$ is used to manufacture benzoic acid from toluene. Why? Write a balanced equation. (b) Conc. $\\mathrm{H_2SO_4}$ with a chloride gives colourless $\\mathrm{HCl}$ gas, but with a bromide gives red vapours of bromine. Why?",
+    "steps": [
+      "(a) Toluene is insoluble in water; alcohol dissolves both toluene and $\\mathrm{KMnO_4}$, giving a homogeneous medium and complete oxidation of $-\\mathrm{CH_3}$ to $-\\mathrm{COOH}$.",
+      "$\\mathrm{C_6H_5CH_3+2KMnO_4\\rightarrow C_6H_5COOK+2MnO_2+KOH+H_2O}$ (benzoate gives benzoic acid on acidification).",
+      "(b) $\\mathrm{Cl^-}$ is a weak reductant, so conc. $\\mathrm{H_2SO_4}$ only displaces $\\mathrm{HCl}$. $\\mathrm{Br^-}$ is a stronger reductant: $\\mathrm{HBr}$ formed is oxidised by conc. $\\mathrm{H_2SO_4}$ to $\\mathrm{Br_2}$ (red vapours), itself being reduced to $\\mathrm{SO_2}$."
+    ],
+    "answer": "Alcohol gives homogeneous oxidation to benzoate; $\\mathrm{Br^-}$ is oxidised to $\\mathrm{Br_2}$ whereas $\\mathrm{Cl^-}$ is not.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q12",
+    "tags": [
+      "permanganate",
+      "toluene oxidation",
+      "halide reducing power"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-025",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidising and reducing agents",
+    "level": "Hard",
+    "prompt": "Identify the substance oxidised, substance reduced, oxidising agent and reducing agent in: (a) $\\mathrm{2AgBr+C_6H_6O_2\\rightarrow2Ag+2HBr+C_6H_4O_2}$ (b) $\\mathrm{HCHO+2[Ag(NH_3)_2]^++3OH^-\\rightarrow2Ag+HCOO^-+4NH_3+2H_2O}$ (c) $\\mathrm{HCHO+2Cu^{2+}+5OH^-\\rightarrow Cu_2O+HCOO^-+3H_2O}$ (d) $\\mathrm{N_2H_4+2H_2O_2\\rightarrow N_2+4H_2O}$ (e) $\\mathrm{Pb+PbO_2+2H_2SO_4\\rightarrow2PbSO_4+2H_2O}$.",
+    "steps": [
+      "(a) Ag $+1\\rightarrow0$ reduced, $\\mathrm{AgBr}$ oxidant; hydroquinone $\\mathrm{C_6H_6O_2}$ oxidised to quinone, reductant. (b) Ag $+1\\rightarrow0$ reduced, $\\mathrm{[Ag(NH_3)_2]^+}$ oxidant; $\\mathrm{HCHO}$ (C $0\\rightarrow+2$) oxidised, reductant.",
+      "(c) Cu $+2\\rightarrow+1$ in $\\mathrm{Cu_2O}$ reduced, $\\mathrm{Cu^{2+}}$ oxidant; $\\mathrm{HCHO}$ oxidised, reductant. (d) N $-2\\rightarrow0$ oxidised, $\\mathrm{N_2H_4}$ reductant; O $-1\\rightarrow-2$ reduced, $\\mathrm{H_2O_2}$ oxidant.",
+      "(e) Pb $0\\rightarrow+2$ oxidised, Pb reductant; Pb $+4$ in $\\mathrm{PbO_2}\\rightarrow+2$ reduced, $\\mathrm{PbO_2}$ oxidant. Both meet at Pb(II): comproportionation (lead-acid battery discharge)."
+    ],
+    "answer": "Agents identified in steps; note (e) is comproportionation of Pb(0) and Pb(IV) to Pb(II).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q13",
+    "tags": [
+      "agents",
+      "comproportionation",
+      "Tollens Fehling type"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-026",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidising strength",
+    "level": "Medium",
+    "prompt": "Thiosulphate reacts with iodine as $\\mathrm{2S_2O_3^{2-}+I_2\\rightarrow S_4O_6^{2-}+2I^-}$ but with bromine as $\\mathrm{S_2O_3^{2-}+2Br_2+5H_2O\\rightarrow2SO_4^{2-}+4Br^-+10H^+}$. Why does the same reductant react differently?",
+    "steps": [
+      "Average S in thiosulphate is $+2$. With $\\mathrm{I_2}$ it rises only to $+2.5$ in tetrathionate (mild oxidation).",
+      "With $\\mathrm{Br_2}$ it rises to $+6$ in sulphate (complete oxidation).",
+      "$\\mathrm{Br_2}$ is a stronger oxidising agent than $\\mathrm{I_2}$ ($E^{\\circ}$ $+1.09$ V vs $+0.54$ V), so it oxidises thiosulphate much further."
+    ],
+    "answer": "Bromine is the stronger oxidant, hence sulphate; iodine gives only tetrathionate.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q14",
+    "tags": [
+      "thiosulphate",
+      "oxidising strength",
+      "halogens"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-027",
+    "chapter": "Redox Reactions",
+    "topic": "Halogen oxidising power",
+    "level": "Medium",
+    "prompt": "Justify with reactions that among halogens fluorine is the best oxidant and among hydrohalic acids hydroiodic acid is the best reductant.",
+    "steps": [
+      "$E^{\\circ}$ for $\\mathrm{X_2/X^-}$ decreases $\\mathrm{F_2}$ ($+2.87$ V) $>$ $\\mathrm{Cl_2}$ $>$ $\\mathrm{Br_2}$ $>$ $\\mathrm{I_2}$; $\\mathrm{F_2}$ oxidises water and displaces other halides, e.g. $\\mathrm{F_2+2Cl^-\\rightarrow2F^-+Cl_2}$ and $\\mathrm{2F_2+2H_2O\\rightarrow4HF+O_2}$.",
+      "$\\mathrm{H-X}$ bond strength decreases $\\mathrm{HF>HCl>HBr>HI}$; $\\mathrm{I^-}$ is most easily oxidised to $\\mathrm{I_2}$, e.g. conc. $\\mathrm{H_2SO_4}$ oxidises $\\mathrm{HI}$ to $\\mathrm{I_2}$ (and further), and $\\mathrm{2HI+Cl_2\\rightarrow2HCl+I_2}$."
+    ],
+    "answer": "$\\mathrm{F_2}$ has highest reduction potential (best oxidant); $\\mathrm{HI}$/$\\mathrm{I^-}$ is most easily oxidised (best reductant).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q15",
+    "tags": [
+      "halogens",
+      "electrode potential",
+      "hydrohalic acids"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-028",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidising agents",
+    "level": "Hard",
+    "prompt": "Why does $\\mathrm{XeO_6^{4-}+2F^-+6H^+\\rightarrow XeO_3+F_2+3H_2O}$ occur? What conclusion about $\\mathrm{Na_4XeO_6}$ can be drawn?",
+    "steps": [
+      "Xe in $\\mathrm{XeO_6^{4-}}$ is $+8$ ($x-12=-4$); in $\\mathrm{XeO_3}$ it is $+6$: Xe is reduced. F $-1\\rightarrow0$ in $\\mathrm{F_2}$: fluoride is oxidised.",
+      "Fluoride is normally the hardest halide to oxidise ($\\mathrm{F_2}$ is the strongest oxidant), yet perxenate oxidises it.",
+      "Hence $\\mathrm{Na_4XeO_6}$ (sodium perxenate) is an exceptionally powerful oxidising agent."
+    ],
+    "answer": "Perxenate oxidises even $\\mathrm{F^-}$ to $\\mathrm{F_2}$; $\\mathrm{Na_4XeO_6}$ is a very strong oxidant.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q16",
+    "tags": [
+      "perxenate",
+      "fluoride oxidation",
+      "oxidising agent"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-029",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidising strength inference",
+    "level": "Hard",
+    "prompt": "$\\mathrm{H_3PO_2}$ reduces $\\mathrm{AgNO_3}$ to Ag and also reduces $\\mathrm{CuSO_4}$ to Cu. Benzaldehyde reduces Tollens reagent $\\mathrm{[Ag(NH_3)_2]^+}$ to Ag but shows no reaction with $\\mathrm{Cu^{2+}}$ in alkaline medium (Fehling type). What inference do you draw about $\\mathrm{Ag^+}$ and $\\mathrm{Cu^{2+}}$?",
+    "steps": [
+      "$\\mathrm{H_3PO_2}$ (P $+1\\rightarrow+5$) is a strong reductant and reduces both $\\mathrm{Ag^+}$ ($+1\\rightarrow0$) and $\\mathrm{Cu^{2+}}$ ($+2\\rightarrow0$).",
+      "Benzaldehyde is a weaker reductant: it reduces $\\mathrm{Ag^+}$ to Ag (itself oxidised to benzoate) but cannot reduce $\\mathrm{Cu^{2+}}$.",
+      "A weaker reductant reducing only $\\mathrm{Ag^+}$ shows $\\mathrm{Ag^+}$ accepts electrons more readily. This matches $E^{\\circ}$ $\\mathrm{Ag^+/Ag}=+0.80$ V $>$ $\\mathrm{Cu^{2+}/Cu}=+0.34$ V."
+    ],
+    "answer": "$\\mathrm{Ag^+}$ is a stronger oxidising agent than $\\mathrm{Cu^{2+}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q17",
+    "tags": [
+      "oxidising strength",
+      "Tollens",
+      "inference"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-030",
+    "chapter": "Redox Reactions",
+    "topic": "Balancing in acidic and basic media",
+    "level": "Hard",
+    "prompt": "Balance by ion-electron method: (a) $\\mathrm{MnO_4^-+SO_2\\rightarrow Mn^{2+}+HSO_4^-}$ in acidic solution (b) $\\mathrm{H_2O_2+Fe^{2+}\\rightarrow Fe^{3+}+H_2O}$ in acidic solution.",
+    "steps": [
+      "(a) Reduction: $\\mathrm{MnO_4^-+8H^++5e^-\\rightarrow Mn^{2+}+4H_2O}$ (x2). Oxidation: $\\mathrm{SO_2+2H_2O\\rightarrow HSO_4^-+3H^++2e^-}$ (x5). Add, cancel $15\\mathrm{H^+}$ and $8\\mathrm{H_2O}$.",
+      "(b) Reduction: $\\mathrm{H_2O_2+2H^++2e^-\\rightarrow2H_2O}$. Oxidation: $\\mathrm{Fe^{2+}\\rightarrow Fe^{3+}+e^-}$ (x2). Add.",
+      "Check charges: (a) left $-2+1=-1$, right $+4-5=-1$; (b) left $+4+2=+6$, right $+6$."
+    ],
+    "answer": "(a) $\\mathrm{2MnO_4^-+5SO_2+2H_2O+H^+\\rightarrow2Mn^{2+}+5HSO_4^-}$ (b) $\\mathrm{H_2O_2+2Fe^{2+}+2H^+\\rightarrow2Fe^{3+}+2H_2O}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q18(b,c)",
+    "tags": [
+      "ion-electron method",
+      "permanganate",
+      "hydrogen peroxide",
+      "acidic medium"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-031",
+    "chapter": "Redox Reactions",
+    "topic": "Balancing in basic medium",
+    "level": "Hard",
+    "prompt": "Balance by ion-electron and oxidation number methods and identify oxidising and reducing agents: (a) $\\mathrm{P_4+OH^-\\rightarrow PH_3+H_2PO_2^-}$ in basic medium (b) $\\mathrm{N_2H_4+ClO_3^-\\rightarrow NO+Cl^-}$ in basic medium (c) $\\mathrm{Cl_2O_7+H_2O_2\\rightarrow ClO_2^-+O_2}$ in acidic medium.",
+    "steps": [
+      "(a) P $0\\rightarrow-3$ in $\\mathrm{PH_3}$ (gain 3) and $0\\rightarrow+1$ in $\\mathrm{H_2PO_2^-}$ (loss 1): ratio $1:3$, disproportionation. Balance O/H/charge with $\\mathrm{OH^-}$/$\\mathrm{H_2O}$.",
+      "(b) N $-2\\rightarrow+2$: rise 4 per N, 8 per $\\mathrm{N_2H_4}$. Cl $+5\\rightarrow-1$: fall 6. LCM 24: $3\\mathrm{N_2H_4}$ and $4\\mathrm{ClO_3^-}$; then $\\mathrm{H_2O}$. $\\mathrm{ClO_3^-}$ oxidant, $\\mathrm{N_2H_4}$ reductant.",
+      "(c) Cl $+7\\rightarrow+3$: fall 4 per Cl, 8 per $\\mathrm{Cl_2O_7}$. O in $\\mathrm{H_2O_2}$ $-1\\rightarrow0$: rise 2 per molecule, so $4\\mathrm{H_2O_2}$. $\\mathrm{Cl_2O_7}$ oxidant, $\\mathrm{H_2O_2}$ reductant."
+    ],
+    "answer": "(a) $\\mathrm{P_4+3OH^-+3H_2O\\rightarrow PH_3+3H_2PO_2^-}$ (b) $\\mathrm{3N_2H_4+4ClO_3^-\\rightarrow6NO+4Cl^-+6H_2O}$ (c) $\\mathrm{Cl_2O_7+4H_2O_2\\rightarrow2ClO_2^-+4O_2+2H^++3H_2O}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q19",
+    "tags": [
+      "ion-electron method",
+      "oxidation number method",
+      "disproportionation",
+      "basic medium"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-032",
+    "chapter": "Redox Reactions",
+    "topic": "Disproportionation",
+    "level": "Medium",
+    "prompt": "What information can you draw from $\\mathrm{(CN)_2(g)+2OH^-(aq)\\rightarrow CN^-(aq)+CNO^-(aq)+H_2O(l)}$?",
+    "steps": [
+      "C in $\\mathrm{(CN)_2}$ is $+3$ (N $-3$); in $\\mathrm{CN^-}$ C is $+2$ (reduced) and in $\\mathrm{CNO^-}$ C is $+4$ (oxidised).",
+      "Same element C is oxidised and reduced: disproportionation, exactly like $\\mathrm{Cl_2}$ with alkali. Cyanogen behaves as a pseudohalogen."
+    ],
+    "answer": "It is a disproportionation; $\\mathrm{(CN)_2}$ is a pseudohalogen analogous to chlorine.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q20",
+    "tags": [
+      "disproportionation",
+      "pseudohalogen",
+      "cyanogen"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-033",
+    "chapter": "Redox Reactions",
+    "topic": "Disproportionation",
+    "level": "Medium",
+    "prompt": "$\\mathrm{Mn^{3+}}$ ion is unstable in solution and disproportionates to $\\mathrm{Mn^{2+}}$, $\\mathrm{MnO_2}$ and $\\mathrm{H^+}$. Write a balanced ionic equation.",
+    "steps": [
+      "Mn $+3\\rightarrow+2$ (gain $1e^-$) and $+3\\rightarrow+4$ in $\\mathrm{MnO_2}$ (loss $1e^-$): $1:1$ ratio.",
+      "$\\mathrm{Mn^{3+}+e^-\\rightarrow Mn^{2+}}$ and $\\mathrm{Mn^{3+}+2H_2O\\rightarrow MnO_2+4H^++e^-}$; add and cancel electrons.",
+      "Check charge: left $+6$; right $+2+4=+6$."
+    ],
+    "answer": "$\\mathrm{2Mn^{3+}+2H_2O\\rightarrow Mn^{2+}+MnO_2+4H^+}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q21",
+    "tags": [
+      "disproportionation",
+      "manganese",
+      "ion-electron method"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-034",
+    "chapter": "Redox Reactions",
+    "topic": "Redox in water treatment",
+    "level": "Medium",
+    "prompt": "Chlorine is used to purify drinking water; excess chlorine is removed by treating with sulphur dioxide. Give a balanced equation for this redox change in water.",
+    "steps": [
+      "Cl $0\\rightarrow-1$ in $\\mathrm{Cl^-}$ (reduction, gain $2e^-$ per $\\mathrm{Cl_2}$); S $+4$ in $\\mathrm{SO_2}\\rightarrow+6$ in $\\mathrm{SO_4^{2-}}$ (oxidation, loss $2e^-$): $1:1$ ratio.",
+      "Balance O with $\\mathrm{H_2O}$ and charge with $\\mathrm{H^+}$: add $2\\mathrm{H_2O}$ left, $4\\mathrm{H^+}$ right.",
+      "Check charge: left 0; right $-2-2+4=0$."
+    ],
+    "answer": "$\\mathrm{Cl_2+SO_2+2H_2O\\rightarrow2Cl^-+SO_4^{2-}+4H^+}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q23",
+    "tags": [
+      "chlorine",
+      "sulphur dioxide",
+      "balancing",
+      "application"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-035",
+    "chapter": "Redox Reactions",
+    "topic": "Redox stoichiometry",
+    "level": "Hard",
+    "prompt": "In Ostwald process, ammonia is oxidised by oxygen to nitric oxide and steam. What is the maximum weight of nitric oxide obtainable from $10.00\\ \\mathrm{g}$ ammonia and $20.00\\ \\mathrm{g}$ oxygen?",
+    "steps": [
+      "$\\mathrm{4NH_3+5O_2\\rightarrow4NO+6H_2O}$. Moles: $\\mathrm{NH_3}=10.00/17=0.588$ mol; $\\mathrm{O_2}=20.00/32=0.625$ mol.",
+      "Oxygen needed for all ammonia $=0.588\\times5/4=0.735$ mol $>0.625$ mol available, so $\\mathrm{O_2}$ is limiting.",
+      "NO formed $=0.625\\times4/5=0.500$ mol; mass $=0.500\\times30=15.0\\ \\mathrm{g}$."
+    ],
+    "answer": "Maximum $\\mathrm{NO}=15.0\\ \\mathrm{g}$ (oxygen is limiting reagent).",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q25",
+    "tags": [
+      "limiting reagent",
+      "stoichiometry",
+      "Ostwald process"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-036",
+    "chapter": "Redox Reactions",
+    "topic": "Feasibility from electrode potentials",
+    "level": "Hard",
+    "prompt": "Using $E^{\\circ}$ (V): $\\mathrm{Fe^{3+}/Fe^{2+}}=+0.77$, $\\mathrm{I_2/I^-}=+0.54$, $\\mathrm{Ag^+/Ag}=+0.80$, $\\mathrm{Cu^{2+}/Cu}=+0.34$, $\\mathrm{Br_2/Br^-}=+1.09$, predict if reaction is feasible between (a) $\\mathrm{Fe^{3+}}$ and $\\mathrm{I^-}$ (b) $\\mathrm{Ag^+}$ and Cu (c) $\\mathrm{Fe^{3+}}$ and Cu (d) Ag and $\\mathrm{Fe^{3+}}$ (e) $\\mathrm{Br_2}$ and $\\mathrm{Fe^{2+}}$.",
+    "steps": [
+      "Feasible if $E^{\\circ}_{\\mathrm{cell}}=E^{\\circ}_{\\mathrm{cathode}}-E^{\\circ}_{\\mathrm{anode}}>0$. (a) $0.77-0.54=+0.23$ V feasible. (b) $0.80-0.34=+0.46$ V feasible.",
+      "(c) $0.77-0.34=+0.43$ V feasible. (d) Ag oxidised, $\\mathrm{Fe^{3+}}$ reduced: $0.77-0.80=-0.03$ V not feasible.",
+      "(e) $1.09-0.77=+0.32$ V feasible: $\\mathrm{Br_2+2Fe^{2+}\\rightarrow2Br^-+2Fe^{3+}}$."
+    ],
+    "answer": "Feasible: (a), (b), (c), (e). Not feasible: (d) Ag with $\\mathrm{Fe^{3+}}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q26",
+    "tags": [
+      "electrode potential",
+      "feasibility",
+      "Ecell"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-037",
+    "chapter": "Redox Reactions",
+    "topic": "Electrolysis products",
+    "level": "Hard",
+    "prompt": "Predict products of electrolysis of (i) aqueous $\\mathrm{AgNO_3}$ with silver electrodes (ii) aqueous $\\mathrm{AgNO_3}$ with platinum electrodes (iii) dilute $\\mathrm{H_2SO_4}$ with platinum electrodes (iv) aqueous $\\mathrm{CuCl_2}$ with platinum electrodes. Give electrode reactions.",
+    "steps": [
+      "(i) Cathode: $\\mathrm{Ag^++e^-\\rightarrow Ag}$. Anode: Ag electrode dissolves, $\\mathrm{Ag\\rightarrow Ag^++e^-}$ (easier than water oxidation); no gas, $\\mathrm{Ag^+}$ concentration stays constant.",
+      "(ii) Cathode: Ag deposited. Anode (Pt inert): water oxidised, $\\mathrm{2H_2O\\rightarrow O_2+4H^++4e^-}$; solution becomes acidic.",
+      "(iii) Cathode: $\\mathrm{2H^++2e^-\\rightarrow H_2}$. Anode: $\\mathrm{2H_2O\\rightarrow O_2+4H^++4e^-}$; $\\mathrm{H_2:O_2}=2:1$ by volume. (iv) Cathode: $\\mathrm{Cu^{2+}+2e^-\\rightarrow Cu}$. Anode: $\\mathrm{2Cl^-\\rightarrow Cl_2+2e^-}$ (chloride discharged in preference to water at this concentration)."
+    ],
+    "answer": "(i) Ag transfers anode to cathode (ii) Ag + $\\mathrm{O_2}$ (iii) $\\mathrm{H_2}$ + $\\mathrm{O_2}$ (iv) Cu + $\\mathrm{Cl_2}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q27",
+    "tags": [
+      "electrolysis",
+      "electrode reactions",
+      "discharge"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-038",
+    "chapter": "Redox Reactions",
+    "topic": "Reducing power order",
+    "level": "Medium",
+    "prompt": "Given $E^{\\circ}$ (V): $\\mathrm{K^+/K}=-2.93$, $\\mathrm{Ag^+/Ag}=+0.80$, $\\mathrm{Hg^{2+}/Hg}=+0.79$, $\\mathrm{Mg^{2+}/Mg}=-2.37$, $\\mathrm{Cr^{3+}/Cr}=-0.74$, arrange the metals in increasing order of reducing power and explain.",
+    "steps": [
+      "More negative reduction potential means metal loses electrons more easily, i.e. stronger reducing agent.",
+      "Order by $E^{\\circ}$ from most positive (weakest reductant) to most negative (strongest): Ag ($+0.80$), Hg ($+0.79$), Cr ($-0.74$), Mg ($-2.37$), K ($-2.93$)."
+    ],
+    "answer": "Increasing reducing power: $\\mathrm{Ag<Hg<Cr<Mg<K}$.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q29",
+    "tags": [
+      "electrode potential",
+      "reducing power",
+      "electrochemical series"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-039",
+    "chapter": "Redox Reactions",
+    "topic": "Galvanic cell",
+    "level": "Medium",
+    "prompt": "Depict the galvanic cell in which $\\mathrm{Zn(s)+2Ag^+(aq)\\rightarrow Zn^{2+}(aq)+2Ag(s)}$ takes place. Show (i) which electrode is negatively charged (ii) carriers of current in the cell (iii) reaction at each electrode.",
+    "steps": [
+      "Cell notation: $\\mathrm{Zn(s)|Zn^{2+}(aq)\\Vert Ag^+(aq)|Ag(s)}$ (salt bridge shown by double line).",
+      "Anode (negative, oxidation): $\\mathrm{Zn\\rightarrow Zn^{2+}+2e^-}$. Cathode (positive, reduction): $\\mathrm{Ag^++e^-\\rightarrow Ag}$ (x2).",
+      "Current carriers: electrons in external wire (Zn to Ag electrode), ions in solution and salt bridge (cations toward cathode, anions toward anode)."
+    ],
+    "answer": "Zn electrode is negative anode; electrons carry current in wire, ions in solution/salt bridge.",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "NCERT Ex 7.1 Q30",
+    "tags": [
+      "galvanic cell",
+      "cell notation",
+      "salt bridge"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-040",
+    "chapter": "Redox Reactions",
+    "topic": "Two oxidation states in one compound",
+    "level": "Medium",
+    "prompt": "In which compound does an element exhibit two different oxidation states: $\\mathrm{NH_2OH}$, $\\mathrm{NH_4NO_3}$, $\\mathrm{N_2H_4}$ or $\\mathrm{N_3H}$? Calculate the oxidation number of nitrogen in each and justify.",
+    "steps": [
+      "Split salts into ions first. $\\mathrm{NH_4NO_3=NH_4^++NO_3^-}$: in $\\mathrm{NH_4^+}$, $x+4=+1$, N $=-3$; in $\\mathrm{NO_3^-}$, $x-6=-1$, N $=+5$. Two states.",
+      "$\\mathrm{NH_2OH}$: N $=-1$ only. $\\mathrm{N_2H_4}$: N $=-2$ only. $\\mathrm{N_3H}$: average N $=-1/3$, single compound value by formula."
+    ],
+    "answer": "$\\mathrm{NH_4NO_3}$: N is $-3$ and $+5$ in the same compound.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q7",
+    "tags": [
+      "oxidation number",
+      "ammonium nitrate",
+      "ions"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-041",
+    "chapter": "Redox Reactions",
+    "topic": "Ordering oxidation numbers",
+    "level": "Medium",
+    "prompt": "Arrange $\\mathrm{CrO_2^-}$, $\\mathrm{ClO_3^-}$, $\\mathrm{CrO_4^{2-}}$ and $\\mathrm{MnO_4^-}$ in increasing order of oxidation number of the central atom, showing calculations.",
+    "steps": [
+      "Use $x+(\\text{number of O})(-2)=\\text{charge}$. $\\mathrm{CrO_2^-}$: $x-4=-1$, Cr $=+3$. $\\mathrm{ClO_3^-}$: $x-6=-1$, Cl $=+5$.",
+      "$\\mathrm{CrO_4^{2-}}$: $x-8=-2$, Cr $=+6$. $\\mathrm{MnO_4^-}$: $x-8=-1$, Mn $=+7$."
+    ],
+    "answer": "$\\mathrm{CrO_2^-}\\ (+3)<\\mathrm{ClO_3^-}\\ (+5)<\\mathrm{CrO_4^{2-}}\\ (+6)<\\mathrm{MnO_4^-}\\ (+7)$",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q8",
+    "tags": [
+      "oxidation number",
+      "oxoanions",
+      "ordering"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-042",
+    "chapter": "Redox Reactions",
+    "topic": "Internal redox",
+    "level": "Medium",
+    "prompt": "For $\\mathrm{2KClO_3\\rightarrow2KCl+3O_2}$, state with oxidation numbers which species is oxidised, which is reduced, and whether potassium changes oxidation state. Is it disproportionation?",
+    "steps": [
+      "K is $+1$ on both sides: no change. Cl $+5$ in $\\mathrm{KClO_3}\\rightarrow-1$ in $\\mathrm{KCl}$: reduced (gain $6e^-$ per Cl).",
+      "O $-2\\rightarrow0$ in $\\mathrm{O_2}$: oxidised (loss $2e^-$ per O, $12e^-$ total for $6$ O, balancing $2\\times6$ gained by Cl).",
+      "Different elements are oxidised and reduced within same compound: internal redox, not disproportionation (that needs same element)."
+    ],
+    "answer": "Cl reduced, O oxidised, K unchanged; internal redox decomposition.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q12",
+    "tags": [
+      "internal redox",
+      "oxidation number",
+      "decomposition"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-043",
+    "chapter": "Redox Reactions",
+    "topic": "Variable oxidation states",
+    "level": "Medium",
+    "prompt": "Atoms with outermost configurations (a) $3s^1$ (b) $3d^14s^2$ (c) $3d^24s^2$ (d) $3s^23p^3$: which will exhibit more than one oxidation state in compounds? Explain.",
+    "steps": [
+      "(a) $3s^1$ is an alkali metal (Na): only one valence electron, only $+1$ state.",
+      "(b) and (c) are transition elements: $(n-1)d$ and $ns$ energies are close, electrons can be lost in steps, giving variable states (e.g. $+2,+3$ and $+2,+3,+4$).",
+      "(d) $3s^23p^3$ is phosphorus, p-block: shows $-3,+3,+5$ etc."
+    ],
+    "answer": "(b), (c) and (d) show variable oxidation states; (a) shows only one.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q14",
+    "tags": [
+      "electronic configuration",
+      "variable oxidation state",
+      "transition elements"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-044",
+    "chapter": "Redox Reactions",
+    "topic": "Disproportionation and bleaching",
+    "level": "Medium",
+    "prompt": "$\\mathrm{Cl_2+2OH^-\\rightarrow ClO^-+Cl^-+H_2O}$ represents bleaching. Identify the type of reaction and name the species that bleaches due to its oxidising action, with oxidation numbers.",
+    "steps": [
+      "Cl $0$ in $\\mathrm{Cl_2}$ goes to $+1$ in $\\mathrm{ClO^-}$ (oxidised) and $-1$ in $\\mathrm{Cl^-}$ (reduced): disproportionation.",
+      "Hypochlorite $\\mathrm{ClO^-}$ (Cl $+1$) can decrease to $0$ or $-1$, i.e. it oxidises coloured substances and bleaches them."
+    ],
+    "answer": "Disproportionation; bleaching species is hypochlorite ion $\\mathrm{ClO^-}$.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q17",
+    "tags": [
+      "disproportionation",
+      "bleaching",
+      "hypochlorite"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-045",
+    "chapter": "Redox Reactions",
+    "topic": "Disproportionation",
+    "level": "Medium",
+    "prompt": "$\\mathrm{MnO_4^{2-}}$ undergoes disproportionation in acidic medium but $\\mathrm{MnO_4^-}$ does not. Give reason with a balanced equation.",
+    "steps": [
+      "Mn in $\\mathrm{MnO_4^{2-}}$ is $+6$, intermediate: it can rise to $+7$ and fall to $+4$.",
+      "$\\mathrm{3MnO_4^{2-}+4H^+\\rightarrow2MnO_4^-+MnO_2+2H_2O}$ (2 Mn lose $1e^-$ each, 1 Mn gains $2e^-$).",
+      "Mn in $\\mathrm{MnO_4^-}$ is $+7$, maximum state: it can only be reduced, never oxidised, so no disproportionation."
+    ],
+    "answer": "Manganate ($+6$, intermediate) disproportionates; permanganate ($+7$, maximum) cannot.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q18",
+    "tags": [
+      "disproportionation",
+      "manganate",
+      "maximum oxidation state"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-046",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidation number of each atom",
+    "level": "Hard",
+    "prompt": "Calculate oxidation number of each sulphur atom in (a) $\\mathrm{Na_2S_2O_3}$ (b) $\\mathrm{Na_2S_4O_6}$ (c) $\\mathrm{Na_2SO_3}$ (d) $\\mathrm{Na_2SO_4}$, explaining any case where sulphur atoms differ.",
+    "steps": [
+      "(c) $2+x-6=0$, S $=+4$. (d) $2+x-8=0$, S $=+6$. Single S atom in each.",
+      "(a) Thiosulphate structure: central S bonded to O atoms, terminal S bonded only to S. Terminal (acceptor) S is $-2$; then $2+x-6-2=0$ gives central S $=+6$. Average $+2$.",
+      "(b) Tetrathionate: two central S bonded to each other are $0$ each; two terminal S: $2+2x-12=0$, $x=+5$ each. Values $+5,0,0,+5$; average $+2.5$. S-S bonds between identical atoms contribute zero."
+    ],
+    "answer": "(a) $-2$ and $+6$ (b) $+5,0,0,+5$ (c) $+4$ (d) $+6$",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q23",
+    "tags": [
+      "structure",
+      "oxidation number",
+      "thiosulphate",
+      "tetrathionate"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-047",
+    "chapter": "Redox Reactions",
+    "topic": "Balancing by oxidation number method",
+    "level": "Hard",
+    "prompt": "Balance by oxidation number method: (a) $\\mathrm{I_2+NO_3^-\\rightarrow NO_2+IO_3^-}$ (b) $\\mathrm{MnO_2+C_2O_4^{2-}\\rightarrow Mn^{2+}+CO_2}$ (both in acidic medium).",
+    "steps": [
+      "(a) I $0\\rightarrow+5$: rise 5 per I, 10 per $\\mathrm{I_2}$. N $+5\\rightarrow+4$: fall 1, so $10\\mathrm{NO_3^-}$. Then balance charge with $8\\mathrm{H^+}$ and H/O with $4\\mathrm{H_2O}$.",
+      "(b) Mn $+4\\rightarrow+2$: fall 2. C $+3\\rightarrow+4$: rise 1 per C, 2 per oxalate. Ratio $1:1$; balance charge with $4\\mathrm{H^+}$, then $2\\mathrm{H_2O}$ on right."
+    ],
+    "answer": "(a) $\\mathrm{I_2+10NO_3^-+8H^+\\rightarrow2IO_3^-+10NO_2+4H_2O}$ (b) $\\mathrm{MnO_2+C_2O_4^{2-}+4H^+\\rightarrow Mn^{2+}+2CO_2+2H_2O}$",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q24(b,d)",
+    "tags": [
+      "oxidation number method",
+      "balancing",
+      "acidic medium"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-048",
+    "chapter": "Redox Reactions",
+    "topic": "Identifying redox reactions and agents",
+    "level": "Hard",
+    "prompt": "Identify the redox reactions among the following and name oxidising and reducing agents in them: (a) $\\mathrm{3HCl+HNO_3\\rightarrow Cl_2+NOCl+2H_2O}$ (b) $\\mathrm{HgCl_2+2KI\\rightarrow HgI_2+2KCl}$ (c) $\\mathrm{Fe_2O_3+3CO\\rightarrow2Fe+3CO_2}$ (d) $\\mathrm{PCl_3+3H_2O\\rightarrow3HCl+H_3PO_3}$ (e) $\\mathrm{4NH_3+3O_2\\rightarrow2N_2+6H_2O}$.",
+    "steps": [
+      "(a) Redox: Cl $-1\\rightarrow0$ oxidised, $\\mathrm{HCl}$ reductant; N $+5\\rightarrow+3$ in $\\mathrm{NOCl}$ reduced, $\\mathrm{HNO_3}$ oxidant (aqua regia action). (b) Not redox: Hg $+2$, I $-1$, K $+1$, Cl $-1$ unchanged; precipitation.",
+      "(c) Redox: Fe $+3\\rightarrow0$ reduced, $\\mathrm{Fe_2O_3}$ oxidant; C $+2\\rightarrow+4$ oxidised, CO reductant. (d) Not redox: P $+3$ both sides; hydrolysis.",
+      "(e) Redox: N $-3\\rightarrow0$ oxidised, $\\mathrm{NH_3}$ reductant; O $0\\rightarrow-2$ reduced, $\\mathrm{O_2}$ oxidant."
+    ],
+    "answer": "Redox: (a), (c), (e). Not redox: (b), (d). Agents as shown.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q25",
+    "tags": [
+      "identifying redox",
+      "agents",
+      "aqua regia"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-049",
+    "chapter": "Redox Reactions",
+    "topic": "Balancing ionic equations",
+    "level": "Hard",
+    "prompt": "Balance the ionic equations in acidic medium: (a) $\\mathrm{Cr_2O_7^{2-}+H^++I^-\\rightarrow Cr^{3+}+I_2+H_2O}$ (b) $\\mathrm{MnO_4^-+H^++Br^-\\rightarrow Mn^{2+}+Br_2+H_2O}$.",
+    "steps": [
+      "(a) Reduction: $\\mathrm{Cr_2O_7^{2-}+14H^++6e^-\\rightarrow2Cr^{3+}+7H_2O}$. Oxidation: $\\mathrm{2I^-\\rightarrow I_2+2e^-}$ (x3). Add.",
+      "(b) Reduction: $\\mathrm{MnO_4^-+8H^++5e^-\\rightarrow Mn^{2+}+4H_2O}$ (x2). Oxidation: $\\mathrm{2Br^-\\rightarrow Br_2+2e^-}$ (x5). Add.",
+      "Charge check (b): left $-2-10+16=+4$, right $+4$."
+    ],
+    "answer": "(a) $\\mathrm{Cr_2O_7^{2-}+14H^++6I^-\\rightarrow2Cr^{3+}+3I_2+7H_2O}$ (b) $\\mathrm{2MnO_4^-+16H^++10Br^-\\rightarrow2Mn^{2+}+5Br_2+8H_2O}$",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q26(a,d)",
+    "tags": [
+      "ion-electron method",
+      "balancing",
+      "acidic medium"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-050",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidising power of fluorine",
+    "level": "Medium",
+    "prompt": "Assertion: Among halogens fluorine is the best oxidant. Reason: Fluorine is the most electronegative atom. Are both true, and does the reason correctly explain the assertion? Justify with electrode potentials.",
+    "steps": [
+      "Both statements are true: $E^{\\circ}$ $\\mathrm{F_2/F^-}=+2.87$ V is highest among halogens, and F is most electronegative.",
+      "Oxidising power in solution is measured by $E^{\\circ}$, which depends on F-F bond enthalpy (low), electron gain and very high hydration enthalpy of small $\\mathrm{F^-}$, not electronegativity alone (a property of an atom in a molecule).",
+      "Hence reason is true but is not the correct explanation."
+    ],
+    "answer": "Both true, but electronegativity alone does not explain oxidising power; $E^{\\circ}$ does.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q29",
+    "tags": [
+      "fluorine",
+      "electronegativity",
+      "electrode potential",
+      "assertion reason converted"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-051",
+    "chapter": "Redox Reactions",
+    "topic": "Oxidation states of chlorine",
+    "level": "Medium",
+    "prompt": "Find oxidation number of chlorine in $\\mathrm{NaClO_4}$, $\\mathrm{NaClO_3}$, $\\mathrm{NaClO}$, $\\mathrm{KClO_2}$, $\\mathrm{Cl_2O_7}$, $\\mathrm{ClO_3}$, $\\mathrm{Cl_2O}$, $\\mathrm{NaCl}$, $\\mathrm{Cl_2}$, $\\mathrm{ClO_2}$ and arrange in increasing order. Which oxidation state is absent?",
+    "steps": [
+      "Na/K $+1$, O $-2$, sum $=0$. Values: $\\mathrm{NaClO_4}$ $+7$, $\\mathrm{NaClO_3}$ $+5$, $\\mathrm{NaClO}$ $+1$, $\\mathrm{KClO_2}$ $+3$, $\\mathrm{Cl_2O_7}$ $+7$.",
+      "$\\mathrm{ClO_3}$ $+6$, $\\mathrm{Cl_2O}$ $+1$, $\\mathrm{NaCl}$ $-1$, $\\mathrm{Cl_2}$ $0$, $\\mathrm{ClO_2}$ $+4$.",
+      "Order them and look for missing integer between $-1$ and $+7$."
+    ],
+    "answer": "$\\mathrm{NaCl}(-1)<\\mathrm{Cl_2}(0)<\\mathrm{NaClO}=\\mathrm{Cl_2O}(+1)<\\mathrm{KClO_2}(+3)<\\mathrm{ClO_2}(+4)<\\mathrm{NaClO_3}(+5)<\\mathrm{ClO_3}(+6)<\\mathrm{NaClO_4}=\\mathrm{Cl_2O_7}(+7)$; $+2$ is absent.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q37",
+    "tags": [
+      "chlorine oxidation states",
+      "ordering",
+      "oxidation number"
+    ]
+  },
+  {
+    "id": "chem-redox-reactions-052",
+    "chapter": "Redox Reactions",
+    "topic": "Strength of oxidant and reductant",
+    "level": "Medium",
+    "prompt": "Which method can be used to find out strength of a reductant/oxidant in solution? Explain with an example, using zinc couple against standard hydrogen electrode.",
+    "steps": [
+      "Measure standard electrode (reduction) potential of the redox couple against SHE, whose $E^{\\circ}$ is taken as $0$ V. Connect Zn rod in $1\\ \\mathrm{M}$ $\\mathrm{ZnSO_4}$ to SHE through salt bridge and voltmeter.",
+      "Reading is $0.76$ V with Zn as anode (electrons flow Zn to SHE). $E^{\\circ}_{\\mathrm{cell}}=E^{\\circ}_{\\mathrm{cathode}}-E^{\\circ}_{\\mathrm{anode}}$, so $0.76=0-E^{\\circ}_{\\mathrm{Zn^{2+}/Zn}}$, giving $E^{\\circ}=-0.76$ V.",
+      "More negative $E^{\\circ}$: stronger reductant (reduced form), weaker oxidant. More positive $E^{\\circ}$: stronger oxidant (oxidised form). Compare couples on electrochemical series."
+    ],
+    "answer": "Strength is found from $E^{\\circ}$ vs SHE; e.g. $\\mathrm{Zn^{2+}/Zn}$ $E^{\\circ}=-0.76$ V, so Zn is strong reductant.",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Exemplar Q38",
+    "tags": [
+      "standard hydrogen electrode",
+      "electrode potential",
+      "oxidant strength"
+    ]
+  }
+]

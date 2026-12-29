@@ -1,0 +1,813 @@
+[
+  {
+    "id": "phy-gravitation-001",
+    "chapter": "Gravitation",
+    "topic": "Gravitational constant",
+    "level": "Medium",
+    "prompt": "Give the SI unit and dimensions of the universal gravitational constant $G$.",
+    "steps": [
+      "From $F=\\dfrac{Gm_1m_2}{r^2}$, $G=\\dfrac{Fr^2}{m_1m_2}$",
+      "Unit $=\\dfrac{\\mathrm{N\\,m^2}}{\\mathrm{kg\\times kg}}=\\mathrm{N\\,m^2\\,kg^{-2}}$",
+      "$[G]=\\dfrac{[MLT^{-2}][L^2]}{[M^2]}=[M^{-1}L^3T^{-2}]$"
+    ],
+    "answer": "$G=6.67\\times10^{-11}\\ \\mathrm{N\\,m^2\\,kg^{-2}}$, $[G]=[M^{-1}L^3T^{-2}]$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.3",
+    "tags": [
+      "G",
+      "dimensions"
+    ]
+  },
+  {
+    "id": "phy-gravitation-002",
+    "chapter": "Gravitation",
+    "topic": "Acceleration due to gravity",
+    "level": "Medium",
+    "prompt": "Derive the expression for acceleration due to gravity $g$ in terms of mass of the earth $m_e$ and $G$, for a body at height $h$ above the surface. Show $g$ does not depend on the mass of the body.",
+    "steps": [
+      "Body of mass $m_o$ at distance $R_e+h$ from earth's centre: $F=\\dfrac{Gm_em_o}{(R_e+h)^2}$",
+      "This force is its weight: $m_og=\\dfrac{Gm_em_o}{(R_e+h)^2}$",
+      "$m_o$ cancels, so $g$ is independent of the body's mass"
+    ],
+    "answer": "$g=\\dfrac{Gm_e}{(R_e+h)^2}$; at surface $g=\\dfrac{Gm_e}{R_e^2}\\approx9.8\\ \\mathrm{m\\,s^{-2}}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.5 (value p.6)",
+    "tags": [
+      "g",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-gravitation-003",
+    "chapter": "Gravitation",
+    "topic": "Variation of g with height",
+    "level": "Hard",
+    "prompt": "Derive the expression for acceleration due to gravity at a height $h$ above the earth's surface, and its approximation for $h\\ll R_e$. Hence show $g$ is maximum at the surface.",
+    "steps": [
+      "At surface $g=\\dfrac{Gm_e}{R_e^2}$; at height $h$, $g_h=\\dfrac{Gm_e}{(R_e+h)^2}=\\dfrac{Gm_e}{R_e^2(1+h/R_e)^2}$",
+      "$g_h=g(1+h/R_e)^{-2}$",
+      "For $h\\ll R_e$, binomial $(1+x)^n\\approx1+nx$: $g_h\\approx g(1-2h/R_e)$",
+      "Since $2h/R_e>0$, $g_h<g$"
+    ],
+    "answer": "$g_h=g\\left(1+\\dfrac{h}{R_e}\\right)^{-2}\\approx g\\left(1-\\dfrac{2h}{R_e}\\right)<g$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.8-9",
+    "tags": [
+      "g-height",
+      "derivation",
+      "binomial"
+    ]
+  },
+  {
+    "id": "phy-gravitation-004",
+    "chapter": "Gravitation",
+    "topic": "Variation of g with depth",
+    "level": "Hard",
+    "prompt": "Derive the expression for acceleration due to gravity at a depth $d$ below the earth's surface, assuming uniform density. Hence show $g$ is maximum at the surface.",
+    "steps": [
+      "At depth $d$ only the inner sphere of radius $R_e-d$ and mass $m_i$ attracts (outer shell gives zero): $g_d=\\dfrac{Gm_i}{(R_e-d)^2}$",
+      "Uniform density: $\\dfrac{m_e}{\\frac43\\pi R_e^3}=\\dfrac{m_i}{\\frac43\\pi(R_e-d)^3}\\Rightarrow m_i=m_e\\dfrac{(R_e-d)^3}{R_e^3}$",
+      "$g_d=\\dfrac{Gm_e(R_e-d)}{R_e^3}=\\dfrac{Gm_e}{R_e^2}\\left(1-\\dfrac{d}{R_e}\\right)$",
+      "Since $d/R_e>0$, $g_d<g$; at centre $d=R_e$, $g_d=0$"
+    ],
+    "answer": "$g_d=g\\left(1-\\dfrac{d}{R_e}\\right)<g$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.10-11",
+    "tags": [
+      "g-depth",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-gravitation-005",
+    "chapter": "Gravitation",
+    "topic": "Kepler's laws",
+    "level": "Medium",
+    "prompt": "State Kepler's three laws of planetary motion.",
+    "steps": [
+      "1. Law of orbits: planets move in elliptical orbits around the sun, with the sun at one of the two foci of the ellipse",
+      "2. Law of areas: the line joining a planet to the sun sweeps equal areas in equal intervals of time, $A_1=A_2$ in equal times, so the planet moves faster when nearer the sun",
+      "3. Law of periods: square of the time period is proportional to cube of the mean distance from the sun"
+    ],
+    "answer": "$T^2\\propto r^3$ (third law); elliptical orbit with sun at a focus; equal areas in equal times",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.12-15",
+    "tags": [
+      "Kepler",
+      "laws"
+    ]
+  },
+  {
+    "id": "phy-gravitation-006",
+    "chapter": "Gravitation",
+    "topic": "Gravitational potential energy",
+    "level": "Hard",
+    "prompt": "Derive the gravitational potential energy of a body of mass $m_o$ at a height $h$ above the earth's surface (distance $R_e+h$ from the centre), taking zero at infinity.",
+    "steps": [
+      "Work done by gravity in bringing $m_o$ from infinity to distance $x=R_e+h$: $dW=F\\,dx\\cos180^{\\circ}=-\\dfrac{Gm_em_o}{x^2}dx$",
+      "$W=\\int_\\infty^{R_e+h}-\\dfrac{Gm_em_o}{x^2}dx=Gm_em_o\\left[\\dfrac1x\\right]_\\infty^{R_e+h}=\\dfrac{Gm_em_o}{R_e+h}$",
+      "Potential energy is negative of work done by gravity, $U=-W$ (zero at infinity)"
+    ],
+    "answer": "$U=-\\dfrac{Gm_em_o}{R_e+h}$ (negative, bound system)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.16-17",
+    "tags": [
+      "potential-energy",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-gravitation-007",
+    "chapter": "Gravitation",
+    "topic": "Escape velocity",
+    "level": "Hard",
+    "prompt": "What is escape velocity? Derive its expression for a body projected from the earth's surface and calculate its value.",
+    "steps": [
+      "Escape velocity $v_e$ is the minimum velocity with which a body projected vertically upward escapes earth's gravitational force, reaching infinity with zero speed",
+      "Energy conservation: $KE_i+PE_i=KE_f+PE_f\\Rightarrow \\frac12m_ov_e^2-\\dfrac{Gm_em_o}{R_e}=0+0$",
+      "$v_e=\\sqrt{\\dfrac{2Gm_e}{R_e}}=\\sqrt{2gR_e}$ using $g=Gm_e/R_e^2$",
+      "$v_e=\\sqrt{2\\times9.8\\times6.4\\times10^6}$"
+    ],
+    "answer": "$v_e=\\sqrt{2gR_e}=11.2\\ \\mathrm{km\\,s^{-1}}=11200\\ \\mathrm{m\\,s^{-1}}$, independent of $m_o$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.18-19",
+    "tags": [
+      "escape-velocity",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-gravitation-008",
+    "chapter": "Gravitation",
+    "topic": "Orbital velocity and time period",
+    "level": "Hard",
+    "prompt": "Derive the orbital velocity and time period of a satellite revolving around the earth at height $h$. Hence prove Kepler's third law.",
+    "steps": [
+      "Gravity provides centripetal force: $F_{cent}=F_{grav}\\Rightarrow\\dfrac{m_sv_s^2}{R_e+h}=\\dfrac{Gm_em_s}{(R_e+h)^2}$",
+      "$v_s=\\sqrt{\\dfrac{Gm_e}{R_e+h}}$, independent of satellite mass $m_s$",
+      "Time period $T=\\dfrac{\\text{distance}}{\\text{speed}}=\\dfrac{2\\pi(R_e+h)}{v_s}=2\\pi(R_e+h)\\sqrt{\\dfrac{R_e+h}{Gm_e}}$",
+      "Squaring: $T^2=\\dfrac{4\\pi^2}{Gm_e}(R_e+h)^3$"
+    ],
+    "answer": "$v_s=\\sqrt{\\dfrac{Gm_e}{R_e+h}}$, $T^2=\\left(\\dfrac{4\\pi^2}{Gm_e}\\right)(R_e+h)^3\\propto r^3$ — Kepler's third law",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.20-21",
+    "tags": [
+      "orbital-velocity",
+      "time-period",
+      "Kepler",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-gravitation-009",
+    "chapter": "Gravitation",
+    "topic": "Energy of a satellite",
+    "level": "Medium",
+    "prompt": "For a satellite in a circular orbit of radius $r$ around the earth, derive its kinetic energy, potential energy and total energy, and the relation between them.",
+    "steps": [
+      "$PE=-\\dfrac{Gm_em_o}{r}$",
+      "Orbital speed $v=\\sqrt{Gm_e/r}$, so $KE=\\frac12m_ov^2=\\dfrac{Gm_em_o}{2r}=\\frac12(-PE)$",
+      "Hence $PE=-2KE$",
+      "Total energy $TE=PE+KE=-2KE+KE=-KE$"
+    ],
+    "answer": "$KE=\\dfrac{Gm_em_o}{2r}$, $PE=-\\dfrac{Gm_em_o}{r}$, $TE=-\\dfrac{Gm_em_o}{2r}=-KE$ (negative: bound orbit)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.22",
+    "tags": [
+      "satellite-energy",
+      "derivation"
+    ]
+  },
+  {
+    "id": "phy-gravitation-010",
+    "chapter": "Gravitation",
+    "topic": "Kepler's second law",
+    "level": "Medium",
+    "prompt": "Let the speed of a planet at perihelion $P$ be $v_P$ and the Sun-planet distance $SP$ be $r_P$. Relate $\\{r_P,v_P\\}$ to the corresponding quantities at aphelion $\\{r_A,v_A\\}$. Will the planet take equal times to traverse arcs $BAC$ (aphelion side) and $CPB$ (perihelion side)?",
+    "steps": [
+      "At $P$ and $A$, $\\vec r\\perp\\vec v$, so angular momentum $L_P=m_pr_Pv_P$, $L_A=m_pr_Av_A$",
+      "Gravity is central, torque zero, $L$ conserved: $m_pr_Pv_P=m_pr_Av_A$",
+      "$r_A>r_P\\Rightarrow v_P>v_A$",
+      "Area $SBAC$ is larger than $SBPC$; by law of areas equal areas take equal times, so larger area takes longer"
+    ],
+    "answer": "$\\dfrac{v_P}{v_A}=\\dfrac{r_A}{r_P}>1$; planet takes longer to traverse $BAC$ than $CPB$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 7.1",
+    "tags": [
+      "Kepler",
+      "angular-momentum"
+    ]
+  },
+  {
+    "id": "phy-gravitation-011",
+    "chapter": "Gravitation",
+    "topic": "Superposition of gravitational force",
+    "level": "Hard",
+    "prompt": "Three equal masses $m$ are fixed at the vertices of an equilateral triangle $ABC$ with $AG=BG=CG=1\\ \\mathrm{m}$, $G$ being the centroid. (a) What is the force on a mass $2m$ placed at $G$? (b) What is the force if the mass at $A$ is doubled?",
+    "steps": [
+      "Each force magnitude $F=\\dfrac{G(m)(2m)}{1^2}=2Gm^2$, directed from $G$ towards the vertex",
+      "(a) Three equal forces at $120^{\\circ}$ to each other: components cancel by symmetry, resultant zero",
+      "(b) Mass at $A$ doubled: force towards $A$ becomes $4Gm^2$; other two still combine to $2Gm^2$ opposite to $A$ direction",
+      "Resultant $=4Gm^2-2Gm^2$ towards $A$"
+    ],
+    "answer": "(a) $0\\ \\mathrm{N}$ (b) $2Gm^2\\ \\mathrm{N}$ directed from $G$ towards $A$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 7.2",
+    "tags": [
+      "superposition",
+      "centroid"
+    ]
+  },
+  {
+    "id": "phy-gravitation-012",
+    "chapter": "Gravitation",
+    "topic": "Gravitational potential energy of a system",
+    "level": "Hard",
+    "prompt": "Four particles each of mass $m$ are placed at the corners of a square of side $l$. Find (a) the gravitational potential energy of the system, (b) the gravitational potential at the centre of the square.",
+    "steps": [
+      "(a) Pairs: 4 sides at distance $l$, 2 diagonals at $\\sqrt2\\,l$; $U=\\sum-\\dfrac{Gm_im_j}{r_{ij}}=-4\\dfrac{Gm^2}{l}-2\\dfrac{Gm^2}{\\sqrt2\\,l}$",
+      "$U=-(4+\\sqrt2)\\dfrac{Gm^2}{l}$",
+      "(b) Centre is at distance $l/\\sqrt2$ from each mass; potential is scalar: $V=4\\times\\left(-\\dfrac{Gm}{l/\\sqrt2}\\right)$"
+    ],
+    "answer": "(a) $U=-(4+\\sqrt2)\\dfrac{Gm^2}{l}\\approx-5.41\\dfrac{Gm^2}{l}\\ \\mathrm{J}$ (b) $V=-4\\sqrt2\\,\\dfrac{Gm}{l}\\ \\mathrm{J\\,kg^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 7.3",
+    "tags": [
+      "potential-energy",
+      "potential",
+      "system"
+    ]
+  },
+  {
+    "id": "phy-gravitation-013",
+    "chapter": "Gravitation",
+    "topic": "Escape from two spheres",
+    "level": "Hard",
+    "prompt": "Two uniform solid spheres of radius $R$ and masses $M$ and $4M$ have centre-to-centre separation $6R$. A projectile of mass $m$ is projected from the surface of $M$ towards $4M$. Find the minimum speed so that it reaches the surface of $4M$.",
+    "steps": [
+      "Neutral point $N$ at distance $x$ from $M$ where pulls balance: $\\dfrac{GM}{x^2}=\\dfrac{4GM}{(6R-x)^2}\\Rightarrow6R-x=2x\\Rightarrow x=2R$",
+      "Projectile need only reach $N$; beyond it $4M$ pulls it in",
+      "Energy: $\\frac12mv^2=U_N-U_{surface}$; $U_{surface}=-\\dfrac{GMm}{R}-\\dfrac{4GMm}{5R}=-\\dfrac{9GMm}{5R}$, $U_N=-\\dfrac{GMm}{2R}-\\dfrac{4GMm}{4R}=-\\dfrac{3GMm}{2R}$",
+      "$\\frac12mv^2=\\left(-\\frac32+\\frac95\\right)\\dfrac{GMm}{R}=0.3\\dfrac{GMm}{R}$"
+    ],
+    "answer": "$v_{min}=\\sqrt{\\dfrac{3GM}{5R}}\\ \\mathrm{m\\,s^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 7.4",
+    "tags": [
+      "energy-conservation",
+      "neutral-point"
+    ]
+  },
+  {
+    "id": "phy-gravitation-014",
+    "chapter": "Gravitation",
+    "topic": "Kepler's third law — mass of Mars",
+    "level": "Hard",
+    "prompt": "Mars has two moons, Phobos and Deimos. Phobos has period $7\\ \\mathrm{h}\\ 39\\ \\mathrm{min}$ and orbital radius $9.4\\times10^3\\ \\mathrm{km}$. Estimate the mass of Mars. The Martian orbit is $1.52$ times the earth's orbit; find the period of Mars in days.",
+    "steps": [
+      "$T=7\\times3600+39\\times60=2.75\\times10^4\\ \\mathrm{s}$, $r=9.4\\times10^6\\ \\mathrm{m}$",
+      "$M_{Mars}=\\dfrac{4\\pi^2r^3}{GT^2}=\\dfrac{4\\pi^2(9.4\\times10^6)^3}{6.67\\times10^{-11}(2.75\\times10^4)^2}$",
+      "Kepler: $\\dfrac{T_M^2}{T_E^2}=(1.52)^3\\Rightarrow T_M=(1.52)^{3/2}\\times365$ days"
+    ],
+    "answer": "$M_{Mars}\\approx6.48\\times10^{23}\\ \\mathrm{kg}$; $T_M\\approx684$ days",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 7.5",
+    "tags": [
+      "Kepler",
+      "mass-of-planet"
+    ]
+  },
+  {
+    "id": "phy-gravitation-015",
+    "chapter": "Gravitation",
+    "topic": "Weighing the earth",
+    "level": "Medium",
+    "prompt": "Estimate the mass of the earth (a) from $g=9.81\\ \\mathrm{m\\,s^{-2}}$ and $R_E=6.37\\times10^6\\ \\mathrm{m}$, (b) from the moon's orbit: radius $3.84\\times10^8\\ \\mathrm{m}$, period $27.3$ days.",
+    "steps": [
+      "(a) $g=\\dfrac{GM_E}{R_E^2}\\Rightarrow M_E=\\dfrac{gR_E^2}{G}=\\dfrac{9.81(6.37\\times10^6)^2}{6.67\\times10^{-11}}$",
+      "(b) $M_E=\\dfrac{4\\pi^2R^3}{GT^2}$, $T=27.3\\times86400=2.36\\times10^6\\ \\mathrm{s}$",
+      "Two methods agree within $1\\%$"
+    ],
+    "answer": "(a) $M_E\\approx5.97\\times10^{24}\\ \\mathrm{kg}$ (b) $M_E\\approx6.02\\times10^{24}\\ \\mathrm{kg}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 7.6",
+    "tags": [
+      "mass-of-earth",
+      "Kepler"
+    ]
+  },
+  {
+    "id": "phy-gravitation-016",
+    "chapter": "Gravitation",
+    "topic": "Shielding, weightlessness and tides",
+    "level": "Hard",
+    "prompt": "(a) Can you shield a body from the gravitational influence of nearby matter by putting it inside a hollow sphere or by some other means? (b) An astronaut in a small spaceship orbiting the earth cannot detect gravity. If the space station is very large, can he hope to detect gravity? (c) The sun's pull on the earth is greater than the moon's, yet the moon's tidal effect is greater. Why?",
+    "steps": [
+      "(a) No: there is no negative mass to cancel gravity; a hollow sphere makes only its own pull zero inside, outside bodies still attract",
+      "(b) Yes: in a small ship astronaut and ship free-fall together; in a large station $g$ varies with distance across it, so parts drift relative to each other (tidal effect)",
+      "(c) Tides depend on difference of pull across earth's diameter, $\\Delta F\\propto M/r^3$, not pull $\\propto M/r^2$; moon is $\\approx390$ times closer, so its tidal effect is $\\approx2.2$ times the sun's despite weaker total pull"
+    ],
+    "answer": "(a) No shielding possible (b) Yes, in a sufficiently large station (c) Tidal effect $\\propto M/r^3$; moon's $\\approx2.2\\times$ sun's",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.1",
+    "tags": [
+      "conceptual",
+      "tides",
+      "weightlessness"
+    ]
+  },
+  {
+    "id": "phy-gravitation-017",
+    "chapter": "Gravitation",
+    "topic": "Kepler's third law",
+    "level": "Medium",
+    "prompt": "Suppose there existed a planet that went around the sun twice as fast as the earth. What would be its orbital size as compared to that of the earth?",
+    "steps": [
+      "Twice as fast means $T_p=\\frac12T_e$",
+      "Kepler: $T^2\\propto R^3\\Rightarrow\\dfrac{R_p}{R_e}=\\left(\\dfrac{T_p}{T_e}\\right)^{2/3}=\\left(\\dfrac12\\right)^{2/3}$"
+    ],
+    "answer": "$R_p\\approx0.63\\,R_e$ (smaller orbit)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.3",
+    "tags": [
+      "Kepler",
+      "ratio"
+    ]
+  },
+  {
+    "id": "phy-gravitation-018",
+    "chapter": "Gravitation",
+    "topic": "Mass of Jupiter",
+    "level": "Hard",
+    "prompt": "Io, a satellite of Jupiter, has orbital period $1.769$ days and orbital radius $4.22\\times10^8\\ \\mathrm{m}$. Show that the mass of Jupiter is about one-thousandth that of the sun.",
+    "steps": [
+      "$T=1.769\\times86400=1.528\\times10^5\\ \\mathrm{s}$",
+      "Gravity = centripetal: $\\dfrac{GM_Jm}{R^2}=\\dfrac{m4\\pi^2R}{T^2}\\Rightarrow M_J=\\dfrac{4\\pi^2R^3}{GT^2}=\\dfrac{4\\pi^2(4.22\\times10^8)^3}{6.67\\times10^{-11}(1.528\\times10^5)^2}\\approx1.90\\times10^{27}\\ \\mathrm{kg}$",
+      "$M_{sun}\\approx2.0\\times10^{30}\\ \\mathrm{kg}$, ratio $\\approx1/1050$"
+    ],
+    "answer": "$M_J\\approx1.9\\times10^{27}\\ \\mathrm{kg}\\approx M_{sun}/1000$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.4",
+    "tags": [
+      "Kepler",
+      "mass-of-planet"
+    ]
+  },
+  {
+    "id": "phy-gravitation-019",
+    "chapter": "Gravitation",
+    "topic": "Kepler's third law — galaxy",
+    "level": "Hard",
+    "prompt": "Assume our galaxy consists of $2.5\\times10^{11}$ stars each of one solar mass ($2\\times10^{30}\\ \\mathrm{kg}$). How long will a star at distance $50{,}000$ ly from the galactic centre take to complete one revolution? Diameter of Milky Way $=10^5$ ly, $1\\ \\mathrm{ly}=9.46\\times10^{15}\\ \\mathrm{m}$.",
+    "steps": [
+      "$M=2.5\\times10^{11}\\times2\\times10^{30}=5.0\\times10^{41}\\ \\mathrm{kg}$; $r=5\\times10^4\\times9.46\\times10^{15}=4.73\\times10^{20}\\ \\mathrm{m}$ (all mass inside orbit)",
+      "$T=2\\pi\\sqrt{\\dfrac{r^3}{GM}}=2\\pi\\sqrt{\\dfrac{(4.73\\times10^{20})^3}{6.67\\times10^{-11}\\times5.0\\times10^{41}}}=1.12\\times10^{16}\\ \\mathrm{s}$",
+      "Divide by $3.15\\times10^7\\ \\mathrm{s/year}$"
+    ],
+    "answer": "$T\\approx3.5\\times10^8$ years",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.5",
+    "tags": [
+      "Kepler",
+      "galaxy"
+    ]
+  },
+  {
+    "id": "phy-gravitation-020",
+    "chapter": "Gravitation",
+    "topic": "Energy of orbiting satellite",
+    "level": "Medium",
+    "prompt": "(a) If zero of potential energy is at infinity, total energy of an orbiting satellite is negative of its kinetic or potential energy? (b) Is energy required to launch an orbiting satellite out of earth's influence more or less than for a stationary object at the same height?",
+    "steps": [
+      "(a) $K=\\dfrac{GMm}{2r}$, $U=-\\dfrac{GMm}{r}$, $E=K+U=-\\dfrac{GMm}{2r}=-K$",
+      "(b) Satellite needs $\\Delta E=0-E=\\dfrac{GMm}{2r}$; stationary object has $E=-\\dfrac{GMm}{r}$, needs $\\dfrac{GMm}{r}$",
+      "Satellite already has kinetic energy, needs half as much"
+    ],
+    "answer": "(a) Negative of kinetic energy, $E=-K$ (b) Less (half)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.6",
+    "tags": [
+      "satellite-energy",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-gravitation-021",
+    "chapter": "Gravitation",
+    "topic": "Escape speed dependence",
+    "level": "Medium",
+    "prompt": "Does escape speed of a body from the earth depend on (a) mass of the body, (b) location from where it is projected, (c) direction of projection, (d) height of the launch location?",
+    "steps": [
+      "$v_e=\\sqrt{\\dfrac{2GM_E}{R_E+h}}$ from $\\frac12mv_e^2=\\dfrac{GM_Em}{R_E+h}$",
+      "(a) No, $m$ cancels (b) No for uniform spherical earth, same $R_E$ everywhere on surface, $11.2\\ \\mathrm{km\\,s^{-1}}$ (c) No, kinetic energy is scalar, any direction not hitting earth (d) Yes, $v_e$ decreases as $h$ increases"
+    ],
+    "answer": "(a) No (b) No (c) No (d) Yes, decreases with height",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.7",
+    "tags": [
+      "escape-speed",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-gravitation-022",
+    "chapter": "Gravitation",
+    "topic": "Comet in elliptical orbit",
+    "level": "Medium",
+    "prompt": "A comet orbits the sun in a highly elliptical orbit. Does it have constant (a) linear speed, (b) angular speed, (c) angular momentum, (d) kinetic energy, (e) potential energy, (f) total energy? Neglect mass loss.",
+    "steps": [
+      "Gravity is central: torque about sun zero, so (c) angular momentum constant",
+      "$L=mr^2\\omega$ constant and $r$ varies, so (a) linear speed and (b) angular speed vary (fastest near sun, Kepler's second law)",
+      "Hence (d) $K$ varies, (e) $U=-GMm/r$ varies",
+      "(f) Gravity conservative, $E=K+U$ constant"
+    ],
+    "answer": "Constant: (c) angular momentum and (f) total energy only",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.8",
+    "tags": [
+      "Kepler",
+      "conservation",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-gravitation-023",
+    "chapter": "Gravitation",
+    "topic": "Hemispherical shell",
+    "level": "Hard",
+    "prompt": "The gravitational intensity at the centre $C$ of the flat face of a hemispherical shell of uniform mass density (open face up, shell below the face) has direction (i) up, (ii) sideways, (iii) straight down towards the shell, (iv) zero. For an arbitrary point $P$ on the flat face, is the intensity vertical or sideways?",
+    "steps": [
+      "At $C$: pair symmetric mass elements; sideways components cancel, downward components add; all mass is below face, so resultant points straight down, not zero (no upper half)",
+      "At $P$: add mirror upper half to make complete shell, whose interior intensity is zero: $\\vec E_{lower}+\\vec E_{upper}=0$; by mirror symmetry parallel components of the two are equal, so they must both be zero",
+      "Hence intensity at $P$ is perpendicular to flat face, towards shell"
+    ],
+    "answer": "At $C$ and at any $P$ on flat face: vertically downward towards the shell",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercises 7.10-7.11",
+    "tags": [
+      "shell",
+      "gravitational-intensity"
+    ]
+  },
+  {
+    "id": "phy-gravitation-024",
+    "chapter": "Gravitation",
+    "topic": "Neutral point earth-sun",
+    "level": "Hard",
+    "prompt": "A rocket is fired from the earth towards the sun. At what distance from the earth's centre is gravitational force on the rocket zero? Mass of sun $=2\\times10^{30}\\ \\mathrm{kg}$, mass of earth $=6\\times10^{24}\\ \\mathrm{kg}$, orbital radius $=1.5\\times10^{11}\\ \\mathrm{m}$.",
+    "steps": [
+      "At distance $x$ from earth's centre pulls equal: $\\dfrac{GM_Em}{x^2}=\\dfrac{GM_sm}{(r-x)^2}$",
+      "$\\dfrac{r-x}{x}=\\sqrt{\\dfrac{M_s}{M_E}}=\\sqrt{\\dfrac{2\\times10^{30}}{6\\times10^{24}}}=577$",
+      "$x=\\dfrac{r}{578}=\\dfrac{1.5\\times10^{11}}{578}$"
+    ],
+    "answer": "$x\\approx2.6\\times10^8\\ \\mathrm{m}$ from earth's centre",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.12",
+    "tags": [
+      "neutral-point"
+    ]
+  },
+  {
+    "id": "phy-gravitation-025",
+    "chapter": "Gravitation",
+    "topic": "Weighing the sun",
+    "level": "Medium",
+    "prompt": "How will you 'weigh the sun', i.e. estimate its mass? Mean orbital radius of earth around sun is $1.5\\times10^8\\ \\mathrm{km}$.",
+    "steps": [
+      "Sun's gravity provides centripetal force on earth: $\\dfrac{GM_sM_E}{r^2}=\\dfrac{M_E4\\pi^2r}{T^2}\\Rightarrow M_s=\\dfrac{4\\pi^2r^3}{GT^2}$",
+      "$r=1.5\\times10^{11}\\ \\mathrm{m}$, $T=365$ days $=3.15\\times10^7\\ \\mathrm{s}$",
+      "$M_s=\\dfrac{4\\pi^2(1.5\\times10^{11})^3}{6.67\\times10^{-11}(3.15\\times10^7)^2}$"
+    ],
+    "answer": "$M_s\\approx2.0\\times10^{30}\\ \\mathrm{kg}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.13",
+    "tags": [
+      "Kepler",
+      "mass-of-sun"
+    ]
+  },
+  {
+    "id": "phy-gravitation-026",
+    "chapter": "Gravitation",
+    "topic": "Kepler's third law — Saturn",
+    "level": "Medium",
+    "prompt": "A Saturn year is $29.5$ times the earth year. How far is Saturn from the sun if earth is $1.50\\times10^8\\ \\mathrm{km}$ away from the sun?",
+    "steps": [
+      "Kepler: $T^2\\propto r^3\\Rightarrow\\dfrac{r_S}{r_E}=\\left(\\dfrac{T_S}{T_E}\\right)^{2/3}=(29.5)^{2/3}=9.55$",
+      "$r_S=9.55\\times1.50\\times10^8\\ \\mathrm{km}$"
+    ],
+    "answer": "$r_S\\approx1.43\\times10^9\\ \\mathrm{km}=1.43\\times10^{12}\\ \\mathrm{m}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.14",
+    "tags": [
+      "Kepler",
+      "ratio"
+    ]
+  },
+  {
+    "id": "phy-gravitation-027",
+    "chapter": "Gravitation",
+    "topic": "Weight at height",
+    "level": "Medium",
+    "prompt": "A body weighs $63\\ \\mathrm{N}$ on the surface of the earth. What is the gravitational force on it due to the earth at a height equal to half the radius of the earth?",
+    "steps": [
+      "$F(h)=\\dfrac{GM_Em}{(R_E+h)^2}=mg\\left(\\dfrac{R_E}{R_E+h}\\right)^2$",
+      "$h=R_E/2\\Rightarrow R_E+h=3R_E/2$, factor $(2/3)^2=4/9$",
+      "$F=63\\times4/9$"
+    ],
+    "answer": "$F=28\\ \\mathrm{N}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.15",
+    "tags": [
+      "g-height",
+      "weight"
+    ]
+  },
+  {
+    "id": "phy-gravitation-028",
+    "chapter": "Gravitation",
+    "topic": "Weight at depth",
+    "level": "Medium",
+    "prompt": "Assuming earth to be a sphere of uniform mass density, how much would a body weigh halfway down to the centre of the earth if it weighed $250\\ \\mathrm{N}$ on the surface?",
+    "steps": [
+      "$g_d=g\\left(1-\\dfrac{d}{R_E}\\right)$ with $d=R_E/2$",
+      "$g_d=g(1-\\frac12)=g/2$",
+      "Weight $=250/2$"
+    ],
+    "answer": "$125\\ \\mathrm{N}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.16",
+    "tags": [
+      "g-depth",
+      "weight"
+    ]
+  },
+  {
+    "id": "phy-gravitation-029",
+    "chapter": "Gravitation",
+    "topic": "Rocket maximum height",
+    "level": "Hard",
+    "prompt": "A rocket is fired vertically with speed $5\\ \\mathrm{km\\,s^{-1}}$ from earth's surface. How far from the earth does it go before returning? $M_E=6.0\\times10^{24}\\ \\mathrm{kg}$, $R_E=6.4\\times10^6\\ \\mathrm{m}$, $G=6.67\\times10^{-11}\\ \\mathrm{N\\,m^2\\,kg^{-2}}$.",
+    "steps": [
+      "Energy conservation, highest point distance $r$ from centre, speed zero: $\\frac12mv^2-\\dfrac{GM_Em}{R_E}=-\\dfrac{GM_Em}{r}$",
+      "Per unit mass: $\\dfrac{GM_E}{r}=\\dfrac{GM_E}{R_E}-\\dfrac{v^2}{2}=6.25\\times10^7-1.25\\times10^7=5.0\\times10^7$",
+      "$r=\\dfrac{4.0\\times10^{14}}{5.0\\times10^7}=8.0\\times10^6\\ \\mathrm{m}$; height $h=r-R_E$"
+    ],
+    "answer": "$r=8.0\\times10^6\\ \\mathrm{m}$ from centre, i.e. $1.6\\times10^6\\ \\mathrm{m}$ ($1600\\ \\mathrm{km}$) above surface",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.17",
+    "tags": [
+      "energy-conservation",
+      "rocket"
+    ]
+  },
+  {
+    "id": "phy-gravitation-030",
+    "chapter": "Gravitation",
+    "topic": "Speed far from earth",
+    "level": "Medium",
+    "prompt": "Escape speed on earth's surface is $11.2\\ \\mathrm{km\\,s^{-1}}$. A body is projected out with thrice this speed. What is its speed far away from the earth? Ignore sun and planets.",
+    "steps": [
+      "$\\dfrac{GM_Em}{R_E}=\\frac12mv_e^2$ by definition of $v_e$",
+      "Energy: $\\frac12m(3v_e)^2-\\frac12mv_e^2=\\frac12mv_f^2$",
+      "$v_f^2=8v_e^2\\Rightarrow v_f=2\\sqrt2\\,v_e=2.83\\times11.2$"
+    ],
+    "answer": "$v_f\\approx31.7\\ \\mathrm{km\\,s^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.18",
+    "tags": [
+      "escape-speed",
+      "energy-conservation"
+    ]
+  },
+  {
+    "id": "phy-gravitation-031",
+    "chapter": "Gravitation",
+    "topic": "Energy to escape from orbit",
+    "level": "Hard",
+    "prompt": "A satellite orbits earth at height $400\\ \\mathrm{km}$ above surface. How much energy must be expended to rocket it out of earth's gravitational influence? Satellite mass $200\\ \\mathrm{kg}$, $M_E=6.0\\times10^{24}\\ \\mathrm{kg}$, $R_E=6.4\\times10^6\\ \\mathrm{m}$, $G=6.67\\times10^{-11}\\ \\mathrm{N\\,m^2\\,kg^{-2}}$.",
+    "steps": [
+      "Orbit radius $r=6.4\\times10^6+0.4\\times10^6=6.8\\times10^6\\ \\mathrm{m}$",
+      "Total energy $E=-\\dfrac{GM_Em}{2r}$; to escape raise $E$ to zero: $\\Delta E=\\dfrac{GM_Em}{2r}$",
+      "$\\Delta E=\\dfrac{6.67\\times10^{-11}\\times6.0\\times10^{24}\\times200}{2\\times6.8\\times10^6}$"
+    ],
+    "answer": "$\\Delta E\\approx5.9\\times10^9\\ \\mathrm{J}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.19",
+    "tags": [
+      "satellite-energy",
+      "binding-energy"
+    ]
+  },
+  {
+    "id": "phy-gravitation-032",
+    "chapter": "Gravitation",
+    "topic": "Colliding stars",
+    "level": "Hard",
+    "prompt": "Two stars each of one solar mass ($2\\times10^{30}\\ \\mathrm{kg}$) approach each other head-on. When distance is $10^9\\ \\mathrm{km}$, speeds are negligible. What is speed with which they collide? Radius of each star $10^4\\ \\mathrm{km}$, stars remain undistorted.",
+    "steps": [
+      "Equal masses, equal speeds $v$ by symmetry; at collision centres $2R=2\\times10^7\\ \\mathrm{m}$ apart, initial separation $d=10^{12}\\ \\mathrm{m}$",
+      "Energy: $-\\dfrac{GM^2}{d}=2(\\frac12Mv^2)-\\dfrac{GM^2}{2R}\\Rightarrow v^2=GM\\left(\\dfrac1{2R}-\\dfrac1d\\right)$",
+      "$v^2=6.67\\times10^{-11}\\times2\\times10^{30}\\times5.0\\times10^{-8}=6.67\\times10^{12}$"
+    ],
+    "answer": "Each star $\\approx2.6\\times10^6\\ \\mathrm{m\\,s^{-1}}$ (closing speed $\\approx5.2\\times10^6\\ \\mathrm{m\\,s^{-1}}$)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.20",
+    "tags": [
+      "energy-conservation",
+      "two-body"
+    ]
+  },
+  {
+    "id": "phy-gravitation-033",
+    "chapter": "Gravitation",
+    "topic": "Midpoint of two spheres",
+    "level": "Hard",
+    "prompt": "Two heavy spheres each of mass $100\\ \\mathrm{kg}$ and radius $0.10\\ \\mathrm{m}$ are placed $1.0\\ \\mathrm{m}$ apart. What is gravitational force and potential at midpoint of line joining centres? Is an object there in equilibrium? Stable or unstable?",
+    "steps": [
+      "Midpoint $0.50\\ \\mathrm{m}$ from each centre; pulls $\\dfrac{GM}{r^2}$ per unit mass equal and opposite, net force zero",
+      "Potential scalar, adds: $V=-\\dfrac{2GM}{r}=-\\dfrac{2\\times6.67\\times10^{-11}\\times100}{0.50}$",
+      "Equilibrium yes (net force zero); displaced towards one sphere its pull increases, net force away from midpoint, so unstable"
+    ],
+    "answer": "Force $=0\\ \\mathrm{N}$; potential $\\approx-2.7\\times10^{-8}\\ \\mathrm{J\\,kg^{-1}}$; unstable equilibrium",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 7.21",
+    "tags": [
+      "potential",
+      "equilibrium"
+    ]
+  },
+  {
+    "id": "phy-gravitation-034",
+    "chapter": "Gravitation",
+    "topic": "Superposition — three masses in line",
+    "level": "Medium",
+    "prompt": "Particles of masses $2M$, $m$ and $M$ are at points $A$, $B$, $C$ in a line with $AB=\\frac12BC$, $m\\ll M$, all at rest at $t=0$. At subsequent times before collision, will $m$ remain at rest, move towards $M$, move towards $2M$, or oscillate?",
+    "steps": [
+      "Force towards $2M$: $F_A=\\dfrac{G(2M)m}{(AB)^2}$",
+      "Force towards $M$: $F_C=\\dfrac{GMm}{(BC)^2}=\\dfrac{GMm}{4(AB)^2}$ since $BC=2AB$",
+      "$F_A/F_C=8$, net force towards $A$"
+    ],
+    "answer": "$m$ moves towards $2M$ (force ratio $8:1$)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "MCQ Q8",
+    "tags": [
+      "superposition"
+    ]
+  },
+  {
+    "id": "phy-gravitation-035",
+    "chapter": "Gravitation",
+    "topic": "Inverse-cube gravitation",
+    "level": "Hard",
+    "prompt": "If gravitation were inverse-cube instead of inverse-square, which hold? (a) Planets will not have elliptic orbits (b) Circular orbits impossible (c) Projectile motion near earth's surface approximately parabolic (d) No force inside a uniform spherical shell.",
+    "steps": [
+      "Circular orbit: $\\dfrac{mv^2}{a}=\\dfrac{GMm}{a^3}\\Rightarrow v=\\sqrt{GM}/a$, possible, so (b) false",
+      "$T=\\dfrac{2\\pi a}{v}\\propto a^2$, $T^2\\propto a^4\\neq a^3$, orbits not Kepler ellipses, (a) true",
+      "Near surface force $\\approx$ constant $mg'$, projectile approx parabolic, (c) true",
+      "Shell theorem is special to inverse-square, (d) false"
+    ],
+    "answer": "(a) and (c) only",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Multiple-correct Q10",
+    "tags": [
+      "Kepler",
+      "conceptual"
+    ]
+  },
+  {
+    "id": "phy-gravitation-036",
+    "chapter": "Gravitation",
+    "topic": "Shell force graph",
+    "level": "Medium",
+    "prompt": "Gravitational force between a hollow spherical shell (radius $R$, uniform density, mass $M$) and a point mass $m$ is $F$, $r$ being distance from shell centre. Describe $F$ versus $r$ graph.",
+    "steps": [
+      "Inside shell ($r<R$): shell theorem, $F=0$",
+      "Outside ($r\\ge R$): shell acts as point mass at centre, $F=\\dfrac{GMm}{r^2}$, maximum $\\dfrac{GMm}{R^2}$ at surface, falls as $1/r^2$"
+    ],
+    "answer": "$F=0$ for $r<R$; jumps to $GMm/R^2$ at $r=R$, then $\\propto1/r^2$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Very Short Q25",
+    "tags": [
+      "shell",
+      "graph"
+    ]
+  },
+  {
+    "id": "phy-gravitation-037",
+    "chapter": "Gravitation",
+    "topic": "Satellite energy graphs",
+    "level": "Medium",
+    "prompt": "For a satellite orbiting earth, describe graphs of (a) KE, (b) PE, (c) total energy versus orbital radius $R$.",
+    "steps": [
+      "$v_0=\\sqrt{GM/R}$",
+      "(a) $K=\\frac12mv_0^2=\\dfrac{GMm}{2R}\\propto1/R$, positive, decreases hyperbolically",
+      "(b) $U=-\\dfrac{GMm}{R}$, negative, increases towards zero",
+      "(c) $E=K+U=-\\dfrac{GMm}{2R}=-K$, negative, increases towards zero"
+    ],
+    "answer": "$K>0$ falling as $1/R$; $U=2E<0$ rising to zero; $E=-K$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Q30",
+    "tags": [
+      "satellite-energy",
+      "graph"
+    ]
+  },
+  {
+    "id": "phy-gravitation-038",
+    "chapter": "Gravitation",
+    "topic": "Gain in potential energy",
+    "level": "Medium",
+    "prompt": "An object of mass $m$ is raised from earth's surface to height equal to radius of earth (distance $R$ to $2R$ from centre). What is gain in potential energy?",
+    "steps": [
+      "$U_1=-\\dfrac{GMm}{R}$, $U_2=-\\dfrac{GMm}{2R}$",
+      "$\\Delta U=U_2-U_1=\\dfrac{GMm}{2R}$",
+      "$GM=gR^2\\Rightarrow\\Delta U=\\frac12mgR$ (not $mgR$, since $g$ decreases with height)"
+    ],
+    "answer": "$\\Delta U=\\dfrac12mgR\\ \\mathrm{J}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Short Q32",
+    "tags": [
+      "potential-energy"
+    ]
+  },
+  {
+    "id": "phy-gravitation-039",
+    "chapter": "Gravitation",
+    "topic": "Circular orbit quantities vs radius",
+    "level": "Hard",
+    "prompt": "Bodies move in circular orbits around a star at distance $r$, with linear velocity $v$, angular velocity $\\omega$, KE $K$, PE $U$, total energy $E$, angular momentum $l$. As $r$ increases, which increase and which decrease?",
+    "steps": [
+      "$v=\\sqrt{GM/r}\\propto r^{-1/2}$ decreases; $\\omega=v/r=\\sqrt{GM/r^3}$ decreases",
+      "$K=\\dfrac{GMm}{2r}$ decreases",
+      "$U=-\\dfrac{GMm}{r}$ and $E=-\\dfrac{GMm}{2r}$ become less negative, increase",
+      "$l=mvr=m\\sqrt{GMr}\\propto\\sqrt r$ increases"
+    ],
+    "answer": "Decrease: $v,\\omega,K$. Increase: $U,E,l$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Q34",
+    "tags": [
+      "orbital-motion",
+      "energy"
+    ]
+  },
+  {
+    "id": "phy-gravitation-040",
+    "chapter": "Gravitation",
+    "topic": "Hexagon superposition",
+    "level": "Hard",
+    "prompt": "Six point masses $m$ each are at vertices of a regular hexagon of side $l$. Calculate force on any one mass.",
+    "steps": [
+      "Take mass at $A$; distances: adjacent $l$, next $\\sqrt3\\,l$, opposite $2l$; resultant along $AD$ towards centre by symmetry",
+      "Components along $AD$: adjacent pair $2\\dfrac{Gm^2}{l^2}\\cos60^{\\circ}=\\dfrac{Gm^2}{l^2}$; next pair $2\\dfrac{Gm^2}{3l^2}\\cos30^{\\circ}=\\dfrac{Gm^2}{\\sqrt3\\,l^2}$; opposite $\\dfrac{Gm^2}{4l^2}$; perpendicular components cancel",
+      "Sum $=\\dfrac{Gm^2}{l^2}\\left(1+\\dfrac1{\\sqrt3}+\\dfrac14\\right)$"
+    ],
+    "answer": "$F\\approx1.83\\,\\dfrac{Gm^2}{l^2}\\ \\mathrm{N}$ towards centre of hexagon",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Q35",
+    "tags": [
+      "superposition",
+      "hexagon"
+    ]
+  },
+  {
+    "id": "phy-gravitation-041",
+    "chapter": "Gravitation",
+    "topic": "Elliptical satellite orbit",
+    "level": "Hard",
+    "prompt": "A satellite is in elliptic orbit around earth with apogee $6R$ and perigee $2R$ ($R=6400\\ \\mathrm{km}$). Find eccentricity, velocity at apogee and perigee, and what must be done to transfer it to circular orbit of radius $6R$. $G=6.67\\times10^{-11}$ SI, $M=6\\times10^{24}\\ \\mathrm{kg}$.",
+    "steps": [
+      "$r_a=a(1+e)=6R$, $r_p=a(1-e)=2R\\Rightarrow\\dfrac{1+e}{1-e}=3\\Rightarrow e=\\frac12$",
+      "Angular momentum: $v_pr_p=v_ar_a\\Rightarrow v_a=v_p/3$; energy: $\\frac12v_p^2-\\dfrac{GM}{2R}=\\frac12v_a^2-\\dfrac{GM}{6R}\\Rightarrow v_p^2=\\frac34\\dfrac{GM}{R}$",
+      "$v_p=\\sqrt{0.75\\times6.25\\times10^7}\\approx6.85\\ \\mathrm{km\\,s^{-1}}$, $v_a\\approx2.28\\ \\mathrm{km\\,s^{-1}}$",
+      "Circular speed at $6R$: $v_c=\\sqrt{GM/6R}\\approx3.23\\ \\mathrm{km\\,s^{-1}}$; at apogee increase speed by $3.23-2.28$ by firing rockets along motion"
+    ],
+    "answer": "$e=0.5$; $v_p\\approx6.85\\ \\mathrm{km\\,s^{-1}}$, $v_a\\approx2.28\\ \\mathrm{km\\,s^{-1}}$; boost $\\approx0.95\\ \\mathrm{km\\,s^{-1}}$ at apogee",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "Long Q38",
+    "tags": [
+      "elliptical-orbit",
+      "conservation"
+    ]
+  },
+  {
+    "id": "phy-gravitation-042",
+    "chapter": "Gravitation",
+    "topic": "Percentage decrease of weight at depth",
+    "level": "Medium",
+    "prompt": "Find the percentage decrease in weight of a body when taken $64\\ \\mathrm{km}$ below the surface of the earth of radius $6400\\ \\mathrm{km}$.",
+    "steps": [
+      "$g_d=g\\left(1-\\dfrac{d}{R}\\right)=g\\left(1-\\dfrac{64}{6400}\\right)=g\\left(1-\\dfrac1{100}\\right)$",
+      "Decrease in weight $=mg-mg_d=mg/100$",
+      "Percentage decrease $=\\dfrac{mg/100}{mg}\\times100$"
+    ],
+    "answer": "$1\\%$ decrease",
+    "source": "KVS CBT November 2023 Class XI Physics (verified PYQ)",
+    "sourceRef": "Case Study 1, Q3",
+    "tags": [
+      "g-depth",
+      "weight",
+      "percentage"
+    ]
+  }
+]

@@ -1,0 +1,1451 @@
+[
+  {
+    "id": "chem-equilibrium-001",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium constant expression",
+    "level": "Medium",
+    "prompt": "Write the expression for $K_c$ for each reaction: (i) $2\\mathrm{NOCl}(g)\\rightleftharpoons2\\mathrm{NO}(g)+\\mathrm{Cl_2}(g)$ (ii) $2\\mathrm{Cu(NO_3)_2}(s)\\rightleftharpoons2\\mathrm{CuO}(s)+4\\mathrm{NO_2}(g)+\\mathrm{O_2}(g)$ (iii) $\\mathrm{CH_3COOC_2H_5}(aq)+\\mathrm{H_2O}(l)\\rightleftharpoons\\mathrm{CH_3COOH}(aq)+\\mathrm{C_2H_5OH}(aq)$ (iv) $\\mathrm{Fe^{3+}}(aq)+3\\mathrm{OH^-}(aq)\\rightleftharpoons\\mathrm{Fe(OH)_3}(s)$ (v) $\\mathrm{I_2}(s)+5\\mathrm{F_2}(g)\\rightleftharpoons2\\mathrm{IF_5}(g)$.",
+    "steps": [
+      "Products over reactants, each raised to its stoichiometric coefficient; pure solids and pure liquids are omitted because their concentration is constant.",
+      "(i) $K_c=\\dfrac{[\\mathrm{NO}]^2[\\mathrm{Cl_2}]}{[\\mathrm{NOCl}]^2}$; (ii) both solids omitted: $K_c=[\\mathrm{NO_2}]^4[\\mathrm{O_2}]$.",
+      "(iii) water omitted: $K_c=\\dfrac{[\\mathrm{CH_3COOH}][\\mathrm{C_2H_5OH}]}{[\\mathrm{CH_3COOC_2H_5}]}$; (iv) solid product omitted: $K_c=\\dfrac{1}{[\\mathrm{Fe^{3+}}][\\mathrm{OH^-}]^3}$.",
+      "(v) solid iodine omitted: $K_c=\\dfrac{[\\mathrm{IF_5}]^2}{[\\mathrm{F_2}]^5}$."
+    ],
+    "answer": "(i) $\\dfrac{[\\mathrm{NO}]^2[\\mathrm{Cl_2}]}{[\\mathrm{NOCl}]^2}$ (ii) $[\\mathrm{NO_2}]^4[\\mathrm{O_2}]$ (iii) $\\dfrac{[\\mathrm{CH_3COOH}][\\mathrm{C_2H_5OH}]}{[\\mathrm{CH_3COOC_2H_5}]}$ (iv) $\\dfrac{1}{[\\mathrm{Fe^{3+}}][\\mathrm{OH^-}]^3}$ (v) $\\dfrac{[\\mathrm{IF_5}]^2}{[\\mathrm{F_2}]^5}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 12 (NCERT Exercise 6.4)",
+    "tags": [
+      "Kc expression",
+      "Heterogeneous equilibrium"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-002",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium constant",
+    "level": "Medium",
+    "prompt": "For $\\mathrm{N_2}(g)+3\\mathrm{H_2}(g)\\rightleftharpoons2\\mathrm{NH_3}(g)$ at $500\\ \\mathrm{K}$, equilibrium concentrations are $[\\mathrm{N_2}]=1.5\\times10^{-2}\\ \\mathrm{M}$, $[\\mathrm{H_2}]=3.0\\times10^{-2}\\ \\mathrm{M}$ and $[\\mathrm{NH_3}]=1.2\\times10^{-2}\\ \\mathrm{M}$. Calculate $K_c$.",
+    "steps": [
+      "$K_c=\\dfrac{[\\mathrm{NH_3}]^2}{[\\mathrm{N_2}][\\mathrm{H_2}]^3}$.",
+      "$K_c=\\dfrac{(1.2\\times10^{-2})^2}{(1.5\\times10^{-2})(3.0\\times10^{-2})^3}=\\dfrac{1.44\\times10^{-4}}{4.05\\times10^{-7}}$.",
+      "$K_c\\approx3.56\\times10^{2}\\ \\mathrm{L^2\\,mol^{-2}}$."
+    ],
+    "answer": "$K_c\\approx3.56\\times10^{2}\\ \\mathrm{L^2\\,mol^{-2}}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 13 (NCERT Problem 6.1)",
+    "tags": [
+      "Kc calculation"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-003",
+    "chapter": "Equilibrium",
+    "topic": "Kp and Kc relation",
+    "level": "Hard",
+    "prompt": "Derive the relation $K_p=K_c(RT)^{\\Delta n_g}$ for a gaseous equilibrium $a\\mathrm{A}+b\\mathrm{B}\\rightleftharpoons c\\mathrm{C}+d\\mathrm{D}$, defining $\\Delta n_g$.",
+    "steps": [
+      "$K_c=\\dfrac{[\\mathrm{C}]^c[\\mathrm{D}]^d}{[\\mathrm{A}]^a[\\mathrm{B}]^b}$ and $K_p=\\dfrac{p_{\\mathrm C}^c p_{\\mathrm D}^d}{p_{\\mathrm A}^a p_{\\mathrm B}^b}$.",
+      "For an ideal gas $pV=nRT$, so partial pressure $p_X=[X]RT$ for each gas.",
+      "Substituting, $K_p=\\dfrac{([\\mathrm{C}]RT)^c([\\mathrm{D}]RT)^d}{([\\mathrm{A}]RT)^a([\\mathrm{B}]RT)^b}=K_c(RT)^{(c+d)-(a+b)}$.",
+      "Hence $K_p=K_c(RT)^{\\Delta n_g}$ where $\\Delta n_g=$ gaseous product moles $-$ gaseous reactant moles; $R=0.0831\\ \\mathrm{L\\,bar\\,K^{-1}\\,mol^{-1}}$ when $p$ is in bar."
+    ],
+    "answer": "$K_p=K_c(RT)^{\\Delta n_g}$, $\\Delta n_g=(c+d)-(a+b)$ for gases only",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 18",
+    "tags": [
+      "Derivation",
+      "Kp Kc relation"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-004",
+    "chapter": "Equilibrium",
+    "topic": "Kp and Kc relation",
+    "level": "Medium",
+    "prompt": "For $2\\mathrm{NOCl}(g)\\rightleftharpoons2\\mathrm{NO}(g)+\\mathrm{Cl_2}(g)$, $K_c=3.75\\times10^{-6}$ at $1069\\ \\mathrm{K}$. Calculate $K_p$ ($R=0.0831\\ \\mathrm{L\\,bar\\,K^{-1}\\,mol^{-1}}$).",
+    "steps": [
+      "$\\Delta n_g=(2+1)-2=1$.",
+      "$K_p=K_c(RT)^{\\Delta n_g}=3.75\\times10^{-6}(0.0831\\times1069)$.",
+      "$K_p=3.75\\times10^{-6}\\times88.8\\approx3.33\\times10^{-4}\\ \\mathrm{bar}$."
+    ],
+    "answer": "$K_p\\approx3.33\\times10^{-4}\\ \\mathrm{bar}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 19 (NCERT Problem 6.5)",
+    "tags": [
+      "Kp Kc relation"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-005",
+    "chapter": "Equilibrium",
+    "topic": "Kp and Kc relation",
+    "level": "Medium",
+    "prompt": "Find $K_c$ from $K_p$ for: (i) $2\\mathrm{NOCl}(g)\\rightleftharpoons2\\mathrm{NO}(g)+\\mathrm{Cl_2}(g)$, $K_p=1.8\\times10^{-2}$ at $500\\ \\mathrm{K}$; (ii) $\\mathrm{CaCO_3}(s)\\rightleftharpoons\\mathrm{CaO}(s)+\\mathrm{CO_2}(g)$, $K_p=167$ at $1073\\ \\mathrm{K}$. ($R=0.0831\\ \\mathrm{L\\,bar\\,K^{-1}\\,mol^{-1}}$)",
+    "steps": [
+      "Use $K_c=K_p/(RT)^{\\Delta n_g}$, counting gases only.",
+      "(i) $\\Delta n_g=1$: $K_c=\\dfrac{1.8\\times10^{-2}}{0.0831\\times500}=4.33\\times10^{-4}\\ \\mathrm{mol\\,L^{-1}}$.",
+      "(ii) Solids do not count, $\\Delta n_g=1$: $K_c=\\dfrac{167}{0.0831\\times1073}\\approx1.87\\ \\mathrm{mol\\,L^{-1}}$."
+    ],
+    "answer": "(i) $4.33\\times10^{-4}\\ \\mathrm{mol\\,L^{-1}}$ (ii) $1.87\\ \\mathrm{mol\\,L^{-1}}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 20 (NCERT Exercise 6.5)",
+    "tags": [
+      "Kp Kc relation",
+      "Heterogeneous equilibrium"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-006",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Hard",
+    "prompt": "$0.482\\ \\mathrm{mol}$ of $\\mathrm{N_2}$ and $0.933\\ \\mathrm{mol}$ of $\\mathrm{O_2}$ are placed in a $10\\ \\mathrm{L}$ vessel for $2\\mathrm{N_2}(g)+\\mathrm{O_2}(g)\\rightleftharpoons2\\mathrm{N_2O}(g)$, $K_c=2.0\\times10^{-37}$. Determine the equilibrium composition.",
+    "steps": [
+      "Initial concentrations: $[\\mathrm{N_2}]=0.0482\\ \\mathrm{M}$, $[\\mathrm{O_2}]=0.0933\\ \\mathrm{M}$, $[\\mathrm{N_2O}]=0$.",
+      "$K_c$ is extremely small, so the amount reacted is negligible and reactant concentrations stay essentially unchanged.",
+      "$K_c=\\dfrac{[\\mathrm{N_2O}]^2}{[\\mathrm{N_2}]^2[\\mathrm{O_2}]}$, so $[\\mathrm{N_2O}]=\\sqrt{2.0\\times10^{-37}(0.0482)^2(0.0933)}$.",
+      "$[\\mathrm{N_2O}]\\approx6.6\\times10^{-21}\\ \\mathrm{M}$, confirming the negligible-reaction assumption."
+    ],
+    "answer": "$[\\mathrm{N_2}]\\approx0.0482\\ \\mathrm{M}$, $[\\mathrm{O_2}]\\approx0.0933\\ \\mathrm{M}$, $[\\mathrm{N_2O}]\\approx6.6\\times10^{-21}\\ \\mathrm{M}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 21 (NCERT Exercise 6.8)",
+    "tags": [
+      "ICE table",
+      "Extent of reaction"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-007",
+    "chapter": "Equilibrium",
+    "topic": "Kp and Kc relation",
+    "level": "Medium",
+    "prompt": "At $450\\ \\mathrm{K}$, $K_p=2.0\\times10^{10}\\ \\mathrm{bar^{-1}}$ for $2\\mathrm{SO_2}(g)+\\mathrm{O_2}(g)\\rightleftharpoons2\\mathrm{SO_3}(g)$. What is $K_c$? ($R=0.0831\\ \\mathrm{L\\,bar\\,K^{-1}\\,mol^{-1}}$)",
+    "steps": [
+      "$\\Delta n_g=2-3=-1$, so $K_p=K_c(RT)^{-1}$.",
+      "$K_c=K_p(RT)=2.0\\times10^{10}\\times0.0831\\times450$.",
+      "$K_c\\approx7.48\\times10^{11}\\ \\mathrm{L\\,mol^{-1}}$."
+    ],
+    "answer": "$K_c\\approx7.48\\times10^{11}\\ \\mathrm{L\\,mol^{-1}}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 22 (NCERT Exercise 6.10)",
+    "tags": [
+      "Kp Kc relation"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-008",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Medium",
+    "prompt": "$K_c=4.24$ at $800\\ \\mathrm{K}$ for $\\mathrm{CO}(g)+\\mathrm{H_2O}(g)\\rightleftharpoons\\mathrm{CO_2}(g)+\\mathrm{H_2}(g)$. Initially only $\\mathrm{CO}$ and $\\mathrm{H_2O}$ are present, $0.10\\ \\mathrm{M}$ each. Calculate all equilibrium concentrations.",
+    "steps": [
+      "Let $x\\ \\mathrm{mol\\,L^{-1}}$ of each product form: equilibrium $[\\mathrm{CO}]=[\\mathrm{H_2O}]=0.10-x$, $[\\mathrm{CO_2}]=[\\mathrm{H_2}]=x$.",
+      "$K_c=\\dfrac{x^2}{(0.10-x)^2}=4.24$, so $\\dfrac{x}{0.10-x}=\\sqrt{4.24}=2.06$ (positive root).",
+      "$x=2.06(0.10-x)$ gives $x\\approx0.067\\ \\mathrm{M}$; the other algebraic root exceeds the initial concentration and is rejected.",
+      "Hence reactants are $0.10-0.067=0.033\\ \\mathrm{M}$ each."
+    ],
+    "answer": "$[\\mathrm{CO_2}]=[\\mathrm{H_2}]\\approx0.067\\ \\mathrm{M}$; $[\\mathrm{CO}]=[\\mathrm{H_2O}]\\approx0.033\\ \\mathrm{M}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 23 (NCERT Problem 6.4)",
+    "tags": [
+      "ICE table",
+      "Quadratic root check"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-009",
+    "chapter": "Equilibrium",
+    "topic": "Le Chatelier principle",
+    "level": "Medium",
+    "prompt": "For $2\\mathrm{H_2}(g)+\\mathrm{CO}(g)\\rightleftharpoons\\mathrm{CH_3OH}(g)$, describe the effect on equilibrium of: (a) adding $\\mathrm{H_2}$, (b) adding $\\mathrm{CH_3OH}$, (c) removing $\\mathrm{CO}$, (d) removing $\\mathrm{CH_3OH}$.",
+    "steps": [
+      "By Le Chatelier's principle the system shifts to partly undo the change: added species is consumed, removed species is re-formed.",
+      "(a) $\\mathrm{H_2}$ is a reactant, so shift is forward. (b) $\\mathrm{CH_3OH}$ is the product, so shift is backward.",
+      "(c) Removing reactant $\\mathrm{CO}$ shifts backward to replace it. (d) Removing product $\\mathrm{CH_3OH}$ shifts forward to replace it."
+    ],
+    "answer": "(a) forward (b) backward (c) backward (d) forward",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 28 (NCERT Exercise 6.29)",
+    "tags": [
+      "Le Chatelier",
+      "Concentration effect"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-010",
+    "chapter": "Equilibrium",
+    "topic": "Le Chatelier principle",
+    "level": "Medium",
+    "prompt": "Which reactions are affected by increasing pressure, and in which direction? (i) $\\mathrm{COCl_2}(g)\\rightleftharpoons\\mathrm{CO}(g)+\\mathrm{Cl_2}(g)$ (ii) $\\mathrm{CH_4}(g)+2\\mathrm{S_2}(g)\\rightleftharpoons\\mathrm{CS_2}(g)+2\\mathrm{H_2S}(g)$ (iii) $\\mathrm{CO_2}(g)+\\mathrm{C}(s)\\rightleftharpoons2\\mathrm{CO}(g)$ (iv) $2\\mathrm{H_2}(g)+\\mathrm{CO}(g)\\rightleftharpoons\\mathrm{CH_3OH}(g)$ (v) $\\mathrm{CaCO_3}(s)\\rightleftharpoons\\mathrm{CaO}(s)+\\mathrm{CO_2}(g)$ (vi) $4\\mathrm{NH_3}(g)+5\\mathrm{O_2}(g)\\rightleftharpoons4\\mathrm{NO}(g)+6\\mathrm{H_2O}(g)$",
+    "steps": [
+      "Increasing pressure shifts equilibrium toward fewer moles of gas; solids are not counted. No shift if gas moles are equal on both sides.",
+      "(i) $1\\to2$ gas moles: backward. (ii) $3\\to3$: unaffected. (iii) $1\\to2$: backward.",
+      "(iv) $3\\to1$: forward. (v) $0\\to1$: backward. (vi) $9\\to10$: backward."
+    ],
+    "answer": "(i) backward (ii) unaffected (iii) backward (iv) forward (v) backward (vi) backward",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 32 (NCERT Exercise 6.26)",
+    "tags": [
+      "Le Chatelier",
+      "Pressure effect"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-011",
+    "chapter": "Equilibrium",
+    "topic": "Reaction quotient",
+    "level": "Medium",
+    "prompt": "$K_c=2\\times10^{-3}$ for $2\\mathrm{A}\\rightleftharpoons\\mathrm{B}+\\mathrm{C}$. At a given time $[\\mathrm{A}]=[\\mathrm{B}]=[\\mathrm{C}]=3\\times10^{-4}\\ \\mathrm{M}$. In which direction will the reaction proceed?",
+    "steps": [
+      "$Q_c=\\dfrac{[\\mathrm{B}][\\mathrm{C}]}{[\\mathrm{A}]^2}=\\dfrac{(3\\times10^{-4})(3\\times10^{-4})}{(3\\times10^{-4})^2}=1$.",
+      "Compare: $Q_c=1>K_c=2\\times10^{-3}$; products are in excess relative to equilibrium.",
+      "The net reaction proceeds backward, toward $\\mathrm{A}$, until $Q_c=K_c$."
+    ],
+    "answer": "Backward (toward $\\mathrm{A}$), since $Q_c>K_c$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 34 (NCERT Problem 6.7)",
+    "tags": [
+      "Reaction quotient",
+      "Direction prediction"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-012",
+    "chapter": "Equilibrium",
+    "topic": "pH calculation",
+    "level": "Medium",
+    "prompt": "Calculate the pH of: (a) $2\\ \\mathrm{g}$ $\\mathrm{TlOH}$ in $2\\ \\mathrm{L}$ solution; (b) $0.3\\ \\mathrm{g}$ $\\mathrm{Ca(OH)_2}$ in $500\\ \\mathrm{mL}$; (c) $0.3\\ \\mathrm{g}$ $\\mathrm{NaOH}$ in $200\\ \\mathrm{mL}$; (d) $1\\ \\mathrm{mL}$ of $13.6\\ \\mathrm{M}$ $\\mathrm{HCl}$ diluted to $1\\ \\mathrm{L}$. Assume complete dissociation; $298\\ \\mathrm{K}$.",
+    "steps": [
+      "(a) $M(\\mathrm{TlOH})\\approx221\\ \\mathrm{g\\,mol^{-1}}$: $[\\mathrm{OH^-}]=\\dfrac{2/221}{2}=4.52\\times10^{-3}\\ \\mathrm{M}$, $\\mathrm{pOH}=2.34$, $\\mathrm{pH}=11.66$.",
+      "(b) $[\\mathrm{Ca(OH)_2}]=\\dfrac{0.3/74}{0.500}=8.11\\times10^{-3}\\ \\mathrm{M}$, so $[\\mathrm{OH^-}]=1.62\\times10^{-2}\\ \\mathrm{M}$, $\\mathrm{pOH}=1.79$, $\\mathrm{pH}=12.21$.",
+      "(c) $[\\mathrm{OH^-}]=\\dfrac{0.3/40}{0.200}=0.0375\\ \\mathrm{M}$, $\\mathrm{pOH}=1.43$, $\\mathrm{pH}=12.57$.",
+      "(d) Dilution: $[\\mathrm{H^+}]=\\dfrac{13.6\\times1}{1000}=0.0136\\ \\mathrm{M}$, $\\mathrm{pH}=-\\log(0.0136)=1.87$."
+    ],
+    "answer": "(a) $11.66$ (b) $12.21$ (c) $12.57$ (d) $1.87$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 43 (NCERT Exercise 6.49)",
+    "tags": [
+      "pH",
+      "Molarity and dilution"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-013",
+    "chapter": "Equilibrium",
+    "topic": "Degree of dissociation",
+    "level": "Medium",
+    "prompt": "Acetic acid is $40\\%$ dissociated in a $0.0001\\ \\mathrm{M}$ solution. Calculate its pH.",
+    "steps": [
+      "$\\mathrm{CH_3COOH}\\rightleftharpoons\\mathrm{CH_3COO^-}+\\mathrm{H^+}$, so $[\\mathrm{H^+}]=C\\alpha$.",
+      "$[\\mathrm{H^+}]=1.0\\times10^{-4}\\times\\dfrac{40}{100}=4.0\\times10^{-5}\\ \\mathrm{M}$.",
+      "$\\mathrm{pH}=-\\log(4.0\\times10^{-5})=5-\\log4\\approx4.40$."
+    ],
+    "answer": "$\\mathrm{pH}\\approx4.40$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 44",
+    "tags": [
+      "Degree of dissociation",
+      "pH"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-014",
+    "chapter": "Equilibrium",
+    "topic": "Degree of dissociation",
+    "level": "Medium",
+    "prompt": "A $2\\times10^{-4}\\ \\mathrm{M}$ methanoic acid solution has $\\mathrm{pH}=4.5$. Calculate its percentage dissociation.",
+    "steps": [
+      "$[\\mathrm{H^+}]=10^{-4.5}=3.16\\times10^{-5}\\ \\mathrm{M}$.",
+      "Each dissociated molecule gives one $\\mathrm{H^+}$, so percentage dissociation $=\\dfrac{[\\mathrm{H^+}]}{C}\\times100$.",
+      "$\\dfrac{3.16\\times10^{-5}}{2\\times10^{-4}}\\times100\\approx15.8\\%$."
+    ],
+    "answer": "$\\approx15.8\\%$ dissociated",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 45",
+    "tags": [
+      "Degree of dissociation",
+      "pH"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-015",
+    "chapter": "Equilibrium",
+    "topic": "Solubility product",
+    "level": "Medium",
+    "prompt": "For sparingly soluble salts of types $\\mathrm{AB}$, $\\mathrm{AB_3}$ and $\\mathrm{A_2X_3}$ with molar solubility $S$, derive $K_{sp}$ in terms of $S$ for each type.",
+    "steps": [
+      "Write ion concentrations from stoichiometry, then $K_{sp}=$ product of ion concentrations raised to their coefficients; the solid is omitted.",
+      "$\\mathrm{AB}\\rightleftharpoons\\mathrm{A^+}+\\mathrm{B^-}$: $[\\mathrm{A^+}]=[\\mathrm{B^-}]=S$, so $K_{sp}=S^2$.",
+      "$\\mathrm{AB_3}\\rightleftharpoons\\mathrm{A^{3+}}+3\\mathrm{B^-}$: $K_{sp}=(S)(3S)^3=27S^4$.",
+      "$\\mathrm{A_2X_3}\\rightleftharpoons2\\mathrm{A^{3+}}+3\\mathrm{X^{2-}}$: $K_{sp}=(2S)^2(3S)^3=108S^5$."
+    ],
+    "answer": "$\\mathrm{AB}$: $K_{sp}=S^2$; $\\mathrm{AB_3}$: $K_{sp}=27S^4$; $\\mathrm{A_2X_3}$: $K_{sp}=108S^5$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 52",
+    "tags": [
+      "Ksp derivation",
+      "Molar solubility"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-016",
+    "chapter": "Equilibrium",
+    "topic": "Solubility product",
+    "level": "Medium",
+    "prompt": "Calculate the solubility of $\\mathrm{A_2X_3}$ in pure water if $K_{sp}=1.1\\times10^{-23}$, assuming neither ion reacts with water.",
+    "steps": [
+      "$\\mathrm{A_2X_3}\\rightleftharpoons2\\mathrm{A^{3+}}+3\\mathrm{X^{2-}}$; if solubility is $S$, $[\\mathrm{A^{3+}}]=2S$ and $[\\mathrm{X^{2-}}]=3S$.",
+      "$K_{sp}=(2S)^2(3S)^3=108S^5=1.1\\times10^{-23}$, so $S^5\\approx1.0\\times10^{-25}$.",
+      "$S\\approx1.0\\times10^{-5}\\ \\mathrm{mol\\,L^{-1}}$."
+    ],
+    "answer": "$S\\approx1.0\\times10^{-5}\\ \\mathrm{mol\\,L^{-1}}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 53 (NCERT Problem 6.26)",
+    "tags": [
+      "Ksp",
+      "Molar solubility"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-017",
+    "chapter": "Equilibrium",
+    "topic": "Solubility product",
+    "level": "Hard",
+    "prompt": "$K_{sp}$ of $\\mathrm{Ni(OH)_2}$ is $2.0\\times10^{-15}$ and of $\\mathrm{AgCN}$ is $6\\times10^{-17}$. Which salt is more soluble? Explain.",
+    "steps": [
+      "Compare molar solubilities, not $K_{sp}$ values directly, because the stoichiometries differ.",
+      "$\\mathrm{AgCN}$: $K_{sp}=S^2$, $S=\\sqrt{6\\times10^{-17}}\\approx7.7\\times10^{-9}\\ \\mathrm{M}$.",
+      "$\\mathrm{Ni(OH)_2}$: $K_{sp}=(S)(2S)^2=4S^3$, $S=\\left(\\dfrac{2.0\\times10^{-15}}{4}\\right)^{1/3}\\approx7.9\\times10^{-6}\\ \\mathrm{M}$.",
+      "$\\mathrm{Ni(OH)_2}$ is about $10^3$ times more soluble despite the comparison needing the different $S$ relations."
+    ],
+    "answer": "$\\mathrm{Ni(OH)_2}$ is more soluble ($S\\approx7.9\\times10^{-6}\\ \\mathrm{M}$ vs $7.7\\times10^{-9}\\ \\mathrm{M}$ for $\\mathrm{AgCN}$)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide 54 (NCERT Problem 6.27)",
+    "tags": [
+      "Ksp",
+      "Comparing solubility"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-018",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Hard",
+    "prompt": "$K_p=3.0$ at $1000\\ \\mathrm{K}$ for $\\mathrm{CO_2}(g)+\\mathrm{C}(s)\\rightleftharpoons2\\mathrm{CO}(g)$. Initially $p_{\\mathrm{CO_2}}=0.48\\ \\mathrm{bar}$, $p_{\\mathrm{CO}}=0$, with pure graphite present. Calculate equilibrium partial pressures.",
+    "steps": [
+      "Let $x$ bar of $\\mathrm{CO_2}$ react: equilibrium $p_{\\mathrm{CO_2}}=0.48-x$, $p_{\\mathrm{CO}}=2x$; solid carbon is omitted from $K_p$.",
+      "$K_p=\\dfrac{p_{\\mathrm{CO}}^2}{p_{\\mathrm{CO_2}}}=\\dfrac{(2x)^2}{0.48-x}=3.0$, giving $4x^2+3x-1.44=0$.",
+      "Positive root $x\\approx0.33\\ \\mathrm{bar}$ (negative root rejected).",
+      "$p_{\\mathrm{CO}}=2x\\approx0.67\\ \\mathrm{bar}$ and $p_{\\mathrm{CO_2}}=0.48-x\\approx0.15\\ \\mathrm{bar}$."
+    ],
+    "answer": "$p_{\\mathrm{CO}}\\approx0.67\\ \\mathrm{bar}$, $p_{\\mathrm{CO_2}}\\approx0.15\\ \\mathrm{bar}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 6.6 (in-text)",
+    "tags": [
+      "ICE table",
+      "Heterogeneous equilibrium",
+      "Quadratic root check"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-019",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Hard",
+    "prompt": "$13.8\\ \\mathrm{g}$ of $\\mathrm{N_2O_4}$ is placed in a $1\\ \\mathrm{L}$ vessel at $400\\ \\mathrm{K}$: $\\mathrm{N_2O_4}(g)\\rightleftharpoons2\\mathrm{NO_2}(g)$. Total pressure at equilibrium is $9.15\\ \\mathrm{bar}$. Calculate $K_p$, $K_c$ and equilibrium partial pressures. ($R=0.083\\ \\mathrm{L\\,bar\\,K^{-1}\\,mol^{-1}}$)",
+    "steps": [
+      "Moles $\\mathrm{N_2O_4}=13.8/92=0.15\\ \\mathrm{mol}$; pressure if undissociated $p=\\dfrac{nRT}{V}=0.15\\times0.083\\times400=4.98\\ \\mathrm{bar}$.",
+      "Let $x$ bar dissociate: $p_{\\mathrm{N_2O_4}}=4.98-x$, $p_{\\mathrm{NO_2}}=2x$, total $4.98+x=9.15$, so $x=4.17\\ \\mathrm{bar}$.",
+      "$p_{\\mathrm{N_2O_4}}=0.81\\ \\mathrm{bar}$, $p_{\\mathrm{NO_2}}=8.34\\ \\mathrm{bar}$; $K_p=\\dfrac{(8.34)^2}{0.81}\\approx85.9\\ \\mathrm{bar}$.",
+      "$\\Delta n_g=1$: $K_c=K_p/(RT)=85.9/(0.083\\times400)\\approx2.59\\ \\mathrm{mol\\,L^{-1}}$."
+    ],
+    "answer": "$p_{\\mathrm{N_2O_4}}=0.81\\ \\mathrm{bar}$, $p_{\\mathrm{NO_2}}=8.34\\ \\mathrm{bar}$, $K_p\\approx85.9\\ \\mathrm{bar}$, $K_c\\approx2.59\\ \\mathrm{mol\\,L^{-1}}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 6.8 (in-text)",
+    "tags": [
+      "ICE table",
+      "Kp Kc relation",
+      "Ideal gas"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-020",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Hard",
+    "prompt": "$3.00\\ \\mathrm{mol}$ of $\\mathrm{PCl_5}$ in a $1\\ \\mathrm{L}$ vessel reaches equilibrium at $380\\ \\mathrm{K}$ for $\\mathrm{PCl_5}(g)\\rightleftharpoons\\mathrm{PCl_3}(g)+\\mathrm{Cl_2}(g)$, $K_c=1.80$. Calculate the equilibrium composition.",
+    "steps": [
+      "Initial $[\\mathrm{PCl_5}]=3.0\\ \\mathrm{M}$; let $x$ dissociate: equilibrium $3.0-x$, $x$, $x$.",
+      "$K_c=\\dfrac{x^2}{3.0-x}=1.80$, so $x^2+1.8x-5.4=0$.",
+      "Positive root $x=\\dfrac{-1.8+\\sqrt{1.8^2+21.6}}{2}\\approx1.59\\ \\mathrm{M}$.",
+      "$[\\mathrm{PCl_5}]=3.0-1.59=1.41\\ \\mathrm{M}$; $[\\mathrm{PCl_3}]=[\\mathrm{Cl_2}]=1.59\\ \\mathrm{M}$."
+    ],
+    "answer": "$[\\mathrm{PCl_5}]\\approx1.41\\ \\mathrm{M}$, $[\\mathrm{PCl_3}]=[\\mathrm{Cl_2}]\\approx1.59\\ \\mathrm{M}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 6.9 (in-text)",
+    "tags": [
+      "ICE table",
+      "Quadratic root check"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-021",
+    "chapter": "Equilibrium",
+    "topic": "pH calculation",
+    "level": "Medium",
+    "prompt": "Calculate the pH of a $1.0\\times10^{-8}\\ \\mathrm{M}$ $\\mathrm{HCl}$ solution at $298\\ \\mathrm{K}$.",
+    "steps": [
+      "$\\mathrm{H^+}$ from the acid alone would give $\\mathrm{pH}=8$, impossible for an acid; water ionisation cannot be neglected at this dilution.",
+      "Charge balance: $[\\mathrm{H^+}]=10^{-8}+[\\mathrm{OH^-}]$ and $[\\mathrm{H^+}][\\mathrm{OH^-}]=K_w=10^{-14}$.",
+      "Solving $[\\mathrm{H^+}]^2-10^{-8}[\\mathrm{H^+}]-10^{-14}=0$ gives $[\\mathrm{H^+}]\\approx1.05\\times10^{-7}\\ \\mathrm{M}$.",
+      "$\\mathrm{pH}=-\\log(1.05\\times10^{-7})\\approx6.98$, slightly acidic as expected."
+    ],
+    "answer": "$\\mathrm{pH}\\approx6.98$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 6.17 (in-text)",
+    "tags": [
+      "pH",
+      "Water ionisation",
+      "Dilute strong acid"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-022",
+    "chapter": "Equilibrium",
+    "topic": "Weak acid ionisation",
+    "level": "Hard",
+    "prompt": "$K_a$ of $\\mathrm{HF}$ is $3.2\\times10^{-4}$. For a $0.02\\ \\mathrm{M}$ solution, calculate the degree of dissociation, concentrations of $\\mathrm{H_3O^+}$, $\\mathrm{F^-}$ and $\\mathrm{HF}$, and the pH.",
+    "steps": [
+      "$\\mathrm{HF}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{H_3O^+}+\\mathrm{F^-}$; with degree of dissociation $\\alpha$, $K_a=\\dfrac{c\\alpha^2}{1-\\alpha}$.",
+      "$\\dfrac{0.02\\alpha^2}{1-\\alpha}=3.2\\times10^{-4}$ gives $\\alpha^2+0.016\\alpha-0.016=0$, so $\\alpha\\approx0.12$ (negative root rejected); $\\alpha$ is not small enough to neglect.",
+      "$[\\mathrm{H_3O^+}]=[\\mathrm{F^-}]=c\\alpha\\approx2.4\\times10^{-3}\\ \\mathrm{M}$; $[\\mathrm{HF}]=c(1-\\alpha)\\approx1.76\\times10^{-2}\\ \\mathrm{M}$.",
+      "$\\mathrm{pH}=-\\log(2.4\\times10^{-3})\\approx2.62$."
+    ],
+    "answer": "$\\alpha\\approx0.12$, $[\\mathrm{H_3O^+}]=[\\mathrm{F^-}]\\approx2.4\\times10^{-3}\\ \\mathrm{M}$, $[\\mathrm{HF}]\\approx1.76\\times10^{-2}\\ \\mathrm{M}$, $\\mathrm{pH}\\approx2.62$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 6.18 (in-text)",
+    "tags": [
+      "Weak acid",
+      "Degree of dissociation",
+      "Quadratic root check"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-023",
+    "chapter": "Equilibrium",
+    "topic": "Weak acid ionisation",
+    "level": "Medium",
+    "prompt": "The pH of a $0.1\\ \\mathrm{M}$ monobasic acid is $4.50$. Calculate $[\\mathrm{H^+}]$, $[\\mathrm{A^-}]$ and $[\\mathrm{HA}]$ at equilibrium, and $K_a$ and $\\mathrm{p}K_a$ of the acid.",
+    "steps": [
+      "$[\\mathrm{H^+}]=10^{-4.50}=3.16\\times10^{-5}\\ \\mathrm{M}$, and $[\\mathrm{A^-}]=[\\mathrm{H^+}]$ from $\\mathrm{HA}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{A^-}$.",
+      "$[\\mathrm{HA}]=0.1-3.16\\times10^{-5}\\approx0.1\\ \\mathrm{M}$.",
+      "$K_a=\\dfrac{[\\mathrm{H^+}][\\mathrm{A^-}]}{[\\mathrm{HA}]}=\\dfrac{(3.16\\times10^{-5})^2}{0.1}\\approx1.0\\times10^{-8}$.",
+      "$\\mathrm{p}K_a=-\\log(1.0\\times10^{-8})=8.0$."
+    ],
+    "answer": "$[\\mathrm{H^+}]=[\\mathrm{A^-}]=3.16\\times10^{-5}\\ \\mathrm{M}$, $[\\mathrm{HA}]\\approx0.1\\ \\mathrm{M}$, $K_a\\approx1.0\\times10^{-8}$, $\\mathrm{p}K_a=8.0$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 6.19 (in-text)",
+    "tags": [
+      "Weak acid",
+      "Ka from pH"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-024",
+    "chapter": "Equilibrium",
+    "topic": "Buffer solutions",
+    "level": "Medium",
+    "prompt": "Calculate the pH of a solution containing $0.2\\ \\mathrm{M}$ $\\mathrm{NH_4Cl}$ and $0.1\\ \\mathrm{M}$ $\\mathrm{NH_3}$. $\\mathrm{p}K_b$ of ammonia is $4.75$.",
+    "steps": [
+      "$\\mathrm{NH_3}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{NH_4^+}+\\mathrm{OH^-}$, $K_b=10^{-4.75}=1.77\\times10^{-5}$.",
+      "Let $[\\mathrm{OH^-}]=x$; $K_b=\\dfrac{(0.2+x)x}{0.1-x}\\approx\\dfrac{0.2x}{0.1}$ since $x$ is negligible beside $0.1$ and $0.2$.",
+      "$x=[\\mathrm{OH^-}]\\approx8.9\\times10^{-6}\\ \\mathrm{M}$, so $\\mathrm{pOH}\\approx5.05$.",
+      "$\\mathrm{pH}=14-5.05\\approx8.95$ (basic buffer)."
+    ],
+    "answer": "$\\mathrm{pH}\\approx8.95$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 6.22 (in-text)",
+    "tags": [
+      "Buffer",
+      "Common ion effect"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-025",
+    "chapter": "Equilibrium",
+    "topic": "Weak base ionisation",
+    "level": "Medium",
+    "prompt": "Determine the degree of ionisation and pH of $0.05\\ \\mathrm{M}$ ammonia solution ($K_b=1.77\\times10^{-5}$). Also calculate $K_a$ of its conjugate acid $\\mathrm{NH_4^+}$.",
+    "steps": [
+      "$\\mathrm{NH_3}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{NH_4^+}+\\mathrm{OH^-}$; $K_b=\\dfrac{c\\alpha^2}{1-\\alpha}\\approx c\\alpha^2$ for small $\\alpha$.",
+      "$\\alpha=\\sqrt{\\dfrac{1.77\\times10^{-5}}{0.05}}\\approx0.019$; $[\\mathrm{OH^-}]=c\\alpha\\approx9.4\\times10^{-4}\\ \\mathrm{M}$.",
+      "$\\mathrm{pOH}=-\\log(9.4\\times10^{-4})\\approx3.03$, so $\\mathrm{pH}\\approx10.97$.",
+      "For a conjugate pair $K_aK_b=K_w$: $K_a(\\mathrm{NH_4^+})=\\dfrac{10^{-14}}{1.77\\times10^{-5}}\\approx5.6\\times10^{-10}$."
+    ],
+    "answer": "$\\alpha\\approx0.019$, $\\mathrm{pH}\\approx10.97$, $K_a(\\mathrm{NH_4^+})\\approx5.6\\times10^{-10}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 6.23 (in-text)",
+    "tags": [
+      "Weak base",
+      "Conjugate pair",
+      "Ka Kb relation"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-026",
+    "chapter": "Equilibrium",
+    "topic": "Buffer solutions",
+    "level": "Hard",
+    "prompt": "Calculate the pH of $0.10\\ \\mathrm{M}$ ammonia solution ($K_b=1.77\\times10^{-5}$), and the pH after $50.0\\ \\mathrm{mL}$ of it is treated with $25.0\\ \\mathrm{mL}$ of $0.10\\ \\mathrm{M}$ $\\mathrm{HCl}$.",
+    "steps": [
+      "Before acid: $[\\mathrm{OH^-}]=\\sqrt{K_bc}=\\sqrt{1.77\\times10^{-5}\\times0.10}=1.33\\times10^{-3}\\ \\mathrm{M}$; $\\mathrm{pOH}=2.88$, $\\mathrm{pH}=11.12$.",
+      "$\\mathrm{HCl}$ added $=2.5\\ \\mathrm{mmol}$ neutralises half of the $5.0\\ \\mathrm{mmol}$ $\\mathrm{NH_3}$, leaving $2.5\\ \\mathrm{mmol}$ $\\mathrm{NH_3}$ and forming $2.5\\ \\mathrm{mmol}$ $\\mathrm{NH_4^+}$ in $75\\ \\mathrm{mL}$.",
+      "Equal base and conjugate acid: $K_b=\\dfrac{[\\mathrm{NH_4^+}][\\mathrm{OH^-}]}{[\\mathrm{NH_3}]}$ gives $[\\mathrm{OH^-}]=K_b=1.77\\times10^{-5}\\ \\mathrm{M}$.",
+      "$\\mathrm{pOH}=4.75$, so $\\mathrm{pH}=9.25$ approx. ($9.24$ with rounding) — a basic buffer at half-neutralisation."
+    ],
+    "answer": "$\\mathrm{pH}\\approx11.12$ before; $\\mathrm{pH}\\approx9.25$ after half-neutralisation",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 6.24 (in-text)",
+    "tags": [
+      "Buffer",
+      "Half-neutralisation",
+      "Weak base"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-027",
+    "chapter": "Equilibrium",
+    "topic": "Buffer solutions",
+    "level": "Medium",
+    "prompt": "Calculate the pH when $0.05\\ \\mathrm{M}$ acetate ion is added to $0.05\\ \\mathrm{M}$ acetic acid ($K_a=1.8\\times10^{-5}$), and explain the common-ion effect involved.",
+    "steps": [
+      "$\\mathrm{CH_3COOH}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{CH_3COO^-}$; added acetate is a common ion and shifts equilibrium left, suppressing ionisation.",
+      "Let $[\\mathrm{H^+}]=x$: $K_a=\\dfrac{x(0.05+x)}{0.05-x}\\approx x$ since $x\\ll0.05$.",
+      "$[\\mathrm{H^+}]\\approx K_a=1.8\\times10^{-5}\\ \\mathrm{M}$ (far below $\\sqrt{K_ac}\\approx9.5\\times10^{-4}\\ \\mathrm{M}$ without acetate).",
+      "$\\mathrm{pH}=-\\log(1.8\\times10^{-5})\\approx4.74$."
+    ],
+    "answer": "$\\mathrm{pH}\\approx4.74$; common acetate ion suppresses acetic acid ionisation",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Section 6.11.8 worked example",
+    "tags": [
+      "Buffer",
+      "Common ion effect"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-028",
+    "chapter": "Equilibrium",
+    "topic": "Buffer solutions",
+    "level": "Medium",
+    "prompt": "Derive the Henderson–Hasselbalch equation for an acidic buffer (weak acid $\\mathrm{HA}$ and its salt), stating the approximations used.",
+    "steps": [
+      "$\\mathrm{HA}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{H_3O^+}+\\mathrm{A^-}$, $K_a=\\dfrac{[\\mathrm{H_3O^+}][\\mathrm{A^-}]}{[\\mathrm{HA}]}$, so $[\\mathrm{H_3O^+}]=K_a\\dfrac{[\\mathrm{HA}]}{[\\mathrm{A^-}]}$.",
+      "Taking $-\\log$ of both sides: $\\mathrm{pH}=\\mathrm{p}K_a+\\log\\dfrac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}$.",
+      "Approximations: weak acid ionises negligibly so $[\\mathrm{HA}]\\approx$ acid taken; salt ionises completely so $[\\mathrm{A^-}]\\approx$ salt taken.",
+      "Hence $\\mathrm{pH}=\\mathrm{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$; when salt $=$ acid, $\\mathrm{pH}=\\mathrm{p}K_a$."
+    ],
+    "answer": "$\\mathrm{pH}=\\mathrm{p}K_a+\\log\\dfrac{[\\text{salt}]}{[\\text{acid}]}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Section 6.12.1",
+    "tags": [
+      "Buffer derivation",
+      "Henderson-Hasselbalch"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-029",
+    "chapter": "Equilibrium",
+    "topic": "Solubility product",
+    "level": "Hard",
+    "prompt": "Calculate the molar solubility of $\\mathrm{Ni(OH)_2}$ in $0.10\\ \\mathrm{M}$ $\\mathrm{NaOH}$. $K_{sp}$ of $\\mathrm{Ni(OH)_2}$ is $2.0\\times10^{-15}$.",
+    "steps": [
+      "$\\mathrm{Ni(OH)_2}(s)\\rightleftharpoons\\mathrm{Ni^{2+}}+2\\mathrm{OH^-}$; let solubility be $S$, so $[\\mathrm{Ni^{2+}}]=S$ and $[\\mathrm{OH^-}]=0.10+2S$ (common ion from $\\mathrm{NaOH}$).",
+      "$K_{sp}=S(0.10+2S)^2=2.0\\times10^{-15}$; $2S\\ll0.10$, so $(0.10+2S)\\approx0.10$.",
+      "$S=\\dfrac{2.0\\times10^{-15}}{(0.10)^2}=2.0\\times10^{-13}\\ \\mathrm{M}$, vastly below its solubility in pure water ($\\approx7.9\\times10^{-6}\\ \\mathrm{M}$)."
+    ],
+    "answer": "$S\\approx2.0\\times10^{-13}\\ \\mathrm{mol\\,L^{-1}}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Problem 6.28 (in-text)",
+    "tags": [
+      "Ksp",
+      "Common ion effect"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-030",
+    "chapter": "Equilibrium",
+    "topic": "Physical equilibrium",
+    "level": "Medium",
+    "prompt": "A liquid is in equilibrium with its vapour in a sealed container at fixed temperature. The volume is suddenly increased. (a) Initial effect on vapour pressure? (b) How do evaporation and condensation rates change initially? (c) Final vapour pressure when equilibrium is restored?",
+    "steps": [
+      "(a) Same vapour occupies larger volume, so vapour pressure falls initially.",
+      "(b) Evaporation rate depends on temperature and surface area, so it is initially unchanged; fewer vapour molecules strike the liquid per unit time, so condensation rate falls.",
+      "(c) Net evaporation continues until rates equal again; vapour pressure at fixed temperature is constant, so it returns to the original value (provided liquid remains)."
+    ],
+    "answer": "(a) falls (b) evaporation unchanged, condensation falls (c) returns to original vapour pressure",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.1",
+    "tags": [
+      "Physical equilibrium",
+      "Dynamic equilibrium"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-031",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium constant",
+    "level": "Medium",
+    "prompt": "At a certain temperature and total pressure $10^5\\ \\mathrm{Pa}$, iodine vapour contains $40\\%$ by volume of $\\mathrm{I}$ atoms: $\\mathrm{I_2}(g)\\rightleftharpoons2\\mathrm{I}(g)$. Calculate $K_p$.",
+    "steps": [
+      "Volume percent equals mole percent for gases: mole fractions $x_{\\mathrm I}=0.40$, $x_{\\mathrm{I_2}}=0.60$.",
+      "Partial pressures: $p_{\\mathrm I}=0.40\\times10^5=4.0\\times10^4\\ \\mathrm{Pa}$; $p_{\\mathrm{I_2}}=6.0\\times10^4\\ \\mathrm{Pa}$.",
+      "$K_p=\\dfrac{p_{\\mathrm I}^2}{p_{\\mathrm{I_2}}}=\\dfrac{(4.0\\times10^4)^2}{6.0\\times10^4}\\approx2.67\\times10^4\\ \\mathrm{Pa}$."
+    ],
+    "answer": "$K_p\\approx2.67\\times10^4\\ \\mathrm{Pa}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.3",
+    "tags": [
+      "Kp",
+      "Partial pressure"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-032",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Medium",
+    "prompt": "For $2\\mathrm{NO}(g)+\\mathrm{Br_2}(g)\\rightleftharpoons2\\mathrm{NOBr}(g)$, $0.087\\ \\mathrm{mol}$ $\\mathrm{NO}$ and $0.0437\\ \\mathrm{mol}$ $\\mathrm{Br_2}$ are mixed; at equilibrium $0.0518\\ \\mathrm{mol}$ $\\mathrm{NOBr}$ is present. Calculate equilibrium amounts of $\\mathrm{NO}$ and $\\mathrm{Br_2}$.",
+    "steps": [
+      "Stoichiometry: $2$ mol $\\mathrm{NO}$ and $1$ mol $\\mathrm{Br_2}$ form $2$ mol $\\mathrm{NOBr}$.",
+      "$\\mathrm{NO}$ used $=0.0518\\ \\mathrm{mol}$; $\\mathrm{Br_2}$ used $=0.0518/2=0.0259\\ \\mathrm{mol}$.",
+      "Left: $\\mathrm{NO}=0.087-0.0518=0.0352\\ \\mathrm{mol}$; $\\mathrm{Br_2}=0.0437-0.0259=0.0178\\ \\mathrm{mol}$."
+    ],
+    "answer": "$\\mathrm{NO}=0.0352\\ \\mathrm{mol}$, $\\mathrm{Br_2}=0.0178\\ \\mathrm{mol}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.9",
+    "tags": [
+      "ICE table",
+      "Stoichiometry"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-033",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium constant",
+    "level": "Medium",
+    "prompt": "A sample of $\\mathrm{HI}(g)$ at $0.2\\ \\mathrm{atm}$ reaches equilibrium with $p_{\\mathrm{HI}}=0.04\\ \\mathrm{atm}$ for $2\\mathrm{HI}(g)\\rightleftharpoons\\mathrm{H_2}(g)+\\mathrm{I_2}(g)$. What is $K_p$?",
+    "steps": [
+      "$\\mathrm{HI}$ pressure falls by $0.16\\ \\mathrm{atm}$; by stoichiometry $p_{\\mathrm{H_2}}=p_{\\mathrm{I_2}}=0.08\\ \\mathrm{atm}$.",
+      "$K_p=\\dfrac{p_{\\mathrm{H_2}}p_{\\mathrm{I_2}}}{p_{\\mathrm{HI}}^2}=\\dfrac{0.08\\times0.08}{(0.04)^2}=4.0$.",
+      "$\\Delta n_g=0$, so $K_p$ is dimensionless here and equals $K_c$."
+    ],
+    "answer": "$K_p=4.0$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.11",
+    "tags": [
+      "Kp",
+      "ICE table"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-034",
+    "chapter": "Equilibrium",
+    "topic": "Reaction quotient",
+    "level": "Hard",
+    "prompt": "$1.57\\ \\mathrm{mol}$ $\\mathrm{N_2}$, $1.92\\ \\mathrm{mol}$ $\\mathrm{H_2}$ and $8.13\\ \\mathrm{mol}$ $\\mathrm{NH_3}$ are in a $20\\ \\mathrm{L}$ vessel at $500\\ \\mathrm{K}$; $K_c=1.7\\times10^2$ for $\\mathrm{N_2}+3\\mathrm{H_2}\\rightleftharpoons2\\mathrm{NH_3}$. Is the mixture at equilibrium? If not, which way does it go?",
+    "steps": [
+      "Concentrations: $[\\mathrm{N_2}]=0.0785\\ \\mathrm{M}$, $[\\mathrm{H_2}]=0.096\\ \\mathrm{M}$, $[\\mathrm{NH_3}]=0.4065\\ \\mathrm{M}$.",
+      "$Q_c=\\dfrac{[\\mathrm{NH_3}]^2}{[\\mathrm{N_2}][\\mathrm{H_2}]^3}=\\dfrac{(0.4065)^2}{0.0785(0.096)^3}\\approx2.38\\times10^3$.",
+      "$Q_c>K_c$, so not at equilibrium; net reaction goes backward ($\\mathrm{NH_3}$ decomposes) until $Q_c=K_c$."
+    ],
+    "answer": "Not at equilibrium; net backward reaction ($Q_c\\approx2.38\\times10^3>K_c$)",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.12",
+    "tags": [
+      "Reaction quotient",
+      "Direction prediction"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-035",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium constant",
+    "level": "Medium",
+    "prompt": "One mole of $\\mathrm{H_2O}$ and one mole of $\\mathrm{CO}$ in a $10\\ \\mathrm{L}$ vessel at $725\\ \\mathrm{K}$ reach equilibrium for $\\mathrm{H_2O}(g)+\\mathrm{CO}(g)\\rightleftharpoons\\mathrm{H_2}(g)+\\mathrm{CO_2}(g)$ with $40\\%$ of the water reacted. Calculate $K_c$.",
+    "steps": [
+      "Reacted: $0.40\\ \\mathrm{mol}$ each of $\\mathrm{H_2O}$ and $\\mathrm{CO}$; formed $0.40\\ \\mathrm{mol}$ each of $\\mathrm{H_2}$ and $\\mathrm{CO_2}$; left $0.60\\ \\mathrm{mol}$ of each reactant.",
+      "Equal total moles on both sides, so volume cancels: $K_c=\\dfrac{(0.40)(0.40)}{(0.60)(0.60)}$.",
+      "$K_c\\approx0.44$."
+    ],
+    "answer": "$K_c\\approx0.44$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.14",
+    "tags": [
+      "ICE table",
+      "Kc calculation"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-036",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Medium",
+    "prompt": "At $700\\ \\mathrm{K}$, $K_c=54.8$ for $\\mathrm{H_2}(g)+\\mathrm{I_2}(g)\\rightleftharpoons2\\mathrm{HI}(g)$. Starting from $\\mathrm{HI}$ only, equilibrium $[\\mathrm{HI}]=0.5\\ \\mathrm{mol\\,L^{-1}}$. Find $[\\mathrm{H_2}]$ and $[\\mathrm{I_2}]$.",
+    "steps": [
+      "Starting from $\\mathrm{HI}$ only, $[\\mathrm{H_2}]=[\\mathrm{I_2}]=x$ at equilibrium.",
+      "$K_c=\\dfrac{[\\mathrm{HI}]^2}{[\\mathrm{H_2}][\\mathrm{I_2}]}=\\dfrac{0.5^2}{x^2}=54.8$, so $x=\\dfrac{0.5}{\\sqrt{54.8}}$.",
+      "$x\\approx0.068\\ \\mathrm{mol\\,L^{-1}}$ for each."
+    ],
+    "answer": "$[\\mathrm{H_2}]=[\\mathrm{I_2}]\\approx0.068\\ \\mathrm{mol\\,L^{-1}}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.15",
+    "tags": [
+      "ICE table",
+      "Reverse direction"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-037",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Medium",
+    "prompt": "For $2\\mathrm{ICl}(g)\\rightleftharpoons\\mathrm{I_2}(g)+\\mathrm{Cl_2}(g)$, $K_c=0.14$. Initial $[\\mathrm{ICl}]=0.78\\ \\mathrm{M}$, no products. Find equilibrium concentrations of all substances.",
+    "steps": [
+      "Let $x$ of each product form: $[\\mathrm{ICl}]=0.78-2x$, $[\\mathrm{I_2}]=[\\mathrm{Cl_2}]=x$.",
+      "$K_c=\\dfrac{x^2}{(0.78-2x)^2}=0.14$, so $\\dfrac{x}{0.78-2x}=\\sqrt{0.14}=0.374$.",
+      "$x=0.374(0.78-2x)$ gives $x\\approx0.167\\ \\mathrm{M}$.",
+      "$[\\mathrm{ICl}]=0.78-0.334\\approx0.446\\ \\mathrm{M}$; $[\\mathrm{I_2}]=[\\mathrm{Cl_2}]\\approx0.167\\ \\mathrm{M}$."
+    ],
+    "answer": "$[\\mathrm{ICl}]\\approx0.446\\ \\mathrm{M}$, $[\\mathrm{I_2}]=[\\mathrm{Cl_2}]\\approx0.167\\ \\mathrm{M}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.16",
+    "tags": [
+      "ICE table"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-038",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Hard",
+    "prompt": "$K_p=0.04\\ \\mathrm{atm}$ at $899\\ \\mathrm{K}$ for $\\mathrm{C_2H_6}(g)\\rightleftharpoons\\mathrm{C_2H_4}(g)+\\mathrm{H_2}(g)$. $\\mathrm{C_2H_6}$ is placed in a flask at $4.0\\ \\mathrm{atm}$ and reaches equilibrium. Find its equilibrium pressure (and the product pressures).",
+    "steps": [
+      "Let $x\\ \\mathrm{atm}$ dissociate: $p_{\\mathrm{C_2H_6}}=4.0-x$, $p_{\\mathrm{C_2H_4}}=p_{\\mathrm{H_2}}=x$.",
+      "$K_p=\\dfrac{x^2}{4.0-x}=0.04$, so $x^2+0.04x-0.16=0$.",
+      "Positive root $x\\approx0.38\\ \\mathrm{atm}$.",
+      "$p_{\\mathrm{C_2H_6}}\\approx3.62\\ \\mathrm{atm}$; each product $\\approx0.38\\ \\mathrm{atm}$."
+    ],
+    "answer": "$p_{\\mathrm{C_2H_6}}\\approx3.62\\ \\mathrm{atm}$ ($p_{\\mathrm{C_2H_4}}=p_{\\mathrm{H_2}}\\approx0.38\\ \\mathrm{atm}$)",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.17",
+    "tags": [
+      "ICE table",
+      "Kp",
+      "Quadratic root check"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-039",
+    "chapter": "Equilibrium",
+    "topic": "Reaction quotient",
+    "level": "Hard",
+    "prompt": "$\\mathrm{CH_3COOH}(l)+\\mathrm{C_2H_5OH}(l)\\rightleftharpoons\\mathrm{CH_3COOC_2H_5}(l)+\\mathrm{H_2O}(l)$ (water is a product, not solvent). (i) Write $Q_c$. (ii) At $293\\ \\mathrm{K}$, starting with $1.00\\ \\mathrm{mol}$ acetic acid and $0.18\\ \\mathrm{mol}$ ethanol, equilibrium ethyl acetate is $0.171\\ \\mathrm{mol}$; calculate $K_c$. (iii) Starting with $1.0\\ \\mathrm{mol}$ acid and $0.5\\ \\mathrm{mol}$ ethanol, $0.214\\ \\mathrm{mol}$ ester is found after some time; has equilibrium been reached?",
+    "steps": [
+      "(i) All species are liquids in the mixture and water is not in excess, so $Q_c=\\dfrac{[\\mathrm{CH_3COOC_2H_5}][\\mathrm{H_2O}]}{[\\mathrm{CH_3COOH}][\\mathrm{C_2H_5OH}]}$ (mole amounts may replace concentrations, volume cancelling).",
+      "(ii) Equilibrium amounts: ester $=$ water $=0.171$, acid $=0.829$, ethanol $=0.009$ mol. $K_c=\\dfrac{0.171\\times0.171}{0.829\\times0.009}\\approx3.92$.",
+      "(iii) Amounts then: ester $=$ water $=0.214$, acid $=0.786$, ethanol $=0.286$; $Q_c=\\dfrac{0.214^2}{0.786\\times0.286}\\approx0.20$.",
+      "$Q_c<K_c$, so equilibrium has not been reached; reaction still proceeds forward."
+    ],
+    "answer": "(ii) $K_c\\approx3.92$ (iii) No, $Q_c\\approx0.20<K_c$, still moving forward",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.18",
+    "tags": [
+      "Reaction quotient",
+      "ICE table"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-040",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Hard",
+    "prompt": "$\\mathrm{FeO}(s)+\\mathrm{CO}(g)\\rightleftharpoons\\mathrm{Fe}(s)+\\mathrm{CO_2}(g)$, $K_p=0.265\\ \\mathrm{atm}$ at $1050\\ \\mathrm{K}$. Initial $p_{\\mathrm{CO}}=1.4\\ \\mathrm{atm}$, $p_{\\mathrm{CO_2}}=0.80\\ \\mathrm{atm}$. Find equilibrium partial pressures.",
+    "steps": [
+      "Solids omitted: $K_p=\\dfrac{p_{\\mathrm{CO_2}}}{p_{\\mathrm{CO}}}$; gas moles unchanged, so $p_{\\mathrm{CO}}+p_{\\mathrm{CO_2}}=2.2\\ \\mathrm{atm}$ throughout.",
+      "At equilibrium $p_{\\mathrm{CO_2}}=0.265\\,p_{\\mathrm{CO}}$, so $1.265\\,p_{\\mathrm{CO}}=2.2$.",
+      "$p_{\\mathrm{CO}}\\approx1.74\\ \\mathrm{atm}$ and $p_{\\mathrm{CO_2}}\\approx0.46\\ \\mathrm{atm}$ (net backward, since initial ratio $0.80/1.4=0.57>K_p$)."
+    ],
+    "answer": "$p_{\\mathrm{CO}}\\approx1.74\\ \\mathrm{atm}$, $p_{\\mathrm{CO_2}}\\approx0.46\\ \\mathrm{atm}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.20",
+    "tags": [
+      "Heterogeneous equilibrium",
+      "Kp"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-041",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium constant",
+    "level": "Hard",
+    "prompt": "At $1127\\ \\mathrm{K}$ and $1\\ \\mathrm{atm}$, a $\\mathrm{CO}$–$\\mathrm{CO_2}$ mixture in equilibrium with solid carbon, $\\mathrm{C}(s)+\\mathrm{CO_2}(g)\\rightleftharpoons2\\mathrm{CO}(g)$, has $90.55\\%$ $\\mathrm{CO}$ by mass. Calculate $K_c$. ($R=0.0831\\ \\mathrm{L\\,bar\\,K^{-1}\\,mol^{-1}}$, $1\\ \\mathrm{atm}\\approx1\\ \\mathrm{bar}$)",
+    "steps": [
+      "Per $100\\ \\mathrm{g}$: $n_{\\mathrm{CO}}=90.55/28=3.23\\ \\mathrm{mol}$, $n_{\\mathrm{CO_2}}=9.45/44=0.215\\ \\mathrm{mol}$; mole fraction $x_{\\mathrm{CO}}\\approx0.938$, $x_{\\mathrm{CO_2}}\\approx0.062$.",
+      "At $1\\ \\mathrm{bar}$ total, $p_{\\mathrm{CO}}\\approx0.938\\ \\mathrm{bar}$, $p_{\\mathrm{CO_2}}\\approx0.062\\ \\mathrm{bar}$; $K_p=\\dfrac{p_{\\mathrm{CO}}^2}{p_{\\mathrm{CO_2}}}\\approx14.1\\ \\mathrm{bar}$.",
+      "$\\Delta n_g=1$: $K_c=K_p/(RT)=14.1/(0.0831\\times1127)\\approx0.15\\ \\mathrm{mol\\,L^{-1}}$."
+    ],
+    "answer": "$K_c\\approx0.15\\ \\mathrm{mol\\,L^{-1}}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.23",
+    "tags": [
+      "Mass percent to mole fraction",
+      "Kp Kc relation"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-042",
+    "chapter": "Equilibrium",
+    "topic": "Gibbs energy and equilibrium",
+    "level": "Medium",
+    "prompt": "Calculate (a) $\\Delta_rG^{\\circ}$ and (b) the equilibrium constant for $\\mathrm{NO}(g)+\\tfrac12\\mathrm{O_2}(g)\\rightleftharpoons\\mathrm{NO_2}(g)$ at $298\\ \\mathrm{K}$, given $\\Delta_fG^{\\circ}(\\mathrm{NO_2})=52.0$, $\\Delta_fG^{\\circ}(\\mathrm{NO})=87.0$, $\\Delta_fG^{\\circ}(\\mathrm{O_2})=0\\ \\mathrm{kJ\\,mol^{-1}}$.",
+    "steps": [
+      "(a) $\\Delta_rG^{\\circ}=\\sum\\Delta_fG^{\\circ}(\\text{products})-\\sum\\Delta_fG^{\\circ}(\\text{reactants})=52.0-87.0-0=-35.0\\ \\mathrm{kJ\\,mol^{-1}}$.",
+      "(b) $\\Delta_rG^{\\circ}=-RT\\ln K$, so $\\ln K=\\dfrac{35000}{8.314\\times298}\\approx14.13$.",
+      "$K=e^{14.13}\\approx1.4\\times10^6$; large $K$ matches negative $\\Delta_rG^{\\circ}$ (products favoured)."
+    ],
+    "answer": "(a) $\\Delta_rG^{\\circ}=-35.0\\ \\mathrm{kJ\\,mol^{-1}}$ (b) $K\\approx1.4\\times10^6$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.24",
+    "tags": [
+      "Gibbs energy",
+      "Equilibrium constant"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-043",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Hard",
+    "prompt": "$K=1.6\\times10^5$ at $1024\\ \\mathrm{K}$ for $\\mathrm{H_2}(g)+\\mathrm{Br_2}(g)\\rightleftharpoons2\\mathrm{HBr}(g)$. Find equilibrium pressures if $10.0\\ \\mathrm{bar}$ of $\\mathrm{HBr}$ is introduced into a sealed container at $1024\\ \\mathrm{K}$.",
+    "steps": [
+      "Reaction runs in reverse: $2\\mathrm{HBr}\\rightleftharpoons\\mathrm{H_2}+\\mathrm{Br_2}$ with $K'=1/(1.6\\times10^5)=6.25\\times10^{-6}$.",
+      "Let $x$ bar each of $\\mathrm{H_2}$ and $\\mathrm{Br_2}$ form: $p_{\\mathrm{HBr}}=10.0-2x$; $K'=\\dfrac{x^2}{(10.0-2x)^2}$, so $\\dfrac{x}{10.0-2x}=2.5\\times10^{-3}$.",
+      "$x\\approx0.025\\ \\mathrm{bar}$; $p_{\\mathrm{HBr}}\\approx9.95\\ \\mathrm{bar}$."
+    ],
+    "answer": "$p_{\\mathrm{H_2}}=p_{\\mathrm{Br_2}}\\approx0.025\\ \\mathrm{bar}$, $p_{\\mathrm{HBr}}\\approx9.95\\ \\mathrm{bar}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.27",
+    "tags": [
+      "Reverse equilibrium",
+      "ICE table"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-044",
+    "chapter": "Equilibrium",
+    "topic": "Le Chatelier principle",
+    "level": "Medium",
+    "prompt": "$\\mathrm{CH_4}(g)+\\mathrm{H_2O}(g)\\rightleftharpoons\\mathrm{CO}(g)+3\\mathrm{H_2}(g)$ is endothermic. (a) Write $K_p$. (b) How are $K_p$ and equilibrium composition affected by (i) increasing pressure, (ii) increasing temperature, (iii) using a catalyst?",
+    "steps": [
+      "(a) $K_p=\\dfrac{p_{\\mathrm{CO}}\\,p_{\\mathrm{H_2}}^3}{p_{\\mathrm{CH_4}}\\,p_{\\mathrm{H_2O}}}$.",
+      "(b)(i) $K_p$ unchanged (temperature only); pressure increase shifts backward toward fewer gas moles ($4\\to2$), less $\\mathrm{H_2}$.",
+      "(ii) Endothermic forward reaction: $K_p$ increases with temperature and composition shifts forward, more $\\mathrm{H_2}$.",
+      "(iii) Catalyst changes neither $K_p$ nor composition; equilibrium is reached faster."
+    ],
+    "answer": "(a) $K_p=\\dfrac{p_{\\mathrm{CO}}p_{\\mathrm{H_2}}^3}{p_{\\mathrm{CH_4}}p_{\\mathrm{H_2O}}}$ (b)(i) $K_p$ same, shift back (ii) $K_p$ rises, shift forward (iii) no change, faster attainment",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.28",
+    "tags": [
+      "Le Chatelier",
+      "Kp expression",
+      "Catalyst"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-045",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium constant",
+    "level": "Medium",
+    "prompt": "At $473\\ \\mathrm{K}$, $K_c=8.3\\times10^{-3}$ for $\\mathrm{PCl_5}(g)\\rightleftharpoons\\mathrm{PCl_3}(g)+\\mathrm{Cl_2}(g)$, $\\Delta_rH^{\\circ}=+124.0\\ \\mathrm{kJ\\,mol^{-1}}$. (a) Write $K_c$ expression. (b) $K_c$ for the reverse reaction? (c) Effect on $K_c$ of (i) adding $\\mathrm{PCl_5}$, (ii) increasing pressure, (iii) increasing temperature?",
+    "steps": [
+      "(a) $K_c=\\dfrac{[\\mathrm{PCl_3}][\\mathrm{Cl_2}]}{[\\mathrm{PCl_5}]}$.",
+      "(b) Reverse $K_c'=1/K_c=1/(8.3\\times10^{-3})\\approx1.20\\times10^2$.",
+      "(c) $K_c$ depends only on temperature: (i) no change (position shifts forward), (ii) no change (position shifts backward), (iii) endothermic, so $K_c$ increases."
+    ],
+    "answer": "(b) $\\approx1.20\\times10^2$ (c)(i) unchanged (ii) unchanged (iii) increases",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.30",
+    "tags": [
+      "Reverse equilibrium",
+      "K versus position"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-046",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Hard",
+    "prompt": "For $\\mathrm{CO}(g)+\\mathrm{H_2O}(g)\\rightleftharpoons\\mathrm{CO_2}(g)+\\mathrm{H_2}(g)$, $K_p=10.1$ at $400^{\\circ}\\mathrm{C}$. A vessel is charged with $p_{\\mathrm{CO}}=p_{\\mathrm{H_2O}}=4.0\\ \\mathrm{bar}$. What is $p_{\\mathrm{H_2}}$ at equilibrium?",
+    "steps": [
+      "Let $x$ bar react: equilibrium $p_{\\mathrm{CO}}=p_{\\mathrm{H_2O}}=4.0-x$, $p_{\\mathrm{CO_2}}=p_{\\mathrm{H_2}}=x$.",
+      "$K_p=\\dfrac{x^2}{(4.0-x)^2}=10.1$, so $\\dfrac{x}{4.0-x}=\\sqrt{10.1}=3.18$.",
+      "$x=3.18(4.0-x)$ gives $x\\approx3.04\\ \\mathrm{bar}$.",
+      "Check: reactants left $0.96\\ \\mathrm{bar}$ each; do not confuse this with $p_{\\mathrm{H_2}}$."
+    ],
+    "answer": "$p_{\\mathrm{H_2}}\\approx3.04\\ \\mathrm{bar}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.31",
+    "tags": [
+      "ICE table",
+      "Kp"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-047",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium constant",
+    "level": "Medium",
+    "prompt": "$K_c=2.0\\times10^{-50}$ at $25^{\\circ}\\mathrm{C}$ for $3\\mathrm{O_2}(g)\\rightleftharpoons2\\mathrm{O_3}(g)$. If equilibrium $[\\mathrm{O_2}]=1.6\\times10^{-2}\\ \\mathrm{M}$ in air, what is $[\\mathrm{O_3}]$?",
+    "steps": [
+      "$K_c=\\dfrac{[\\mathrm{O_3}]^2}{[\\mathrm{O_2}]^3}$, so $[\\mathrm{O_3}]=\\sqrt{K_c[\\mathrm{O_2}]^3}$.",
+      "$[\\mathrm{O_3}]=\\sqrt{2.0\\times10^{-50}(1.6\\times10^{-2})^3}=\\sqrt{8.2\\times10^{-56}}$.",
+      "$[\\mathrm{O_3}]\\approx2.9\\times10^{-28}\\ \\mathrm{M}$ — practically no ozone at equilibrium."
+    ],
+    "answer": "$[\\mathrm{O_3}]\\approx2.9\\times10^{-28}\\ \\mathrm{M}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.33",
+    "tags": [
+      "Kc calculation",
+      "Extent of reaction"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-048",
+    "chapter": "Equilibrium",
+    "topic": "Equilibrium composition",
+    "level": "Medium",
+    "prompt": "$\\mathrm{CO}(g)+3\\mathrm{H_2}(g)\\rightleftharpoons\\mathrm{CH_4}(g)+\\mathrm{H_2O}(g)$ is at equilibrium at $1300\\ \\mathrm{K}$ in a $1\\ \\mathrm{L}$ flask containing $0.30\\ \\mathrm{mol}$ $\\mathrm{CO}$, $0.10\\ \\mathrm{mol}$ $\\mathrm{H_2}$, $0.02\\ \\mathrm{mol}$ $\\mathrm{H_2O}$ and unknown $\\mathrm{CH_4}$. $K_c=3.90$. Determine $[\\mathrm{CH_4}]$.",
+    "steps": [
+      "In $1\\ \\mathrm{L}$, moles equal molarities: $K_c=\\dfrac{[\\mathrm{CH_4}][\\mathrm{H_2O}]}{[\\mathrm{CO}][\\mathrm{H_2}]^3}$.",
+      "$3.90=\\dfrac{[\\mathrm{CH_4}](0.02)}{0.30(0.10)^3}$, so $[\\mathrm{CH_4}]=\\dfrac{3.90\\times0.30\\times0.001}{0.02}$.",
+      "$[\\mathrm{CH_4}]\\approx0.059\\ \\mathrm{M}$."
+    ],
+    "answer": "$[\\mathrm{CH_4}]\\approx0.059\\ \\mathrm{mol\\,L^{-1}}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.34",
+    "tags": [
+      "Kc calculation"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-049",
+    "chapter": "Equilibrium",
+    "topic": "Conjugate acid-base pairs",
+    "level": "Medium",
+    "prompt": "$K_a$ at $298\\ \\mathrm{K}$: $\\mathrm{HF}$ $6.8\\times10^{-4}$, $\\mathrm{HCOOH}$ $1.8\\times10^{-4}$, $\\mathrm{HCN}$ $4.8\\times10^{-9}$. Calculate $K_b$ of their conjugate bases $\\mathrm{F^-}$, $\\mathrm{HCOO^-}$ and $\\mathrm{CN^-}$.",
+    "steps": [
+      "For a conjugate pair $K_aK_b=K_w=1.0\\times10^{-14}$, so $K_b=K_w/K_a$; stronger acid means weaker conjugate base.",
+      "$K_b(\\mathrm{F^-})=\\dfrac{10^{-14}}{6.8\\times10^{-4}}\\approx1.5\\times10^{-11}$; $K_b(\\mathrm{HCOO^-})=\\dfrac{10^{-14}}{1.8\\times10^{-4}}\\approx5.6\\times10^{-11}$.",
+      "$K_b(\\mathrm{CN^-})=\\dfrac{10^{-14}}{4.8\\times10^{-9}}\\approx2.1\\times10^{-6}$, largest because $\\mathrm{HCN}$ is the weakest acid."
+    ],
+    "answer": "$K_b(\\mathrm{F^-})\\approx1.5\\times10^{-11}$, $K_b(\\mathrm{HCOO^-})\\approx5.6\\times10^{-11}$, $K_b(\\mathrm{CN^-})\\approx2.1\\times10^{-6}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.43",
+    "tags": [
+      "Conjugate pair",
+      "Ka Kb relation"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-050",
+    "chapter": "Equilibrium",
+    "topic": "Common ion effect",
+    "level": "Hard",
+    "prompt": "$K_a$ of phenol is $1.0\\times10^{-10}$. What is $[\\text{phenolate}]$ in $0.05\\ \\mathrm{M}$ phenol? What is its degree of ionisation if the solution is also $0.01\\ \\mathrm{M}$ in sodium phenolate?",
+    "steps": [
+      "$\\mathrm{C_6H_5OH}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{C_6H_5O^-}$; alone, $[\\mathrm{H^+}]=[\\text{phenolate}]=\\sqrt{K_ac}=\\sqrt{1.0\\times10^{-10}\\times0.05}\\approx2.2\\times10^{-6}\\ \\mathrm{M}$.",
+      "Degree alone $\\alpha=\\sqrt{K_a/c}\\approx4.5\\times10^{-5}$.",
+      "With $0.01\\ \\mathrm{M}$ phenolate (common ion), $K_a=\\dfrac{[\\mathrm{H^+}](0.01)}{0.05}$, so $[\\mathrm{H^+}]=5.0\\times10^{-10}\\ \\mathrm{M}$.",
+      "$\\alpha=[\\mathrm{H^+}]/0.05=1.0\\times10^{-8}$ — ionisation is crushed by the common ion."
+    ],
+    "answer": "$[\\text{phenolate}]\\approx2.2\\times10^{-6}\\ \\mathrm{M}$ alone; $\\alpha\\approx1.0\\times10^{-8}$ with $0.01\\ \\mathrm{M}$ sodium phenolate",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.44",
+    "tags": [
+      "Common ion effect",
+      "Weak acid"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-051",
+    "chapter": "Equilibrium",
+    "topic": "Common ion effect",
+    "level": "Hard",
+    "prompt": "First ionisation constant of $\\mathrm{H_2S}$ is $9.1\\times10^{-8}$, second is $1.2\\times10^{-13}$. Calculate $[\\mathrm{HS^-}]$ and $[\\mathrm{S^{2-}}]$ in $0.1\\ \\mathrm{M}$ $\\mathrm{H_2S}$, and how they change if the solution is also $0.1\\ \\mathrm{M}$ in $\\mathrm{HCl}$.",
+    "steps": [
+      "$\\mathrm{H_2S}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{HS^-}$: alone $[\\mathrm{HS^-}]=[\\mathrm{H^+}]=\\sqrt{K_{a1}c}=\\sqrt{9.1\\times10^{-8}\\times0.1}\\approx9.5\\times10^{-5}\\ \\mathrm{M}$.",
+      "$\\mathrm{HS^-}\\rightleftharpoons\\mathrm{H^+}+\\mathrm{S^{2-}}$: $[\\mathrm{S^{2-}}]=K_{a2}[\\mathrm{HS^-}]/[\\mathrm{H^+}]=K_{a2}=1.2\\times10^{-13}\\ \\mathrm{M}$ alone.",
+      "In $0.1\\ \\mathrm{M}$ $\\mathrm{HCl}$, $[\\mathrm{H^+}]\\approx0.1\\ \\mathrm{M}$ (common ion): $[\\mathrm{HS^-}]=K_{a1}(0.1)/0.1=9.1\\times10^{-8}\\ \\mathrm{M}$.",
+      "$[\\mathrm{S^{2-}}]=K_{a2}[\\mathrm{HS^-}]/[\\mathrm{H^+}]=1.2\\times10^{-13}\\times9.1\\times10^{-8}/0.1\\approx1.1\\times10^{-19}\\ \\mathrm{M}$ — basis of sulphide group separation."
+    ],
+    "answer": "Alone: $[\\mathrm{HS^-}]\\approx9.5\\times10^{-5}\\ \\mathrm{M}$, $[\\mathrm{S^{2-}}]=1.2\\times10^{-13}\\ \\mathrm{M}$; in $0.1\\ \\mathrm{M}$ $\\mathrm{HCl}$: $[\\mathrm{HS^-}]=9.1\\times10^{-8}\\ \\mathrm{M}$, $[\\mathrm{S^{2-}}]\\approx1.1\\times10^{-19}\\ \\mathrm{M}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.45",
+    "tags": [
+      "Common ion effect",
+      "Diprotic acid"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-052",
+    "chapter": "Equilibrium",
+    "topic": "Weak acid ionisation",
+    "level": "Medium",
+    "prompt": "$K_a$ of acetic acid is $1.74\\times10^{-5}$. Calculate degree of dissociation in $0.05\\ \\mathrm{M}$ solution, acetate concentration and pH.",
+    "steps": [
+      "$\\alpha=\\sqrt{K_a/c}=\\sqrt{1.74\\times10^{-5}/0.05}\\approx0.019$ (small, approximation valid).",
+      "$[\\mathrm{CH_3COO^-}]=[\\mathrm{H^+}]=c\\alpha\\approx0.05\\times0.019=9.3\\times10^{-4}\\ \\mathrm{M}$.",
+      "$\\mathrm{pH}=-\\log(9.3\\times10^{-4})\\approx3.03$."
+    ],
+    "answer": "$\\alpha\\approx0.019$, $[\\mathrm{CH_3COO^-}]\\approx9.3\\times10^{-4}\\ \\mathrm{M}$, $\\mathrm{pH}\\approx3.03$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.46",
+    "tags": [
+      "Weak acid",
+      "Degree of dissociation"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-053",
+    "chapter": "Equilibrium",
+    "topic": "Weak acid ionisation",
+    "level": "Hard",
+    "prompt": "Degree of ionisation of $0.1\\ \\mathrm{M}$ bromoacetic acid is $0.132$. Calculate pH and $\\mathrm{p}K_a$.",
+    "steps": [
+      "$[\\mathrm{H^+}]=c\\alpha=0.1\\times0.132=0.0132\\ \\mathrm{M}$; $\\mathrm{pH}=-\\log(0.0132)\\approx1.88$.",
+      "$K_a=\\dfrac{c\\alpha^2}{1-\\alpha}=\\dfrac{0.1(0.132)^2}{0.868}\\approx2.0\\times10^{-3}$ ($\\alpha$ not negligible, keep $1-\\alpha$).",
+      "$\\mathrm{p}K_a=-\\log(2.0\\times10^{-3})\\approx2.70$."
+    ],
+    "answer": "$\\mathrm{pH}\\approx1.88$, $\\mathrm{p}K_a\\approx2.70$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.50",
+    "tags": [
+      "Weak acid",
+      "Ka from alpha"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-054",
+    "chapter": "Equilibrium",
+    "topic": "Weak base ionisation",
+    "level": "Medium",
+    "prompt": "pH of $0.005\\ \\mathrm{M}$ codeine solution is $9.95$. Calculate its ionisation constant $K_b$ and $\\mathrm{p}K_b$.",
+    "steps": [
+      "$\\mathrm{pOH}=14-9.95=4.05$, so $[\\mathrm{OH^-}]=10^{-4.05}\\approx8.9\\times10^{-5}\\ \\mathrm{M}$.",
+      "For weak base $\\mathrm{B}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{BH^+}+\\mathrm{OH^-}$, $[\\mathrm{BH^+}]=[\\mathrm{OH^-}]$ and $[\\mathrm{B}]\\approx0.005\\ \\mathrm{M}$.",
+      "$K_b=\\dfrac{(8.9\\times10^{-5})^2}{0.005}\\approx1.6\\times10^{-6}$; $\\mathrm{p}K_b\\approx5.80$."
+    ],
+    "answer": "$K_b\\approx1.6\\times10^{-6}$, $\\mathrm{p}K_b\\approx5.80$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.51",
+    "tags": [
+      "Weak base",
+      "Kb from pH"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-055",
+    "chapter": "Equilibrium",
+    "topic": "Common ion effect",
+    "level": "Hard",
+    "prompt": "Calculate degree of ionisation of $0.05\\ \\mathrm{M}$ acetic acid, $\\mathrm{p}K_a=4.74$. How is it affected if the solution also contains (a) $0.01\\ \\mathrm{M}$ $\\mathrm{HCl}$, (b) $0.1\\ \\mathrm{M}$ $\\mathrm{HCl}$?",
+    "steps": [
+      "$K_a=10^{-4.74}=1.82\\times10^{-5}$; alone $\\alpha=\\sqrt{K_a/c}=\\sqrt{1.82\\times10^{-5}/0.05}\\approx0.019$.",
+      "With strong acid, $[\\mathrm{H^+}]$ is fixed by $\\mathrm{HCl}$ and $\\alpha\\approx K_a/[\\mathrm{H^+}]$ (common-ion suppression).",
+      "(a) $\\alpha\\approx1.82\\times10^{-5}/0.01=1.8\\times10^{-3}$. (b) $\\alpha\\approx1.82\\times10^{-5}/0.1=1.8\\times10^{-4}$.",
+      "Ten times more common ion gives ten times less ionisation."
+    ],
+    "answer": "$\\alpha\\approx0.019$ alone; (a) $1.8\\times10^{-3}$ (b) $1.8\\times10^{-4}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.53",
+    "tags": [
+      "Common ion effect",
+      "Degree of dissociation"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-056",
+    "chapter": "Equilibrium",
+    "topic": "Common ion effect",
+    "level": "Hard",
+    "prompt": "$K_b$ of dimethylamine is $5.4\\times10^{-4}$. Calculate its degree of ionisation in $0.02\\ \\mathrm{M}$ solution, and percentage ionised if also $0.1\\ \\mathrm{M}$ in $\\mathrm{NaOH}$.",
+    "steps": [
+      "$K_b=\\dfrac{c\\alpha^2}{1-\\alpha}$; $\\alpha$ is not very small, so solve $0.02\\alpha^2+5.4\\times10^{-4}\\alpha-5.4\\times10^{-4}=0$.",
+      "$\\alpha\\approx0.15$ (the $\\sqrt{K_b/c}\\approx0.16$ approximation overestimates).",
+      "In $0.1\\ \\mathrm{M}$ $\\mathrm{NaOH}$, common $\\mathrm{OH^-}$ fixes $[\\mathrm{OH^-}]\\approx0.1$: $\\alpha\\approx K_b/0.1=5.4\\times10^{-3}$.",
+      "Percentage ionised $\\approx0.54\\%$."
+    ],
+    "answer": "$\\alpha\\approx0.15$ alone; $\\approx0.54\\%$ ionised in $0.1\\ \\mathrm{M}$ $\\mathrm{NaOH}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.54",
+    "tags": [
+      "Common ion effect",
+      "Weak base",
+      "Quadratic root check"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-057",
+    "chapter": "Equilibrium",
+    "topic": "pH calculation",
+    "level": "Medium",
+    "prompt": "Solubility of $\\mathrm{Sr(OH)_2}$ at $298\\ \\mathrm{K}$ is $19.23\\ \\mathrm{g\\,L^{-1}}$. Calculate $[\\mathrm{Sr^{2+}}]$, $[\\mathrm{OH^-}]$ and pH.",
+    "steps": [
+      "$M(\\mathrm{Sr(OH)_2})\\approx121.6\\ \\mathrm{g\\,mol^{-1}}$; solubility $=19.23/121.6\\approx0.158\\ \\mathrm{mol\\,L^{-1}}$.",
+      "$\\mathrm{Sr(OH)_2}\\to\\mathrm{Sr^{2+}}+2\\mathrm{OH^-}$: $[\\mathrm{Sr^{2+}}]\\approx0.158\\ \\mathrm{M}$, $[\\mathrm{OH^-}]\\approx0.316\\ \\mathrm{M}$.",
+      "$\\mathrm{pOH}=-\\log(0.316)\\approx0.50$, so $\\mathrm{pH}\\approx13.50$."
+    ],
+    "answer": "$[\\mathrm{Sr^{2+}}]\\approx0.158\\ \\mathrm{M}$, $[\\mathrm{OH^-}]\\approx0.316\\ \\mathrm{M}$, $\\mathrm{pH}\\approx13.50$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.58",
+    "tags": [
+      "pH",
+      "Solubility"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-058",
+    "chapter": "Equilibrium",
+    "topic": "Salt hydrolysis",
+    "level": "Hard",
+    "prompt": "$K_a$ of nitrous acid is $4.5\\times10^{-4}$. Calculate pH of $0.04\\ \\mathrm{M}$ sodium nitrite solution and its degree of hydrolysis.",
+    "steps": [
+      "$\\mathrm{NaNO_2}$ is salt of weak acid and strong base; $\\mathrm{NO_2^-}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{HNO_2}+\\mathrm{OH^-}$ with $K_h=K_w/K_a=10^{-14}/4.5\\times10^{-4}=2.2\\times10^{-11}$.",
+      "Degree of hydrolysis $h=\\sqrt{K_h/c}=\\sqrt{2.2\\times10^{-11}/0.04}\\approx2.4\\times10^{-5}$.",
+      "$[\\mathrm{OH^-}]=ch\\approx0.04\\times2.4\\times10^{-5}=9.4\\times10^{-7}\\ \\mathrm{M}$; $\\mathrm{pOH}\\approx6.03$.",
+      "$\\mathrm{pH}\\approx7.97$, mildly basic as expected."
+    ],
+    "answer": "$\\mathrm{pH}\\approx7.97$, $h\\approx2.4\\times10^{-5}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.61",
+    "tags": [
+      "Salt hydrolysis",
+      "Degree of hydrolysis"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-059",
+    "chapter": "Equilibrium",
+    "topic": "Salt hydrolysis",
+    "level": "Hard",
+    "prompt": "A $0.02\\ \\mathrm{M}$ solution of pyridinium hydrochloride has $\\mathrm{pH}=3.44$. Calculate $K_b$ of pyridine.",
+    "steps": [
+      "Pyridinium ion hydrolyses: $\\mathrm{C_5H_5NH^+}+\\mathrm{H_2O}\\rightleftharpoons\\mathrm{C_5H_5N}+\\mathrm{H_3O^+}$; $[\\mathrm{H^+}]=10^{-3.44}=3.6\\times10^{-4}\\ \\mathrm{M}$.",
+      "$K_a$ of pyridinium $=\\dfrac{[\\mathrm{H^+}]^2}{0.02-[\\mathrm{H^+}]}\\approx\\dfrac{(3.6\\times10^{-4})^2}{0.0196}\\approx6.7\\times10^{-6}$.",
+      "$K_b(\\text{pyridine})=K_w/K_a=10^{-14}/6.7\\times10^{-6}\\approx1.5\\times10^{-9}$."
+    ],
+    "answer": "$K_b\\approx1.5\\times10^{-9}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.62",
+    "tags": [
+      "Salt hydrolysis",
+      "Conjugate pair"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-060",
+    "chapter": "Equilibrium",
+    "topic": "Salt hydrolysis",
+    "level": "Medium",
+    "prompt": "Predict whether solutions of $\\mathrm{NaCl}$, $\\mathrm{KBr}$, $\\mathrm{NaCN}$, $\\mathrm{NH_4NO_3}$, $\\mathrm{NaNO_2}$ and $\\mathrm{KF}$ are neutral, acidic or basic, giving reasons.",
+    "steps": [
+      "Ions of strong acids/bases only hydrate; ion from a weak acid hydrolyses to give $\\mathrm{OH^-}$, ion from a weak base hydrolyses to give $\\mathrm{H^+}$.",
+      "$\\mathrm{NaCl}$, $\\mathrm{KBr}$: strong acid + strong base, neutral.",
+      "$\\mathrm{NH_4NO_3}$: $\\mathrm{NH_4^+}$ from weak base $\\mathrm{NH_4OH}$ hydrolyses, acidic.",
+      "$\\mathrm{NaCN}$, $\\mathrm{NaNO_2}$, $\\mathrm{KF}$: anions from weak acids $\\mathrm{HCN}$, $\\mathrm{HNO_2}$, $\\mathrm{HF}$ hydrolyse, basic."
+    ],
+    "answer": "Neutral: $\\mathrm{NaCl}$, $\\mathrm{KBr}$; acidic: $\\mathrm{NH_4NO_3}$; basic: $\\mathrm{NaCN}$, $\\mathrm{NaNO_2}$, $\\mathrm{KF}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.63",
+    "tags": [
+      "Salt hydrolysis",
+      "Reasoning"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-061",
+    "chapter": "Equilibrium",
+    "topic": "Salt hydrolysis",
+    "level": "Hard",
+    "prompt": "$K_a$ of chloroacetic acid is $1.35\\times10^{-3}$. What is the pH of (a) $0.1\\ \\mathrm{M}$ acid and (b) $0.1\\ \\mathrm{M}$ sodium chloroacetate solution?",
+    "steps": [
+      "(a) $[\\mathrm{H^+}]\\approx\\sqrt{K_ac}=\\sqrt{1.35\\times10^{-3}\\times0.1}=1.16\\times10^{-2}\\ \\mathrm{M}$; $\\mathrm{pH}\\approx1.93$.",
+      "(b) Salt of weak acid: $K_h=K_w/K_a=10^{-14}/1.35\\times10^{-3}=7.4\\times10^{-12}$.",
+      "$[\\mathrm{OH^-}]=\\sqrt{K_hc}=\\sqrt{7.4\\times10^{-12}\\times0.1}=8.6\\times10^{-7}\\ \\mathrm{M}$; $\\mathrm{pOH}\\approx6.07$.",
+      "$\\mathrm{pH}\\approx7.93$ for the salt — same concentration, opposite side of neutral."
+    ],
+    "answer": "(a) $\\mathrm{pH}\\approx1.93$ (b) $\\mathrm{pH}\\approx7.93$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.64",
+    "tags": [
+      "Salt hydrolysis",
+      "Weak acid"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-062",
+    "chapter": "Equilibrium",
+    "topic": "Ionic product of water",
+    "level": "Medium",
+    "prompt": "Ionic product of water at $310\\ \\mathrm{K}$ is $2.7\\times10^{-14}$. What is the pH of neutral water at this temperature?",
+    "steps": [
+      "Neutral means $[\\mathrm{H^+}]=[\\mathrm{OH^-}]$, not $\\mathrm{pH}=7$ at every temperature.",
+      "$[\\mathrm{H^+}]=\\sqrt{K_w}=\\sqrt{2.7\\times10^{-14}}\\approx1.64\\times10^{-7}\\ \\mathrm{M}$.",
+      "$\\mathrm{pH}=-\\log(1.64\\times10^{-7})\\approx6.78$, still neutral because $[\\mathrm{H^+}]=[\\mathrm{OH^-}]$."
+    ],
+    "answer": "$\\mathrm{pH}\\approx6.78$ (neutral)",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.65",
+    "tags": [
+      "Kw",
+      "Neutral pH"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-063",
+    "chapter": "Equilibrium",
+    "topic": "pH of mixtures",
+    "level": "Hard",
+    "prompt": "Calculate pH of resultant mixtures: (a) $10\\ \\mathrm{mL}$ $0.2\\ \\mathrm{M}$ $\\mathrm{Ca(OH)_2}$ + $25\\ \\mathrm{mL}$ $0.1\\ \\mathrm{M}$ $\\mathrm{HCl}$; (b) $10\\ \\mathrm{mL}$ $0.01\\ \\mathrm{M}$ $\\mathrm{H_2SO_4}$ + $10\\ \\mathrm{mL}$ $0.01\\ \\mathrm{M}$ $\\mathrm{Ca(OH)_2}$; (c) $10\\ \\mathrm{mL}$ $0.1\\ \\mathrm{M}$ $\\mathrm{H_2SO_4}$ + $10\\ \\mathrm{mL}$ $0.1\\ \\mathrm{M}$ $\\mathrm{KOH}$. Assume complete dissociation.",
+    "steps": [
+      "Compare millimoles of $\\mathrm{H^+}$ and $\\mathrm{OH^-}$ (count $2$ per $\\mathrm{Ca(OH)_2}$ / $\\mathrm{H_2SO_4}$), excess over total volume.",
+      "(a) $\\mathrm{OH^-}=10\\times0.2\\times2=4.0$ mmol, $\\mathrm{H^+}=2.5$ mmol; excess $\\mathrm{OH^-}=1.5/35=0.0429\\ \\mathrm{M}$, $\\mathrm{pOH}=1.37$, $\\mathrm{pH}=12.63$.",
+      "(b) $\\mathrm{H^+}=10\\times0.01\\times2=0.2$ mmol $=$ $\\mathrm{OH^-}=0.2$ mmol; neutral, $\\mathrm{pH}=7.00$.",
+      "(c) $\\mathrm{H^+}=2.0$ mmol, $\\mathrm{OH^-}=1.0$ mmol; excess $\\mathrm{H^+}=1.0/20=0.050\\ \\mathrm{M}$, $\\mathrm{pH}=1.30$."
+    ],
+    "answer": "(a) $12.63$ (b) $7.00$ (c) $1.30$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.66",
+    "tags": [
+      "pH of mixtures",
+      "Millimoles"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-064",
+    "chapter": "Equilibrium",
+    "topic": "Solubility product",
+    "level": "Hard",
+    "prompt": "Determine solubilities and individual ion molarities at $298\\ \\mathrm{K}$ from $K_{sp}$: $\\mathrm{Ag_2CrO_4}$ $1.1\\times10^{-12}$, $\\mathrm{BaCrO_4}$ $1.2\\times10^{-10}$, $\\mathrm{Fe(OH)_3}$ $1.0\\times10^{-38}$, $\\mathrm{PbCl_2}$ $1.6\\times10^{-5}$, $\\mathrm{Hg_2I_2}$ $4.5\\times10^{-29}$.",
+    "steps": [
+      "Use $K_{sp}=x^xy^yS^{x+y}$ for salt $\\mathrm{M_xX_y}$ with molar solubility $S$.",
+      "$\\mathrm{Ag_2CrO_4}$: $K_{sp}=4S^3$, $S=6.5\\times10^{-5}\\ \\mathrm{M}$; $[\\mathrm{Ag^+}]=1.3\\times10^{-4}$, $[\\mathrm{CrO_4^{2-}}]=6.5\\times10^{-5}\\ \\mathrm{M}$. $\\mathrm{BaCrO_4}$: $K_{sp}=S^2$, $S=1.1\\times10^{-5}\\ \\mathrm{M}$, both ions $1.1\\times10^{-5}\\ \\mathrm{M}$.",
+      "$\\mathrm{Fe(OH)_3}$: $K_{sp}=27S^4$, $S=1.4\\times10^{-10}\\ \\mathrm{M}$; $[\\mathrm{Fe^{3+}}]=1.4\\times10^{-10}$, $[\\mathrm{OH^-}]=4.2\\times10^{-10}\\ \\mathrm{M}$. $\\mathrm{PbCl_2}$: $K_{sp}=4S^3$, $S=1.59\\times10^{-2}\\ \\mathrm{M}$; $[\\mathrm{Pb^{2+}}]=1.59\\times10^{-2}$, $[\\mathrm{Cl^-}]=3.17\\times10^{-2}\\ \\mathrm{M}$.",
+      "$\\mathrm{Hg_2I_2}$: $K_{sp}=4S^3$, $S=2.24\\times10^{-10}\\ \\mathrm{M}$; $[\\mathrm{Hg_2^{2+}}]=2.24\\times10^{-10}$, $[\\mathrm{I^-}]=4.48\\times10^{-10}\\ \\mathrm{M}$."
+    ],
+    "answer": "$S$: $\\mathrm{Ag_2CrO_4}$ $6.5\\times10^{-5}$, $\\mathrm{BaCrO_4}$ $1.1\\times10^{-5}$, $\\mathrm{Fe(OH)_3}$ $1.4\\times10^{-10}$, $\\mathrm{PbCl_2}$ $1.59\\times10^{-2}$, $\\mathrm{Hg_2I_2}$ $2.24\\times10^{-10}\\ \\mathrm{mol\\,L^{-1}}$ (ion molarities in steps)",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.67 (Table 6.9 values given in prompt)",
+    "tags": [
+      "Ksp",
+      "Molar solubility"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-065",
+    "chapter": "Equilibrium",
+    "topic": "Solubility product",
+    "level": "Medium",
+    "prompt": "$K_{sp}$ of $\\mathrm{Ag_2CrO_4}$ is $1.1\\times10^{-12}$ and of $\\mathrm{AgBr}$ is $5.0\\times10^{-13}$. Calculate the ratio of molarities of their saturated solutions.",
+    "steps": [
+      "$\\mathrm{Ag_2CrO_4}$: $K_{sp}=4S_1^3$, $S_1=(1.1\\times10^{-12}/4)^{1/3}\\approx6.5\\times10^{-5}\\ \\mathrm{M}$.",
+      "$\\mathrm{AgBr}$: $K_{sp}=S_2^2$, $S_2=\\sqrt{5.0\\times10^{-13}}\\approx7.1\\times10^{-7}\\ \\mathrm{M}$.",
+      "Ratio $S_1/S_2\\approx92$; similar $K_{sp}$ but very different solubility because stoichiometry differs."
+    ],
+    "answer": "Saturated $\\mathrm{Ag_2CrO_4}$ is $\\approx92$ times as concentrated as saturated $\\mathrm{AgBr}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.68",
+    "tags": [
+      "Ksp",
+      "Comparing solubility"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-066",
+    "chapter": "Equilibrium",
+    "topic": "Precipitation",
+    "level": "Medium",
+    "prompt": "Equal volumes of $0.002\\ \\mathrm{M}$ sodium iodate and $0.002\\ \\mathrm{M}$ cupric chlorate are mixed. Will copper iodate precipitate? $K_{sp}(\\mathrm{Cu(IO_3)_2})=7.4\\times10^{-8}$.",
+    "steps": [
+      "Mixing equal volumes halves each concentration: $[\\mathrm{Cu^{2+}}]=[\\mathrm{IO_3^-}]=1.0\\times10^{-3}\\ \\mathrm{M}$.",
+      "Ionic product $Q_{sp}=[\\mathrm{Cu^{2+}}][\\mathrm{IO_3^-}]^2=(10^{-3})(10^{-3})^2=1.0\\times10^{-9}$.",
+      "$Q_{sp}<K_{sp}=7.4\\times10^{-8}$, solution is unsaturated, so no precipitation."
+    ],
+    "answer": "No precipitation ($Q_{sp}=1.0\\times10^{-9}<K_{sp}$)",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.69",
+    "tags": [
+      "Precipitation",
+      "Ionic product",
+      "Dilution on mixing"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-067",
+    "chapter": "Equilibrium",
+    "topic": "Solubility and pH",
+    "level": "Hard",
+    "prompt": "$K_a$ of benzoic acid is $6.46\\times10^{-5}$ and $K_{sp}$ of silver benzoate is $2.5\\times10^{-13}$. How many times more soluble is silver benzoate in a buffer of $\\mathrm{pH}=3.19$ than in pure water?",
+    "steps": [
+      "In water, $\\mathrm{AgA}\\rightleftharpoons\\mathrm{Ag^+}+\\mathrm{A^-}$, $K_{sp}=S_1^2$, $S_1=\\sqrt{2.5\\times10^{-13}}=5.0\\times10^{-7}\\ \\mathrm{M}$.",
+      "In buffer $[\\mathrm{H^+}]=10^{-3.19}=6.46\\times10^{-4}\\ \\mathrm{M}$; dissolved benzoate splits between $\\mathrm{A^-}$ and $\\mathrm{HA}$ with $[\\mathrm{HA}]/[\\mathrm{A^-}]=[\\mathrm{H^+}]/K_a=10$, so solubility $S_2=[\\mathrm{A^-}]+[\\mathrm{HA}]=11[\\mathrm{A^-}]$.",
+      "$K_{sp}=[\\mathrm{Ag^+}][\\mathrm{A^-}]=S_2^2/11$, so $S_2=\\sqrt{11K_{sp}}$ and $S_2/S_1=\\sqrt{11}\\approx3.32$."
+    ],
+    "answer": "$\\approx3.32$ times more soluble in the buffer",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.70",
+    "tags": [
+      "Ksp",
+      "Buffer",
+      "Solubility and pH"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-068",
+    "chapter": "Equilibrium",
+    "topic": "Precipitation",
+    "level": "Hard",
+    "prompt": "What is the maximum concentration of equimolar ferrous sulphate and sodium sulphide solutions so that mixing equal volumes gives no precipitation of $\\mathrm{FeS}$? $K_{sp}(\\mathrm{FeS})=6.3\\times10^{-18}$.",
+    "steps": [
+      "Let each solution be $c\\ \\mathrm{M}$ before mixing; after equal-volume mixing $[\\mathrm{Fe^{2+}}]=[\\mathrm{S^{2-}}]=c/2$.",
+      "No precipitation requires $Q_{sp}=(c/2)^2\\le K_{sp}$; maximum at equality.",
+      "$c=2\\sqrt{6.3\\times10^{-18}}\\approx5.0\\times10^{-9}\\ \\mathrm{M}$."
+    ],
+    "answer": "$c_{\\max}\\approx5.0\\times10^{-9}\\ \\mathrm{mol\\,L^{-1}}$ each",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.71",
+    "tags": [
+      "Precipitation",
+      "Dilution on mixing"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-069",
+    "chapter": "Equilibrium",
+    "topic": "Solubility product",
+    "level": "Medium",
+    "prompt": "What minimum volume of water is required to dissolve $1\\ \\mathrm{g}$ of calcium sulphate at $298\\ \\mathrm{K}$? $K_{sp}(\\mathrm{CaSO_4})=9.1\\times10^{-6}$, $M\\approx136\\ \\mathrm{g\\,mol^{-1}}$.",
+    "steps": [
+      "$\\mathrm{CaSO_4}\\rightleftharpoons\\mathrm{Ca^{2+}}+\\mathrm{SO_4^{2-}}$, $K_{sp}=S^2$, $S=\\sqrt{9.1\\times10^{-6}}\\approx3.02\\times10^{-3}\\ \\mathrm{mol\\,L^{-1}}$.",
+      "Solubility in $\\mathrm{g\\,L^{-1}}=3.02\\times10^{-3}\\times136\\approx0.41\\ \\mathrm{g\\,L^{-1}}$.",
+      "Volume for $1\\ \\mathrm{g}$: $1/0.41\\approx2.44\\ \\mathrm{L}$."
+    ],
+    "answer": "$\\approx2.44\\ \\mathrm{L}$",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.72",
+    "tags": [
+      "Ksp",
+      "Molar solubility"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-070",
+    "chapter": "Equilibrium",
+    "topic": "Precipitation",
+    "level": "Hard",
+    "prompt": "$[\\mathrm{S^{2-}}]=1.0\\times10^{-19}\\ \\mathrm{M}$ in $0.1\\ \\mathrm{M}$ $\\mathrm{HCl}$ saturated with $\\mathrm{H_2S}$. $10\\ \\mathrm{mL}$ of this is added to $5\\ \\mathrm{mL}$ of $0.04\\ \\mathrm{M}$ $\\mathrm{FeSO_4}$, $\\mathrm{MnCl_2}$, $\\mathrm{ZnCl_2}$ and $\\mathrm{CdCl_2}$ separately. In which does precipitation occur? $K_{sp}$: $\\mathrm{FeS}$ $6.3\\times10^{-18}$, $\\mathrm{MnS}$ $2.5\\times10^{-13}$, $\\mathrm{ZnS}$ $1.6\\times10^{-24}$, $\\mathrm{CdS}$ $8.0\\times10^{-27}$.",
+    "steps": [
+      "After mixing (total $15\\ \\mathrm{mL}$): $[\\mathrm{S^{2-}}]=1.0\\times10^{-19}\\times10/15=6.7\\times10^{-20}\\ \\mathrm{M}$; $[\\mathrm{M^{2+}}]=0.04\\times5/15=1.33\\times10^{-2}\\ \\mathrm{M}$ for each metal.",
+      "$Q_{sp}=[\\mathrm{M^{2+}}][\\mathrm{S^{2-}}]\\approx8.9\\times10^{-22}$, same for all four sulphides.",
+      "Precipitation if $Q_{sp}>K_{sp}$: true for $\\mathrm{ZnS}$ ($1.6\\times10^{-24}$) and $\\mathrm{CdS}$ ($8.0\\times10^{-27}$), false for $\\mathrm{FeS}$ and $\\mathrm{MnS}$."
+    ],
+    "answer": "Precipitation in $\\mathrm{ZnCl_2}$ and $\\mathrm{CdCl_2}$ only",
+    "source": "NCERT Class 11 Chemistry",
+    "sourceRef": "Exercise 6.73 (Table 6.9 values given in prompt)",
+    "tags": [
+      "Precipitation",
+      "Ionic product",
+      "Dilution on mixing"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-071",
+    "chapter": "Equilibrium",
+    "topic": "Solubility product",
+    "level": "Medium",
+    "prompt": "A sparingly soluble salt precipitates only when ionic product $Q_{sp}$ exceeds $K_{sp}$. Solubility of $\\mathrm{BaSO_4}$ in water is $8\\times10^{-4}\\ \\mathrm{mol\\,dm^{-3}}$. Calculate its solubility in $0.01\\ \\mathrm{mol\\,dm^{-3}}$ $\\mathrm{H_2SO_4}$.",
+    "steps": [
+      "$\\mathrm{BaSO_4}(s)\\rightleftharpoons\\mathrm{Ba^{2+}}+\\mathrm{SO_4^{2-}}$; in water $K_{sp}=S^2=(8\\times10^{-4})^2=6.4\\times10^{-7}$.",
+      "In acid, common ion $[\\mathrm{SO_4^{2-}}]\\approx0.01\\ \\mathrm{M}$; if solubility is $S'$, $K_{sp}=S'(S'+0.01)\\approx0.01S'$.",
+      "$S'=6.4\\times10^{-7}/0.01=6.4\\times10^{-5}\\ \\mathrm{mol\\,dm^{-3}}$, about $12$ times lower."
+    ],
+    "answer": "$6.4\\times10^{-5}\\ \\mathrm{mol\\,dm^{-3}}$",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q31 (Unit 7)",
+    "tags": [
+      "Ksp",
+      "Common ion effect"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-072",
+    "chapter": "Equilibrium",
+    "topic": "Le Chatelier principle",
+    "level": "Medium",
+    "prompt": "For $\\mathrm{CaCO_3}(s)\\rightleftharpoons\\mathrm{CaO}(s)+\\mathrm{CO_2}(g)$, $\\Delta_fH^{\\circ}$ values ($\\mathrm{kJ\\,mol^{-1}}$): $\\mathrm{CaO}$ $-635.1$, $\\mathrm{CO_2}$ $-393.5$, $\\mathrm{CaCO_3}$ $-1206.9$. Predict the effect of temperature on the equilibrium constant.",
+    "steps": [
+      "$\\Delta_rH^{\\circ}=[(-635.1)+(-393.5)]-(-1206.9)=+178.3\\ \\mathrm{kJ\\,mol^{-1}}$.",
+      "Positive $\\Delta_rH^{\\circ}$ means forward decomposition is endothermic.",
+      "Raising temperature shifts equilibrium forward (heat absorbed) and $K$ increases; lowering temperature decreases $K$."
+    ],
+    "answer": "$\\Delta_rH^{\\circ}=+178.3\\ \\mathrm{kJ\\,mol^{-1}}$ (endothermic); $K$ increases with temperature",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Short Answer Q37 (Unit 7)",
+    "tags": [
+      "Le Chatelier",
+      "Temperature effect",
+      "Enthalpy"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-073",
+    "chapter": "Equilibrium",
+    "topic": "Le Chatelier principle",
+    "level": "Medium",
+    "prompt": "Using Le Chatelier's principle, explain how temperature and pressure should be adjusted to increase ammonia yield in $\\mathrm{N_2}(g)+3\\mathrm{H_2}(g)\\rightleftharpoons2\\mathrm{NH_3}(g)$, $\\Delta H=-92.38\\ \\mathrm{kJ\\,mol^{-1}}$. What is the effect of adding argon at constant volume?",
+    "steps": [
+      "Forward reaction is exothermic, so low temperature favours $\\mathrm{NH_3}$ (in practice a moderate temperature is used for acceptable rate).",
+      "Gas moles fall $4\\to2$ forward, so high pressure shifts equilibrium forward, increasing yield.",
+      "Argon at constant volume changes neither concentrations nor partial pressures of reacting gases, so $Q_c=K_c$ is undisturbed and there is no effect."
+    ],
+    "answer": "Low temperature and high pressure increase yield; argon at constant volume has no effect",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q52 (Unit 7)",
+    "tags": [
+      "Le Chatelier",
+      "Inert gas",
+      "Haber process"
+    ]
+  },
+  {
+    "id": "chem-equilibrium-074",
+    "chapter": "Equilibrium",
+    "topic": "Gibbs energy and equilibrium",
+    "level": "Hard",
+    "prompt": "Write the relation between $\\Delta G$ and reaction quotient $Q$, define each term, and answer: (a) why does a reaction proceed forward when $Q<K$? (b) Explain the effect of increasing pressure in terms of $Q$ for $\\mathrm{CO}(g)+3\\mathrm{H_2}(g)\\rightleftharpoons\\mathrm{CH_4}(g)+\\mathrm{H_2O}(g)$.",
+    "steps": [
+      "$\\Delta G=\\Delta G^{\\circ}+RT\\ln Q$, where $\\Delta G$ is Gibbs energy change at the actual composition, $\\Delta G^{\\circ}$ its standard value, $R$ gas constant, $T$ temperature, $Q$ reaction quotient. Since $\\Delta G^{\\circ}=-RT\\ln K$, $\\Delta G=RT\\ln(Q/K)$.",
+      "(a) If $Q<K$, $\\ln(Q/K)<0$, so $\\Delta G<0$ and forward reaction is spontaneous; if $Q=K$, $\\Delta G=0$ (equilibrium).",
+      "(b) Doubling pressure halves volume and doubles all concentrations: $Q_c$ becomes $\\dfrac{(2[\\mathrm{CH_4}])(2[\\mathrm{H_2O}])}{(2[\\mathrm{CO}])(2[\\mathrm{H_2}])^3}=\\dfrac14K_c<K_c$.",
+      "So $Q_c<K_c$ and reaction proceeds forward, toward fewer gas moles, until $Q_c=K_c$ again."
+    ],
+    "answer": "$\\Delta G=RT\\ln(Q/K)$; $Q<K$ gives $\\Delta G<0$ (forward); pressure increase makes $Q_c<K_c$ here, shifting forward",
+    "source": "NCERT Exemplar Class 11 Chemistry",
+    "sourceRef": "Long Answer Q54 (Unit 7)",
+    "tags": [
+      "Gibbs energy",
+      "Reaction quotient",
+      "Pressure effect"
+    ]
+  }
+]

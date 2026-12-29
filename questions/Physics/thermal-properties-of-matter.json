@@ -1,0 +1,933 @@
+[
+  {
+    "id": "phy-thermal-properties-of-matter-001",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Thermal expansion coefficients",
+    "level": "Medium",
+    "prompt": "For an isotropic solid with coefficient of linear expansion $\\alpha$, areal expansion $\\beta$ and volume expansion $\\gamma$, derive the relation between $\\alpha$, $\\beta$ and $\\gamma$.",
+    "steps": [
+      "For a square sheet of side $l$, $A=l^2$ and after heating $A+\\Delta A=(l+\\Delta l)^2=l^2+2l\\Delta l+(\\Delta l)^2$.",
+      "Neglect $(\\Delta l)^2$ as $\\Delta l$ is very small: $\\Delta A=2l\\Delta l=2l(\\alpha l\\Delta T)=2\\alpha A\\Delta T$, so $\\beta=2\\alpha$.||For a cube $V=l^3$, $V+\\Delta V=(l+\\Delta l)^3\\approx l^3+3l^2\\Delta l$.",
+      "Thus $\\Delta V=3l^2(\\alpha l\\Delta T)=3\\alpha V\\Delta T$, so $\\gamma=3\\alpha$."
+    ],
+    "answer": "$\\alpha=\\dfrac{\\beta}{2}=\\dfrac{\\gamma}{3}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.15-16 (relation between $\u0007lpha$, $\beta$, $\\gamma$)",
+    "tags": [
+      "Derivation",
+      "Expansion coefficients"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-002",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Thermal conductivity",
+    "level": "Medium",
+    "prompt": "Derive the expression for the rate of flow of heat through a rod of length $l$, cross-sectional area $A$ and thermal conductivity $K$, whose ends differ in temperature by $\\Delta T$. Define $K$ and give its SI unit.",
+    "steps": [
+      "Experimentally the heat current $\\dfrac{\\Delta Q}{\\Delta t}$ is proportional to $\\Delta T$ and to $A$, and inversely proportional to $l$.",
+      "Combining, $\\dfrac{\\Delta Q}{\\Delta t}\\propto\\dfrac{A\\Delta T}{l}$, hence $\\dfrac{\\Delta Q}{\\Delta t}=\\dfrac{KA\\Delta T}{l}$ in the steady state.||$K$ is the thermal conductivity of the material.",
+      "If $A=1\\ \\mathrm{m^2}$, $l=1\\ \\mathrm{m}$ and $\\Delta T=1\\ \\mathrm{K}$, then $K$ equals the heat flowing per second; its SI unit is $\\mathrm{J\\,s^{-1}\\,m^{-1}\\,K^{-1}}$ (i.e. $\\mathrm{W\\,m^{-1}\\,K^{-1}}$)."
+    ],
+    "answer": "$\\dfrac{\\Delta Q}{\\Delta t}=\\dfrac{KA\\Delta T}{l}$; $K$ in $\\mathrm{W\\,m^{-1}\\,K^{-1}}$",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slide p.23 (thermal conductivity)",
+    "tags": [
+      "Derivation",
+      "Conduction"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-003",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Newton's law of cooling",
+    "level": "Medium",
+    "prompt": "State Newton's law of cooling and derive how the temperature of a body falls with time. How is the law verified graphically?",
+    "steps": [
+      "For a small excess temperature, the rate of loss of heat is proportional to the excess over the surroundings: $-\\dfrac{dQ}{dt}=k(T_2-T_1)$, where $T_1$ is the surroundings temperature.",
+      "With $dQ=ms\\,dT_2$, $ms\\dfrac{dT_2}{dt}=-k(T_2-T_1)$, i.e. $\\dfrac{dT_2}{T_2-T_1}=-K\\,dt$ with $K=k/(ms)$.||Integrating, $\\ln(T_2-T_1)=-Kt+c$.",
+      "Hence $T_2=T_1+C'e^{-Kt}$: the excess temperature falls exponentially. A graph of $\\ln(T_2-T_1)$ against $t$ is a straight line of slope $-K$, which verifies the law."
+    ],
+    "answer": "$T_2=T_1+C'e^{-Kt}$ (exponential cooling)",
+    "source": "Ashu Sir Super One Shot",
+    "sourceRef": "Slides pp.26-28 (Newton's law of cooling; Wien and Stefan laws stated)",
+    "tags": [
+      "Derivation",
+      "Cooling"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-004",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Linear expansion",
+    "level": "Medium",
+    "prompt": "A blacksmith fixes an iron ring on the rim of a wooden cart wheel. At $27^{\\circ}\\mathrm{C}$ the rim diameter is $5.243\\ \\mathrm{m}$ and the ring diameter is $5.231\\ \\mathrm{m}$. To what temperature must the ring be heated so that it just fits? ($\\alpha_{\\text{iron}}=1.20\\times10^{-5}\\ \\mathrm{K^{-1}}$)",
+    "steps": [
+      "The ring must expand by $\\Delta l=5.243-5.231=0.012\\ \\mathrm{m}$.",
+      "$\\Delta l=\\alpha l\\Delta T\\Rightarrow\\Delta T=\\dfrac{0.012}{5.231\\times1.20\\times10^{-5}}\\approx191\\ \\mathrm{K}$.||Final temperature $=27+191=218^{\\circ}\\mathrm{C}$."
+    ],
+    "answer": "$218^{\\circ}\\mathrm{C}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 10.2",
+    "tags": [
+      "Ring fitting",
+      "Linear expansion"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-005",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Calorimetry",
+    "level": "Medium",
+    "prompt": "A $0.047\\ \\mathrm{kg}$ aluminium sphere at $100^{\\circ}\\mathrm{C}$ is placed in a $0.14\\ \\mathrm{kg}$ copper calorimeter containing $0.25\\ \\mathrm{kg}$ of water at $20^{\\circ}\\mathrm{C}$. The final temperature is $23^{\\circ}\\mathrm{C}$. Find the specific heat capacity of aluminium. ($s_{\\text{water}}=4180$, $s_{\\text{Cu}}=386\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$)",
+    "steps": [
+      "Heat lost by aluminium $=$ heat gained by water $+$ calorimeter.",
+      "$0.047\\times s_{\\text{Al}}\\times(100-23)=(0.25\\times4180+0.14\\times386)\\times(23-20)$.||RHS $=(1045+54)\\times3\\approx3297\\ \\mathrm{J}$.",
+      "$s_{\\text{Al}}=\\dfrac{3297}{0.047\\times77}\\approx911\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$."
+    ],
+    "answer": "$0.911\\ \\mathrm{kJ\\,kg^{-1}\\,K^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 10.3",
+    "tags": [
+      "Calorimeter",
+      "Specific heat"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-006",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Latent heat",
+    "level": "Medium",
+    "prompt": "$0.15\\ \\mathrm{kg}$ of ice at $0^{\\circ}\\mathrm{C}$ is mixed with $0.30\\ \\mathrm{kg}$ of water at $50^{\\circ}\\mathrm{C}$ in a container; the final temperature is $6.7^{\\circ}\\mathrm{C}$. Find the latent heat of fusion of ice. ($s_{\\text{water}}=4186\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$)",
+    "steps": [
+      "Heat lost by water $=0.30\\times4186\\times(50-6.7)\\approx5.44\\times10^4\\ \\mathrm{J}$.",
+      "This melts the ice and warms the meltwater: $0.15L_f+0.15\\times4186\\times6.7=5.44\\times10^4$.||So $0.15L_f\\approx5.44\\times10^4-4207$.",
+      "$L_f\\approx3.34\\times10^5\\ \\mathrm{J\\,kg^{-1}}$."
+    ],
+    "answer": "$3.34\\times10^5\\ \\mathrm{J\\,kg^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 10.4",
+    "tags": [
+      "Fusion",
+      "Mixture"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-007",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Change of state",
+    "level": "Hard",
+    "prompt": "How much heat is required to convert $3.0\\ \\mathrm{kg}$ of ice at $-12^{\\circ}\\mathrm{C}$ to steam at $100^{\\circ}\\mathrm{C}$? ($s_{\\text{ice}}=2100$, $s_{\\text{water}}=4186\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$; $L_f=3.35\\times10^5$, $L_v=2.256\\times10^6\\ \\mathrm{J\\,kg^{-1}}$)",
+    "steps": [
+      "Warming ice: $3\\times2100\\times12=7.56\\times10^4\\ \\mathrm{J}$. Melting: $3\\times3.35\\times10^5=1.005\\times10^6\\ \\mathrm{J}$.",
+      "Warming water: $3\\times4186\\times100=1.256\\times10^6\\ \\mathrm{J}$.||Boiling: $3\\times2.256\\times10^6=6.768\\times10^6\\ \\mathrm{J}$.",
+      "Total $\\approx9.1\\times10^6\\ \\mathrm{J}$, most of it for vaporisation."
+    ],
+    "answer": "$\\approx9.1\\times10^6\\ \\mathrm{J}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 10.5",
+    "tags": [
+      "Latent heat",
+      "Multi-stage heating"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-008",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Conduction in series",
+    "level": "Hard",
+    "prompt": "A steel rod of length $15.0\\ \\mathrm{cm}$ ($K=50.2\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$) and a copper rod of length $10.0\\ \\mathrm{cm}$ ($K=385\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$) are joined in series. The steel rod has twice the cross-sectional area of the copper rod. The free ends are at $300^{\\circ}\\mathrm{C}$ (steel) and $0^{\\circ}\\mathrm{C}$ (copper). Find the junction temperature in the steady state.",
+    "steps": [
+      "In steady state the heat current is the same in both rods. Let junction temperature be $T$ and copper area be $A$.",
+      "$\\dfrac{50.2\\times2A(300-T)}{15}=\\dfrac{385\\times A(T-0)}{10}$ (lengths in cm cancel).||$6.69(300-T)=38.5T$.",
+      "$T=\\dfrac{2008}{45.2}\\approx44.4^{\\circ}\\mathrm{C}$, much closer to the copper end because copper conducts far better."
+    ],
+    "answer": "$44.4^{\\circ}\\mathrm{C}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 10.6",
+    "tags": [
+      "Series rods",
+      "Junction temperature"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-009",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Conduction in series",
+    "level": "Hard",
+    "prompt": "An iron bar ($K_1=79\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$) and a brass bar ($K_2=109\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$), each $0.10\\ \\mathrm{m}$ long and $0.020\\ \\mathrm{m^2}$ in cross-section, are soldered end to end. The free ends are at $373\\ \\mathrm{K}$ and $273\\ \\mathrm{K}$. Find (i) the junction temperature, (ii) the equivalent thermal conductivity of the compound bar, (iii) the heat current.",
+    "steps": [
+      "Equal heat currents: $K_1(T_1-T_0)=K_2(T_0-T_2)$ since $A$ and $L$ are equal, so $T_0=\\dfrac{K_1T_1+K_2T_2}{K_1+K_2}=\\dfrac{79\\times373+109\\times273}{188}\\approx315\\ \\mathrm{K}$.",
+      "For the compound bar of length $2L$, $H=\\dfrac{K'A(T_1-T_2)}{2L}$ with $K'=\\dfrac{2K_1K_2}{K_1+K_2}=\\dfrac{2\\times79\\times109}{188}\\approx91.6\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$.||$H=\\dfrac{91.6\\times0.020\\times100}{0.20}\\approx916\\ \\mathrm{W}$."
+    ],
+    "answer": "(i) $315\\ \\mathrm{K}$ (ii) $91.6\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$ (iii) $916\\ \\mathrm{W}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 10.7",
+    "tags": [
+      "Equivalent conductivity",
+      "Heat current"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-010",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Newton's law of cooling",
+    "level": "Medium",
+    "prompt": "A cup of hot food cools from $94^{\\circ}\\mathrm{C}$ to $86^{\\circ}\\mathrm{C}$ in $2$ minutes in a room at $20^{\\circ}\\mathrm{C}$. How long will it take to cool from $71^{\\circ}\\mathrm{C}$ to $69^{\\circ}\\mathrm{C}$?",
+    "steps": [
+      "Use average temperature: $\\dfrac{\\text{fall}}{\\text{time}}=K(\\text{average }T-\\text{room }T)$.",
+      "First: $\\dfrac{8}{2}=K(90-20)=70K$.||Second: $\\dfrac{2}{t}=K(70-20)=50K$.",
+      "Dividing, $t=\\dfrac{2\\times70}{4\\times50}=0.70\\ \\mathrm{min}=42\\ \\mathrm{s}$."
+    ],
+    "answer": "$42\\ \\mathrm{s}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Example 10.8",
+    "tags": [
+      "Average temperature method"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-011",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Blackbody radiation",
+    "level": "Medium",
+    "prompt": "Estimate the net rate of loss of heat by radiation from a person of skin area $1.9\\ \\mathrm{m^2}$, emissivity $0.97$, skin temperature $28^{\\circ}\\mathrm{C}$, in a room at $22^{\\circ}\\mathrm{C}$. ($\\sigma=5.67\\times10^{-8}\\ \\mathrm{W\\,m^{-2}\\,K^{-4}}$) Why is this significant?",
+    "steps": [
+      "Net loss $H=e\\sigma A(T^4-T_s^4)$ with absolute temperatures $T=301\\ \\mathrm{K}$, $T_s=295\\ \\mathrm{K}$ — subtract fourth powers, not temperatures.",
+      "$H=0.97\\times5.67\\times10^{-8}\\times1.9\\times(301^4-295^4)\\approx66\\ \\mathrm{W}$.||This is more than half the $\\approx120\\ \\mathrm{W}$ the body produces at rest, so radiation is a major heat-loss channel."
+    ],
+    "answer": "$\\approx66\\ \\mathrm{W}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Section 10.9.4 in-text (human body radiation)",
+    "tags": [
+      "Stefan-Boltzmann",
+      "Net radiation"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-012",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Temperature scales",
+    "level": "Medium",
+    "prompt": "Two absolute temperature scales A and B have the triple point of water defined as $200\\ \\mathrm{A}$ and $350\\ \\mathrm{B}$ respectively. What is the relation between $T_A$ and $T_B$?",
+    "steps": [
+      "Both scales are absolute, so readings are proportional to the Kelvin temperature and to each other.",
+      "$\\dfrac{T_A}{T_B}=\\dfrac{200}{350}=\\dfrac{4}{7}$."
+    ],
+    "answer": "$T_A=\\dfrac{4}{7}T_B$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.2",
+    "tags": [
+      "Absolute scale"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-013",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Thermometry",
+    "level": "Medium",
+    "prompt": "The resistance of a thermometer varies as $R=R_0[1+\\alpha(T-T_0)]$. It is $101.6\\ \\Omega$ at the triple point of water ($273.16\\ \\mathrm{K}$) and $165.5\\ \\Omega$ at the melting point of lead ($600.5\\ \\mathrm{K}$). At what temperature is the resistance $123.4\\ \\Omega$?",
+    "steps": [
+      "Change in $R$ is proportional to change in $T$: $\\dfrac{T-273.16}{600.5-273.16}=\\dfrac{123.4-101.6}{165.5-101.6}=\\dfrac{21.8}{63.9}$.",
+      "$T=273.16+327.34\\times0.341\\approx384.8\\ \\mathrm{K}$."
+    ],
+    "answer": "$\\approx385\\ \\mathrm{K}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.3",
+    "tags": [
+      "Resistance thermometer",
+      "Interpolation"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-014",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Temperature scales",
+    "level": "Medium",
+    "prompt": "(a) Why is the triple point of water a standard fixed point, and what is unsatisfactory about the ice and steam points? (b) What is the other fixed point of the Kelvin scale? (c) Why is it $273.15$ and not $273.16$ in $t_C=T-273.15$? (d) What is the triple point of water on an absolute scale whose unit equals the Fahrenheit interval?",
+    "steps": [
+      "(a) The triple point occurs at one unique temperature and pressure; melting and boiling points depend on pressure (and impurities). (b) Absolute zero, $0\\ \\mathrm{K}$.",
+      "(c) The triple point is $0.01^{\\circ}\\mathrm{C}$, so $0^{\\circ}\\mathrm{C}=273.16-0.01=273.15\\ \\mathrm{K}$.||(d) One kelvin $=\\dfrac{9}{5}$ Fahrenheit intervals, so $273.16\\times\\dfrac{9}{5}\\approx491.7$ units."
+    ],
+    "answer": "(a) Unique $T,P$ (b) $0\\ \\mathrm{K}$ (c) triple point is $0.01^{\\circ}\\mathrm{C}$ (d) $\\approx491.7$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.4",
+    "tags": [
+      "Triple point",
+      "Conceptual"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-015",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Gas thermometer",
+    "level": "Hard",
+    "prompt": "Two constant-volume gas thermometers give, at the triple point of water and at the melting point of sulphur: A (oxygen) $1.250\\times10^5$ Pa and $1.797\\times10^5$ Pa; B (hydrogen) $0.200\\times10^5$ Pa and $0.287\\times10^5$ Pa. (a) Find the sulphur melting point from each. (b) Why do they differ, and how is the difference removed?",
+    "steps": [
+      "At constant volume $T=273.16\\times\\dfrac{P}{P_{\\text{tr}}}$. A: $273.16\\times\\dfrac{1.797}{1.250}\\approx392.7\\ \\mathrm{K}$. B: $273.16\\times\\dfrac{0.287}{0.200}\\approx392.0\\ \\mathrm{K}$.",
+      "(b) Real gases are not perfectly ideal, so each gas gives a slightly different reading.||Repeat at lower and lower triple-point pressures, plot measured $T$ against $P_{\\text{tr}}$ and extrapolate to zero pressure, where all gases behave ideally and agree."
+    ],
+    "answer": "(a) $\\approx392.7\\ \\mathrm{K}$ (A), $\\approx392.0\\ \\mathrm{K}$ (B) (b) extrapolate to $P\\to0$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.5",
+    "tags": [
+      "Ideal gas thermometer"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-016",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Linear expansion",
+    "level": "Hard",
+    "prompt": "A steel tape is correct at $27.0^{\\circ}\\mathrm{C}$. On a hot day ($45.0^{\\circ}\\mathrm{C}$) it reads $63.0\\ \\mathrm{cm}$ for a steel rod. What is the rod's actual length at $45.0^{\\circ}\\mathrm{C}$, and its length at $27.0^{\\circ}\\mathrm{C}$? ($\\alpha_{\\text{steel}}=1.20\\times10^{-5}\\ \\mathrm{K^{-1}}$)",
+    "steps": [
+      "At $45^{\\circ}\\mathrm{C}$ each centimetre division of the tape has lengthened, so the rod is longer than the reading: $L=63.0[1+1.20\\times10^{-5}\\times18]\\approx63.014\\ \\mathrm{cm}$.",
+      "At $27^{\\circ}\\mathrm{C}$ rod and tape (both steel) contract by the same fraction, so the rod measures exactly $63.0\\ \\mathrm{cm}$."
+    ],
+    "answer": "$63.014\\ \\mathrm{cm}$ at $45^{\\circ}\\mathrm{C}$; $63.0\\ \\mathrm{cm}$ at $27^{\\circ}\\mathrm{C}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.6",
+    "tags": [
+      "Measuring tape trap"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-017",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Linear expansion",
+    "level": "Medium",
+    "prompt": "A steel shaft has diameter $8.70\\ \\mathrm{cm}$ at $27^{\\circ}\\mathrm{C}$; the hole in a steel wheel is $8.69\\ \\mathrm{cm}$ in diameter. To what temperature must the shaft be cooled so the wheel just slips on? ($\\alpha=1.20\\times10^{-5}\\ \\mathrm{K^{-1}}$)",
+    "steps": [
+      "Required contraction $\\Delta l=8.69-8.70=-0.01\\ \\mathrm{cm}$.",
+      "$\\Delta T=\\dfrac{\\Delta l}{\\alpha l}=\\dfrac{-0.01}{1.20\\times10^{-5}\\times8.70}\\approx-95.8^{\\circ}\\mathrm{C}$.||Final temperature $\\approx27-95.8=-69^{\\circ}\\mathrm{C}$."
+    ],
+    "answer": "$\\approx-69^{\\circ}\\mathrm{C}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.7",
+    "tags": [
+      "Contraction",
+      "Fitting"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-018",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Thermal expansion",
+    "level": "Medium",
+    "prompt": "A hole in a copper sheet is $4.24\\ \\mathrm{cm}$ in diameter at $27.0^{\\circ}\\mathrm{C}$. Find the change in diameter when the sheet is heated to $227^{\\circ}\\mathrm{C}$. ($\\alpha_{\\text{Cu}}=1.70\\times10^{-5}\\ \\mathrm{K^{-1}}$)",
+    "steps": [
+      "A hole expands exactly as a disc of the same metal would — it does not shrink.",
+      "$\\Delta d=\\alpha d\\Delta T=1.70\\times10^{-5}\\times4.24\\times200\\approx1.44\\times10^{-2}\\ \\mathrm{cm}$, an increase."
+    ],
+    "answer": "Increase of $1.44\\times10^{-2}\\ \\mathrm{cm}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.8",
+    "tags": [
+      "Hole expansion trap"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-019",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Thermal stress",
+    "level": "Hard",
+    "prompt": "A brass wire $1.8\\ \\mathrm{m}$ long and $2.0\\ \\mathrm{mm}$ in diameter is held taut between rigid supports at $27^{\\circ}\\mathrm{C}$. Find the tension developed when it is cooled to $-39^{\\circ}\\mathrm{C}$. ($\\alpha=2.0\\times10^{-5}\\ \\mathrm{K^{-1}}$, $Y=0.91\\times10^{11}\\ \\mathrm{Pa}$)",
+    "steps": [
+      "Cooling by $\\Delta T=66\\ \\mathrm{K}$ would contract the wire by fraction $\\alpha\\Delta T$; the supports prevent this, producing strain $\\alpha\\Delta T$ and stress $Y\\alpha\\Delta T$.",
+      "Tension $F=YA\\alpha\\Delta T=0.91\\times10^{11}\\times\\pi(1.0\\times10^{-3})^2\\times2.0\\times10^{-5}\\times66\\approx3.8\\times10^2\\ \\mathrm{N}$.||The length $1.8\\ \\mathrm{m}$ is not needed."
+    ],
+    "answer": "$\\approx3.8\\times10^2\\ \\mathrm{N}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.9",
+    "tags": [
+      "Thermal stress",
+      "Young modulus"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-020",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Linear expansion",
+    "level": "Medium",
+    "prompt": "A brass rod and a steel rod, each $50\\ \\mathrm{cm}$ long and $3.0\\ \\mathrm{mm}$ in diameter, are joined end to end. Find the change in total length when heated from $40.0^{\\circ}\\mathrm{C}$ to $250^{\\circ}\\mathrm{C}$. Is thermal stress developed at the junction? The ends are free. ($\\alpha_{\\text{brass}}=2.0\\times10^{-5}$, $\\alpha_{\\text{steel}}=1.2\\times10^{-5}\\ \\mathrm{K^{-1}}$)",
+    "steps": [
+      "$\\Delta T=210\\ \\mathrm{K}$. Brass: $50\\times2.0\\times10^{-5}\\times210=0.21\\ \\mathrm{cm}$. Steel: $50\\times1.2\\times10^{-5}\\times210=0.126\\ \\mathrm{cm}$.",
+      "Total increase $\\approx0.34\\ \\mathrm{cm}$.||No thermal stress: the ends are free to expand, unlike a clamped rod."
+    ],
+    "answer": "$\\approx0.34\\ \\mathrm{cm}$; no thermal stress",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.10",
+    "tags": [
+      "Joined rods",
+      "Free expansion"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-021",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Volume expansion",
+    "level": "Medium",
+    "prompt": "The coefficient of volume expansion of glycerine is $49\\times10^{-5}\\ \\mathrm{K^{-1}}$. What is the fractional change in its density for a $30^{\\circ}\\mathrm{C}$ rise in temperature?",
+    "steps": [
+      "Mass is constant, so $\\rho\\propto1/V$ and $\\dfrac{\\Delta\\rho}{\\rho}\\approx-\\dfrac{\\Delta V}{V}=-\\alpha_v\\Delta T$.",
+      "$\\dfrac{\\Delta\\rho}{\\rho}\\approx-49\\times10^{-5}\\times30=-0.0147$; density falls by about $1.5\\%$."
+    ],
+    "answer": "Density decreases by $\\approx1.5\\%$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.11",
+    "tags": [
+      "Density change"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-022",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Specific heat",
+    "level": "Medium",
+    "prompt": "A $10\\ \\mathrm{kW}$ drilling machine bores an $8.0\\ \\mathrm{kg}$ aluminium block for $2.5$ minutes; $50\\%$ of the power is lost. Find the rise in temperature of the block. ($s_{\\text{Al}}=0.91\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$)",
+    "steps": [
+      "Heat delivered to block $=0.50\\times10^4\\times150=7.5\\times10^5\\ \\mathrm{J}$.",
+      "$\\Delta T=\\dfrac{Q}{ms}=\\dfrac{7.5\\times10^5}{8.0\\times910}\\approx103^{\\circ}\\mathrm{C}$."
+    ],
+    "answer": "$\\approx103^{\\circ}\\mathrm{C}$ rise",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.12",
+    "tags": [
+      "Power to heat"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-023",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Calorimetry",
+    "level": "Medium",
+    "prompt": "A $2.5\\ \\mathrm{kg}$ copper block at $500^{\\circ}\\mathrm{C}$ is placed on a large block of ice. What is the maximum mass of ice that can melt? ($s_{\\text{Cu}}=0.39\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$, $L_f=335\\ \\mathrm{J\\,g^{-1}}$)",
+    "steps": [
+      "Maximum melting when copper cools to $0^{\\circ}\\mathrm{C}$: heat released $=2500\\times0.39\\times500=4.875\\times10^5\\ \\mathrm{J}$.",
+      "Mass melted $=\\dfrac{4.875\\times10^5}{335}\\approx1455\\ \\mathrm{g}\\approx1.5\\ \\mathrm{kg}$."
+    ],
+    "answer": "$\\approx1.5\\ \\mathrm{kg}$ of ice",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.13",
+    "tags": [
+      "Melting",
+      "Maximum"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-024",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Calorimetry",
+    "level": "Hard",
+    "prompt": "A $0.20\\ \\mathrm{kg}$ metal block at $150^{\\circ}\\mathrm{C}$ is dropped into a copper calorimeter (water equivalent $0.025\\ \\mathrm{kg}$) containing $150\\ \\mathrm{cm^3}$ of water at $27^{\\circ}\\mathrm{C}$; final temperature $40^{\\circ}\\mathrm{C}$. Find the specific heat capacity of the metal. If some heat is lost to the surroundings, is the calculated value greater or smaller than the true value? ($s_{\\text{water}}=4.186\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$)",
+    "steps": [
+      "Heat lost $=$ heat gained: $200\\times s\\times(150-40)=(150+25)\\times4.186\\times(40-27)$, where $25\\ \\mathrm{g}$ is the water equivalent of the calorimeter.",
+      "$s=\\dfrac{175\\times4.186\\times13}{200\\times110}\\approx0.43\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$.||With heat loss, the metal actually gave out more heat than counted, so the true $s$ is larger; our value is too small."
+    ],
+    "answer": "$0.43\\ \\mathrm{J\\,g^{-1}\\,K^{-1}}$; underestimated if heat is lost",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.14",
+    "tags": [
+      "Water equivalent",
+      "Heat loss"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-025",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Specific heat",
+    "level": "Medium",
+    "prompt": "$C_V$ for $\\mathrm{H_2}$, $\\mathrm{N_2}$, $\\mathrm{O_2}$, $\\mathrm{NO}$ and $\\mathrm{CO}$ is about $5\\ \\mathrm{cal\\,mol^{-1}\\,K^{-1}}$, for a monatomic gas about $2.92$, and for $\\mathrm{Cl_2}$ about $6.17$. Explain these values.",
+    "steps": [
+      "A monatomic gas has only 3 translational degrees of freedom: $C_V=\\dfrac{3}{2}R\\approx3\\ \\mathrm{cal\\,mol^{-1}\\,K^{-1}}$.",
+      "The first group are diatomic: translation (3) plus rotation (2) gives $C_V=\\dfrac{5}{2}R\\approx5\\ \\mathrm{cal\\,mol^{-1}\\,K^{-1}}$.||Chlorine is higher because its molecules also vibrate appreciably at room temperature, adding another mode."
+    ],
+    "answer": "Monatomic $\\frac32R$; diatomic $\\frac52R$; $\\mathrm{Cl_2}$ extra vibrational contribution",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.15",
+    "tags": [
+      "Degrees of freedom",
+      "Molar specific heat"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-026",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Latent heat",
+    "level": "Hard",
+    "prompt": "A medicine brings a $30\\ \\mathrm{kg}$ child's fever from $101^{\\circ}\\mathrm{F}$ to $98^{\\circ}\\mathrm{F}$ in $20$ minutes by extra sweating. Estimate the average rate of extra evaporation. (Specific heat as for water, $1\\ \\mathrm{cal\\,g^{-1}\\,K^{-1}}$; $L_v=580\\ \\mathrm{cal\\,g^{-1}}$)",
+    "steps": [
+      "Temperature fall $=3^{\\circ}\\mathrm{F}=3\\times\\dfrac{5}{9}=1.67^{\\circ}\\mathrm{C}$. Heat to remove $=30000\\times1\\times1.67\\approx5.0\\times10^4\\ \\mathrm{cal}$.",
+      "Mass evaporated $=\\dfrac{5.0\\times10^4}{580}\\approx86\\ \\mathrm{g}$ in $20$ min, i.e. $\\approx4.3\\ \\mathrm{g\\,min^{-1}}$."
+    ],
+    "answer": "$\\approx4.3\\ \\mathrm{g\\,min^{-1}}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.16",
+    "tags": [
+      "Evaporation",
+      "Fahrenheit interval"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-027",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Conduction",
+    "level": "Hard",
+    "prompt": "A cubical thermacole icebox of side $30\\ \\mathrm{cm}$ and wall thickness $5.0\\ \\mathrm{cm}$ contains $4.0\\ \\mathrm{kg}$ of ice. Outside temperature is $45^{\\circ}\\mathrm{C}$. How much ice remains after $6$ hours? ($K=0.01\\ \\mathrm{J\\,s^{-1}\\,m^{-1}\\,K^{-1}}$, $L_f=335\\times10^3\\ \\mathrm{J\\,kg^{-1}}$)",
+    "steps": [
+      "Heat enters through all six faces: $A=6\\times0.30^2=0.54\\ \\mathrm{m^2}$, $\\Delta T=45\\ \\mathrm{K}$, $t=21600\\ \\mathrm{s}$.",
+      "$Q=\\dfrac{KA\\Delta T\\,t}{d}=\\dfrac{0.01\\times0.54\\times45\\times21600}{0.05}\\approx1.05\\times10^5\\ \\mathrm{J}$.||Ice melted $=\\dfrac{1.05\\times10^5}{335\\times10^3}\\approx0.31\\ \\mathrm{kg}$.",
+      "Ice remaining $\\approx4.0-0.31=3.7\\ \\mathrm{kg}$."
+    ],
+    "answer": "$\\approx3.7\\ \\mathrm{kg}$ remains",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.17",
+    "tags": [
+      "Icebox",
+      "Six faces"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-028",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Conduction",
+    "level": "Hard",
+    "prompt": "A brass boiler has base area $0.15\\ \\mathrm{m^2}$ and thickness $1.0\\ \\mathrm{cm}$. It boils water at $6.0\\ \\mathrm{kg\\,min^{-1}}$ on a gas stove. Estimate the temperature of the flame in contact with the boiler. ($K_{\\text{brass}}=109\\ \\mathrm{J\\,s^{-1}\\,m^{-1}\\,K^{-1}}$, $L_v=2256\\times10^3\\ \\mathrm{J\\,kg^{-1}}$)",
+    "steps": [
+      "Heat current needed $=\\dfrac{6.0}{60}\\times2256\\times10^3=2.256\\times10^5\\ \\mathrm{J\\,s^{-1}}$.",
+      "Conduction: $H=\\dfrac{KA\\Delta T}{d}\\Rightarrow\\Delta T=\\dfrac{Hd}{KA}=\\dfrac{2.256\\times10^5\\times0.01}{109\\times0.15}\\approx138\\ \\mathrm{K}$.||Inner surface is at $100^{\\circ}\\mathrm{C}$, so flame side $\\approx238^{\\circ}\\mathrm{C}$."
+    ],
+    "answer": "$\\approx238^{\\circ}\\mathrm{C}$",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.18",
+    "tags": [
+      "Boiler",
+      "Latent heat rate"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-029",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Heat transfer",
+    "level": "Hard",
+    "prompt": "Explain why: (a) a body with large reflectivity is a poor emitter; (b) a brass tumbler feels much colder than a wooden tray on a chilly day; (c) an optical pyrometer calibrated for a blackbody reads too low for red-hot iron in the open but correctly inside a furnace; (d) the earth without an atmosphere would be very cold; (e) steam heating is more efficient than hot-water heating.",
+    "steps": [
+      "(a) What is reflected is not absorbed; a poor absorber is a poor emitter. (b) Both are at the same temperature, but brass conducts heat away from the hand far faster than wood.",
+      "(c) In the open, iron ($e<1$) radiates $e\\sigma A(T^4-T_0^4)$, less than a blackbody at $T$, so the pyrometer under-reads; inside a furnace the radiation is blackbody-like, $H=\\sigma AT^4$.||(d) The atmosphere absorbs earth's infrared and re-radiates part back (greenhouse effect); without it heat escapes to space.",
+      "(e) Steam at $100^{\\circ}\\mathrm{C}$ additionally releases its large latent heat ($\\approx2256\\ \\mathrm{J\\,g^{-1}}$) on condensing."
+    ],
+    "answer": "See steps (a)-(e)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.19",
+    "tags": [
+      "Conceptual",
+      "Radiation",
+      "Conduction"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-030",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Newton's law of cooling",
+    "level": "Hard",
+    "prompt": "A body cools from $80^{\\circ}\\mathrm{C}$ to $50^{\\circ}\\mathrm{C}$ in $5$ minutes. How long will it take to cool from $60^{\\circ}\\mathrm{C}$ to $30^{\\circ}\\mathrm{C}$ if the surroundings are at $20^{\\circ}\\mathrm{C}$?",
+    "steps": [
+      "Average-temperature method: first fall, average $65^{\\circ}\\mathrm{C}$, excess $45^{\\circ}\\mathrm{C}$: $\\dfrac{30}{5}=45K$.",
+      "Second fall, average $45^{\\circ}\\mathrm{C}$, excess $25^{\\circ}\\mathrm{C}$: $\\dfrac{30}{t}=25K$.||$t=5\\times\\dfrac{45}{25}=9$ minutes (NCERT method; exact exponential gives $10$ min, the average method is approximate for large falls)."
+    ],
+    "answer": "$9\\ \\mathrm{min}$ (average method)",
+    "source": "NCERT Class 11 Physics",
+    "sourceRef": "Exercise 10.20",
+    "tags": [
+      "Cooling time"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-031",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Thermal expansion",
+    "level": "Medium",
+    "prompt": "A bimetallic strip is made of aluminium and steel ($\\alpha_{\\text{Al}}>\\alpha_{\\text{steel}}$) riveted together. On heating, will it remain straight, twist, bend with aluminium on the concave side, or bend with steel on the concave side? Explain.",
+    "steps": [
+      "Aluminium expands more than steel for the same $\\Delta T$, but the riveted strips cannot slide past each other.",
+      "The longer strip must lie on the outside (convex side) of the curve; hence aluminium is convex and steel is on the concave side."
+    ],
+    "answer": "Bends with steel on the concave side (option d)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.1 (MCQ I)",
+    "tags": [
+      "Bimetallic strip"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-032",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Thermal expansion",
+    "level": "Medium",
+    "prompt": "A uniform metallic rod rotates about its perpendicular bisector with constant angular speed (no external torque). If it is heated uniformly, does its angular speed increase, decrease or stay the same? Explain.",
+    "steps": [
+      "Heating lengthens the rod, so $I=\\dfrac{ML^2}{12}$ increases.",
+      "Angular momentum $I\\omega$ is conserved (no external torque), so $\\omega$ must decrease."
+    ],
+    "answer": "Angular speed decreases (option b)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.2 (MCQ I)",
+    "tags": [
+      "Moment of inertia",
+      "Angular momentum"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-033",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Temperature scales",
+    "level": "Medium",
+    "prompt": "The graph between temperature scales A and B is a straight line: the upper fixed point reads $180$ on A and $100$ on B, and between the fixed points there are $150$ divisions on A and $100$ on B (lower fixed point reads $0$ on B). Find the conversion relation between $t_A$ and $t_B$.",
+    "steps": [
+      "Lower fixed point on A $=180-150=30$. A reading is the same fraction of the interval on both scales.",
+      "$\\dfrac{t_A-30}{150}=\\dfrac{t_B}{100}$. Check: $t_B=0\\Rightarrow t_A=30$; $t_B=100\\Rightarrow t_A=180$."
+    ],
+    "answer": "$\\dfrac{t_A-30}{150}=\\dfrac{t_B}{100}$ (option b)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.3 (MCQ I, Fig. 11.1 described in prompt)",
+    "tags": [
+      "Scale conversion",
+      "Graph"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-034",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Anomalous expansion of water",
+    "level": "Medium",
+    "prompt": "An aluminium sphere is dipped in water. Compare the buoyant force on it in water at $0^{\\circ}\\mathrm{C}$ and at $4^{\\circ}\\mathrm{C}$, and explain.",
+    "steps": [
+      "Buoyant force $=V\\rho_w g$; it depends on the density of water (sphere volume change is negligible in comparison / same sphere).",
+      "Water is densest at $4^{\\circ}\\mathrm{C}$ (anomalous expansion), so buoyancy is greater at $4^{\\circ}\\mathrm{C}$ than at $0^{\\circ}\\mathrm{C}$."
+    ],
+    "answer": "Buoyancy less at $0^{\\circ}\\mathrm{C}$ than at $4^{\\circ}\\mathrm{C}$ (option a)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.4 (MCQ I)",
+    "tags": [
+      "Buoyancy",
+      "Water density"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-035",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Thermal expansion",
+    "level": "Medium",
+    "prompt": "As temperature increases, what happens to the time period of a pendulum? Does the centre of mass of the bob shift?",
+    "steps": [
+      "The suspension length increases on heating, so effective length $l$ increases and $T=2\\pi\\sqrt{l/g}$ increases.",
+      "The bob expands symmetrically, so its centre of mass stays at its centre."
+    ],
+    "answer": "Period increases; centre of mass remains at bob centre (option a)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.5 (MCQ I)",
+    "tags": [
+      "Pendulum clock"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-036",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Volume expansion",
+    "level": "Medium",
+    "prompt": "The radius of a metal sphere at temperature $T$ is $R$ and its coefficient of linear expansion is $\\alpha$. It is heated by a small $\\Delta T$. Find the approximate increase in volume.",
+    "steps": [
+      "$\\Delta R=\\alpha R\\Delta T$. $V=\\dfrac{4}{3}\\pi R^3$, so $\\dfrac{\\Delta V}{V}\\approx3\\dfrac{\\Delta R}{R}=3\\alpha\\Delta T$ (i.e. $\\gamma=3\\alpha$).",
+      "$\\Delta V\\approx3\\alpha\\Delta T\\times\\dfrac{4}{3}\\pi R^3=4\\pi R^3\\alpha\\Delta T$."
+    ],
+    "answer": "$\\Delta V\\approx4\\pi R^3\\alpha\\Delta T$ (option d)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.7 (MCQ I)",
+    "tags": [
+      "Sphere",
+      "Approximation"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-037",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Cooling",
+    "level": "Medium",
+    "prompt": "A sphere, a cube and a thin circular plate, all of the same material and same mass, are heated to the same high temperature and left to cool. Which cools fastest and which slowest? Why?",
+    "steps": [
+      "Rate of heat loss depends on surface area; for equal mass/volume the sphere has the least surface area and the thin plate the most.",
+      "Hence the plate cools fastest and the sphere slowest."
+    ],
+    "answer": "Plate fastest, sphere slowest (option c)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.8 (MCQ I)",
+    "tags": [
+      "Surface area",
+      "Cooling rate"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-038",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Thermal equilibrium",
+    "level": "Medium",
+    "prompt": "Mark the correct statements: (a) X in equilibrium with Y but not Z, yet Y and Z may be in equilibrium; (b) X in equilibrium with Y but not Z, so Y and Z are not in equilibrium; (c) X in equilibrium with neither Y nor Z, so Y and Z must be in equilibrium; (d) X in equilibrium with neither, Y and Z may be in equilibrium.",
+    "steps": [
+      "Thermal equilibrium means equal temperature. If $T_X=T_Y$ and $T_X\\ne T_Z$, then $T_Y\\ne T_Z$: (b) true, (a) false.",
+      "If $T_X$ differs from both, $T_Y$ and $T_Z$ may or may not be equal: (d) true, (c) false."
+    ],
+    "answer": "(b) and (d)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.9 (MCQ II)",
+    "tags": [
+      "Zeroth law",
+      "Logic"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-039",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Heat transfer",
+    "level": "Hard",
+    "prompt": "Spherical gulab jamuns are available in two sizes, one of twice the radius of the other; disc-shaped pizzas also in two sizes, one of twice the radius. All are heated in an oven. Which heat up first, and why does the answer differ in scaling between jamuns and pizzas?",
+    "steps": [
+      "Heat needed $\\propto$ mass $\\propto$ volume; heat supplied per second $\\propto$ surface area. Time $\\propto V/A$.",
+      "For a sphere $V/A\\propto R$, so the smaller jamun heats first.||For a thin disc of fixed thickness, $V\\propto R^2$ and area (both faces) $\\propto R^2$, and heat must also conduct to the centre, a distance proportional to $R$; the smaller pizza therefore heats first. In neither case do both sizes finish together."
+    ],
+    "answer": "Smaller jamuns first; smaller pizzas first (options b, c)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.10 (MCQ II)",
+    "tags": [
+      "Scaling",
+      "Surface to volume"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-040",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Change of state",
+    "level": "Medium",
+    "prompt": "A temperature-versus-time graph for heating ice shows: a rising part, then a horizontal plateau AB at $0^{\\circ}\\mathrm{C}$, then a rise, then a second horizontal plateau CD at $100^{\\circ}\\mathrm{C}$. Which statements are correct: (a) AB represents ice and water in equilibrium; (b) at B water starts boiling; (c) at C all water is steam; (d) CD represents water and steam in equilibrium at the boiling point?",
+    "steps": [
+      "Plateaus are changes of state at constant temperature: AB is melting (ice + water), CD is boiling (water + steam).",
+      "At B melting just ends; boiling starts at C, not B. So (a) and (d) are correct."
+    ],
+    "answer": "(a) and (d)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.11 (MCQ II, graph described in prompt)",
+    "tags": [
+      "Heating curve",
+      "Plateau"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-041",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Newton's law of cooling",
+    "level": "Medium",
+    "prompt": "A glass of hot milk cools gradually on a table. Which are correct: (a) rate of cooling is constant; (b) temperature falls exponentially with time; (c) heat flows both ways between milk and surroundings, with net flow out of the milk; (d) conduction, convection and radiation all contribute?",
+    "steps": [
+      "Newton's law gives exponential fall of excess temperature, not constant rate: (b) true, (a) false.",
+      "Radiative/thermal exchange is two-way with net outflow from the hotter body: (c) true. All three modes remove heat: (d) true."
+    ],
+    "answer": "(b), (c) and (d)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.12 (MCQ II)",
+    "tags": [
+      "Cooling",
+      "Modes of transfer"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-042",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Linear expansion",
+    "level": "Medium",
+    "prompt": "A student records for a rod: (1) $l=2\\ \\mathrm{m}$, $\\Delta T=10^{\\circ}\\mathrm{C}$, $\\Delta l=4\\times10^{-4}\\ \\mathrm{m}$; (2) $l=1\\ \\mathrm{m}$, $\\Delta T=10^{\\circ}\\mathrm{C}$, $\\Delta l=4\\times10^{-4}\\ \\mathrm{m}$; (3) $l=2\\ \\mathrm{m}$, $\\Delta T=20^{\\circ}\\mathrm{C}$, $\\Delta l=2\\times10^{-4}\\ \\mathrm{m}$; (4) $l=3\\ \\mathrm{m}$, $\\Delta T=10^{\\circ}\\mathrm{C}$, $\\Delta l=6\\times10^{-4}\\ \\mathrm{m}$. If observation 1 is correct, judge observations 2, 3 and 4.",
+    "steps": [
+      "From (1), $\\alpha=\\dfrac{\\Delta l}{l\\Delta T}=\\dfrac{4\\times10^{-4}}{2\\times10}=2\\times10^{-5}\\ \\mathrm{K^{-1}}$.",
+      "(2) expected $\\Delta l=2\\times10^{-5}\\times1\\times10=2\\times10^{-4}\\ \\mathrm{m}$ — wrong. (3) expected $2\\times10^{-5}\\times2\\times20=8\\times10^{-4}\\ \\mathrm{m}$ — wrong.||(4) expected $2\\times10^{-5}\\times3\\times10=6\\times10^{-4}\\ \\mathrm{m}$ — correct."
+    ],
+    "answer": "2 and 3 incorrect; 4 correct",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.14 (Very Short Answer)",
+    "tags": [
+      "Data checking"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-043",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Thermal expansion",
+    "level": "Hard",
+    "prompt": "Find the increase in moment of inertia $I$ of a uniform rod of mass $M$ and length $l$ about its perpendicular bisector when its temperature is raised slightly by $\\Delta T$ (coefficient of linear expansion $\\alpha$).",
+    "steps": [
+      "$I=\\dfrac{Ml^2}{12}$ and $l\\to l(1+\\alpha\\Delta T)$, so $I'=\\dfrac{Ml^2}{12}(1+\\alpha\\Delta T)^2\\approx I(1+2\\alpha\\Delta T)$.",
+      "Increase $\\Delta I\\approx2\\alpha\\Delta T\\,I=\\dfrac{Ml^2\\alpha\\Delta T}{6}$."
+    ],
+    "answer": "$\\Delta I\\approx2\\alpha\\Delta T\\,I$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.18 (Short Answer)",
+    "tags": [
+      "Moment of inertia",
+      "Expansion"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-044",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Change of state",
+    "level": "Medium",
+    "prompt": "Crushed ice squeezed in the palm forms a ball (as snowballs form in winter). Explain using the pressure-temperature diagram of water (regelation).",
+    "steps": [
+      "For water the melting point decreases with increasing pressure (the solid-liquid line in the $P$-$T$ diagram slopes the opposite way to most substances).",
+      "Squeezing raises pressure at contact points, melting a little ice; when pressure is released the water refreezes, cementing the grains into a ball."
+    ],
+    "answer": "Pressure melting followed by refreezing (regelation)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.19 (Short Answer)",
+    "tags": [
+      "Regelation",
+      "Phase diagram"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-045",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Latent heat",
+    "level": "Hard",
+    "prompt": "$100\\ \\mathrm{g}$ of water is supercooled to $-10^{\\circ}\\mathrm{C}$. A disturbance causes some of it to suddenly freeze. Find the final temperature and the mass that freezes. ($s_{\\text{water}}=1\\ \\mathrm{cal\\,g^{-1}\\,K^{-1}}$, $L_f=80\\ \\mathrm{cal\\,g^{-1}}$)",
+    "steps": [
+      "Ice and water can coexist only at $0^{\\circ}\\mathrm{C}$, so the mixture warms to $0^{\\circ}\\mathrm{C}$ using latent heat released by freezing.",
+      "Heat needed to warm $100\\ \\mathrm{g}$ by $10^{\\circ}\\mathrm{C}$: $100\\times1\\times10=1000\\ \\mathrm{cal}$.||Mass frozen $=\\dfrac{1000}{80}=12.5\\ \\mathrm{g}$."
+    ],
+    "answer": "Final temperature $0^{\\circ}\\mathrm{C}$; $12.5\\ \\mathrm{g}$ freezes",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.20 (Short Answer)",
+    "tags": [
+      "Supercooling"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-046",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Newton's law of cooling",
+    "level": "Medium",
+    "prompt": "A bucket is one-third filled with hot water; the rest is to be cold water. You must leave for 5-10 minutes. Should you (a) add the cold water now, or (b) add it just before bathing, to keep the bath warmer? Explain.",
+    "steps": [
+      "Rate of cooling $\\propto$ excess temperature over surroundings (Newton's law).",
+      "Option (a): mixing now lowers the temperature, so heat is lost more slowly during the wait. Option (b) keeps hot water at a large excess, losing heat fast. Hence (a) keeps the bath warmer."
+    ],
+    "answer": "Add cold water now — option (a)",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.21 (Short Answer)",
+    "tags": [
+      "Cooling strategy"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-047",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Linear expansion",
+    "level": "Hard",
+    "prompt": "Make a scale of constant length $10\\ \\mathrm{cm}$ from brass and iron strips arranged so the difference of their lengths stays constant. Given $\\alpha_{\\text{iron}}=1.2\\times10^{-5}\\ \\mathrm{K^{-1}}$ and $\\alpha_{\\text{brass}}=1.8\\times10^{-5}\\ \\mathrm{K^{-1}}$, find the length of each strip.",
+    "steps": [
+      "Let lengths be $l_i$ and $l_b$ with $l_i-l_b=10\\ \\mathrm{cm}$. Difference stays constant if expansions are equal: $\\alpha_i l_i=\\alpha_b l_b$.",
+      "$\\dfrac{l_i}{l_b}=\\dfrac{1.8}{1.2}=1.5$, so $1.5l_b-l_b=10\\Rightarrow l_b=20\\ \\mathrm{cm}$, $l_i=30\\ \\mathrm{cm}$."
+    ],
+    "answer": "Iron $30\\ \\mathrm{cm}$, brass $20\\ \\mathrm{cm}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.22 (Long Answer)",
+    "tags": [
+      "Compensated scale"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-048",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Volume expansion",
+    "level": "Hard",
+    "prompt": "Make a vessel whose usable volume ($100\\ \\mathrm{cc}$) does not change with temperature, using brass ($\\beta_{v,\\text{brass}}=6\\times10^{-5}\\ \\mathrm{K^{-1}}$) and iron ($\\beta_{v,\\text{iron}}=3.55\\times10^{-5}\\ \\mathrm{K^{-1}}$). How, and with what volumes?",
+    "steps": [
+      "Put a solid brass block inside an iron vessel; usable volume $=V_{\\text{iron}}-V_{\\text{brass}}=100\\ \\mathrm{cc}$ (cavity expands like solid iron).",
+      "Constant difference needs equal expansions: $\\beta_iV_i=\\beta_bV_b\\Rightarrow\\dfrac{V_i}{V_b}=\\dfrac{6}{3.55}$.||With $V_i-V_b=100$, $V_b\\approx144.9\\ \\mathrm{cc}$ and $V_i\\approx244.9\\ \\mathrm{cc}$."
+    ],
+    "answer": "Iron cavity $\\approx245\\ \\mathrm{cc}$ with brass block $\\approx145\\ \\mathrm{cc}$ inside",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.23 (Long Answer)",
+    "tags": [
+      "Compensated volume"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-049",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Thermal stress",
+    "level": "Hard",
+    "prompt": "Calculate the stress developed in a tooth cavity filled with copper when hot tea at $57^{\\circ}\\mathrm{C}$ is drunk. Body temperature is $37^{\\circ}\\mathrm{C}$, $\\alpha_{\\text{Cu}}=1.7\\times10^{-5}\\ \\mathrm{K^{-1}}$, bulk modulus of copper $B=140\\times10^9\\ \\mathrm{N\\,m^{-2}}$.",
+    "steps": [
+      "$\\Delta T=20\\ \\mathrm{K}$; volume expansion coefficient $\\gamma=3\\alpha=5.1\\times10^{-5}\\ \\mathrm{K^{-1}}$. Prevented fractional volume change $=\\gamma\\Delta T$.",
+      "Stress $=B\\gamma\\Delta T=140\\times10^9\\times5.1\\times10^{-5}\\times20\\approx1.43\\times10^8\\ \\mathrm{N\\,m^{-2}}$, about $10^3$ times atmospheric pressure — hence the pain/cracking risk."
+    ],
+    "answer": "$\\approx1.43\\times10^8\\ \\mathrm{N\\,m^{-2}}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.24 (Long Answer)",
+    "tags": [
+      "Bulk modulus",
+      "Thermal stress"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-050",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Linear expansion",
+    "level": "Hard",
+    "prompt": "A steel rail track of length $10\\ \\mathrm{m}$ is clamped at both ends. On a summer day the temperature rises by $20^{\\circ}\\mathrm{C}$ and the track buckles upward in the middle, forming two equal straight halves meeting at height $x$ above the original line. Find $x$. ($\\alpha_{\\text{steel}}=1.2\\times10^{-5}\\ \\mathrm{K^{-1}}$)",
+    "steps": [
+      "Expanded length $=10(1+1.2\\times10^{-5}\\times20)=10.0024\\ \\mathrm{m}$; each half is $5.0012\\ \\mathrm{m}$ over a horizontal base of $5\\ \\mathrm{m}$.",
+      "$x=\\sqrt{5.0012^2-5^2}=\\sqrt{0.012}\\approx0.11\\ \\mathrm{m}$.||A tiny length increase produces a large buckling height."
+    ],
+    "answer": "$x\\approx11\\ \\mathrm{cm}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.25 (Long Answer, figure described in prompt)",
+    "tags": [
+      "Buckling",
+      "Pythagoras"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-051",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Linear expansion",
+    "level": "Hard",
+    "prompt": "A thin rod of length $L_0$ at $0^{\\circ}\\mathrm{C}$ and coefficient of linear expansion $\\alpha$ has its two ends maintained at temperatures $\\theta_1$ and $\\theta_2$ respectively. Find its new length.",
+    "steps": [
+      "In steady state temperature varies linearly along the rod, so the average temperature is $\\dfrac{\\theta_1+\\theta_2}{2}$.",
+      "Each element expands according to its local temperature; total expansion equals that at the average temperature: $L=L_0\\left[1+\\alpha\\dfrac{\\theta_1+\\theta_2}{2}\\right]$."
+    ],
+    "answer": "$L=L_0\\left[1+\\dfrac{\\alpha(\\theta_1+\\theta_2)}{2}\\right]$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.26 (Long Answer)",
+    "tags": [
+      "Non-uniform temperature"
+    ]
+  },
+  {
+    "id": "phy-thermal-properties-of-matter-052",
+    "chapter": "Thermal Properties of Matter",
+    "topic": "Blackbody radiation",
+    "level": "Hard",
+    "prompt": "A nuclear explosion may be treated as a blackbody ball of radius $0.5\\ \\mathrm{m}$ at $10^6\\ \\mathrm{K}$ ($\\sigma=5.67\\times10^{-8}\\ \\mathrm{W\\,m^{-2}\\,K^{-4}}$). (a) Estimate the power radiated. (b) If $10\\%$ of the energy in $1\\ \\mathrm{s}$ evaporates water at $30^{\\circ}\\mathrm{C}$ ($L_v\\approx2.26\\times10^6\\ \\mathrm{J\\,kg^{-1}}$, plus warming), roughly how much water? (c) Radiation momentum is $p=U/c$; find momentum imparted per second per unit area at $1\\ \\mathrm{km}$.",
+    "steps": [
+      "(a) $P=\\sigma(4\\pi R^2)T^4=5.67\\times10^{-8}\\times4\\pi(0.5)^2\\times(10^6)^4\\approx1.8\\times10^{17}\\ \\mathrm{W}$.",
+      "(b) $10\\%$ in $1\\ \\mathrm{s}$ is $1.8\\times10^{16}\\ \\mathrm{J}$; at $\\approx2.6\\times10^6\\ \\mathrm{J\\,kg^{-1}}$ this evaporates $\\approx7\\times10^9\\ \\mathrm{kg}$ of water.||(c) Momentum per second $=P/c\\approx6\\times10^8\\ \\mathrm{kg\\,m\\,s^{-2}}$ spread over $4\\pi(10^3)^2\\ \\mathrm{m^2}$, giving $\\approx48\\ \\mathrm{N\\,m^{-2}}$."
+    ],
+    "answer": "(a) $\\approx1.8\\times10^{17}\\ \\mathrm{W}$ (b) $\\approx7\\times10^9\\ \\mathrm{kg}$ (c) $\\approx48\\ \\mathrm{N\\,m^{-2}}$",
+    "source": "NCERT Exemplar Class 11 Physics",
+    "sourceRef": "11.27 (Long Answer)",
+    "tags": [
+      "Stefan-Boltzmann",
+      "Radiation pressure"
+    ]
+  }
+]
