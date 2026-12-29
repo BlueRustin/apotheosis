@@ -42,7 +42,7 @@ function browse(restore=false){
  ${labelButton()}<button data-action="lib:clear">Reset</button></div>
  <div id="selection"></div><div id="items"></div></div></div>`
  $('#query').value=query
- $('#query').oninput=e=>{query=e.target.value;picked.clear();paint()}
+ let qTimer;$('#query').oninput=e=>{query=e.target.value;picked.clear();clearTimeout(qTimer);qTimer=setTimeout(paint,120)}
  for(let [id,values,change] of [
  ['byChapter',chapters,x=>{chapter=x;topic=''}],['byTopic',topics,x=>topic=x],['byLevel',['Easy','Medium','Hard'],x=>level=x],['bySort',['Hard first','Unsolved first','Chapter','Newest first'],x=>sort=x]]){
   $('#'+id).onchange=e=>{change(values[e.target.value]||'');picked.clear();browse()}
@@ -50,6 +50,9 @@ function browse(restore=false){
  paint()
  if(restore)window.scrollTo(0,returnY);else window.scrollTo(0,0)
 }
+let shownCount=0,moreObserver=null
+function watchMore(){const s=document.querySelector('#moreSentinel');if(!s)return;moreObserver?.disconnect();moreObserver=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;moreObserver.disconnect();const next=Math.min(shownCount+80,list.length);s.insertAdjacentHTML('beforebegin',list.slice(shownCount,next).map((p,i)=>itemHTML(p,shownCount+i)).join(''));shownCount=next;if(shownCount>=list.length)s.remove();fitMath();watchMore()},{rootMargin:'900px'});moreObserver.observe(s)}
+addEventListener('beforeprint',()=>{if(shownCount<list.length){const s=document.querySelector('#moreSentinel');if(s){s.insertAdjacentHTML('beforebegin',list.slice(shownCount).map((p,i)=>itemHTML(p,shownCount+i)).join(''));s.remove();shownCount=list.length;fitMath()}}})
 function paint(){
  const words=query.trim().toLowerCase().split(/\s+/)
  list=exam?exam.rows:bank.filter(p=>labelPass(p)&&pass(p,filter)&&(!sub||p.subject===sub)&&(!chapter||p.chapter===chapter)&&(!topic||p.topic===topic)&&(!level||p.level===level)&&words.every(w=>[p.id,p.subject,p.chapter,p.topic,p.prompt,p.formula,labelSearch(p)].join(' ').toLowerCase().includes(w)))
@@ -61,8 +64,9 @@ function paint(){
   selection()
  }
  $('#items').className=exam?'Paper':view
- $('#items').innerHTML=list.map(itemHTML).join('')||'<div class="empty">No matches. <button data-action="lib:clear">Clear filters</button></div>'
- fitMath()
+ shownCount=exam?list.length:Math.min(80,list.length)
+ $('#items').innerHTML=list.slice(0,shownCount).map(itemHTML).join('')+(shownCount<list.length?'<div id="moreSentinel"></div>':'')||'<div class="empty">No matches. <button data-action="lib:clear">Clear filters</button></div>'
+ fitMath();watchMore()
 }
 function selection(){
  const n=picked.size
