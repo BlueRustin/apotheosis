@@ -21,11 +21,18 @@ banks. The internet is used only to fetch the primary sources above.
 
 ## Difficulty filter
 
-- Medium and Hard only. No Easy questions in the bank.
+- Medium to Hard only. No Easy questions in the bank — and no
+  super-hard questions either. Nothing that needs 30 minutes to solve.
+- Target level is APS / KVS / DPS school-paper level: the hardest
+  questions a good school paper actually asks. Not JEE Advanced.
+  Think strategically: will a school examiner plausibly set this,
+  and does practising it raise the score? If not, it is irrelevant
+  and stays out, however impressive it looks.
 - No definition recall, no direct one-line substitution, no basic
-  drill questions.
+  drill questions. No shitty questions, no irrelevant questions.
 - A question must need a method: proving, multi-step derivation,
-  case work, or a non-obvious first move.
+  case work, or a non-obvious first move — solvable in roughly
+  4-10 minutes by a prepared student.
 - Deleted / out-of-syllabus topics never enter, even if a source
   still contains them.
 
