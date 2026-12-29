@@ -5,7 +5,6 @@
     "topic": "Block method with repeated letters",
     "level": "Hard",
     "prompt": "In how many ways can the letters of the word PERMUTATIONS be arranged if (i) the words start with P and end with S, (ii) the vowels are all together, (iii) there are always 4 letters between P and S?",
-    "formula": "",
     "steps": [
       "PERMUTATIONS has $12$ letters, with T repeated twice; the vowels are E, U, A, I, O.||(i) Fix P first and S last. The middle $10$ letters contain T twice, so they can be arranged in $\\dfrac{10!}{2!}=1814400$ ways.",
       "(ii) Ushank Sir's block method: tie the $5$ vowels into one block. Then there are $7$ consonants (T twice) plus the block, i.e. $8$ objects with T repeated: $\\dfrac{8!}{2!}$ arrangements.||Inside the block the $5$ distinct vowels arrange in $5!$ ways. Hence $\\dfrac{8!}{2!}\\times5!=2419200$.",
@@ -26,7 +25,6 @@
     "topic": "Complement with repeated letters",
     "level": "Hard",
     "prompt": "In how many of the distinct permutations of the letters in MISSISSIPPI are the four I's not all together?",
-    "formula": "",
     "steps": [
       "MISSISSIPPI has $11$ letters: I four times, S four times, P twice, M once. Total distinct permutations $=\\dfrac{11!}{4!\\,4!\\,2!}=34650$.",
       "Count the opposite first, as on the slide: tie IIII into one block. Then there are $8$ objects (S four times, P twice), giving $\\dfrac{8!}{4!\\,2!}=840$ permutations with all four I's together.||Subtract: $34650-840=33810$. Here 'not come together' means not all four together."
@@ -46,7 +44,6 @@
     "topic": "Block method",
     "level": "Hard",
     "prompt": "Using all the letters of the word DAUGHTER, each exactly once, how many words can be formed if (i) the word starts with a vowel, (ii) the vowels occur together, (iii) the consonants occur together, (iv) both the vowels and the consonants occur together?",
-    "formula": "",
     "steps": [
       "DAUGHTER has $8$ distinct letters: vowels A, U, E and consonants D, G, H, T, R.||(i) Fill the first box with a vowel: $3$ choices. The remaining $7$ letters arrange in $7!$ ways. Hence $3\\times7!=15120$.",
       "(ii) Block the vowels: (AUE) with $5$ consonants gives $6$ objects, arranged in $6!$ ways; inside the block $3!$ ways. Hence $6!\\times3!=4320$.||(iii) Block the consonants: (DGHTR) with $3$ vowels gives $4$ objects, arranged in $4!$ ways; inside the block $5!$ ways. Hence $4!\\times5!=2880$.",
@@ -66,7 +63,6 @@
     "topic": "Dictionary order with repeated letters",
     "level": "Hard",
     "prompt": "If the different permutations of all the letters of the word EXAMINATION are listed as in a dictionary, how many words are there in this list before the first word starting with E?",
-    "formula": "",
     "steps": [
       "EXAMINATION has $11$ letters: A, I and N each twice. Before E, the only possible first letter present in the word is A (there is no B, C or D).",
       "Fix A first. The remaining $10$ letters still have I twice and N twice, so they arrange in $\\dfrac{10!}{2!\\,2!}=907200$ ways.||These are exactly the words before the first E-word."
@@ -85,9 +81,10 @@
     "topic": "Block method with repeated letters",
     "level": "Medium",
     "prompt": "In how many ways can the letters of the word ASSASSINATION be arranged so that all the S's are together?",
-    "formula": "",
     "steps": [
-      "ASSASSINATION has $13$ letters: S four times, A three times, I twice, N twice.||Tie SSSS into one block. Then there are $10$ objects, with A, I, N still repeated, so the arrangements are $\\dfrac{10!}{3!\\,2!\\,2!}=151200$. The identical S's inside the block give no extra factor."
+      "ASSASSINATION has $13$ letters: S four times, A three times, I twice and N twice.",
+      "Tie all four S's into one block. The block plus the remaining $9$ letters makes $10$ objects to arrange.",
+      "A, I and N are still repeated, so divide by their factorials. The identical S's inside the block give no extra factor.||$\\dfrac{10!}{3!\\,2!\\,2!}=151200$"
     ],
     "answer": "$151200$",
     "source": "NCERT Class 11 Mathematics",
@@ -103,7 +100,6 @@
     "topic": "Casework in selections",
     "level": "Hard",
     "prompt": "A committee of 7 has to be formed from 9 boys and 4 girls. In how many ways can this be done when the committee consists of (i) exactly 3 girls, (ii) at least 3 girls, (iii) at most 3 girls?",
-    "formula": "",
     "steps": [
       "Split by the number of girls, as on the slide, and multiply the two selections in each case.||(i) $3$ girls and $4$ boys: ${}^{4}C_{3}\\times{}^{9}C_{4}=4\\times126=504$.",
       "(ii) At least $3$ girls means $3$ or $4$ girls: ${}^{4}C_{3}\\times{}^{9}C_{4}+{}^{4}C_{4}\\times{}^{9}C_{3}=504+84=588$.",
@@ -124,7 +120,6 @@
     "topic": "Casework in selections",
     "level": "Hard",
     "prompt": "In an examination, a question paper consists of 12 questions divided into two parts, Part I and Part II, containing 5 and 7 questions respectively. A student is required to attempt 8 questions in all, selecting at least 3 from each part. In how many ways can the student select the questions?",
-    "formula": "",
     "steps": [
       "Let the student take $k$ from Part I and $8-k$ from Part II, with at least $3$ from each. The possible splits are $3+5$, $4+4$ and $5+3$.",
       "Case $3+5$: ${}^{5}C_{3}\\times{}^{7}C_{5}=10\\times21=210$.||Case $4+4$: ${}^{5}C_{4}\\times{}^{7}C_{4}=5\\times35=175$.||Case $5+3$: ${}^{5}C_{5}\\times{}^{7}C_{3}=1\\times35=35$.",
@@ -144,7 +139,6 @@
     "topic": "Casework in selections",
     "level": "Medium",
     "prompt": "From a class of 25 students, 10 are to be chosen for an excursion party. There are 3 students who decide that either all of them will join or none of them will join. In how many ways can the excursion party be chosen?",
-    "formula": "",
     "steps": [
       "Make the two cases shown on the slide.||Case 1: all $3$ join. Choose the remaining $7$ from the other $22$ students: ${}^{22}C_{7}=170544$.",
       "Case 2: none of the $3$ joins. Choose all $10$ from the other $22$ students: ${}^{22}C_{10}=646646$.||Total $=170544+646646=817190$."
@@ -163,7 +157,6 @@
     "topic": "Select then arrange",
     "level": "Medium",
     "prompt": "How many words, with or without meaning, each of 2 vowels and 3 consonants can be formed from the letters of the word DAUGHTER?",
-    "formula": "",
     "steps": [
       "DAUGHTER has $3$ vowels and $5$ consonants. First select, then arrange — the 'Mix (P and C)' method.||Select $2$ vowels in ${}^{3}C_{2}=3$ ways and $3$ consonants in ${}^{5}C_{3}=10$ ways.",
       "Each selection of $5$ distinct letters can be arranged in $5!=120$ ways.||Total $=3\\times10\\times120=3600$."
@@ -181,7 +174,6 @@
     "topic": "Gap method",
     "level": "Hard",
     "prompt": "All the letters of the word EAMCOT are arranged in different possible ways. Find the number of such arrangements in which no two vowels are adjacent to each other.",
-    "formula": "",
     "steps": [
       "EAMCOT has $3$ vowels (E, A, O) and $3$ consonants (M, C, T). Arrange the consonants first: $3!=6$ ways. This creates $4$ gaps: $\\times\\,C\\,\\times\\,C\\,\\times\\,C\\,\\times$.",
       "Place the $3$ distinct vowels into different gaps so that no two vowels touch: ${}^{4}P_{3}=4\\times3\\times2=24$ ways.||Total $=6\\times24=144$."
@@ -200,7 +192,6 @@
     "topic": "Block method",
     "level": "Medium",
     "prompt": "Three married couples are to be seated in a row having six seats in a cinema hall. If spouses are to be seated next to each other, in how many ways can they be seated? Find also the number of ways of their seating if all the ladies sit together.",
-    "formula": "",
     "steps": [
       "Treat each couple as one block. The $3$ blocks arrange in $3!$ ways, and inside each block the spouses can swap in $2!$ ways.||Hence $3!\\times2!\\times2!\\times2!=48$.",
       "If all the ladies sit together, block the $3$ ladies; with the $3$ men there are $4$ objects, arranged in $4!$ ways, and the ladies arrange inside their block in $3!$ ways.||Hence $4!\\times3!=144$."
@@ -219,7 +210,6 @@
     "topic": "Casework in selections",
     "level": "Medium",
     "prompt": "A boy has 3 library tickets and 8 books of his interest in the library. Of these 8, he does not want to borrow History Part II unless History Part I is also borrowed. In how many ways can he choose the three books to be borrowed?",
-    "formula": "",
     "steps": [
       "Split according to the two History books, as on the slide; the other $6$ books are unrestricted.||Case 1: neither History book: ${}^{6}C_{3}=20$.",
       "Case 2: History Part I only: choose the other $2$ from $6$: ${}^{6}C_{2}=15$.||Case 3: both History books: choose the third from $6$: ${}^{6}C_{1}=6$.",
@@ -239,7 +229,6 @@
     "topic": "Collinear points",
     "level": "Medium",
     "prompt": "Out of 18 points in a plane, no three are in the same line except five points which are collinear. Find the number of lines that can be formed joining the points.",
-    "formula": "",
     "steps": [
       "Any $2$ points determine a line, giving ${}^{18}C_{2}=153$ pairs.||But the ${}^{5}C_{2}=10$ pairs among the five collinear points all give the same single line, so they have been counted $10$ times instead of once.",
       "Correct the overcount: $153-10+1=144$."
@@ -258,7 +247,6 @@
     "topic": "Combinations in geometry",
     "level": "Medium",
     "prompt": "A convex polygon has 44 diagonals. Find the number of its sides.",
-    "formula": "",
     "steps": [
       "For an $n$-sided polygon, every pair of vertices gives a segment, ${}^{n}C_{2}$, and $n$ of these are sides, not diagonals. So diagonals $={}^{n}C_{2}-n$.",
       "Hence $\\dfrac{n(n-1)}{2}-n=44$, i.e. $n^{2}-3n-88=0$, i.e. $(n-11)(n+8)=0$.||Reject $n=-8$; the polygon has $11$ sides. Check: ${}^{11}C_{2}-11=55-11=44$."
@@ -278,7 +266,6 @@
     "topic": "Dictionary rank",
     "level": "Hard",
     "prompt": "The letters of the word ZENITH are written in all possible orders and listed as in a dictionary. How many words are possible, and what is the rank of the word ZENITH?",
-    "formula": "",
     "steps": [
       "All $6$ letters are distinct, so there are $6!=720$ words. In alphabetical order the letters are E, H, I, N, T, Z.",
       "Count the words before ZENITH place by place. First letter smaller than Z: $5$ choices, each giving $5!$ words: $5\\times120=600$.||With ZE fixed, third letter smaller than N: H, I, giving $2\\times3!=12$. With ZEN fixed, fourth letter smaller than I: H, giving $1\\times2!=2$. With ZENI fixed, fifth letter smaller than T: H, giving $1\\times1!=1$.",
@@ -297,7 +284,6 @@
     "topic": "Dictionary rank with repeated letters",
     "level": "Hard",
     "prompt": "The letters of the word SURITI are written in all possible orders and listed as in a dictionary. Find the rank of the word SURITI.",
-    "formula": "",
     "steps": [
       "The letters in alphabetical order are I, I, R, S, T, U, with I repeated twice. Count words before SURITI, dividing by $2!$ whenever both I's are still unused.",
       "First letter I: remaining letters are all distinct, $5!=120$. First letter R: remaining I, I, S, T, U give $\\dfrac{5!}{2!}=60$.||With S fixed: SI gives $4!=24$; SR gives $\\dfrac{4!}{2!}=12$; ST gives $\\dfrac{4!}{2!}=12$.",
@@ -317,7 +303,6 @@
     "topic": "Permutation equations",
     "level": "Hard",
     "prompt": "Find $r$ if (i) ${}^{5}P_{r}=2\\times{}^{6}P_{r-1}$, (ii) ${}^{5}P_{r}={}^{6}P_{r-1}$.",
-    "formula": "",
     "steps": [
       "Use ${}^{n}P_{r}=\\dfrac{n!}{(n-r)!}$ and cancel factorials, keeping the domain $1\\le r\\le5$ in view.||(i) $\\dfrac{5!}{(5-r)!}=2\\cdot\\dfrac{6!}{(7-r)!}$ gives $1=\\dfrac{12}{(7-r)(6-r)}$, so $(7-r)(6-r)=12$, i.e. $r^{2}-13r+30=0$, i.e. $(r-3)(r-10)=0$.",
       "$r=10$ is impossible since $r\\le5$, so $r=3$. Check: ${}^{5}P_{3}=60$ and $2\\times{}^{6}P_{2}=2\\times30=60$.",
@@ -338,7 +323,6 @@
     "topic": "Combination equations",
     "level": "Medium",
     "prompt": "Determine $n$ if (i) ${}^{2n}C_{3}:{}^{n}C_{3}=12:1$, (ii) ${}^{2n}C_{3}:{}^{n}C_{3}=11:1$, where $n\\ge3$.",
-    "formula": "",
     "steps": [
       "Expand both combinations and cancel: $\\dfrac{{}^{2n}C_{3}}{{}^{n}C_{3}}=\\dfrac{2n(2n-1)(2n-2)}{n(n-1)(n-2)}=\\dfrac{4(2n-1)}{n-2}$.",
       "(i) $\\dfrac{4(2n-1)}{n-2}=12$ gives $\\dfrac{2n-1}{n-2}=3$, so $2n-1=3n-6$ and $n=5$.||(ii) $\\dfrac{4(2n-1)}{n-2}=11$ gives $8n-4=11n-22$, so $3n=18$ and $n=6$.",
@@ -357,7 +341,6 @@
     "topic": "Addition principle with cases",
     "level": "Medium",
     "prompt": "Given 5 flags of different colours, how many different signals can be generated if each signal requires the use of at least 2 flags, one below the other?",
-    "formula": "",
     "steps": [
       "Order matters because the flags are one below the other, so a signal of $k$ flags can be formed in ${}^{5}P_{k}$ ways. Split by the number of flags used, as in the slide's extension of the 2-flag question.",
       "$2$ flags: ${}^{5}P_{2}=20$. $3$ flags: ${}^{5}P_{3}=60$. $4$ flags: ${}^{5}P_{4}=120$. $5$ flags: ${}^{5}P_{5}=120$.||Add the disjoint cases: $20+60+120+120=320$."
@@ -376,7 +359,6 @@
     "topic": "Repetition allowed or not",
     "level": "Medium",
     "prompt": "There are 4 prizes to be distributed among 6 students. In how many ways can it be done when (a) no student gets more than one prize, (b) there is no restriction as to the number of prizes any student gets? The prizes are distinct.",
-    "formula": "",
     "steps": [
       "Give the prizes one by one.||(a) The first prize can go to $6$ students, the second to $5$, the third to $4$, the fourth to $3$: $6\\times5\\times4\\times3=360$.",
       "(b) With no restriction, each of the $4$ distinct prizes can go to any of the $6$ students: $6\\times6\\times6\\times6=6^{4}=1296$."
@@ -395,7 +377,6 @@
     "topic": "Select then designate",
     "level": "Medium",
     "prompt": "How many committees of five persons with a chairperson can be selected from 12 persons?",
-    "formula": "",
     "steps": [
       "Choose the chairperson first: $12$ ways.||Then choose the other $4$ committee members from the remaining $11$ persons: ${}^{11}C_{4}=330$ ways.",
       "Total $=12\\times330=3960$. (Equivalently, choose the $5$ members and then designate one of them as chairperson.)"
@@ -413,7 +394,6 @@
     "topic": "General block formula",
     "level": "Hard",
     "prompt": "Find the number of permutations of $n$ distinct things taken $r$ together, in which 3 particular things must occur together. Assume $3\\le r\\le n$.",
-    "formula": "",
     "steps": [
       "The $3$ particular things must be in the selection, so choose the other $r-3$ things from the remaining $n-3$: ${}^{n-3}C_{r-3}$ ways.",
       "Tie the $3$ particular things into one block. Then there are $(r-3)+1=r-2$ objects to arrange: $(r-2)!$ ways. Inside the block, the $3$ things arrange in $3!$ ways.",
@@ -434,7 +414,6 @@
     "topic": "Digit formation with cases",
     "level": "Medium",
     "prompt": "Find the number of integers greater than 7000 that can be formed with the digits 3, 5, 7, 8 and 9, where no digit is repeated.",
-    "formula": "",
     "steps": [
       "Split by the number of digits.||Four-digit integers greater than $7000$ must start with $7$, $8$ or $9$: $3$ choices for the thousands place. The remaining $3$ places are filled from the other $4$ digits in ${}^{4}P_{3}=24$ ways. This gives $3\\times24=72$.",
       "Every five-digit integer formed from these digits is greater than $7000$, and there are $5!=120$ of them.||Total $=72+120=192$."
@@ -453,7 +432,6 @@
     "topic": "Combination equations",
     "level": "Hard",
     "prompt": "If ${}^{n}C_{r-1}=36$, ${}^{n}C_{r}=84$ and ${}^{n}C_{r+1}=126$, find ${}^{r}C_{2}$.",
-    "formula": "",
     "steps": [
       "Use the ratio $\\dfrac{{}^{n}C_{r}}{{}^{n}C_{r-1}}=\\dfrac{n-r+1}{r}$. Here $\\dfrac{84}{36}=\\dfrac{7}{3}$, so $\\dfrac{n-r+1}{r}=\\dfrac{7}{3}$, giving $3n-10r+3=0$.",
       "Similarly $\\dfrac{{}^{n}C_{r+1}}{{}^{n}C_{r}}=\\dfrac{n-r}{r+1}=\\dfrac{126}{84}=\\dfrac{3}{2}$, giving $2n-5r-3=0$.||Solving the two equations: from the second, $n=\\dfrac{5r+3}{2}$; substituting in the first gives $r=3$ and then $n=9$.",
@@ -473,7 +451,6 @@
     "topic": "Complement counting",
     "level": "Medium",
     "prompt": "How many numbers are there between 99 and 1000 having at least one of their digits 7?",
-    "formula": "",
     "steps": [
       "These are the three-digit numbers. Use the complement: total three-digit numbers minus those with no digit $7$.||Total $=9\\times10\\times10=900$.",
       "With no $7$: the hundreds digit has $8$ choices ($1$ to $9$ except $7$), and the tens and units digits have $9$ choices each ($0$ to $9$ except $7$): $8\\times9\\times9=648$.||Hence $900-648=252$."
@@ -492,7 +469,6 @@
     "topic": "Dictionary order with repeated letters",
     "level": "Hard",
     "prompt": "If all permutations of the letters of the word AGAIN are arranged in the order as in a dictionary, what is the 49th word?",
-    "formula": "",
     "steps": [
       "The letters in alphabetical order are A, A, G, I, N. Count words by their first letter, dividing by $2!$ when both A's remain.||Starting with A: $\\dfrac{4!}{1}=24$ words (the remaining letters A, G, I, N are distinct). Starting with G: $\\dfrac{4!}{2!}=12$ words. Starting with I: $\\dfrac{4!}{2!}=12$ words.",
       "So words $1$ to $24$ start with A, $25$ to $36$ with G, and $37$ to $48$ with I. The $49$th word is the first word starting with N, i.e. N followed by the remaining letters in alphabetical order: NAAGI."
@@ -511,7 +487,6 @@
     "topic": "Gap method, general proof",
     "level": "Hard",
     "prompt": "Suppose $m$ men and $n$ women are to be seated in a row so that no two women sit together. If $m>n$, show that the number of ways in which they can be seated is $\\dfrac{m!\\,(m+1)!}{(m-n+1)!}$.",
-    "formula": "",
     "steps": [
       "Seat the men first: they can be arranged in $m!$ ways. This creates $m+1$ gaps (before, between and after the men).",
       "To keep no two women together, place at most one woman in each gap. The $n$ distinct women can be placed into the $m+1$ gaps in ${}^{m+1}P_{n}=\\dfrac{(m+1)!}{(m+1-n)!}$ ways; this is possible since $m>n$.",
@@ -532,7 +507,6 @@
     "topic": "Complement counting",
     "level": "Medium",
     "prompt": "Ten different letters of the alphabet are given. Words with five letters are formed from these given letters. Find the number of words which have at least one letter repeated.",
-    "formula": "",
     "steps": [
       "Use the complement. With repetition allowed, each of the $5$ places can be filled in $10$ ways: $10^{5}=100000$ words in all.",
       "Words with no letter repeated: ${}^{10}P_{5}=10\\times9\\times8\\times7\\times6=30240$.||Hence words with at least one repetition $=100000-30240=69760$."
@@ -551,7 +525,6 @@
     "topic": "Digit formation with divisibility",
     "level": "Hard",
     "prompt": "A five-digit number divisible by 3 is to be formed using the digits 0, 1, 2, 3, 4 and 5 without repetition. Find the total number of ways this can be done.",
-    "formula": "",
     "steps": [
       "A number is divisible by $3$ exactly when the sum of its digits is divisible by $3$. Choose $5$ of the $6$ digits: the total $0+1+2+3+4+5=15$, so the omitted digit must itself be divisible by $3$, i.e. omit $0$ or omit $3$.",
       "Case 1: digits $1,2,3,4,5$ (omit $0$). All arrangements are five-digit: $5!=120$.||Case 2: digits $0,1,2,4,5$ (omit $3$). The first digit cannot be $0$: $4$ choices, then the remaining $4$ digits arrange in $4!$ ways, giving $4\\times24=96$.",
@@ -572,7 +545,6 @@
     "topic": "At least one of each kind",
     "level": "Medium",
     "prompt": "Given 5 different green dyes, 4 different blue dyes and 3 different red dyes, find the number of combinations of dyes which can be chosen taking at least one green and one blue dye. (Any number of red dyes, including none, may be taken.)",
-    "formula": "",
     "steps": [
       "For each colour, count the non-empty selections. Green: each of the $5$ dyes is either taken or not, excluding taking none: $2^{5}-1=31$.||Blue: $2^{4}-1=15$. Red: any selection, including none: $2^{3}=8$.",
       "The choices for the three colours are independent, so multiply: $31\\times15\\times8=3720$."
@@ -591,7 +563,6 @@
     "topic": "Casework and complement",
     "level": "Hard",
     "prompt": "A committee of 6 is to be chosen from 10 men and 7 women so as to contain at least 3 men and at least 2 women. In how many different ways can this be done if two particular women refuse to serve on the same committee?",
-    "formula": "",
     "steps": [
       "First ignore the refusal. At least $3$ men and at least $2$ women in a committee of $6$ means $3$ men $+3$ women or $4$ men $+2$ women: ${}^{10}C_{3}\\times{}^{7}C_{3}+{}^{10}C_{4}\\times{}^{7}C_{2}=4200+4410=8610$.",
       "Now subtract the committees in which both particular women serve. With both of them in, we need $4$ more with at least $3$ men: either $4$ men, ${}^{10}C_{4}=210$, or $3$ men and $1$ more woman from the other $5$, ${}^{10}C_{3}\\times{}^{5}C_{1}=600$. Together: $810$.",
@@ -612,7 +583,6 @@
     "topic": "Reserved places",
     "level": "Medium",
     "prompt": "To fill 12 vacancies there are 25 candidates, of which 5 are from scheduled castes. If 3 of the vacancies are reserved for scheduled caste candidates while the rest are open to all, in how many ways can the selection be made?",
-    "formula": "",
     "steps": [
       "Fill the $3$ reserved vacancies from the $5$ scheduled caste candidates: ${}^{5}C_{3}=10$ ways.",
       "The remaining $9$ vacancies are open to all, so they are filled from the $22$ candidates who remain — including the $2$ scheduled caste candidates not already selected: ${}^{22}C_{9}=497420$ ways.||Total $=10\\times497420=4974200$."
@@ -631,7 +601,6 @@
     "topic": "Select then arrange",
     "level": "Medium",
     "prompt": "There are 10 persons named $P_{1},P_{2},\\ldots,P_{10}$. Out of these 10 persons, 5 persons are to be arranged in a line such that in each arrangement $P_{1}$ must occur whereas $P_{4}$ and $P_{5}$ do not occur. Find the number of such possible arrangements.",
-    "formula": "",
     "steps": [
       "$P_{1}$ is in, and $P_{4},P_{5}$ are out, so the other $4$ persons are selected from the remaining $7$ persons: ${}^{7}C_{4}=35$ ways.",
       "Each selection of $5$ distinct persons can be arranged in a line in $5!=120$ ways.||Total $=35\\times120=4200$."

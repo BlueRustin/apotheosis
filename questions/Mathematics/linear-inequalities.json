@@ -5,7 +5,6 @@
     "topic": "Rational inequalities",
     "level": "Hard",
     "prompt": "Solve for real $x$: $\\dfrac{x-2}{x+5}>2$.",
-    "formula": "",
     "steps": [
       "Domain first: $x\\ne -5$, since the denominator cannot be zero. Do not cross-multiply — the sign of $x+5$ is unknown.",
       "Bring everything to one side (Ushank Sir's method): $\\dfrac{x-2}{x+5}-2>0 \\Rightarrow \\dfrac{x-2-2x-10}{x+5}>0 \\Rightarrow \\dfrac{-x-12}{x+5}>0$.",
@@ -28,7 +27,6 @@
     "topic": "System of rational inequalities",
     "level": "Hard",
     "prompt": "Solve the system for real $x$: $\\dfrac{x}{2x+1}\\ge\\dfrac14$ and $\\dfrac{6x}{4x-1}<\\dfrac12$.",
-    "formula": "",
     "steps": [
       "Domain: $x\\ne-\\dfrac12$ and $x\\ne\\dfrac14$. Solve each inequality separately, then intersect.",
       "First: $\\dfrac{x}{2x+1}-\\dfrac14\\ge0 \\Rightarrow \\dfrac{4x-(2x+1)}{4(2x+1)}\\ge0 \\Rightarrow \\dfrac{2x-1}{8x+4}\\ge0$. Same-sign cases give $x\\ge\\dfrac12$, or $x<-\\dfrac12$ (strict, since $x=-\\dfrac12$ is outside the domain).",
@@ -50,7 +48,6 @@
     "topic": "Modulus inequalities",
     "level": "Medium",
     "prompt": "Solve for real $x$: $1\\le|x-2|\\le3$.",
-    "formula": "",
     "steps": [
       "Both conditions must hold together: $|x-2|\\ge1$ and $|x-2|\\le3$.",
       "$|x-2|\\ge1$ gives $x-2\\le-1$ or $x-2\\ge1$, i.e. $x\\le1$ or $x\\ge3$: $x\\in(-\\infty,1]\\cup[3,\\infty)$.",
@@ -72,7 +69,6 @@
     "topic": "Word problems",
     "level": "Medium",
     "prompt": "A man wants to cut three lengths from a single piece of board of length $91$ cm. The second length is to be $3$ cm longer than the shortest and the third length is to be twice as long as the shortest. What are the possible lengths of the shortest board if the third piece is to be at least $5$ cm longer than the second?",
-    "formula": "",
     "steps": [
       "Let the shortest length be $x$ cm. Then the second is $(x+3)$ cm and the third is $2x$ cm.",
       "All three pieces come from the $91$ cm board: $x+(x+3)+2x\\le91 \\Rightarrow 4x\\le88 \\Rightarrow x\\le22$.",
@@ -94,7 +90,6 @@
     "topic": "Mixture problems",
     "level": "Medium",
     "prompt": "A solution of $8\\%$ boric acid is to be diluted by adding a $2\\%$ boric acid solution to it. The resulting mixture is to be more than $4\\%$ but less than $6\\%$ boric acid. If we have $640$ litres of the $8\\%$ solution, how many litres of the $2\\%$ solution will have to be added?",
-    "formula": "",
     "steps": [
       "Let $x$ litres of the $2\\%$ solution be added. Total mixture is $(640+x)$ litres and the boric acid in it is $\\dfrac{8}{100}(640)+\\dfrac{2}{100}x$ litres.",
       "More than $4\\%$ and less than $6\\%$ gives $\\dfrac{4}{100}(640+x)<\\dfrac{8(640)+2x}{100}<\\dfrac{6}{100}(640+x)$, i.e. $4(640+x)<5120+2x<6(640+x)$.",
@@ -116,7 +111,6 @@
     "topic": "Linear inequality in one variable",
     "level": "Medium",
     "prompt": "Solve for real $x$: $\\dfrac{x}{4}<\\dfrac{5x-2}{3}-\\dfrac{7x-3}{5}$.",
-    "formula": "",
     "steps": [
       "Combine the right side over the common denominator $15$: $\\dfrac{x}{4}<\\dfrac{5(5x-2)-3(7x-3)}{15}=\\dfrac{4x-1}{15}$.",
       "Multiply both sides by $60$ (positive, so the sign stays): $15x<4(4x-1)=16x-4$.",
@@ -136,7 +130,6 @@
     "topic": "Word problems",
     "level": "Medium",
     "prompt": "Find all pairs of consecutive odd positive integers both of which are smaller than $10$ such that their sum is more than $11$.",
-    "formula": "",
     "steps": [
       "Let the smaller odd integer be $x$; the next consecutive odd integer is $x+2$. Both are positive and smaller than $10$, so $x+2<10$, i.e. $x<8$.",
       "The sum is more than $11$: $x+(x+2)>11 \\Rightarrow 2x>9 \\Rightarrow x>4.5$.",
@@ -157,7 +150,6 @@
     "topic": "Double inequalities",
     "level": "Medium",
     "prompt": "Solve for real $x$: $6\\le-3(2x-4)<12$.",
-    "formula": "",
     "steps": [
       "Expand the middle: $6\\le-6x+12<12$.",
       "Subtract $12$ from all three parts: $-6\\le-6x<0$.",
@@ -178,7 +170,6 @@
     "topic": "Double inequalities",
     "level": "Medium",
     "prompt": "Solve for real $x$: $-12<4-\\dfrac{3x}{-5}\\le2$.",
-    "formula": "",
     "steps": [
       "First simplify the sign: $-\\dfrac{3x}{-5}=+\\dfrac{3x}{5}$, so $-12<4+\\dfrac{3x}{5}\\le2$.",
       "Subtract $4$ from all three parts: $-16<\\dfrac{3x}{5}\\le-2$.",
@@ -199,7 +190,6 @@
     "topic": "System of inequalities in one variable",
     "level": "Medium",
     "prompt": "Solve the system and represent the solution on the number line: $5(2x-7)-3(2x+3)\\le0$ and $2x+19\\le6x+47$.",
-    "formula": "",
     "steps": [
       "First inequality: $10x-35-6x-9\\le0 \\Rightarrow 4x\\le44 \\Rightarrow x\\le11$.",
       "Second inequality: subtract $2x$ and $47$ from both sides: $-28\\le4x \\Rightarrow x\\ge-7$.",
@@ -220,7 +210,6 @@
     "topic": "Rational inequalities",
     "level": "Medium",
     "prompt": "Solve for $x$: $\\dfrac{4}{x+1}\\le3\\le\\dfrac{6}{x+1}$, where $x>0$.",
-    "formula": "",
     "steps": [
       "Since $x>0$, $x+1$ is positive, so we may multiply through by $x+1$ without reversing any sign.",
       "Left part: $4\\le3(x+1) \\Rightarrow 1\\le3x \\Rightarrow x\\ge\\dfrac13$.",
@@ -242,7 +231,6 @@
     "topic": "Modulus and rational inequalities",
     "level": "Hard",
     "prompt": "Solve for real $x$: $\\dfrac{|x-2|-1}{|x-2|-2}\\le0$.",
-    "formula": "",
     "steps": [
       "Put $t=|x-2|\\ge0$. The fraction $\\dfrac{t-1}{t-2}\\le0$ needs opposite signs, or numerator zero; $t=2$ is excluded as it makes the denominator zero.",
       "Sign cases on $t$: the fraction is $\\le0$ exactly when $1\\le t<2$.",
@@ -265,7 +253,6 @@
     "topic": "Modulus and rational inequalities",
     "level": "Hard",
     "prompt": "Solve for real $x$: $\\dfrac{1}{|x|-3}\\le\\dfrac12$.",
-    "formula": "",
     "steps": [
       "Domain: $|x|\\ne3$, i.e. $x\\ne\\pm3$. Do not cross-multiply — the sign of $|x|-3$ is unknown. Split by that sign.",
       "If $|x|-3<0$, the left side is negative and hence $\\le\\dfrac12$ automatically. This gives $|x|<3$, i.e. $-3<x<3$.",
@@ -288,7 +275,6 @@
     "topic": "Modulus inequalities",
     "level": "Medium",
     "prompt": "Solve for real $x$: $|x-1|\\le5$ and $|x|\\ge2$.",
-    "formula": "",
     "steps": [
       "$|x-1|\\le5$ gives $-5\\le x-1\\le5$. Adding $1$ throughout: $-4\\le x\\le6$.",
       "$|x|\\ge2$ gives $x\\le-2$ or $x\\ge2$.",
@@ -309,7 +295,6 @@
     "topic": "Word problems",
     "level": "Medium",
     "prompt": "The water acidity in a pool is considered normal when the average pH reading of three daily measurements is between $8.2$ and $8.5$. If the first two pH readings are $8.48$ and $8.35$, find the range of pH value for the third reading that will result in the acidity level being normal.",
-    "formula": "",
     "steps": [
       "Let the third reading be $x$. Normal acidity means $8.2<\\dfrac{8.48+8.35+x}{3}<8.5$, i.e. $8.2<\\dfrac{16.83+x}{3}<8.5$.",
       "Multiply all three parts by $3$: $24.6<16.83+x<25.5$.",
@@ -330,7 +315,6 @@
     "topic": "Word problems",
     "level": "Medium",
     "prompt": "The longest side of a triangle is twice the shortest side and the third side is $2$ cm longer than the shortest side. If the perimeter of the triangle is more than $166$ cm, find the minimum length of the shortest side.",
-    "formula": "",
     "steps": [
       "Let the shortest side be $x$ cm. The sides are $x$, $x+2$ and $2x$ cm, so the perimeter is $4x+2$ cm.",
       "Perimeter more than $166$ cm: $4x+2>166 \\Rightarrow 4x>164 \\Rightarrow x>41$.",
@@ -351,7 +335,6 @@
     "topic": "System of rational inequalities",
     "level": "Hard",
     "prompt": "Solve the system for real $x$: $\\dfrac{2x+1}{7x-1}>5$ and $\\dfrac{x+7}{x-8}>2$.",
-    "formula": "",
     "steps": [
       "Domain: $x\\ne\\dfrac17$ and $x\\ne8$. Solve each separately by bringing everything to one side — never cross-multiply with an unknown-sign denominator.",
       "First: $\\dfrac{2x+1}{7x-1}-5>0 \\Rightarrow \\dfrac{6-33x}{7x-1}>0$. Opposite/same-sign cases give $\\dfrac17<x<\\dfrac{2}{11}$.",

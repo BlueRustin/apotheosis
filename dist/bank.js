@@ -2268,7 +2268,6 @@ const bank=[
     "topic": "Rational inequalities",
     "level": "Hard",
     "prompt": "Solve for real $x$: $\\dfrac{x-2}{x+5}>2$.",
-    "formula": "",
     "steps": [
       "Domain first: $x\\ne -5$, since the denominator cannot be zero. Do not cross-multiply — the sign of $x+5$ is unknown.",
       "Bring everything to one side (Ushank Sir's method): $\\dfrac{x-2}{x+5}-2>0 \\Rightarrow \\dfrac{x-2-2x-10}{x+5}>0 \\Rightarrow \\dfrac{-x-12}{x+5}>0$.",
@@ -2292,7 +2291,6 @@ const bank=[
     "topic": "System of rational inequalities",
     "level": "Hard",
     "prompt": "Solve the system for real $x$: $\\dfrac{x}{2x+1}\\ge\\dfrac14$ and $\\dfrac{6x}{4x-1}\u003c\\dfrac12$.",
-    "formula": "",
     "steps": [
       "Domain: $x\\ne-\\dfrac12$ and $x\\ne\\dfrac14$. Solve each inequality separately, then intersect.",
       "First: $\\dfrac{x}{2x+1}-\\dfrac14\\ge0 \\Rightarrow \\dfrac{4x-(2x+1)}{4(2x+1)}\\ge0 \\Rightarrow \\dfrac{2x-1}{8x+4}\\ge0$. Same-sign cases give $x\\ge\\dfrac12$, or $x\u003c-\\dfrac12$ (strict, since $x=-\\dfrac12$ is outside the domain).",
@@ -2315,7 +2313,6 @@ const bank=[
     "topic": "Modulus inequalities",
     "level": "Medium",
     "prompt": "Solve for real $x$: $1\\le|x-2|\\le3$.",
-    "formula": "",
     "steps": [
       "Both conditions must hold together: $|x-2|\\ge1$ and $|x-2|\\le3$.",
       "$|x-2|\\ge1$ gives $x-2\\le-1$ or $x-2\\ge1$, i.e. $x\\le1$ or $x\\ge3$: $x\\in(-\\infty,1]\\cup[3,\\infty)$.",
@@ -2338,7 +2335,6 @@ const bank=[
     "topic": "Word problems",
     "level": "Medium",
     "prompt": "A man wants to cut three lengths from a single piece of board of length $91$ cm. The second length is to be $3$ cm longer than the shortest and the third length is to be twice as long as the shortest. What are the possible lengths of the shortest board if the third piece is to be at least $5$ cm longer than the second?",
-    "formula": "",
     "steps": [
       "Let the shortest length be $x$ cm. Then the second is $(x+3)$ cm and the third is $2x$ cm.",
       "All three pieces come from the $91$ cm board: $x+(x+3)+2x\\le91 \\Rightarrow 4x\\le88 \\Rightarrow x\\le22$.",
@@ -2361,7 +2357,6 @@ const bank=[
     "topic": "Mixture problems",
     "level": "Medium",
     "prompt": "A solution of $8\\%$ boric acid is to be diluted by adding a $2\\%$ boric acid solution to it. The resulting mixture is to be more than $4\\%$ but less than $6\\%$ boric acid. If we have $640$ litres of the $8\\%$ solution, how many litres of the $2\\%$ solution will have to be added?",
-    "formula": "",
     "steps": [
       "Let $x$ litres of the $2\\%$ solution be added. Total mixture is $(640+x)$ litres and the boric acid in it is $\\dfrac{8}{100}(640)+\\dfrac{2}{100}x$ litres.",
       "More than $4\\%$ and less than $6\\%$ gives $\\dfrac{4}{100}(640+x)\u003c\\dfrac{8(640)+2x}{100}\u003c\\dfrac{6}{100}(640+x)$, i.e. $4(640+x)\u003c5120+2x\u003c6(640+x)$.",
@@ -2384,7 +2379,6 @@ const bank=[
     "topic": "Linear inequality in one variable",
     "level": "Medium",
     "prompt": "Solve for real $x$: $\\dfrac{x}{4}\u003c\\dfrac{5x-2}{3}-\\dfrac{7x-3}{5}$.",
-    "formula": "",
     "steps": [
       "Combine the right side over the common denominator $15$: $\\dfrac{x}{4}\u003c\\dfrac{5(5x-2)-3(7x-3)}{15}=\\dfrac{4x-1}{15}$.",
       "Multiply both sides by $60$ (positive, so the sign stays): $15x\u003c4(4x-1)=16x-4$.",
@@ -2405,7 +2399,6 @@ const bank=[
     "topic": "Word problems",
     "level": "Medium",
     "prompt": "Find all pairs of consecutive odd positive integers both of which are smaller than $10$ such that their sum is more than $11$.",
-    "formula": "",
     "steps": [
       "Let the smaller odd integer be $x$; the next consecutive odd integer is $x+2$. Both are positive and smaller than $10$, so $x+2\u003c10$, i.e. $x\u003c8$.",
       "The sum is more than $11$: $x+(x+2)>11 \\Rightarrow 2x>9 \\Rightarrow x>4.5$.",
@@ -2427,7 +2420,6 @@ const bank=[
     "topic": "Double inequalities",
     "level": "Medium",
     "prompt": "Solve for real $x$: $6\\le-3(2x-4)\u003c12$.",
-    "formula": "",
     "steps": [
       "Expand the middle: $6\\le-6x+12\u003c12$.",
       "Subtract $12$ from all three parts: $-6\\le-6x\u003c0$.",
@@ -2449,7 +2441,6 @@ const bank=[
     "topic": "Double inequalities",
     "level": "Medium",
     "prompt": "Solve for real $x$: $-12\u003c4-\\dfrac{3x}{-5}\\le2$.",
-    "formula": "",
     "steps": [
       "First simplify the sign: $-\\dfrac{3x}{-5}=+\\dfrac{3x}{5}$, so $-12\u003c4+\\dfrac{3x}{5}\\le2$.",
       "Subtract $4$ from all three parts: $-16\u003c\\dfrac{3x}{5}\\le-2$.",
@@ -2471,7 +2462,6 @@ const bank=[
     "topic": "System of inequalities in one variable",
     "level": "Medium",
     "prompt": "Solve the system and represent the solution on the number line: $5(2x-7)-3(2x+3)\\le0$ and $2x+19\\le6x+47$.",
-    "formula": "",
     "steps": [
       "First inequality: $10x-35-6x-9\\le0 \\Rightarrow 4x\\le44 \\Rightarrow x\\le11$.",
       "Second inequality: subtract $2x$ and $47$ from both sides: $-28\\le4x \\Rightarrow x\\ge-7$.",
@@ -2493,7 +2483,6 @@ const bank=[
     "topic": "Rational inequalities",
     "level": "Medium",
     "prompt": "Solve for $x$: $\\dfrac{4}{x+1}\\le3\\le\\dfrac{6}{x+1}$, where $x>0$.",
-    "formula": "",
     "steps": [
       "Since $x>0$, $x+1$ is positive, so we may multiply through by $x+1$ without reversing any sign.",
       "Left part: $4\\le3(x+1) \\Rightarrow 1\\le3x \\Rightarrow x\\ge\\dfrac13$.",
@@ -2516,7 +2505,6 @@ const bank=[
     "topic": "Modulus and rational inequalities",
     "level": "Hard",
     "prompt": "Solve for real $x$: $\\dfrac{|x-2|-1}{|x-2|-2}\\le0$.",
-    "formula": "",
     "steps": [
       "Put $t=|x-2|\\ge0$. The fraction $\\dfrac{t-1}{t-2}\\le0$ needs opposite signs, or numerator zero; $t=2$ is excluded as it makes the denominator zero.",
       "Sign cases on $t$: the fraction is $\\le0$ exactly when $1\\le t\u003c2$.",
@@ -2540,7 +2528,6 @@ const bank=[
     "topic": "Modulus and rational inequalities",
     "level": "Hard",
     "prompt": "Solve for real $x$: $\\dfrac{1}{|x|-3}\\le\\dfrac12$.",
-    "formula": "",
     "steps": [
       "Domain: $|x|\\ne3$, i.e. $x\\ne\\pm3$. Do not cross-multiply — the sign of $|x|-3$ is unknown. Split by that sign.",
       "If $|x|-3\u003c0$, the left side is negative and hence $\\le\\dfrac12$ automatically. This gives $|x|\u003c3$, i.e. $-3\u003cx\u003c3$.",
@@ -2564,7 +2551,6 @@ const bank=[
     "topic": "Modulus inequalities",
     "level": "Medium",
     "prompt": "Solve for real $x$: $|x-1|\\le5$ and $|x|\\ge2$.",
-    "formula": "",
     "steps": [
       "$|x-1|\\le5$ gives $-5\\le x-1\\le5$. Adding $1$ throughout: $-4\\le x\\le6$.",
       "$|x|\\ge2$ gives $x\\le-2$ or $x\\ge2$.",
@@ -2586,7 +2572,6 @@ const bank=[
     "topic": "Word problems",
     "level": "Medium",
     "prompt": "The water acidity in a pool is considered normal when the average pH reading of three daily measurements is between $8.2$ and $8.5$. If the first two pH readings are $8.48$ and $8.35$, find the range of pH value for the third reading that will result in the acidity level being normal.",
-    "formula": "",
     "steps": [
       "Let the third reading be $x$. Normal acidity means $8.2\u003c\\dfrac{8.48+8.35+x}{3}\u003c8.5$, i.e. $8.2\u003c\\dfrac{16.83+x}{3}\u003c8.5$.",
       "Multiply all three parts by $3$: $24.6\u003c16.83+x\u003c25.5$.",
@@ -2608,7 +2593,6 @@ const bank=[
     "topic": "Word problems",
     "level": "Medium",
     "prompt": "The longest side of a triangle is twice the shortest side and the third side is $2$ cm longer than the shortest side. If the perimeter of the triangle is more than $166$ cm, find the minimum length of the shortest side.",
-    "formula": "",
     "steps": [
       "Let the shortest side be $x$ cm. The sides are $x$, $x+2$ and $2x$ cm, so the perimeter is $4x+2$ cm.",
       "Perimeter more than $166$ cm: $4x+2>166 \\Rightarrow 4x>164 \\Rightarrow x>41$.",
@@ -2630,7 +2614,6 @@ const bank=[
     "topic": "System of rational inequalities",
     "level": "Hard",
     "prompt": "Solve the system for real $x$: $\\dfrac{2x+1}{7x-1}>5$ and $\\dfrac{x+7}{x-8}>2$.",
-    "formula": "",
     "steps": [
       "Domain: $x\\ne\\dfrac17$ and $x\\ne8$. Solve each separately by bringing everything to one side — never cross-multiply with an unknown-sign denominator.",
       "First: $\\dfrac{2x+1}{7x-1}-5>0 \\Rightarrow \\dfrac{6-33x}{7x-1}>0$. Opposite/same-sign cases give $\\dfrac17\u003cx\u003c\\dfrac{2}{11}$.",
@@ -2654,7 +2637,6 @@ const bank=[
     "topic": "Block method with repeated letters",
     "level": "Hard",
     "prompt": "In how many ways can the letters of the word PERMUTATIONS be arranged if (i) the words start with P and end with S, (ii) the vowels are all together, (iii) there are always 4 letters between P and S?",
-    "formula": "",
     "steps": [
       "PERMUTATIONS has $12$ letters, with T repeated twice; the vowels are E, U, A, I, O.||(i) Fix P first and S last. The middle $10$ letters contain T twice, so they can be arranged in $\\dfrac{10!}{2!}=1814400$ ways.",
       "(ii) Ushank Sir's block method: tie the $5$ vowels into one block. Then there are $7$ consonants (T twice) plus the block, i.e. $8$ objects with T repeated: $\\dfrac{8!}{2!}$ arrangements.||Inside the block the $5$ distinct vowels arrange in $5!$ ways. Hence $\\dfrac{8!}{2!}\\times5!=2419200$.",
@@ -2676,7 +2658,6 @@ const bank=[
     "topic": "Complement with repeated letters",
     "level": "Hard",
     "prompt": "In how many of the distinct permutations of the letters in MISSISSIPPI are the four I's not all together?",
-    "formula": "",
     "steps": [
       "MISSISSIPPI has $11$ letters: I four times, S four times, P twice, M once. Total distinct permutations $=\\dfrac{11!}{4!\\,4!\\,2!}=34650$.",
       "Count the opposite first, as on the slide: tie IIII into one block. Then there are $8$ objects (S four times, P twice), giving $\\dfrac{8!}{4!\\,2!}=840$ permutations with all four I's together.||Subtract: $34650-840=33810$. Here 'not come together' means not all four together."
@@ -2697,7 +2678,6 @@ const bank=[
     "topic": "Block method",
     "level": "Hard",
     "prompt": "Using all the letters of the word DAUGHTER, each exactly once, how many words can be formed if (i) the word starts with a vowel, (ii) the vowels occur together, (iii) the consonants occur together, (iv) both the vowels and the consonants occur together?",
-    "formula": "",
     "steps": [
       "DAUGHTER has $8$ distinct letters: vowels A, U, E and consonants D, G, H, T, R.||(i) Fill the first box with a vowel: $3$ choices. The remaining $7$ letters arrange in $7!$ ways. Hence $3\\times7!=15120$.",
       "(ii) Block the vowels: (AUE) with $5$ consonants gives $6$ objects, arranged in $6!$ ways; inside the block $3!$ ways. Hence $6!\\times3!=4320$.||(iii) Block the consonants: (DGHTR) with $3$ vowels gives $4$ objects, arranged in $4!$ ways; inside the block $5!$ ways. Hence $4!\\times5!=2880$.",
@@ -2718,7 +2698,6 @@ const bank=[
     "topic": "Dictionary order with repeated letters",
     "level": "Hard",
     "prompt": "If the different permutations of all the letters of the word EXAMINATION are listed as in a dictionary, how many words are there in this list before the first word starting with E?",
-    "formula": "",
     "steps": [
       "EXAMINATION has $11$ letters: A, I and N each twice. Before E, the only possible first letter present in the word is A (there is no B, C or D).",
       "Fix A first. The remaining $10$ letters still have I twice and N twice, so they arrange in $\\dfrac{10!}{2!\\,2!}=907200$ ways.||These are exactly the words before the first E-word."
@@ -2738,9 +2717,10 @@ const bank=[
     "topic": "Block method with repeated letters",
     "level": "Medium",
     "prompt": "In how many ways can the letters of the word ASSASSINATION be arranged so that all the S's are together?",
-    "formula": "",
     "steps": [
-      "ASSASSINATION has $13$ letters: S four times, A three times, I twice, N twice.||Tie SSSS into one block. Then there are $10$ objects, with A, I, N still repeated, so the arrangements are $\\dfrac{10!}{3!\\,2!\\,2!}=151200$. The identical S's inside the block give no extra factor."
+      "ASSASSINATION has $13$ letters: S four times, A three times, I twice and N twice.",
+      "Tie all four S's into one block. The block plus the remaining $9$ letters makes $10$ objects to arrange.",
+      "A, I and N are still repeated, so divide by their factorials. The identical S's inside the block give no extra factor.||$\\dfrac{10!}{3!\\,2!\\,2!}=151200$"
     ],
     "answer": "$151200$",
     "source": "NCERT Class 11 Mathematics",
@@ -2757,7 +2737,6 @@ const bank=[
     "topic": "Casework in selections",
     "level": "Hard",
     "prompt": "A committee of 7 has to be formed from 9 boys and 4 girls. In how many ways can this be done when the committee consists of (i) exactly 3 girls, (ii) at least 3 girls, (iii) at most 3 girls?",
-    "formula": "",
     "steps": [
       "Split by the number of girls, as on the slide, and multiply the two selections in each case.||(i) $3$ girls and $4$ boys: ${}^{4}C_{3}\\times{}^{9}C_{4}=4\\times126=504$.",
       "(ii) At least $3$ girls means $3$ or $4$ girls: ${}^{4}C_{3}\\times{}^{9}C_{4}+{}^{4}C_{4}\\times{}^{9}C_{3}=504+84=588$.",
@@ -2779,7 +2758,6 @@ const bank=[
     "topic": "Casework in selections",
     "level": "Hard",
     "prompt": "In an examination, a question paper consists of 12 questions divided into two parts, Part I and Part II, containing 5 and 7 questions respectively. A student is required to attempt 8 questions in all, selecting at least 3 from each part. In how many ways can the student select the questions?",
-    "formula": "",
     "steps": [
       "Let the student take $k$ from Part I and $8-k$ from Part II, with at least $3$ from each. The possible splits are $3+5$, $4+4$ and $5+3$.",
       "Case $3+5$: ${}^{5}C_{3}\\times{}^{7}C_{5}=10\\times21=210$.||Case $4+4$: ${}^{5}C_{4}\\times{}^{7}C_{4}=5\\times35=175$.||Case $5+3$: ${}^{5}C_{5}\\times{}^{7}C_{3}=1\\times35=35$.",
@@ -2800,7 +2778,6 @@ const bank=[
     "topic": "Casework in selections",
     "level": "Medium",
     "prompt": "From a class of 25 students, 10 are to be chosen for an excursion party. There are 3 students who decide that either all of them will join or none of them will join. In how many ways can the excursion party be chosen?",
-    "formula": "",
     "steps": [
       "Make the two cases shown on the slide.||Case 1: all $3$ join. Choose the remaining $7$ from the other $22$ students: ${}^{22}C_{7}=170544$.",
       "Case 2: none of the $3$ joins. Choose all $10$ from the other $22$ students: ${}^{22}C_{10}=646646$.||Total $=170544+646646=817190$."
@@ -2820,7 +2797,6 @@ const bank=[
     "topic": "Select then arrange",
     "level": "Medium",
     "prompt": "How many words, with or without meaning, each of 2 vowels and 3 consonants can be formed from the letters of the word DAUGHTER?",
-    "formula": "",
     "steps": [
       "DAUGHTER has $3$ vowels and $5$ consonants. First select, then arrange — the 'Mix (P and C)' method.||Select $2$ vowels in ${}^{3}C_{2}=3$ ways and $3$ consonants in ${}^{5}C_{3}=10$ ways.",
       "Each selection of $5$ distinct letters can be arranged in $5!=120$ ways.||Total $=3\\times10\\times120=3600$."
@@ -2839,7 +2815,6 @@ const bank=[
     "topic": "Gap method",
     "level": "Hard",
     "prompt": "All the letters of the word EAMCOT are arranged in different possible ways. Find the number of such arrangements in which no two vowels are adjacent to each other.",
-    "formula": "",
     "steps": [
       "EAMCOT has $3$ vowels (E, A, O) and $3$ consonants (M, C, T). Arrange the consonants first: $3!=6$ ways. This creates $4$ gaps: $\\times\\,C\\,\\times\\,C\\,\\times\\,C\\,\\times$.",
       "Place the $3$ distinct vowels into different gaps so that no two vowels touch: ${}^{4}P_{3}=4\\times3\\times2=24$ ways.||Total $=6\\times24=144$."
@@ -2859,7 +2834,6 @@ const bank=[
     "topic": "Block method",
     "level": "Medium",
     "prompt": "Three married couples are to be seated in a row having six seats in a cinema hall. If spouses are to be seated next to each other, in how many ways can they be seated? Find also the number of ways of their seating if all the ladies sit together.",
-    "formula": "",
     "steps": [
       "Treat each couple as one block. The $3$ blocks arrange in $3!$ ways, and inside each block the spouses can swap in $2!$ ways.||Hence $3!\\times2!\\times2!\\times2!=48$.",
       "If all the ladies sit together, block the $3$ ladies; with the $3$ men there are $4$ objects, arranged in $4!$ ways, and the ladies arrange inside their block in $3!$ ways.||Hence $4!\\times3!=144$."
@@ -2879,7 +2853,6 @@ const bank=[
     "topic": "Casework in selections",
     "level": "Medium",
     "prompt": "A boy has 3 library tickets and 8 books of his interest in the library. Of these 8, he does not want to borrow History Part II unless History Part I is also borrowed. In how many ways can he choose the three books to be borrowed?",
-    "formula": "",
     "steps": [
       "Split according to the two History books, as on the slide; the other $6$ books are unrestricted.||Case 1: neither History book: ${}^{6}C_{3}=20$.",
       "Case 2: History Part I only: choose the other $2$ from $6$: ${}^{6}C_{2}=15$.||Case 3: both History books: choose the third from $6$: ${}^{6}C_{1}=6$.",
@@ -2900,7 +2873,6 @@ const bank=[
     "topic": "Collinear points",
     "level": "Medium",
     "prompt": "Out of 18 points in a plane, no three are in the same line except five points which are collinear. Find the number of lines that can be formed joining the points.",
-    "formula": "",
     "steps": [
       "Any $2$ points determine a line, giving ${}^{18}C_{2}=153$ pairs.||But the ${}^{5}C_{2}=10$ pairs among the five collinear points all give the same single line, so they have been counted $10$ times instead of once.",
       "Correct the overcount: $153-10+1=144$."
@@ -2920,7 +2892,6 @@ const bank=[
     "topic": "Combinations in geometry",
     "level": "Medium",
     "prompt": "A convex polygon has 44 diagonals. Find the number of its sides.",
-    "formula": "",
     "steps": [
       "For an $n$-sided polygon, every pair of vertices gives a segment, ${}^{n}C_{2}$, and $n$ of these are sides, not diagonals. So diagonals $={}^{n}C_{2}-n$.",
       "Hence $\\dfrac{n(n-1)}{2}-n=44$, i.e. $n^{2}-3n-88=0$, i.e. $(n-11)(n+8)=0$.||Reject $n=-8$; the polygon has $11$ sides. Check: ${}^{11}C_{2}-11=55-11=44$."
@@ -2941,7 +2912,6 @@ const bank=[
     "topic": "Dictionary rank",
     "level": "Hard",
     "prompt": "The letters of the word ZENITH are written in all possible orders and listed as in a dictionary. How many words are possible, and what is the rank of the word ZENITH?",
-    "formula": "",
     "steps": [
       "All $6$ letters are distinct, so there are $6!=720$ words. In alphabetical order the letters are E, H, I, N, T, Z.",
       "Count the words before ZENITH place by place. First letter smaller than Z: $5$ choices, each giving $5!$ words: $5\\times120=600$.||With ZE fixed, third letter smaller than N: H, I, giving $2\\times3!=12$. With ZEN fixed, fourth letter smaller than I: H, giving $1\\times2!=2$. With ZENI fixed, fifth letter smaller than T: H, giving $1\\times1!=1$.",
@@ -2961,7 +2931,6 @@ const bank=[
     "topic": "Dictionary rank with repeated letters",
     "level": "Hard",
     "prompt": "The letters of the word SURITI are written in all possible orders and listed as in a dictionary. Find the rank of the word SURITI.",
-    "formula": "",
     "steps": [
       "The letters in alphabetical order are I, I, R, S, T, U, with I repeated twice. Count words before SURITI, dividing by $2!$ whenever both I's are still unused.",
       "First letter I: remaining letters are all distinct, $5!=120$. First letter R: remaining I, I, S, T, U give $\\dfrac{5!}{2!}=60$.||With S fixed: SI gives $4!=24$; SR gives $\\dfrac{4!}{2!}=12$; ST gives $\\dfrac{4!}{2!}=12$.",
@@ -2982,7 +2951,6 @@ const bank=[
     "topic": "Permutation equations",
     "level": "Hard",
     "prompt": "Find $r$ if (i) ${}^{5}P_{r}=2\\times{}^{6}P_{r-1}$, (ii) ${}^{5}P_{r}={}^{6}P_{r-1}$.",
-    "formula": "",
     "steps": [
       "Use ${}^{n}P_{r}=\\dfrac{n!}{(n-r)!}$ and cancel factorials, keeping the domain $1\\le r\\le5$ in view.||(i) $\\dfrac{5!}{(5-r)!}=2\\cdot\\dfrac{6!}{(7-r)!}$ gives $1=\\dfrac{12}{(7-r)(6-r)}$, so $(7-r)(6-r)=12$, i.e. $r^{2}-13r+30=0$, i.e. $(r-3)(r-10)=0$.",
       "$r=10$ is impossible since $r\\le5$, so $r=3$. Check: ${}^{5}P_{3}=60$ and $2\\times{}^{6}P_{2}=2\\times30=60$.",
@@ -3004,7 +2972,6 @@ const bank=[
     "topic": "Combination equations",
     "level": "Medium",
     "prompt": "Determine $n$ if (i) ${}^{2n}C_{3}:{}^{n}C_{3}=12:1$, (ii) ${}^{2n}C_{3}:{}^{n}C_{3}=11:1$, where $n\\ge3$.",
-    "formula": "",
     "steps": [
       "Expand both combinations and cancel: $\\dfrac{{}^{2n}C_{3}}{{}^{n}C_{3}}=\\dfrac{2n(2n-1)(2n-2)}{n(n-1)(n-2)}=\\dfrac{4(2n-1)}{n-2}$.",
       "(i) $\\dfrac{4(2n-1)}{n-2}=12$ gives $\\dfrac{2n-1}{n-2}=3$, so $2n-1=3n-6$ and $n=5$.||(ii) $\\dfrac{4(2n-1)}{n-2}=11$ gives $8n-4=11n-22$, so $3n=18$ and $n=6$.",
@@ -3024,7 +2991,6 @@ const bank=[
     "topic": "Addition principle with cases",
     "level": "Medium",
     "prompt": "Given 5 flags of different colours, how many different signals can be generated if each signal requires the use of at least 2 flags, one below the other?",
-    "formula": "",
     "steps": [
       "Order matters because the flags are one below the other, so a signal of $k$ flags can be formed in ${}^{5}P_{k}$ ways. Split by the number of flags used, as in the slide's extension of the 2-flag question.",
       "$2$ flags: ${}^{5}P_{2}=20$. $3$ flags: ${}^{5}P_{3}=60$. $4$ flags: ${}^{5}P_{4}=120$. $5$ flags: ${}^{5}P_{5}=120$.||Add the disjoint cases: $20+60+120+120=320$."
@@ -3044,7 +3010,6 @@ const bank=[
     "topic": "Repetition allowed or not",
     "level": "Medium",
     "prompt": "There are 4 prizes to be distributed among 6 students. In how many ways can it be done when (a) no student gets more than one prize, (b) there is no restriction as to the number of prizes any student gets? The prizes are distinct.",
-    "formula": "",
     "steps": [
       "Give the prizes one by one.||(a) The first prize can go to $6$ students, the second to $5$, the third to $4$, the fourth to $3$: $6\\times5\\times4\\times3=360$.",
       "(b) With no restriction, each of the $4$ distinct prizes can go to any of the $6$ students: $6\\times6\\times6\\times6=6^{4}=1296$."
@@ -3064,7 +3029,6 @@ const bank=[
     "topic": "Select then designate",
     "level": "Medium",
     "prompt": "How many committees of five persons with a chairperson can be selected from 12 persons?",
-    "formula": "",
     "steps": [
       "Choose the chairperson first: $12$ ways.||Then choose the other $4$ committee members from the remaining $11$ persons: ${}^{11}C_{4}=330$ ways.",
       "Total $=12\\times330=3960$. (Equivalently, choose the $5$ members and then designate one of them as chairperson.)"
@@ -3083,7 +3047,6 @@ const bank=[
     "topic": "General block formula",
     "level": "Hard",
     "prompt": "Find the number of permutations of $n$ distinct things taken $r$ together, in which 3 particular things must occur together. Assume $3\\le r\\le n$.",
-    "formula": "",
     "steps": [
       "The $3$ particular things must be in the selection, so choose the other $r-3$ things from the remaining $n-3$: ${}^{n-3}C_{r-3}$ ways.",
       "Tie the $3$ particular things into one block. Then there are $(r-3)+1=r-2$ objects to arrange: $(r-2)!$ ways. Inside the block, the $3$ things arrange in $3!$ ways.",
@@ -3105,7 +3068,6 @@ const bank=[
     "topic": "Digit formation with cases",
     "level": "Medium",
     "prompt": "Find the number of integers greater than 7000 that can be formed with the digits 3, 5, 7, 8 and 9, where no digit is repeated.",
-    "formula": "",
     "steps": [
       "Split by the number of digits.||Four-digit integers greater than $7000$ must start with $7$, $8$ or $9$: $3$ choices for the thousands place. The remaining $3$ places are filled from the other $4$ digits in ${}^{4}P_{3}=24$ ways. This gives $3\\times24=72$.",
       "Every five-digit integer formed from these digits is greater than $7000$, and there are $5!=120$ of them.||Total $=72+120=192$."
@@ -3125,7 +3087,6 @@ const bank=[
     "topic": "Combination equations",
     "level": "Hard",
     "prompt": "If ${}^{n}C_{r-1}=36$, ${}^{n}C_{r}=84$ and ${}^{n}C_{r+1}=126$, find ${}^{r}C_{2}$.",
-    "formula": "",
     "steps": [
       "Use the ratio $\\dfrac{{}^{n}C_{r}}{{}^{n}C_{r-1}}=\\dfrac{n-r+1}{r}$. Here $\\dfrac{84}{36}=\\dfrac{7}{3}$, so $\\dfrac{n-r+1}{r}=\\dfrac{7}{3}$, giving $3n-10r+3=0$.",
       "Similarly $\\dfrac{{}^{n}C_{r+1}}{{}^{n}C_{r}}=\\dfrac{n-r}{r+1}=\\dfrac{126}{84}=\\dfrac{3}{2}$, giving $2n-5r-3=0$.||Solving the two equations: from the second, $n=\\dfrac{5r+3}{2}$; substituting in the first gives $r=3$ and then $n=9$.",
@@ -3146,7 +3107,6 @@ const bank=[
     "topic": "Complement counting",
     "level": "Medium",
     "prompt": "How many numbers are there between 99 and 1000 having at least one of their digits 7?",
-    "formula": "",
     "steps": [
       "These are the three-digit numbers. Use the complement: total three-digit numbers minus those with no digit $7$.||Total $=9\\times10\\times10=900$.",
       "With no $7$: the hundreds digit has $8$ choices ($1$ to $9$ except $7$), and the tens and units digits have $9$ choices each ($0$ to $9$ except $7$): $8\\times9\\times9=648$.||Hence $900-648=252$."
@@ -3166,7 +3126,6 @@ const bank=[
     "topic": "Dictionary order with repeated letters",
     "level": "Hard",
     "prompt": "If all permutations of the letters of the word AGAIN are arranged in the order as in a dictionary, what is the 49th word?",
-    "formula": "",
     "steps": [
       "The letters in alphabetical order are A, A, G, I, N. Count words by their first letter, dividing by $2!$ when both A's remain.||Starting with A: $\\dfrac{4!}{1}=24$ words (the remaining letters A, G, I, N are distinct). Starting with G: $\\dfrac{4!}{2!}=12$ words. Starting with I: $\\dfrac{4!}{2!}=12$ words.",
       "So words $1$ to $24$ start with A, $25$ to $36$ with G, and $37$ to $48$ with I. The $49$th word is the first word starting with N, i.e. N followed by the remaining letters in alphabetical order: NAAGI."
@@ -3186,7 +3145,6 @@ const bank=[
     "topic": "Gap method, general proof",
     "level": "Hard",
     "prompt": "Suppose $m$ men and $n$ women are to be seated in a row so that no two women sit together. If $m>n$, show that the number of ways in which they can be seated is $\\dfrac{m!\\,(m+1)!}{(m-n+1)!}$.",
-    "formula": "",
     "steps": [
       "Seat the men first: they can be arranged in $m!$ ways. This creates $m+1$ gaps (before, between and after the men).",
       "To keep no two women together, place at most one woman in each gap. The $n$ distinct women can be placed into the $m+1$ gaps in ${}^{m+1}P_{n}=\\dfrac{(m+1)!}{(m+1-n)!}$ ways; this is possible since $m>n$.",
@@ -3208,7 +3166,6 @@ const bank=[
     "topic": "Complement counting",
     "level": "Medium",
     "prompt": "Ten different letters of the alphabet are given. Words with five letters are formed from these given letters. Find the number of words which have at least one letter repeated.",
-    "formula": "",
     "steps": [
       "Use the complement. With repetition allowed, each of the $5$ places can be filled in $10$ ways: $10^{5}=100000$ words in all.",
       "Words with no letter repeated: ${}^{10}P_{5}=10\\times9\\times8\\times7\\times6=30240$.||Hence words with at least one repetition $=100000-30240=69760$."
@@ -3228,7 +3185,6 @@ const bank=[
     "topic": "Digit formation with divisibility",
     "level": "Hard",
     "prompt": "A five-digit number divisible by 3 is to be formed using the digits 0, 1, 2, 3, 4 and 5 without repetition. Find the total number of ways this can be done.",
-    "formula": "",
     "steps": [
       "A number is divisible by $3$ exactly when the sum of its digits is divisible by $3$. Choose $5$ of the $6$ digits: the total $0+1+2+3+4+5=15$, so the omitted digit must itself be divisible by $3$, i.e. omit $0$ or omit $3$.",
       "Case 1: digits $1,2,3,4,5$ (omit $0$). All arrangements are five-digit: $5!=120$.||Case 2: digits $0,1,2,4,5$ (omit $3$). The first digit cannot be $0$: $4$ choices, then the remaining $4$ digits arrange in $4!$ ways, giving $4\\times24=96$.",
@@ -3250,7 +3206,6 @@ const bank=[
     "topic": "At least one of each kind",
     "level": "Medium",
     "prompt": "Given 5 different green dyes, 4 different blue dyes and 3 different red dyes, find the number of combinations of dyes which can be chosen taking at least one green and one blue dye. (Any number of red dyes, including none, may be taken.)",
-    "formula": "",
     "steps": [
       "For each colour, count the non-empty selections. Green: each of the $5$ dyes is either taken or not, excluding taking none: $2^{5}-1=31$.||Blue: $2^{4}-1=15$. Red: any selection, including none: $2^{3}=8$.",
       "The choices for the three colours are independent, so multiply: $31\\times15\\times8=3720$."
@@ -3270,7 +3225,6 @@ const bank=[
     "topic": "Casework and complement",
     "level": "Hard",
     "prompt": "A committee of 6 is to be chosen from 10 men and 7 women so as to contain at least 3 men and at least 2 women. In how many different ways can this be done if two particular women refuse to serve on the same committee?",
-    "formula": "",
     "steps": [
       "First ignore the refusal. At least $3$ men and at least $2$ women in a committee of $6$ means $3$ men $+3$ women or $4$ men $+2$ women: ${}^{10}C_{3}\\times{}^{7}C_{3}+{}^{10}C_{4}\\times{}^{7}C_{2}=4200+4410=8610$.",
       "Now subtract the committees in which both particular women serve. With both of them in, we need $4$ more with at least $3$ men: either $4$ men, ${}^{10}C_{4}=210$, or $3$ men and $1$ more woman from the other $5$, ${}^{10}C_{3}\\times{}^{5}C_{1}=600$. Together: $810$.",
@@ -3292,7 +3246,6 @@ const bank=[
     "topic": "Reserved places",
     "level": "Medium",
     "prompt": "To fill 12 vacancies there are 25 candidates, of which 5 are from scheduled castes. If 3 of the vacancies are reserved for scheduled caste candidates while the rest are open to all, in how many ways can the selection be made?",
-    "formula": "",
     "steps": [
       "Fill the $3$ reserved vacancies from the $5$ scheduled caste candidates: ${}^{5}C_{3}=10$ ways.",
       "The remaining $9$ vacancies are open to all, so they are filled from the $22$ candidates who remain — including the $2$ scheduled caste candidates not already selected: ${}^{22}C_{9}=497420$ ways.||Total $=10\\times497420=4974200$."
@@ -3312,7 +3265,6 @@ const bank=[
     "topic": "Select then arrange",
     "level": "Medium",
     "prompt": "There are 10 persons named $P_{1},P_{2},\\ldots,P_{10}$. Out of these 10 persons, 5 persons are to be arranged in a line such that in each arrangement $P_{1}$ must occur whereas $P_{4}$ and $P_{5}$ do not occur. Find the number of such possible arrangements.",
-    "formula": "",
     "steps": [
       "$P_{1}$ is in, and $P_{4},P_{5}$ are out, so the other $4$ persons are selected from the remaining $7$ persons: ${}^{7}C_{4}=35$ ways.",
       "Each selection of $5$ distinct persons can be arranged in a line in $5!=120$ ways.||Total $=35\\times120=4200$."
@@ -4515,7 +4467,6 @@ const bank=[
     "topic": "Geometric progression — nth term",
     "level": "Medium",
     "prompt": "The $4^{\\text{th}}$ term of a G.P. is the square of its second term, and the first term is $-3$. Determine its $7^{\\text{th}}$ term.",
-    "formula": "",
     "steps": [
       "Let the common ratio be $r$. Ushank Sir's move: write both given terms as $a_n=ar^{\\,n-1}$ with $a=-3$. || $a_4=ar^3$ and $a_2=ar$, so $ar^3=(ar)^2=a^2r^2$.",
       "Terms of a G.P. are non-zero, so divide by $ar^2$: $r=a=-3$.",
@@ -4536,7 +4487,6 @@ const bank=[
     "topic": "Sum of a G.P. — sigma notation",
     "level": "Medium",
     "prompt": "Evaluate $\\sum_{k=1}^{11}\\left(2+3^k\\right)$.",
-    "formula": "",
     "steps": [
       "Expand as Ushank Sir does and separate the constant part from the powers: $\\sum_{k=1}^{11}(2+3^k)=(2+3)+(2+3^2)+\\cdots+(2+3^{11})$ || $=22+\\left(3+3^2+\\cdots+3^{11}\\right)$.",
       "The bracket is a G.P. with $a=3$, $r=3>1$, so $S_{11}=3\\left[\\dfrac{3^{11}-1}{3-1}\\right]=\\dfrac{3}{2}\\left(3^{11}-1\\right)$.",
@@ -4558,7 +4508,6 @@ const bank=[
     "topic": "Geometric progression — sum of terms",
     "level": "Medium",
     "prompt": "If $f$ is a function satisfying $f(x+y)=f(x)f(y)$ for all $x,y\\in\\mathbb{N}$, such that $f(1)=3$ and $\\sum_{x=1}^{n}f(x)=120$, find the value of $n$.",
-    "formula": "",
     "steps": [
       "Build the terms from the rule, as on the slide: $f(2)=f(1+1)=f(1)f(1)=9$ and $f(3)=f(2+1)=f(2)f(1)=27$. || So $f(1),f(2),f(3),\\ldots$ is $3,9,27,\\ldots$, a G.P. with $a=3$, $r=3$.",
       "Sum to $n$ terms: $3\\left[\\dfrac{3^n-1}{3-1}\\right]=120$, i.e. $\\dfrac{3^n-1}{2}=40$.",
@@ -4580,7 +4529,6 @@ const bank=[
     "topic": "Geometric progression — three terms",
     "level": "Hard",
     "prompt": "The sum of the first three terms of a G.P. is $\\dfrac{39}{10}$ and their product is $1$. Find the common ratio and the terms.",
-    "formula": "",
     "steps": [
       "Ushank Sir's note for exactly this type: when the sum and product of three G.P. terms are given, take the terms as $\\dfrac{a}{r},\\,a,\\,ar$.",
       "Product: $\\dfrac{a}{r}\\cdot a\\cdot ar=a^3=1$, so $a=1$ (real).",
@@ -4603,7 +4551,6 @@ const bank=[
     "topic": "Geometric progression — block sums",
     "level": "Hard",
     "prompt": "The sum of the first three terms of a G.P. is $16$ and the sum of the next three terms is $128$. Determine the first term, the common ratio and the sum to $n$ terms of the G.P.",
-    "formula": "",
     "steps": [
       "$S_3=16$ and $S_6-S_3=128$, so $S_6=144$, exactly as marked on the slide.",
       "$r=1$ is impossible (the two block sums would be equal), so with first term $a$ and ratio $r\\ne1$: $a\\left[\\dfrac{r^3-1}{r-1}\\right]=16$ ...(i) and $a\\left[\\dfrac{r^6-1}{r-1}\\right]=144$ ...(ii).",
@@ -4626,7 +4573,6 @@ const bank=[
     "topic": "Geometric progression — sum of terms",
     "level": "Medium",
     "prompt": "Given a G.P. with $a=729$ and $7^{\\text{th}}$ term $64$, determine $S_7$.",
-    "formula": "",
     "steps": [
       "$a_7=ar^6$, so $729r^6=64$ and $r^6=\\dfrac{64}{729}=\\left(\\dfrac{2}{3}\\right)^6$. || Hence $r=\\dfrac{2}{3}$ or $r=-\\dfrac{2}{3}$; the slide leaves this as homework, and both signs must be kept.",
       "If $r=\\dfrac{2}{3}$: $S_7=729\\left[\\dfrac{1-(2/3)^7}{1-2/3}\\right]=2187\\left(1-\\dfrac{128}{2187}\\right)=2059$.",
@@ -4648,7 +4594,6 @@ const bank=[
     "topic": "Geometric progression — proving",
     "level": "Medium",
     "prompt": "If the $4^{\\text{th}}$, $10^{\\text{th}}$ and $16^{\\text{th}}$ terms of a G.P. are $x$, $y$ and $z$ respectively, prove that $x$, $y$, $z$ are in G.P.",
-    "formula": "",
     "steps": [
       "Write each term with $a_n=ar^{\\,n-1}$: $x=ar^3$, $y=ar^9$, $z=ar^{15}$.",
       "To show $x,y,z$ are in G.P., Ushank Sir compares the two ratios: $\\dfrac{y}{x}=\\dfrac{ar^9}{ar^3}=r^6$ and $\\dfrac{z}{y}=\\dfrac{ar^{15}}{ar^9}=r^6$.",
@@ -4670,7 +4615,6 @@ const bank=[
     "topic": "Special series — repeated digits",
     "level": "Hard",
     "prompt": "Find the sum to $n$ terms of the sequence $8, 88, 888, 8888, \\ldots$",
-    "formula": "",
     "steps": [
       "$S_n=8+88+888+\\cdots$ to $n$ terms. Take out $8$, then multiply and divide by $9$ to make $9,99,999,\\ldots$ as on the slide: || $S_n=8\\left[1+11+111+\\cdots\\right]=\\dfrac{8}{9}\\left[9+99+999+\\cdots\\right]$.",
       "Write each term as a power of $10$ minus $1$: $S_n=\\dfrac{8}{9}\\left[(10-1)+(10^2-1)+\\cdots+(10^n-1)\\right]$ || $=\\dfrac{8}{9}\\left[\\left(10+10^2+\\cdots+10^n\\right)-n\\right]$.",
@@ -4692,7 +4636,6 @@ const bank=[
     "topic": "Geometric progression — proving",
     "level": "Medium",
     "prompt": "Show that the products of the corresponding terms of the sequences $a, ar, ar^2, \\ldots, ar^{\\,n-1}$ and $A, AR, AR^2, \\ldots, AR^{\\,n-1}$ form a G.P., and find the common ratio.",
-    "formula": "",
     "steps": [
       "Multiply corresponding terms: $aA,\\ aArR,\\ aAr^2R^2,\\ \\ldots,\\ aAr^{\\,n-1}R^{\\,n-1}$.",
       "First ratio: $\\dfrac{aArR}{aA}=rR$. Second ratio: $\\dfrac{aAr^2R^2}{aArR}=rR$. || In general each term is $rR$ times the previous one, since the $k^{\\text{th}}$ product is $aA(rR)^{k-1}$.",
@@ -4714,7 +4657,6 @@ const bank=[
     "topic": "Geometric progression — four terms",
     "level": "Hard",
     "prompt": "Find four numbers forming a geometric progression in which the third term is greater than the first term by $9$, and the second term is greater than the fourth by $18$.",
-    "formula": "",
     "steps": [
       "Let the numbers be $a, ar, ar^2, ar^3$. Then $a_3=a_1+9$ gives $ar^2-a=9$, i.e. $a(r^2-1)=9$ ...(i).",
       "And $a_2=a_4+18$ gives $ar-ar^3=18$, i.e. $a(r-r^3)=18$ ...(ii), or $-ar(r^2-1)=18$.",
@@ -4737,7 +4679,6 @@ const bank=[
     "topic": "Geometric progression — product of terms",
     "level": "Hard",
     "prompt": "If the first and the $n^{\\text{th}}$ term of a G.P. are $a$ and $b$ respectively, and if $P$ is the product of $n$ terms, prove that $P^2=(ab)^n$.",
-    "formula": "",
     "steps": [
       "With common ratio $r$, $b=ar^{\\,n-1}$ and $P=a\\cdot ar\\cdot ar^2\\cdots ar^{\\,n-1}$.",
       "Collect powers: $P=a^n r^{\\,0+1+2+\\cdots+(n-1)}=a^n r^{\\,n(n-1)/2}$, using $0+1+\\cdots+(n-1)=\\dfrac{n(n-1)}{2}$.",
@@ -4759,7 +4700,6 @@ const bank=[
     "topic": "Geometric progression — block sums",
     "level": "Hard",
     "prompt": "Show that the ratio of the sum of the first $n$ terms of a G.P. to the sum of the terms from the $(n+1)^{\\text{th}}$ to the $(2n)^{\\text{th}}$ term is $\\dfrac{1}{r^n}$, where $r$ is the common ratio and the denominator sum is non-zero.",
-    "formula": "",
     "steps": [
       "The required ratio is $\\dfrac{S_n}{S_{2n}-S_n}$, as marked on the slide. Take $r\\ne1$ first (if $r=1$ both sums equal $na$ and the ratio is $1=\\dfrac{1}{1^n}$).",
       "$S_n=a\\left[\\dfrac{r^n-1}{r-1}\\right]$ and $S_{2n}-S_n=a\\left[\\dfrac{r^{2n}-1}{r-1}\\right]-a\\left[\\dfrac{r^n-1}{r-1}\\right]=\\dfrac{a\\left(r^{2n}-r^n\\right)}{r-1}=\\dfrac{ar^n(r^n-1)}{r-1}$.",
@@ -4781,7 +4721,6 @@ const bank=[
     "topic": "Geometric progression — proving",
     "level": "Hard",
     "prompt": "If $a, b, c$ and $d$ are in G.P., show that $\\left(a^2+b^2+c^2\\right)\\left(b^2+c^2+d^2\\right)=(ab+bc+cd)^2$.",
-    "formula": "",
     "steps": [
       "Write $b=ar$, $c=ar^2$, $d=ar^3$ with common ratio $r$, and work out the two sides separately as on the slide.",
       "LHS $=\\left(a^2+a^2r^2+a^2r^4\\right)\\left(a^2r^2+a^2r^4+a^2r^6\\right)=a^2\\left(1+r^2+r^4\\right)\\cdot a^2r^2\\left(1+r^2+r^4\\right)$ || $=a^4r^2\\left(1+r^2+r^4\\right)^2$.",
@@ -4803,7 +4742,6 @@ const bank=[
     "topic": "Geometric mean",
     "level": "Hard",
     "prompt": "Find the value of $n$ so that $\\dfrac{a^{\\,n+1}+b^{\\,n+1}}{a^n+b^n}$ may be the geometric mean between $a$ and $b$ (take $a,b>0$, $a\\ne b$).",
-    "formula": "",
     "steps": [
       "The geometric mean of $a$ and $b$ is $\\sqrt{ab}=a^{1/2}b^{1/2}$, so $\\dfrac{a^{n+1}+b^{n+1}}{a^n+b^n}=a^{1/2}b^{1/2}$.",
       "Cross-multiply and bring like terms together: $a^{n+1}+b^{n+1}=a^{n+1/2}b^{1/2}+b^{n+1/2}a^{1/2}$ || $a^{n+1}-a^{n+1/2}b^{1/2}=b^{n+1/2}a^{1/2}-b^{n+1}$.",
@@ -4826,7 +4764,6 @@ const bank=[
     "topic": "Arithmetic and geometric means",
     "level": "Hard",
     "prompt": "If $A$ and $G$ are the A.M. and G.M. respectively between two positive numbers, prove that the numbers are $A\\pm\\sqrt{(A+G)(A-G)}$.",
-    "formula": "",
     "steps": [
       "Let the numbers be $a$ and $b$. Then $A=\\dfrac{a+b}{2}$, so $a+b=2A$ ...(i), and $G=\\sqrt{ab}$, so $ab=G^2$ ...(ii).",
       "Ushank Sir's route: $a$ and $b$ are roots of $x^2-(\\text{sum})x+\\text{product}=0$, i.e. $x^2-2Ax+G^2=0$.",
@@ -4849,7 +4786,6 @@ const bank=[
     "topic": "Geometric progression — common ratio",
     "level": "Medium",
     "prompt": "The first term of a G.P. is $1$. The sum of the third term and the fifth term is $90$. Find the common ratio of the G.P.",
-    "formula": "",
     "steps": [
       "With $a=1$, $a_3+a_5=90$ gives $r^2+r^4=90$.",
       "Let $r^2=y$ as on the slide: $y^2+y-90=0$, i.e. $y^2+10y-9y-90=(y+10)(y-9)=0$, so $y=9$ or $y=-10$.",
@@ -4871,7 +4807,6 @@ const bank=[
     "topic": "Mixed A.P. and G.P.",
     "level": "Hard",
     "prompt": "The sum of three numbers in G.P. is $56$. If we subtract $1$, $7$, $21$ from these numbers in that order, we obtain an arithmetic progression. Find the numbers.",
-    "formula": "",
     "steps": [
       "Let the numbers be $a, ar, ar^2$. Then $a+ar+ar^2=56$, i.e. $a\\left(1+r+r^2\\right)=56$ ...(i).",
       "$a-1,\\ ar-7,\\ ar^2-21$ are in A.P., so twice the middle term equals the sum of the other two: $2(ar-7)=(a-1)+(ar^2-21)$. || This simplifies to $8=a\\left(r^2-2r+1\\right)=a(r-1)^2$ ...(ii), as far as the slide takes it.",
@@ -4894,7 +4829,6 @@ const bank=[
     "topic": "Geometric progression — proving",
     "level": "Hard",
     "prompt": "If $\\dfrac{a+bx}{a-bx}=\\dfrac{b+cx}{b-cx}=\\dfrac{c+dx}{c-dx}$ ($x\\ne0$), show that $a$, $b$, $c$ and $d$ are in G.P.",
-    "formula": "",
     "steps": [
       "Take the first two fractions and apply componendo and dividendo (C and D), Ushank Sir's method here: || $\\dfrac{(a+bx)+(a-bx)}{(a+bx)-(a-bx)}=\\dfrac{(b+cx)+(b-cx)}{(b+cx)-(b-cx)}$, i.e. $\\dfrac{2a}{2bx}=\\dfrac{2b}{2cx}$.",
       "So $\\dfrac{a}{b}=\\dfrac{b}{c}$, which says $a,b,c$ are in G.P. (Here $b,c\\ne0$: the given fractions are defined, and $b=0$ would make the first fraction $1$ and the second $-1$ or undefined; similarly for $c$.)",
@@ -4917,7 +4851,6 @@ const bank=[
     "topic": "Geometric progression — sum, product, reciprocals",
     "level": "Hard",
     "prompt": "Let $S$ be the sum, $P$ the product and $R$ the sum of reciprocals of $n$ terms in a G.P. Prove that $P^2R^n=S^n$.",
-    "formula": "",
     "steps": [
       "With first term $a$ and ratio $r\\ne1$: $S=a\\left[\\dfrac{r^n-1}{r-1}\\right]$ and $P=a\\cdot ar\\cdots ar^{\\,n-1}=a^n r^{\\,n(n-1)/2}$, as written on the slide.",
       "The reciprocals $\\dfrac{1}{a},\\dfrac{1}{ar},\\dfrac{1}{ar^2},\\ldots$ form a G.P. with ratio $\\dfrac{1}{r}$, so $R=\\dfrac{1}{a}\\left[\\dfrac{1-(1/r)^n}{1-1/r}\\right]=\\dfrac{r^n-1}{ar^{\\,n-1}(r-1)}$. || Comparing with $S$ gives $R=\\dfrac{S}{a^2r^{\\,n-1}}$.",
@@ -4940,7 +4873,6 @@ const bank=[
     "topic": "Geometric progression and quadratic roots",
     "level": "Hard",
     "prompt": "If $a$ and $b$ are the roots of $x^2-3x+p=0$ and $c$, $d$ are the roots of $x^2-12x+q=0$, where $a,b,c,d$ form a G.P., prove that $(q+p):(q-p)=17:15$.",
-    "formula": "",
     "steps": [
       "Write the G.P. as $a, ar, ar^2, ar^3$ for its first term (call it $a$) and ratio $r$, so the four roots are $a, ar, ar^2, ar^3$.",
       "Sum of roots: $a+ar=3$ ...(i) and $ar^2+ar^3=12$ ...(ii). Dividing (ii) by (i): $r^2=4$, so $r=2$ or $r=-2$. || The slide keeps only $r=2$; both signs work below.",
@@ -4963,7 +4895,6 @@ const bank=[
     "topic": "Arithmetic and geometric means",
     "level": "Hard",
     "prompt": "The ratio of the A.M. and G.M. of two positive numbers $a$ and $b$ is $m:n$ (with $m\\ge n>0$, since A.M. $\\ge$ G.M.). Show that $a:b$ is $\\left(m+\\sqrt{m^2-n^2}\\right):\\left(m-\\sqrt{m^2-n^2}\\right)$.",
-    "formula": "",
     "steps": [
       "$\\dfrac{(a+b)/2}{\\sqrt{ab}}=\\dfrac{m}{n}$, so $\\dfrac{a+b}{2\\sqrt{ab}}=\\dfrac{m}{n}$, as set up on the slide. Take $a>b$, so $m>n$ since A.M. $\\ge$ G.M.",
       "Componendo and dividendo: $\\dfrac{a+b+2\\sqrt{ab}}{a+b-2\\sqrt{ab}}=\\dfrac{m+n}{m-n}$, i.e. $\\dfrac{\\left(\\sqrt{a}+\\sqrt{b}\\right)^2}{\\left(\\sqrt{a}-\\sqrt{b}\\right)^2}=\\dfrac{m+n}{m-n}$.",
@@ -4986,7 +4917,6 @@ const bank=[
     "topic": "Geometric progression — finding the G.P.",
     "level": "Medium",
     "prompt": "Find a G.P. for which the sum of the first two terms is $-4$ and the fifth term is $4$ times the third term.",
-    "formula": "",
     "steps": [
       "Let the G.P. have first term $a$ and ratio $r$. The fifth-term condition: $ar^4=4ar^2$, and $a\\ne0$, so $r^2=4$ and $r=\\pm2$.",
       "The sum condition: $a+ar=-4$, i.e. $a(1+r)=-4$.",
@@ -5009,7 +4939,6 @@ const bank=[
     "topic": "Geometric progression — proving",
     "level": "Hard",
     "prompt": "If the $p^{\\text{th}}$, $q^{\\text{th}}$ and $r^{\\text{th}}$ terms of a G.P. are $a$, $b$ and $c$ respectively, prove that $a^{\\,q-r}b^{\\,r-p}c^{\\,p-q}=1$.",
-    "formula": "",
     "steps": [
       "Let the G.P. have first term $A$ and common ratio $R$. Then $a=AR^{\\,p-1}$, $b=AR^{\\,q-1}$, $c=AR^{\\,r-1}$.",
       "Substitute: $a^{q-r}b^{r-p}c^{p-q}=A^{(q-r)+(r-p)+(p-q)}\\cdot R^{(p-1)(q-r)+(q-1)(r-p)+(r-1)(p-q)}$.",
@@ -5032,7 +4961,6 @@ const bank=[
     "topic": "Geometric progression — odd-place terms",
     "level": "Hard",
     "prompt": "A G.P. consists of an even number of terms. If the sum of all the terms is $5$ times the sum of the terms occupying odd places, find its common ratio.",
-    "formula": "",
     "steps": [
       "Let there be $2n$ terms with first term $a$ and ratio $r$. Sum of all terms: $S=a\\left[\\dfrac{r^{2n}-1}{r-1}\\right]$ for $r\\ne1$.",
       "The odd-place terms $a, ar^2, ar^4, \\ldots$ are themselves a G.P. with ratio $r^2$ and $n$ terms, so their sum is $a\\left[\\dfrac{r^{2n}-1}{r^2-1}\\right]$.",
@@ -5055,7 +4983,6 @@ const bank=[
     "topic": "Geometric progression — proving",
     "level": "Hard",
     "prompt": "If the $p^{\\text{th}}$ and $q^{\\text{th}}$ terms of a G.P. are $q$ and $p$ respectively, show that its $(p+q)^{\\text{th}}$ term is $\\left(\\dfrac{q^p}{p^q}\\right)^{\\frac{1}{p-q}}$ (take $p\\ne q$ and a positive common ratio; without that sign condition a negative ratio can give the negative of this value).",
-    "formula": "",
     "steps": [
       "With first term $a$ and ratio $R$: $aR^{\\,p-1}=q$ ...(i) and $aR^{\\,q-1}=p$ ...(ii).",
       "Divide (i) by (ii): $R^{\\,p-q}=\\dfrac{q}{p}$, so $R=\\left(\\dfrac{q}{p}\\right)^{\\frac{1}{p-q}}$ by the stated positive-ratio condition. (Positive given terms alone do not force this sign: e.g. $p=1,q=3$ also allows $R=-1/\\sqrt3$.)",
@@ -5078,7 +5005,6 @@ const bank=[
     "topic": "Telescoping series",
     "level": "Hard",
     "prompt": "If $a_1,a_2,\\ldots,a_n$ are in A.P. with $a_i>0$ for all $i$, show that $\\dfrac{1}{\\sqrt{a_1}+\\sqrt{a_2}}+\\dfrac{1}{\\sqrt{a_2}+\\sqrt{a_3}}+\\cdots+\\dfrac{1}{\\sqrt{a_{n-1}}+\\sqrt{a_n}}=\\dfrac{n-1}{\\sqrt{a_1}+\\sqrt{a_n}}$.",
-    "formula": "",
     "steps": [
       "Let $d$ be the common difference, $d\\ne0$ (if $d=0$ both sides equal $\\dfrac{n-1}{2\\sqrt{a_1}}$). Rationalise the general term: || $\\dfrac{1}{\\sqrt{a_k}+\\sqrt{a_{k+1}}}=\\dfrac{\\sqrt{a_{k+1}}-\\sqrt{a_k}}{a_{k+1}-a_k}=\\dfrac{\\sqrt{a_{k+1}}-\\sqrt{a_k}}{d}$.",
       "Add for $k=1$ to $n-1$; the middle terms cancel in pairs (telescoping): LHS $=\\dfrac{1}{d}\\left(\\sqrt{a_n}-\\sqrt{a_1}\\right)$.",
@@ -5101,7 +5027,6 @@ const bank=[
     "topic": "Arithmetic progression — block sums",
     "level": "Hard",
     "prompt": "If the sum of $p$ terms of an A.P. is $q$ and the sum of $q$ terms is $p$, show that the sum of $p+q$ terms is $-(p+q)$. Also find the sum of the first $p-q$ terms, where $p>q$.",
-    "formula": "",
     "steps": [
       "With first term $a$ and difference $d$: $S_p=q$ gives $2a+(p-1)d=\\dfrac{2q}{p}$ ...(i), and $S_q=p$ gives $2a+(q-1)d=\\dfrac{2p}{q}$ ...(ii).",
       "Subtract (ii) from (i): $(p-q)d=\\dfrac{2q}{p}-\\dfrac{2p}{q}=\\dfrac{-2(p-q)(p+q)}{pq}$, so $d=\\dfrac{-2(p+q)}{pq}$ (using $p\\ne q$).",
@@ -5124,7 +5049,6 @@ const bank=[
     "topic": "Geometric progression — three terms",
     "level": "Medium",
     "prompt": "The lengths of three unequal edges of a rectangular solid block are in G.P. If the volume of the block is $216\\text{ cm}^3$ and the total surface area is $252\\text{ cm}^2$, find the length of the longest edge.",
-    "formula": "",
     "steps": [
       "Take the edges as $\\dfrac{a}{r},\\,a,\\,ar$ — Ushank Sir's symmetric form for three G.P. terms, so the product collapses.",
       "Volume: $\\dfrac{a}{r}\\cdot a\\cdot ar=a^3=216$, so $a=6$.",
