@@ -77,3 +77,17 @@ banks. The internet is used only to fetch the primary sources above.
 
 Quality over count. The bank grows toward 100+ questions per chapter
 only with questions that pass every rule above. No quota filling.
+
+## Physics and Chemistry (owner rule, 29 Dec 2026 night)
+
+Ashu Sir has fewer questions, so NCERT is the main goldmine:
+go through it completely and strategically, thinking as teacher
+and student — blue boxes, worked Examples, in-text questions,
+exercises — selecting the super important, exam-probable ones
+smartly, not mechanically everything. All Medium/Hard Ashu
+questions enter, Easy excluded. Exemplar Medium/Hard enters.
+Important-question research (YouTube important-questions videos,
+DPS/KVS/APS UT-2 and annual papers) identifies repeating types;
+a question enters only with exact verifiable source+reference,
+never invented school/year. Unverifiable important types are
+logged as type-gaps, not entered. Same rule both subjects.
