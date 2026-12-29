@@ -1,0 +1,655 @@
+[
+  {
+    "id": "math-trigonometric-functions-001",
+    "chapter": "Trigonometric Functions",
+    "topic": "Allied angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\cos\\left(\\frac{3\\pi}{2}+x\\right)\\cos(2\\pi+x)\\left[\\cot\\left(\\frac{3\\pi}{2}-x\\right)+\\cot(2\\pi+x)\\right]=1$.",
+    "steps": [
+      "Ushank's allied-angle rule: odd multiples of $\\frac{\\pi}{2}$ change the function, even multiples do not; fix the sign from the quadrant. || $\\cos\\left(\\frac{3\\pi}{2}+x\\right)=\\sin x$, $\\cos(2\\pi+x)=\\cos x$, $\\cot\\left(\\frac{3\\pi}{2}-x\\right)=\\tan x$, $\\cot(2\\pi+x)=\\cot x$.",
+      "L.H.S. $=\\sin x\\cos x\\,(\\tan x+\\cot x)=\\sin x\\cos x\\left(\\frac{\\sin x}{\\cos x}+\\frac{\\cos x}{\\sin x}\\right)$.",
+      "$=\\sin x\\cos x\\cdot\\frac{\\sin^2x+\\cos^2x}{\\sin x\\cos x}=1=$ R.H.S. || Valid where $\\sin x\\cos x\\ne0$."
+    ],
+    "answer": "$1$ (where $\\sin x\\cos x\\ne0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.23; also NCERT Exercise 3.3 Q9",
+    "tags": [
+      "Allied angles",
+      "Quadrant sign"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-002",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\dfrac{\\tan\\left(\\frac{\\pi}{4}+x\\right)}{\\tan\\left(\\frac{\\pi}{4}-x\\right)}=\\left(\\frac{1+\\tan x}{1-\\tan x}\\right)^2$.",
+    "steps": [
+      "Expand both compound tangents, using $\\tan\\frac{\\pi}{4}=1$: $\\tan\\left(\\frac{\\pi}{4}+x\\right)=\\frac{1+\\tan x}{1-\\tan x}$ and $\\tan\\left(\\frac{\\pi}{4}-x\\right)=\\frac{1-\\tan x}{1+\\tan x}$.",
+      "Divide: L.H.S. $=\\frac{1+\\tan x}{1-\\tan x}\\cdot\\frac{1+\\tan x}{1-\\tan x}=\\left(\\frac{1+\\tan x}{1-\\tan x}\\right)^2=$ R.H.S.",
+      "Restrictions: $\\cos x\\ne0$ and $\\tan x\\ne\\pm1$ (otherwise a side is undefined)."
+    ],
+    "answer": "$\\left(\\frac{1+\\tan x}{1-\\tan x}\\right)^2$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.29; also NCERT Exercise 3.3 Q7",
+    "tags": [
+      "Compound angle",
+      "Tan addition"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-003",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\cos\\left(\\frac{3\\pi}{4}+x\\right)-\\cos\\left(\\frac{3\\pi}{4}-x\\right)=-\\sqrt2\\sin x$.",
+    "steps": [
+      "Expand with $\\cos(A\\pm B)=\\cos A\\cos B\\mp\\sin A\\sin B$, $A=\\frac{3\\pi}{4}$, $B=x$. || $\\cos\\frac{3\\pi}{4}=-\\frac1{\\sqrt2}$ and $\\sin\\frac{3\\pi}{4}=\\frac1{\\sqrt2}$ by allied angles.",
+      "L.H.S. $=\\left(-\\frac{\\cos x}{\\sqrt2}-\\frac{\\sin x}{\\sqrt2}\\right)-\\left(-\\frac{\\cos x}{\\sqrt2}+\\frac{\\sin x}{\\sqrt2}\\right)$.",
+      "The $\\cos x$ terms cancel: L.H.S. $=-\\frac{2\\sin x}{\\sqrt2}=-\\sqrt2\\sin x=$ R.H.S."
+    ],
+    "answer": "$-\\sqrt2\\sin x$ for all real $x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.31; also NCERT Exercise 3.3 Q11",
+    "tags": [
+      "Compound angle",
+      "Allied angles"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-004",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $\\cot 4x\\,(\\sin 5x+\\sin 3x)=\\cot x\\,(\\sin 5x-\\sin 3x)$.",
+    "steps": [
+      "Convert each sum/difference to a product (Ushank's pairing route): $\\sin5x+\\sin3x=2\\sin4x\\cos x$ and $\\sin5x-\\sin3x=2\\cos4x\\sin x$.",
+      "L.H.S. $=\\frac{\\cos4x}{\\sin4x}\\cdot2\\sin4x\\cos x=2\\cos4x\\cos x$.",
+      "R.H.S. $=\\frac{\\cos x}{\\sin x}\\cdot2\\cos4x\\sin x=2\\cos4x\\cos x=$ L.H.S. || Requires $\\sin4x\\ne0$ and $\\sin x\\ne0$."
+    ],
+    "answer": "Both sides $=2\\cos4x\\cos x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.33; also NCERT Exercise 3.3 Q15",
+    "tags": [
+      "Sum to product",
+      "Pairing"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-005",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $\\dfrac{\\cos 9x-\\cos 5x}{\\sin 17x-\\sin 3x}=-\\dfrac{\\sin 2x}{\\cos 10x}$.",
+    "steps": [
+      "Sum-to-product on top and bottom: $\\cos9x-\\cos5x=-2\\sin7x\\sin2x$ and $\\sin17x-\\sin3x=2\\cos10x\\sin7x$.",
+      "L.H.S. $=\\frac{-2\\sin7x\\sin2x}{2\\cos10x\\sin7x}=-\\frac{\\sin2x}{\\cos10x}=$ R.H.S.",
+      "Cancelling $\\sin7x$ is safe: if $\\sin7x=0$ the original denominator is $0$ too. Requires $\\sin17x-\\sin3x\\ne0$ and $\\cos10x\\ne0$."
+    ],
+    "answer": "$-\\dfrac{\\sin2x}{\\cos10x}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.34; also NCERT Exercise 3.3 Q16",
+    "tags": [
+      "Sum to product",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-006",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Medium",
+    "prompt": "Prove that $\\dfrac{\\cos4x+\\cos3x+\\cos2x}{\\sin4x+\\sin3x+\\sin2x}=\\cot3x$.",
+    "steps": [
+      "Pair the outer terms around the middle angle $3x$: $\\cos4x+\\cos2x=2\\cos3x\\cos x$ and $\\sin4x+\\sin2x=2\\sin3x\\cos x$.",
+      "L.H.S. $=\\frac{2\\cos3x\\cos x+\\cos3x}{2\\sin3x\\cos x+\\sin3x}=\\frac{\\cos3x(2\\cos x+1)}{\\sin3x(2\\cos x+1)}$.",
+      "Cancel $(2\\cos x+1)$ — if it were $0$, the original denominator would be $0$ — giving $\\frac{\\cos3x}{\\sin3x}=\\cot3x$."
+    ],
+    "answer": "$\\cot3x$ (denominator $\\ne0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.36; also NCERT Exercise 3.3 Q21",
+    "tags": [
+      "Sum to product",
+      "Pairing",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-007",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Hard",
+    "prompt": "Prove that $\\sin x+\\sin3x+\\sin5x+\\sin7x=4\\cos x\\cos2x\\sin4x$.",
+    "steps": [
+      "Pair first with second and third with fourth: $(\\sin3x+\\sin x)+(\\sin7x+\\sin5x)=2\\sin2x\\cos x+2\\sin6x\\cos x$.",
+      "Take out $2\\cos x$: L.H.S. $=2\\cos x\\,(\\sin2x+\\sin6x)$.",
+      "Sum-to-product again: $\\sin2x+\\sin6x=2\\sin4x\\cos2x$, so L.H.S. $=4\\cos x\\cos2x\\sin4x=$ R.H.S."
+    ],
+    "answer": "$4\\cos x\\cos2x\\sin4x$ for all real $x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.38; also NCERT Miscellaneous Exercise Q5",
+    "tags": [
+      "Sum to product",
+      "Pairing"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-008",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Hard",
+    "prompt": "Prove that $\\sin3x+\\sin2x-\\sin x=4\\sin x\\cos\\frac{x}{2}\\cos\\frac{3x}{2}$.",
+    "steps": [
+      "Group $(\\sin3x-\\sin x)+\\sin2x=2\\cos2x\\sin x+2\\sin x\\cos x$ (using $\\sin2x=2\\sin x\\cos x$).",
+      "Take out $2\\sin x$: L.H.S. $=2\\sin x\\,(\\cos2x+\\cos x)$.",
+      "Sum-to-product: $\\cos2x+\\cos x=2\\cos\\frac{3x}{2}\\cos\\frac{x}{2}$, so L.H.S. $=4\\sin x\\cos\\frac{x}{2}\\cos\\frac{3x}{2}=$ R.H.S."
+    ],
+    "answer": "$4\\sin x\\cos\\frac{x}{2}\\cos\\frac{3x}{2}$ for all real $x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.39; also NCERT Miscellaneous Exercise Q7",
+    "tags": [
+      "Sum to product",
+      "Double angle"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-009",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Hard",
+    "prompt": "Prove that $2\\cos\\frac{\\pi}{13}\\cos\\frac{9\\pi}{13}+\\cos\\frac{3\\pi}{13}+\\cos\\frac{5\\pi}{13}=0$.",
+    "steps": [
+      "Convert the last pair to a product: $\\cos\\frac{3\\pi}{13}+\\cos\\frac{5\\pi}{13}=2\\cos\\frac{4\\pi}{13}\\cos\\frac{\\pi}{13}$.",
+      "Take out $2\\cos\\frac{\\pi}{13}$: L.H.S. $=2\\cos\\frac{\\pi}{13}\\left(\\cos\\frac{9\\pi}{13}+\\cos\\frac{4\\pi}{13}\\right)$.",
+      "Sum-to-product inside: $\\cos\\frac{9\\pi}{13}+\\cos\\frac{4\\pi}{13}=2\\cos\\frac{\\pi}{2}\\cos\\frac{5\\pi}{26}=0$, since $\\cos\\frac{\\pi}{2}=0$. Hence L.H.S. $=0$."
+    ],
+    "answer": "$0$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.41; also NCERT Miscellaneous Exercise Q1",
+    "tags": [
+      "Sum to product",
+      "Pairing"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-010",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "If $\\tan\\alpha=\\dfrac{m}{m+1}$ and $\\tan\\beta=\\dfrac{1}{2m+1}$ with $m>0$ and $\\alpha,\\beta$ acute, prove that $\\alpha+\\beta=\\dfrac{\\pi}{4}$.",
+    "steps": [
+      "Use $\\tan(\\alpha+\\beta)=\\frac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta}$ and substitute.",
+      "Numerator: $\\frac{m}{m+1}+\\frac1{2m+1}=\\frac{2m^2+2m+1}{(m+1)(2m+1)}$. Denominator: $1-\\frac{m}{(m+1)(2m+1)}=\\frac{2m^2+2m+1}{(m+1)(2m+1)}$.",
+      "So $\\tan(\\alpha+\\beta)=1$. Since $\\alpha,\\beta$ are acute, $0<\\alpha+\\beta<\\pi$, and with both tangents positive and less than $1$ each angle is below $\\frac{\\pi}{4}$, so $\\alpha+\\beta<\\frac{\\pi}{2}$; hence $\\alpha+\\beta=\\frac{\\pi}{4}$."
+    ],
+    "answer": "$\\alpha+\\beta=\\dfrac{\\pi}{4}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.42 (slide omits the m>0/acute condition; added here)",
+    "tags": [
+      "Tan addition",
+      "Range check"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-011",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Hard",
+    "prompt": "If $A+B=\\dfrac{\\pi}{4}$, prove that (a) $(1+\\tan A)(1+\\tan B)=2$ and (b) $(\\cot A-1)(\\cot B-1)=2$.",
+    "steps": [
+      "$\\tan(A+B)=\\tan\\frac{\\pi}{4}=1$, so $\\frac{\\tan A+\\tan B}{1-\\tan A\\tan B}=1$, giving $\\tan A+\\tan B+\\tan A\\tan B=1$.",
+      "(a) $(1+\\tan A)(1+\\tan B)=1+(\\tan A+\\tan B+\\tan A\\tan B)=1+1=2$.",
+      "(b) From $\\cot(A+B)=1$: $\\frac{\\cot A\\cot B-1}{\\cot B+\\cot A}=1$, so $\\cot A\\cot B-\\cot A-\\cot B=1$ and $(\\cot A-1)(\\cot B-1)=\\cot A\\cot B-\\cot A-\\cot B+1=2$. || Requires $\\tan A,\\tan B$ defined for (a) and $\\sin A\\sin B\\ne0$ for (b)."
+    ],
+    "answer": "Both products equal $2$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.45 (part (b) marked H.W. on slide)",
+    "tags": [
+      "Tan addition",
+      "Cot addition",
+      "Rearranging"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-012",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Hard",
+    "prompt": "Prove that $\\sin^2A=\\cos^2(A-B)+\\cos^2B-2\\cos(A-B)\\cos A\\cos B$.",
+    "steps": [
+      "Expand the compound angle on the R.H.S.: $\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B$.",
+      "R.H.S. $=(\\cos A\\cos B+\\sin A\\sin B)^2+\\cos^2B-2(\\cos A\\cos B+\\sin A\\sin B)\\cos A\\cos B$ || $=\\sin^2A\\sin^2B+\\cos^2B-\\cos^2A\\cos^2B$ after the cross terms cancel.",
+      "Write $\\cos^2B-\\cos^2A\\cos^2B=\\cos^2B(1-\\cos^2A)=\\sin^2A\\cos^2B$. Then R.H.S. $=\\sin^2A(\\sin^2B+\\cos^2B)=\\sin^2A=$ L.H.S."
+    ],
+    "answer": "$\\sin^2A$ for all real $A,B$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.46",
+    "tags": [
+      "Compound angle",
+      "Expansion",
+      "Pythagorean identity"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-013",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\tan8\\theta-\\tan6\\theta-\\tan2\\theta=\\tan8\\theta\\tan6\\theta\\tan2\\theta$.",
+    "steps": [
+      "Split the biggest angle: $8\\theta=6\\theta+2\\theta$, so $\\tan8\\theta=\\frac{\\tan6\\theta+\\tan2\\theta}{1-\\tan6\\theta\\tan2\\theta}$.",
+      "Cross-multiply: $\\tan8\\theta-\\tan8\\theta\\tan6\\theta\\tan2\\theta=\\tan6\\theta+\\tan2\\theta$.",
+      "Rearrange: $\\tan8\\theta-\\tan6\\theta-\\tan2\\theta=\\tan8\\theta\\tan6\\theta\\tan2\\theta$. || Requires $\\tan2\\theta,\\tan6\\theta,\\tan8\\theta$ all defined."
+    ],
+    "answer": "Identity holds where all three tangents are defined",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.47; same method as NCERT Example 14",
+    "tags": [
+      "Tan addition",
+      "Rearranging"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-014",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Hard",
+    "prompt": "Prove that $\\cot x\\cot2x-\\cot2x\\cot3x-\\cot3x\\cot x=1$.",
+    "steps": [
+      "Split $3x=2x+x$ and use $\\cot(2x+x)=\\frac{\\cot2x\\cot x-1}{\\cot x+\\cot2x}$.",
+      "Cross-multiply: $\\cot3x\\cot x+\\cot3x\\cot2x=\\cot x\\cot2x-1$.",
+      "Rearrange: $\\cot x\\cot2x-\\cot2x\\cot3x-\\cot3x\\cot x=1$. || Requires $\\sin x\\sin2x\\sin3x\\ne0$."
+    ],
+    "answer": "$1$ (where $\\sin x\\sin2x\\sin3x\\ne0$)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.48; also NCERT Exercise 3.3 Q22",
+    "tags": [
+      "Cot addition",
+      "Rearranging"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-015",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\tan70^\\circ=\\tan20^\\circ+2\\tan50^\\circ$.",
+    "steps": [
+      "Split $70^\\circ=50^\\circ+20^\\circ$: $\\tan70^\\circ=\\frac{\\tan50^\\circ+\\tan20^\\circ}{1-\\tan50^\\circ\\tan20^\\circ}$.",
+      "Cross-multiply: $\\tan70^\\circ-\\tan70^\\circ\\tan50^\\circ\\tan20^\\circ=\\tan50^\\circ+\\tan20^\\circ$.",
+      "Now $\\tan70^\\circ\\tan20^\\circ=\\cot20^\\circ\\tan20^\\circ=1$ (allied angle), so $\\tan70^\\circ-\\tan50^\\circ=\\tan50^\\circ+\\tan20^\\circ$, i.e. $\\tan70^\\circ=\\tan20^\\circ+2\\tan50^\\circ$."
+    ],
+    "answer": "Identity holds",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.49",
+    "tags": [
+      "Tan addition",
+      "Allied angles",
+      "Rearranging"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-016",
+    "chapter": "Trigonometric Functions",
+    "topic": "Multiple angles",
+    "level": "Hard",
+    "prompt": "Prove that $\\cos6x=32\\cos^6x-48\\cos^4x+18\\cos^2x-1$.",
+    "steps": [
+      "Nest the double angle: $\\cos6x=\\cos2(3x)=2\\cos^23x-1$.",
+      "Use $\\cos3x=4\\cos^3x-3\\cos x$: $\\cos6x=2(4\\cos^3x-3\\cos x)^2-1$.",
+      "Expand: $2(16\\cos^6x-24\\cos^4x+9\\cos^2x)-1=32\\cos^6x-48\\cos^4x+18\\cos^2x-1=$ R.H.S."
+    ],
+    "answer": "$32\\cos^6x-48\\cos^4x+18\\cos^2x-1$ for all real $x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.53; also NCERT Exercise 3.3 Q25",
+    "tags": [
+      "Double angle",
+      "Triple angle"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-017",
+    "chapter": "Trigonometric Functions",
+    "topic": "Multiple angles",
+    "level": "Hard",
+    "prompt": "Prove that $\\tan4x=\\dfrac{4\\tan x(1-\\tan^2x)}{1-6\\tan^2x+\\tan^4x}$.",
+    "steps": [
+      "Nest the double angle: $\\tan4x=\\tan2(2x)=\\frac{2\\tan2x}{1-\\tan^22x}$, with $\\tan2x=\\frac{2\\tan x}{1-\\tan^2x}$.",
+      "Substitute: $\\tan4x=\\frac{2\\cdot\\frac{2\\tan x}{1-\\tan^2x}}{1-\\left(\\frac{2\\tan x}{1-\\tan^2x}\\right)^2}$.",
+      "Multiply top and bottom by $(1-\\tan^2x)^2$: numerator $4\\tan x(1-\\tan^2x)$; denominator $(1-\\tan^2x)^2-4\\tan^2x=1-6\\tan^2x+\\tan^4x$. || Requires $\\tan x,\\tan2x,\\tan4x$ defined and the final denominator $\\ne0$."
+    ],
+    "answer": "$\\dfrac{4\\tan x(1-\\tan^2x)}{1-6\\tan^2x+\\tan^4x}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.54; also NCERT Exercise 3.3 Q23",
+    "tags": [
+      "Double angle",
+      "Tan addition"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-018",
+    "chapter": "Trigonometric Functions",
+    "topic": "Product to sum",
+    "level": "Hard",
+    "prompt": "Prove that $\\cos2x\\cos\\frac{x}{2}-\\cos3x\\cos\\frac{9x}{2}=\\sin5x\\sin\\frac{5x}{2}$.",
+    "steps": [
+      "Multiply and divide by $2$ and use $2\\cos A\\cos B=\\cos(A+B)+\\cos(A-B)$ on each product.",
+      "L.H.S. $=\\frac12\\left[\\left(\\cos\\frac{5x}{2}+\\cos\\frac{3x}{2}\\right)-\\left(\\cos\\frac{15x}{2}+\\cos\\frac{3x}{2}\\right)\\right]=\\frac12\\left(\\cos\\frac{5x}{2}-\\cos\\frac{15x}{2}\\right)$.",
+      "Sum-to-product: $\\cos\\frac{5x}{2}-\\cos\\frac{15x}{2}=-2\\sin5x\\sin\\left(-\\frac{5x}{2}\\right)=2\\sin5x\\sin\\frac{5x}{2}$, so L.H.S. $=\\sin5x\\sin\\frac{5x}{2}=$ R.H.S."
+    ],
+    "answer": "$\\sin5x\\sin\\frac{5x}{2}$ for all real $x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.59; also NCERT Example 19",
+    "tags": [
+      "Product to sum",
+      "Sum to product"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-019",
+    "chapter": "Trigonometric Functions",
+    "topic": "Multiple angles",
+    "level": "Medium",
+    "prompt": "Prove that $\\cos^2x+\\cos^2\\left(x+\\frac{\\pi}{3}\\right)+\\cos^2\\left(x-\\frac{\\pi}{3}\\right)=\\dfrac32$.",
+    "steps": [
+      "Use $\\cos^2\\theta=\\frac{1+\\cos2\\theta}{2}$ on each term.",
+      "L.H.S. $=\\frac12\\left[3+\\cos2x+\\cos\\left(2x+\\frac{2\\pi}{3}\\right)+\\cos\\left(2x-\\frac{2\\pi}{3}\\right)\\right]$.",
+      "Pair the last two: $\\cos\\left(2x+\\frac{2\\pi}{3}\\right)+\\cos\\left(2x-\\frac{2\\pi}{3}\\right)=2\\cos2x\\cos\\frac{2\\pi}{3}=-\\cos2x$. The $\\cos2x$ terms cancel, leaving $\\frac32$."
+    ],
+    "answer": "$\\dfrac32$ for all real $x$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.60 (NCERT Example 22 is the 2pi/3 variant)",
+    "tags": [
+      "Double angle",
+      "Sum to product"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-020",
+    "chapter": "Trigonometric Functions",
+    "topic": "Product of sines",
+    "level": "Hard",
+    "prompt": "Prove that $\\sin20^\\circ\\sin40^\\circ\\sin60^\\circ\\sin80^\\circ=\\dfrac{3}{16}$.",
+    "steps": [
+      "Pair $\\sin40^\\circ\\sin80^\\circ$ with product-to-sum, $2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)$: $\\sin40^\\circ\\sin80^\\circ=\\frac12(\\cos40^\\circ-\\cos120^\\circ)=\\frac12\\left(\\cos40^\\circ+\\frac12\\right)$.",
+      "Multiply by $\\sin20^\\circ$: $\\sin20^\\circ\\sin40^\\circ\\sin80^\\circ=\\frac12\\sin20^\\circ\\cos40^\\circ+\\frac14\\sin20^\\circ$. Product-to-sum again: $\\sin20^\\circ\\cos40^\\circ=\\frac12(\\sin60^\\circ-\\sin20^\\circ)$.",
+      "So $\\sin20^\\circ\\sin40^\\circ\\sin80^\\circ=\\frac14(\\sin60^\\circ-\\sin20^\\circ)+\\frac14\\sin20^\\circ=\\frac14\\sin60^\\circ=\\frac{\\sqrt3}{8}$. Multiply by $\\sin60^\\circ=\\frac{\\sqrt3}{2}$: product $=\\frac{\\sqrt3}{8}\\cdot\\frac{\\sqrt3}{2}=\\frac{3}{16}$."
+    ],
+    "answer": "$\\dfrac{3}{16}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.61 (statement only on slide; route from his product-to-sum formulas, slides pp.25-26)",
+    "tags": [
+      "Product to sum",
+      "Allied angles"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-021",
+    "chapter": "Trigonometric Functions",
+    "topic": "Half angles",
+    "level": "Medium",
+    "prompt": "If $\\cos x=-\\dfrac13$ and $x$ lies in quadrant III, find $\\sin\\frac{x}{2}$, $\\cos\\frac{x}{2}$ and $\\tan\\frac{x}{2}$.",
+    "steps": [
+      "Quadrant first: $\\pi<x<\\frac{3\\pi}{2}$ gives $\\frac{\\pi}{2}<\\frac{x}{2}<\\frac{3\\pi}{4}$, so $\\frac{x}{2}$ is in quadrant II: $\\sin\\frac{x}{2}>0$, $\\cos\\frac{x}{2}<0$, $\\tan\\frac{x}{2}<0$.",
+      "$\\sin\\frac{x}{2}=+\\sqrt{\\frac{1-\\cos x}{2}}=\\sqrt{\\frac{1+\\frac13}{2}}=\\sqrt{\\frac23}$.",
+      "$\\cos\\frac{x}{2}=-\\sqrt{\\frac{1+\\cos x}{2}}=-\\sqrt{\\frac{1-\\frac13}{2}}=-\\frac1{\\sqrt3}$, and $\\tan\\frac{x}{2}=\\frac{\\sqrt{2/3}}{-1/\\sqrt3}=-\\sqrt2$."
+    ],
+    "answer": "$\\sin\\frac{x}{2}=\\sqrt{\\frac23},\\ \\cos\\frac{x}{2}=-\\frac1{\\sqrt3},\\ \\tan\\frac{x}{2}=-\\sqrt2$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.62 (marked H.W.); also NCERT Miscellaneous Exercise Q9",
+    "tags": [
+      "Half angle",
+      "Quadrant sign"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-022",
+    "chapter": "Trigonometric Functions",
+    "topic": "Half angles",
+    "level": "Hard",
+    "prompt": "Show that $\\sqrt{2+\\sqrt{2+\\sqrt{2+2\\cos8\\theta}}}=2\\cos\\theta$ for $0\\le\\theta\\le\\frac{\\pi}{8}$.",
+    "steps": [
+      "Work from the inside out with $2+2\\cos2\\phi=4\\cos^2\\phi$: $2+2\\cos8\\theta=4\\cos^24\\theta$, and since $0\\le4\\theta\\le\\frac{\\pi}{2}$, $\\sqrt{2+2\\cos8\\theta}=2\\cos4\\theta$.",
+      "Next layer: $\\sqrt{2+2\\cos4\\theta}=2\\cos2\\theta$ (as $0\\le2\\theta\\le\\frac{\\pi}{4}$, $\\cos2\\theta\\ge0$).",
+      "Outer layer: $\\sqrt{2+2\\cos2\\theta}=2\\cos\\theta$ (as $\\cos\\theta\\ge0$). || The range restriction matters: square roots give absolute values, so the identity as printed without a range is false for e.g. $\\theta=\\pi$."
+    ],
+    "answer": "$2\\cos\\theta$ for $0\\le\\theta\\le\\frac{\\pi}{8}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.69 (slide omits the range restriction; added here)",
+    "tags": [
+      "Half angle",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-023",
+    "chapter": "Trigonometric Functions",
+    "topic": "Multiple angles",
+    "level": "Hard",
+    "prompt": "Prove that $\\dfrac{\\sec8\\theta-1}{\\sec4\\theta-1}=\\dfrac{\\tan8\\theta}{\\tan2\\theta}$.",
+    "steps": [
+      "Write $\\sec\\phi-1=\\frac{1-\\cos\\phi}{\\cos\\phi}=\\frac{2\\sin^2\\frac{\\phi}{2}}{\\cos\\phi}$ for $\\phi=8\\theta$ and $\\phi=4\\theta$.",
+      "L.H.S. $=\\frac{2\\sin^24\\theta/\\cos8\\theta}{2\\sin^22\\theta/\\cos4\\theta}=\\frac{\\sin^24\\theta\\cos4\\theta}{\\cos8\\theta\\sin^22\\theta}=\\frac{4\\cos^22\\theta\\cos4\\theta}{\\cos8\\theta}$ using $\\sin4\\theta=2\\sin2\\theta\\cos2\\theta$.",
+      "R.H.S. $=\\frac{\\sin8\\theta\\cos2\\theta}{\\cos8\\theta\\sin2\\theta}=\\frac{4\\sin2\\theta\\cos2\\theta\\cos4\\theta\\cos2\\theta}{\\cos8\\theta\\sin2\\theta}=\\frac{4\\cos^22\\theta\\cos4\\theta}{\\cos8\\theta}=$ L.H.S. || Requires $\\cos8\\theta,\\cos4\\theta,\\cos2\\theta\\ne0$, $\\cos4\\theta\\ne1$ and $\\sin2\\theta\\ne0$."
+    ],
+    "answer": "Identity holds where both sides are defined",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.70 (statement only on slide)",
+    "tags": [
+      "Double angle",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-024",
+    "chapter": "Trigonometric Functions",
+    "topic": "Triple angle",
+    "level": "Hard",
+    "prompt": "Prove that $\\cos A\\cos(60^\\circ-A)\\cos(60^\\circ+A)=\\dfrac14\\cos3A$.",
+    "steps": [
+      "Pair the last two factors with $2\\cos X\\cos Y=\\cos(X+Y)+\\cos(X-Y)$: $\\cos(60^\\circ-A)\\cos(60^\\circ+A)=\\frac12(\\cos120^\\circ+\\cos2A)=\\frac12\\left(\\cos2A-\\frac12\\right)$.",
+      "L.H.S. $=\\frac12\\cos A\\cos2A-\\frac14\\cos A$.",
+      "Product-to-sum again: $\\cos A\\cos2A=\\frac12(\\cos3A+\\cos A)$, so L.H.S. $=\\frac14(\\cos3A+\\cos A)-\\frac14\\cos A=\\frac14\\cos3A=$ R.H.S."
+    ],
+    "answer": "$\\dfrac14\\cos3A$ for all real $A$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.71 (statement only on slide)",
+    "tags": [
+      "Product to sum",
+      "Triple angle"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-025",
+    "chapter": "Trigonometric Functions",
+    "topic": "Triple angle",
+    "level": "Hard",
+    "prompt": "Prove that $\\cos^3A+\\cos^3(120^\\circ+A)+\\cos^3(240^\\circ+A)=\\dfrac34\\cos3A$.",
+    "steps": [
+      "Use $\\cos^3\\theta=\\frac{\\cos3\\theta+3\\cos\\theta}{4}$ (from $\\cos3\\theta=4\\cos^3\\theta-3\\cos\\theta$) on each term.",
+      "L.H.S. $=\\frac14\\left[\\cos3A+\\cos(360^\\circ+3A)+\\cos(720^\\circ+3A)\\right]+\\frac34\\left[\\cos A+\\cos(120^\\circ+A)+\\cos(240^\\circ+A)\\right]$.",
+      "The first bracket is $3\\cos3A$. The second is $0$: $\\cos(120^\\circ+A)+\\cos(240^\\circ+A)=2\\cos(180^\\circ+A)\\cos60^\\circ=-\\cos A$. Hence L.H.S. $=\\frac34\\cos3A$."
+    ],
+    "answer": "$\\dfrac34\\cos3A$ for all real $A$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.72",
+    "tags": [
+      "Triple angle",
+      "Sum to product"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-026",
+    "chapter": "Trigonometric Functions",
+    "topic": "Product of cosines",
+    "level": "Hard",
+    "prompt": "Find the value of $\\cos\\frac{\\pi}{5}\\cos\\frac{2\\pi}{5}\\cos\\frac{4\\pi}{5}\\cos\\frac{8\\pi}{5}$.",
+    "steps": [
+      "Multiply and divide by $2\\sin\\frac{\\pi}{5}$ and double repeatedly with $2\\sin\\theta\\cos\\theta=\\sin2\\theta$: $2\\sin\\frac{\\pi}{5}\\cos\\frac{\\pi}{5}=\\sin\\frac{2\\pi}{5}$, then $2\\sin\\frac{2\\pi}{5}\\cos\\frac{2\\pi}{5}=\\sin\\frac{4\\pi}{5}$, and so on.",
+      "After four doublings the numerator becomes $\\sin\\frac{16\\pi}{5}$ with denominator $16\\sin\\frac{\\pi}{5}$: product $=\\frac{\\sin\\frac{16\\pi}{5}}{16\\sin\\frac{\\pi}{5}}$.",
+      "$\\sin\\frac{16\\pi}{5}=\\sin\\left(\\frac{16\\pi}{5}-2\\pi\\right)=\\sin\\frac{6\\pi}{5}=-\\sin\\frac{\\pi}{5}$, so the product is $-\\frac1{16}$."
+    ],
+    "answer": "$-\\dfrac1{16}$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.73 (statement only on slide)",
+    "tags": [
+      "Double angle",
+      "Allied angles"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-027",
+    "chapter": "Trigonometric Functions",
+    "topic": "Half angles",
+    "level": "Medium",
+    "prompt": "Find the value of $\\left(1+\\cos\\frac{\\pi}{8}\\right)\\left(1+\\cos\\frac{3\\pi}{8}\\right)\\left(1+\\cos\\frac{5\\pi}{8}\\right)\\left(1+\\cos\\frac{7\\pi}{8}\\right)$.",
+    "steps": [
+      "Pair supplementary angles: $\\cos\\frac{7\\pi}{8}=-\\cos\\frac{\\pi}{8}$ and $\\cos\\frac{5\\pi}{8}=-\\cos\\frac{3\\pi}{8}$ (allied angles).",
+      "Product $=\\left(1-\\cos^2\\frac{\\pi}{8}\\right)\\left(1-\\cos^2\\frac{3\\pi}{8}\\right)=\\sin^2\\frac{\\pi}{8}\\sin^2\\frac{3\\pi}{8}$.",
+      "$\\sin\\frac{\\pi}{8}\\sin\\frac{3\\pi}{8}=\\frac12\\left(\\cos\\frac{\\pi}{4}-\\cos\\frac{\\pi}{2}\\right)=\\frac{\\sqrt2}{4}$ by product-to-sum, so the value is $\\left(\\frac{\\sqrt2}{4}\\right)^2=\\frac18$."
+    ],
+    "answer": "$\\dfrac18$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.74 (board working there has a half-angle slip; see evidence file)",
+    "tags": [
+      "Allied angles",
+      "Product to sum"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-028",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Medium",
+    "prompt": "Prove that $(\\sin3x+\\sin x)\\sin x+(\\cos3x-\\cos x)\\cos x=0$.",
+    "steps": [
+      "Sum-to-product: $\\sin3x+\\sin x=2\\sin2x\\cos x$ and $\\cos3x-\\cos x=-2\\sin2x\\sin x$.",
+      "L.H.S. $=2\\sin2x\\cos x\\sin x-2\\sin2x\\sin x\\cos x$.",
+      "The two terms are identical, so L.H.S. $=0$."
+    ],
+    "answer": "$0$ for all real $x$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise Q2",
+    "tags": [
+      "Sum to product"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-029",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Hard",
+    "prompt": "Prove that $\\dfrac{(\\sin7x+\\sin5x)+(\\sin9x+\\sin3x)}{(\\cos7x+\\cos5x)+(\\cos9x+\\cos3x)}=\\tan6x$.",
+    "steps": [
+      "Pair around $6x$: $\\sin7x+\\sin5x=2\\sin6x\\cos x$, $\\sin9x+\\sin3x=2\\sin6x\\cos3x$; similarly $\\cos7x+\\cos5x=2\\cos6x\\cos x$, $\\cos9x+\\cos3x=2\\cos6x\\cos3x$.",
+      "L.H.S. $=\\frac{2\\sin6x(\\cos x+\\cos3x)}{2\\cos6x(\\cos x+\\cos3x)}$.",
+      "Cancel $2(\\cos x+\\cos3x)$ (if zero, the original denominator is zero): L.H.S. $=\\tan6x$."
+    ],
+    "answer": "$\\tan6x$ (denominator $\\ne0$)",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise Q6",
+    "tags": [
+      "Sum to product",
+      "Pairing",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-030",
+    "chapter": "Trigonometric Functions",
+    "topic": "Pythagorean identities",
+    "level": "Medium",
+    "prompt": "Prove that $\\dfrac{\\tan A+\\sec A-1}{\\tan A-\\sec A+1}=\\dfrac{1+\\sin A}{\\cos A}$.",
+    "steps": [
+      "Replace the $1$ in the numerator using $\\sec^2A-\\tan^2A=1$: $\\tan A+\\sec A-1=(\\tan A+\\sec A)-(\\sec A+\\tan A)(\\sec A-\\tan A)$.",
+      "Factorise: numerator $=(\\tan A+\\sec A)(1-\\sec A+\\tan A)$, and the second factor is exactly the denominator.",
+      "Cancel it (non-zero where the L.H.S. is defined): L.H.S. $=\\tan A+\\sec A=\\frac{\\sin A+1}{\\cos A}=$ R.H.S. || Requires $\\cos A\\ne0$ and $\\tan A-\\sec A+1\\ne0$."
+    ],
+    "answer": "$\\dfrac{1+\\sin A}{\\cos A}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Short Answer Type Q1",
+    "tags": [
+      "Factorising",
+      "Pythagorean identity",
+      "Domain check"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-031",
+    "chapter": "Trigonometric Functions",
+    "topic": "Sum to product",
+    "level": "Hard",
+    "prompt": "If $m\\sin\\theta=n\\sin(\\theta+2\\alpha)$, prove that $\\tan(\\theta+\\alpha)\\cot\\alpha=\\dfrac{m+n}{m-n}$.",
+    "steps": [
+      "Write $\\frac{\\sin(\\theta+2\\alpha)}{\\sin\\theta}=\\frac{m}{n}$ and apply componendo and dividendo: $\\frac{\\sin(\\theta+2\\alpha)+\\sin\\theta}{\\sin(\\theta+2\\alpha)-\\sin\\theta}=\\frac{m+n}{m-n}$.",
+      "Sum-to-product: numerator $=2\\sin(\\theta+\\alpha)\\cos\\alpha$ and denominator $=2\\cos(\\theta+\\alpha)\\sin\\alpha$.",
+      "L.H.S. $=\\frac{\\sin(\\theta+\\alpha)\\cos\\alpha}{\\cos(\\theta+\\alpha)\\sin\\alpha}=\\tan(\\theta+\\alpha)\\cot\\alpha=\\frac{m+n}{m-n}$. || Requires $n\\ne0$, $m\\ne n$, $\\sin\\theta\\ne0$, $\\sin\\alpha\\ne0$ and $\\cos(\\theta+\\alpha)\\ne0$."
+    ],
+    "answer": "$\\tan(\\theta+\\alpha)\\cot\\alpha=\\dfrac{m+n}{m-n}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Short Answer Type Q3",
+    "tags": [
+      "Componendo and dividendo",
+      "Sum to product"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-032",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Hard",
+    "prompt": "If $\\cos(\\alpha+\\beta)=\\dfrac45$ and $\\sin(\\alpha-\\beta)=\\dfrac5{13}$, where $\\alpha$ and $\\beta$ lie between $0$ and $\\dfrac{\\pi}{4}$, find $\\tan2\\alpha$.",
+    "steps": [
+      "Ranges first: $0<\\alpha+\\beta<\\frac{\\pi}{2}$ so $\\sin(\\alpha+\\beta)=+\\frac35$; $-\\frac{\\pi}{4}<\\alpha-\\beta<\\frac{\\pi}{4}$ so $\\cos(\\alpha-\\beta)=+\\frac{12}{13}$.",
+      "Hence $\\tan(\\alpha+\\beta)=\\frac34$ and $\\tan(\\alpha-\\beta)=\\frac5{12}$.",
+      "$2\\alpha=(\\alpha+\\beta)+(\\alpha-\\beta)$, so $\\tan2\\alpha=\\frac{\\frac34+\\frac5{12}}{1-\\frac34\\cdot\\frac5{12}}=\\frac{14/12}{33/48}=\\frac{56}{33}$."
+    ],
+    "answer": "$\\tan2\\alpha=\\dfrac{56}{33}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Short Answer Type Q4",
+    "tags": [
+      "Compound angle",
+      "Quadrant sign",
+      "Range check"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-033",
+    "chapter": "Trigonometric Functions",
+    "topic": "Allied angles",
+    "level": "Medium",
+    "prompt": "Find the value of $3\\left[\\sin^4\\left(\\frac{3\\pi}{2}-\\alpha\\right)+\\sin^4(3\\pi+\\alpha)\\right]-2\\left[\\sin^6\\left(\\frac{\\pi}{2}+\\alpha\\right)+\\sin^6(5\\pi-\\alpha)\\right]$.",
+    "steps": [
+      "Allied angles first (odd multiple of $\\frac{\\pi}{2}$ changes function; sign disappears under even powers): the expression is $3(\\cos^4\\alpha+\\sin^4\\alpha)-2(\\cos^6\\alpha+\\sin^6\\alpha)$.",
+      "With $s=\\sin^2\\alpha$, $c=\\cos^2\\alpha$, $s+c=1$: $\\sin^4\\alpha+\\cos^4\\alpha=1-2sc$ and $\\sin^6\\alpha+\\cos^6\\alpha=1-3sc$.",
+      "Value $=3(1-2sc)-2(1-3sc)=3-6sc-2+6sc=1$."
+    ],
+    "answer": "$1$ for all real $\\alpha$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Long Answer Type Q22",
+    "tags": [
+      "Allied angles",
+      "Pythagorean identity"
+    ]
+  },
+  {
+    "id": "math-trigonometric-functions-034",
+    "chapter": "Trigonometric Functions",
+    "topic": "Compound angles",
+    "level": "Hard",
+    "prompt": "If $\\sin(\\theta+\\alpha)=a$ and $\\sin(\\theta+\\beta)=b$, prove that $\\cos2(\\alpha-\\beta)-4ab\\cos(\\alpha-\\beta)=1-2a^2-2b^2$.",
+    "steps": [
+      "$\\cos(\\alpha-\\beta)=\\cos[(\\theta+\\alpha)-(\\theta+\\beta)]=\\cos(\\theta+\\alpha)\\cos(\\theta+\\beta)+\\sin(\\theta+\\alpha)\\sin(\\theta+\\beta)=\\cos(\\theta+\\alpha)\\cos(\\theta+\\beta)+ab$.",
+      "So $\\cos(\\alpha-\\beta)-ab=\\cos(\\theta+\\alpha)\\cos(\\theta+\\beta)$. Square both sides and use $\\cos^2=1-\\sin^2$: $(\\cos(\\alpha-\\beta)-ab)^2=(1-a^2)(1-b^2)$.",
+      "Expand: $\\cos^2(\\alpha-\\beta)-2ab\\cos(\\alpha-\\beta)=1-a^2-b^2$. Double it and use $\\cos2\\phi=2\\cos^2\\phi-1$ with $\\phi=\\alpha-\\beta$: $\\cos2(\\alpha-\\beta)-4ab\\cos(\\alpha-\\beta)=1-2a^2-2b^2$."
+    ],
+    "answer": "Identity holds for all real $\\theta,\\alpha,\\beta$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Long Answer Type Q20",
+    "tags": [
+      "Compound angle",
+      "Squaring",
+      "Double angle"
+    ]
+  }
+]

@@ -1,0 +1,371 @@
+[
+  {
+    "id": "math-linear-inequalities-001",
+    "chapter": "Linear Inequalities",
+    "topic": "Rational inequalities",
+    "level": "Hard",
+    "prompt": "Solve for real $x$: $\\dfrac{x-2}{x+5}>2$.",
+    "formula": "",
+    "steps": [
+      "Domain first: $x\\ne -5$, since the denominator cannot be zero. Do not cross-multiply — the sign of $x+5$ is unknown.",
+      "Bring everything to one side (Ushank Sir's method): $\\dfrac{x-2}{x+5}-2>0 \\Rightarrow \\dfrac{x-2-2x-10}{x+5}>0 \\Rightarrow \\dfrac{-x-12}{x+5}>0$.",
+      "Write $-x-12=-(x+12)$ and divide by $-1$, reversing the sign: $\\dfrac{x+12}{x+5}<0$.",
+      "A fraction is negative when numerator and denominator have opposite signs. Case 1: $x+12<0$ and $x+5>0$, i.e. $x<-12$ and $x>-5$ — impossible.||Case 2: $x+12>0$ and $x+5<0$, i.e. $x>-12$ and $x<-5$.",
+      "Intersecting case 2 gives $-12<x<-5$. Both ends are open: at $x=-12$ the value is $0$, not $>0$; at $x=-5$ it is undefined."
+    ],
+    "answer": "$x\\in(-12,-5)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "05-Linear-Inequalities.pdf, pp.15-16 (rational inequality, last section)",
+    "tags": [
+      "Domain check",
+      "Opposite-sign cases",
+      "No cross-multiplication"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-002",
+    "chapter": "Linear Inequalities",
+    "topic": "System of rational inequalities",
+    "level": "Hard",
+    "prompt": "Solve the system for real $x$: $\\dfrac{x}{2x+1}\\ge\\dfrac14$ and $\\dfrac{6x}{4x-1}<\\dfrac12$.",
+    "formula": "",
+    "steps": [
+      "Domain: $x\\ne-\\dfrac12$ and $x\\ne\\dfrac14$. Solve each inequality separately, then intersect.",
+      "First: $\\dfrac{x}{2x+1}-\\dfrac14\\ge0 \\Rightarrow \\dfrac{4x-(2x+1)}{4(2x+1)}\\ge0 \\Rightarrow \\dfrac{2x-1}{8x+4}\\ge0$. Same-sign cases give $x\\ge\\dfrac12$, or $x<-\\dfrac12$ (strict, since $x=-\\dfrac12$ is outside the domain).",
+      "Second: $\\dfrac{6x}{4x-1}-\\dfrac12<0 \\Rightarrow \\dfrac{12x-(4x-1)}{2(4x-1)}<0 \\Rightarrow \\dfrac{8x+1}{8x-2}<0$. Opposite-sign cases give $-\\dfrac18<x<\\dfrac14$.",
+      "On the number line, $\\left(-\\infty,-\\dfrac12\\right)\\cup\\left[\\dfrac12,\\infty\\right)$ and $\\left(-\\dfrac18,\\dfrac14\\right)$ have no common point."
+    ],
+    "answer": "No solution (empty set)",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "05-Linear-Inequalities.pdf, p.17 (system of rational inequalities)",
+    "tags": [
+      "Domain check",
+      "Intersection",
+      "Empty set"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-003",
+    "chapter": "Linear Inequalities",
+    "topic": "Modulus inequalities",
+    "level": "Medium",
+    "prompt": "Solve for real $x$: $1\\le|x-2|\\le3$.",
+    "formula": "",
+    "steps": [
+      "Both conditions must hold together: $|x-2|\\ge1$ and $|x-2|\\le3$.",
+      "$|x-2|\\ge1$ gives $x-2\\le-1$ or $x-2\\ge1$, i.e. $x\\le1$ or $x\\ge3$: $x\\in(-\\infty,1]\\cup[3,\\infty)$.",
+      "$|x-2|\\le3$ gives $-3\\le x-2\\le3$. Adding $2$ to all parts: $-1\\le x\\le5$.",
+      "Intersect $(-\\infty,1]\\cup[3,\\infty)$ with $[-1,5]$ on the number line."
+    ],
+    "answer": "$x\\in[-1,1]\\cup[3,5]$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "05-Linear-Inequalities.pdf, p.19 (double modulus inequality)",
+    "tags": [
+      "Modulus cases",
+      "Intersection",
+      "Double inequality"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-004",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "A man wants to cut three lengths from a single piece of board of length $91$ cm. The second length is to be $3$ cm longer than the shortest and the third length is to be twice as long as the shortest. What are the possible lengths of the shortest board if the third piece is to be at least $5$ cm longer than the second?",
+    "formula": "",
+    "steps": [
+      "Let the shortest length be $x$ cm. Then the second is $(x+3)$ cm and the third is $2x$ cm.",
+      "All three pieces come from the $91$ cm board: $x+(x+3)+2x\\le91 \\Rightarrow 4x\\le88 \\Rightarrow x\\le22$.",
+      "The third piece is at least $5$ cm longer than the second: $2x\\ge(x+3)+5 \\Rightarrow x\\ge8$.",
+      "Both conditions together give $8\\le x\\le22$, and every such length is positive and workable."
+    ],
+    "answer": "$x\\in[8,22]$ cm",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "05-Linear-Inequalities.pdf, p.25 (word problem; also NCERT Ex.5.1 Q26)",
+    "tags": [
+      "Two conditions",
+      "Intersection",
+      "Word problem"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-005",
+    "chapter": "Linear Inequalities",
+    "topic": "Mixture problems",
+    "level": "Medium",
+    "prompt": "A solution of $8\\%$ boric acid is to be diluted by adding a $2\\%$ boric acid solution to it. The resulting mixture is to be more than $4\\%$ but less than $6\\%$ boric acid. If we have $640$ litres of the $8\\%$ solution, how many litres of the $2\\%$ solution will have to be added?",
+    "formula": "",
+    "steps": [
+      "Let $x$ litres of the $2\\%$ solution be added. Total mixture is $(640+x)$ litres and the boric acid in it is $\\dfrac{8}{100}(640)+\\dfrac{2}{100}x$ litres.",
+      "More than $4\\%$ and less than $6\\%$ gives $\\dfrac{4}{100}(640+x)<\\dfrac{8(640)+2x}{100}<\\dfrac{6}{100}(640+x)$, i.e. $4(640+x)<5120+2x<6(640+x)$.",
+      "Left part: $2560+4x<5120+2x \\Rightarrow 2x<2560 \\Rightarrow x<1280$.",
+      "Right part: $5120+2x<3840+6x \\Rightarrow 1280<4x \\Rightarrow x>320$. Both must hold, and the bounds are strict."
+    ],
+    "answer": "More than $320$ litres but less than $1280$ litres, i.e. $x\\in(320,1280)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "05-Linear-Inequalities.pdf, pp.28-29 (mixture; also NCERT Miscellaneous Q12)",
+    "tags": [
+      "Mixture",
+      "Double inequality",
+      "Word problem"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-006",
+    "chapter": "Linear Inequalities",
+    "topic": "Linear inequality in one variable",
+    "level": "Medium",
+    "prompt": "Solve for real $x$: $\\dfrac{x}{4}<\\dfrac{5x-2}{3}-\\dfrac{7x-3}{5}$.",
+    "formula": "",
+    "steps": [
+      "Combine the right side over the common denominator $15$: $\\dfrac{x}{4}<\\dfrac{5(5x-2)-3(7x-3)}{15}=\\dfrac{4x-1}{15}$.",
+      "Multiply both sides by $60$ (positive, so the sign stays): $15x<4(4x-1)=16x-4$.",
+      "Subtract $16x$ from both sides: $-x<-4$. Divide by $-1$ and reverse the sign: $x>4$."
+    ],
+    "answer": "$x\\in(4,\\infty)$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Chapter 5, Exercise 5.1, Q15 (also Ushank p.8)",
+    "tags": [
+      "LCM",
+      "Sign reversal"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-007",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "Find all pairs of consecutive odd positive integers both of which are smaller than $10$ such that their sum is more than $11$.",
+    "formula": "",
+    "steps": [
+      "Let the smaller odd integer be $x$; the next consecutive odd integer is $x+2$. Both are positive and smaller than $10$, so $x+2<10$, i.e. $x<8$.",
+      "The sum is more than $11$: $x+(x+2)>11 \\Rightarrow 2x>9 \\Rightarrow x>4.5$.",
+      "So $4.5<x<8$ with $x$ odd, giving $x=5$ or $x=7$."
+    ],
+    "answer": "$(5,7)$ and $(7,9)$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Chapter 5, Exercise 5.1, Q23 (also Ushank p.22)",
+    "tags": [
+      "Integer domain",
+      "Word problem",
+      "Two conditions"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-008",
+    "chapter": "Linear Inequalities",
+    "topic": "Double inequalities",
+    "level": "Medium",
+    "prompt": "Solve for real $x$: $6\\le-3(2x-4)<12$.",
+    "formula": "",
+    "steps": [
+      "Expand the middle: $6\\le-6x+12<12$.",
+      "Subtract $12$ from all three parts: $-6\\le-6x<0$.",
+      "Divide all three parts by $-6$; both signs reverse: $1\\ge x>0$, i.e. $0<x\\le1$. Check ends: $x=1$ gives $6\\le6$, allowed; $x=0$ gives $12<12$, false."
+    ],
+    "answer": "$x\\in(0,1]$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Chapter 5, Miscellaneous Exercise, Q2 (also Ushank p.10)",
+    "tags": [
+      "Double inequality",
+      "Sign reversal",
+      "Endpoint check"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-009",
+    "chapter": "Linear Inequalities",
+    "topic": "Double inequalities",
+    "level": "Medium",
+    "prompt": "Solve for real $x$: $-12<4-\\dfrac{3x}{-5}\\le2$.",
+    "formula": "",
+    "steps": [
+      "First simplify the sign: $-\\dfrac{3x}{-5}=+\\dfrac{3x}{5}$, so $-12<4+\\dfrac{3x}{5}\\le2$.",
+      "Subtract $4$ from all three parts: $-16<\\dfrac{3x}{5}\\le-2$.",
+      "Multiply all three parts by $\\dfrac53$ (positive, signs unchanged): $-\\dfrac{80}{3}<x\\le-\\dfrac{10}{3}$."
+    ],
+    "answer": "$x\\in\\left(-\\dfrac{80}{3},-\\dfrac{10}{3}\\right]$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Chapter 5, Miscellaneous Exercise, Q5",
+    "tags": [
+      "Double inequality",
+      "Negative denominator",
+      "Endpoint check"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-010",
+    "chapter": "Linear Inequalities",
+    "topic": "System of inequalities in one variable",
+    "level": "Medium",
+    "prompt": "Solve the system and represent the solution on the number line: $5(2x-7)-3(2x+3)\\le0$ and $2x+19\\le6x+47$.",
+    "formula": "",
+    "steps": [
+      "First inequality: $10x-35-6x-9\\le0 \\Rightarrow 4x\\le44 \\Rightarrow x\\le11$.",
+      "Second inequality: subtract $2x$ and $47$ from both sides: $-28\\le4x \\Rightarrow x\\ge-7$.",
+      "Both must hold, so take the common part on the number line: filled circles at $-7$ and $11$ with the segment between them shaded."
+    ],
+    "answer": "$x\\in[-7,11]$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Chapter 5, Miscellaneous Exercise, Q10",
+    "tags": [
+      "Intersection",
+      "Number line",
+      "System"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-011",
+    "chapter": "Linear Inequalities",
+    "topic": "Rational inequalities",
+    "level": "Medium",
+    "prompt": "Solve for $x$: $\\dfrac{4}{x+1}\\le3\\le\\dfrac{6}{x+1}$, where $x>0$.",
+    "formula": "",
+    "steps": [
+      "Since $x>0$, $x+1$ is positive, so we may multiply through by $x+1$ without reversing any sign.",
+      "Left part: $4\\le3(x+1) \\Rightarrow 1\\le3x \\Rightarrow x\\ge\\dfrac13$.",
+      "Right part: $3(x+1)\\le6 \\Rightarrow 3x\\le3 \\Rightarrow x\\le1$.",
+      "Both parts must hold together, and the result already satisfies $x>0$."
+    ],
+    "answer": "$x\\in\\left[\\dfrac13,1\\right]$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 6, Short Answer Type, Q1",
+    "tags": [
+      "Domain check",
+      "Double inequality",
+      "Positive multiplier"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-012",
+    "chapter": "Linear Inequalities",
+    "topic": "Modulus and rational inequalities",
+    "level": "Hard",
+    "prompt": "Solve for real $x$: $\\dfrac{|x-2|-1}{|x-2|-2}\\le0$.",
+    "formula": "",
+    "steps": [
+      "Put $t=|x-2|\\ge0$. The fraction $\\dfrac{t-1}{t-2}\\le0$ needs opposite signs, or numerator zero; $t=2$ is excluded as it makes the denominator zero.",
+      "Sign cases on $t$: the fraction is $\\le0$ exactly when $1\\le t<2$.",
+      "So $1\\le|x-2|<2$. If $x-2\\ge0$: $1\\le x-2<2 \\Rightarrow 3\\le x<4$. If $x-2<0$: $-2<x-2\\le-1 \\Rightarrow 0<x\\le1$.",
+      "Endpoints $x=0$ and $x=4$ give $|x-2|=2$, where the expression is undefined, so they stay excluded."
+    ],
+    "answer": "$x\\in(0,1]\\cup[3,4)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 6, Short Answer Type, Q2",
+    "tags": [
+      "Substitution",
+      "Domain check",
+      "Modulus cases",
+      "Endpoint check"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-013",
+    "chapter": "Linear Inequalities",
+    "topic": "Modulus and rational inequalities",
+    "level": "Hard",
+    "prompt": "Solve for real $x$: $\\dfrac{1}{|x|-3}\\le\\dfrac12$.",
+    "formula": "",
+    "steps": [
+      "Domain: $|x|\\ne3$, i.e. $x\\ne\\pm3$. Do not cross-multiply — the sign of $|x|-3$ is unknown. Split by that sign.",
+      "If $|x|-3<0$, the left side is negative and hence $\\le\\dfrac12$ automatically. This gives $|x|<3$, i.e. $-3<x<3$.",
+      "If $|x|-3>0$, multiply both sides by $2(|x|-3)$, which is positive: $2\\le|x|-3 \\Rightarrow |x|\\ge5$, i.e. $x\\le-5$ or $x\\ge5$.",
+      "Combine the cases. Note $x=\\pm5$ gives exactly $\\dfrac12$, so both are included."
+    ],
+    "answer": "$x\\in(-\\infty,-5]\\cup(-3,3)\\cup[5,\\infty)$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 6, Short Answer Type, Q3",
+    "tags": [
+      "Domain check",
+      "Sign cases",
+      "Modulus cases",
+      "Endpoint check"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-014",
+    "chapter": "Linear Inequalities",
+    "topic": "Modulus inequalities",
+    "level": "Medium",
+    "prompt": "Solve for real $x$: $|x-1|\\le5$ and $|x|\\ge2$.",
+    "formula": "",
+    "steps": [
+      "$|x-1|\\le5$ gives $-5\\le x-1\\le5$. Adding $1$ throughout: $-4\\le x\\le6$.",
+      "$|x|\\ge2$ gives $x\\le-2$ or $x\\ge2$.",
+      "Intersect $[-4,6]$ with $(-\\infty,-2]\\cup[2,\\infty)$ on the number line."
+    ],
+    "answer": "$x\\in[-4,-2]\\cup[2,6]$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 6, Short Answer Type, Q4",
+    "tags": [
+      "Modulus cases",
+      "Intersection",
+      "System"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-015",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "The water acidity in a pool is considered normal when the average pH reading of three daily measurements is between $8.2$ and $8.5$. If the first two pH readings are $8.48$ and $8.35$, find the range of pH value for the third reading that will result in the acidity level being normal.",
+    "formula": "",
+    "steps": [
+      "Let the third reading be $x$. Normal acidity means $8.2<\\dfrac{8.48+8.35+x}{3}<8.5$, i.e. $8.2<\\dfrac{16.83+x}{3}<8.5$.",
+      "Multiply all three parts by $3$: $24.6<16.83+x<25.5$.",
+      "Subtract $16.83$ from all three parts: $7.77<x<8.67$."
+    ],
+    "answer": "$7.77<x<8.67$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 6, Short Answer Type, Q8",
+    "tags": [
+      "Average",
+      "Double inequality",
+      "Word problem"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-016",
+    "chapter": "Linear Inequalities",
+    "topic": "Word problems",
+    "level": "Medium",
+    "prompt": "The longest side of a triangle is twice the shortest side and the third side is $2$ cm longer than the shortest side. If the perimeter of the triangle is more than $166$ cm, find the minimum length of the shortest side.",
+    "formula": "",
+    "steps": [
+      "Let the shortest side be $x$ cm. The sides are $x$, $x+2$ and $2x$ cm, so the perimeter is $4x+2$ cm.",
+      "Perimeter more than $166$ cm: $4x+2>166 \\Rightarrow 4x>164 \\Rightarrow x>41$.",
+      "The inequality is strict: $x=41$ gives perimeter exactly $166$ cm, which is not allowed. So there is no attained minimum — the shortest side must exceed $41$ cm (smallest whole-centimetre value $42$ cm)."
+    ],
+    "answer": "Shortest side $>41$ cm (no attained minimum; $42$ cm if whole centimetres)",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 6, Short Answer Type, Q11",
+    "tags": [
+      "Strict inequality",
+      "Word problem",
+      "Endpoint check"
+    ]
+  },
+  {
+    "id": "math-linear-inequalities-017",
+    "chapter": "Linear Inequalities",
+    "topic": "System of rational inequalities",
+    "level": "Hard",
+    "prompt": "Solve the system for real $x$: $\\dfrac{2x+1}{7x-1}>5$ and $\\dfrac{x+7}{x-8}>2$.",
+    "formula": "",
+    "steps": [
+      "Domain: $x\\ne\\dfrac17$ and $x\\ne8$. Solve each separately by bringing everything to one side — never cross-multiply with an unknown-sign denominator.",
+      "First: $\\dfrac{2x+1}{7x-1}-5>0 \\Rightarrow \\dfrac{6-33x}{7x-1}>0$. Opposite/same-sign cases give $\\dfrac17<x<\\dfrac{2}{11}$.",
+      "Second: $\\dfrac{x+7}{x-8}-2>0 \\Rightarrow \\dfrac{23-x}{x-8}>0$, which gives $8<x<23$.",
+      "The intervals $\\left(\\dfrac17,\\dfrac{2}{11}\\right)$ and $(8,23)$ do not overlap, so the system has no solution."
+    ],
+    "answer": "No solution (empty set)",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 6, Long Answer Type, Q13",
+    "tags": [
+      "Domain check",
+      "Intersection",
+      "Empty set",
+      "No cross-multiplication"
+    ]
+  }
+]

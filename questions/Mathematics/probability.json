@@ -1,0 +1,613 @@
+[
+  {
+    "id": "math-probability-001",
+    "chapter": "Probability",
+    "topic": "Events and mutually exclusive events",
+    "level": "Medium",
+    "prompt": "A pair of dice is rolled and the numbers are recorded. Describe $A$: sum greater than $8$, $B$: $2$ occurs on either die, $C$: sum is at least $7$ and a multiple of $3$. Which pairs are mutually exclusive?",
+    "steps": [
+      "Total outcomes $=6^2=36$. $A=\\{(3,6),(4,5),(4,6),(5,4),(5,5),(5,6),(6,3),(6,4),(6,5),(6,6)\\}$.",
+      "$B=\\{(1,2),(2,1),(2,2),(2,3),(2,4),(2,5),(2,6),(3,2),(4,2),(5,2),(6,2)\\}$. For $C$ the sum is $9$ or $12$: $C=\\{(3,6),(4,5),(5,4),(6,3),(6,6)\\}$.",
+      "Check intersections: $A\\cap B=\\phi$ and $B\\cap C=\\phi$, but $A\\cap C=C\\ne\\phi$."
+    ],
+    "answer": "$A,B$ and $B,C$ are mutually exclusive; $A,C$ are not.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.9 (NCERT Ex.14.1 Q3)",
+    "tags": [
+      "Sample space",
+      "Mutually exclusive",
+      "Enumeration"
+    ]
+  },
+  {
+    "id": "math-probability-002",
+    "chapter": "Probability",
+    "topic": "Types of events",
+    "level": "Medium",
+    "prompt": "Three coins are tossed once. $A$: three heads, $B$: two heads and one tail, $C$: three tails, $D$: head on the first coin. Which events are (i) mutually exclusive, (ii) simple, (iii) compound?",
+    "steps": [
+      "$S=\\{HHH,HHT,HTH,THH,TTT,TTH,THT,HTT\\}$, total outcomes $2^3=8$.",
+      "$A=\\{HHH\\}$, $B=\\{HHT,HTH,THH\\}$, $C=\\{TTT\\}$, $D=\\{HHH,HHT,HTH,HTT\\}$.",
+      "Pairs with empty intersection are $A\\!-\\!B$, $A\\!-\\!C$, $B\\!-\\!C$, $C\\!-\\!D$ (note $B\\cap D=\\{HHT,HTH\\}\\ne\\phi$). One-element events are simple; the rest here are compound."
+    ],
+    "answer": "(i) $A,B$; $A,C$; $B,C$; $C,D$ (ii) $A,C$ simple (iii) $B,D$ compound.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.10 (NCERT Ex.14.1 Q4)",
+    "tags": [
+      "Sample space",
+      "Mutually exclusive",
+      "Simple event"
+    ]
+  },
+  {
+    "id": "math-probability-003",
+    "chapter": "Probability",
+    "topic": "Axiomatic probability",
+    "level": "Medium",
+    "prompt": "Which assignments cannot be valid probabilities for $S=\\{\\omega_1,\\dots,\\omega_7\\}$? (a) $0.1,0.01,0.05,0.03,0.01,0.2,0.6$ (b) $\\frac17$ each (c) $0.1,0.2,0.3,0.4,0.5,0.6,0.7$ (d) $-0.1,0.2,0.3,0.4,-0.2,0.1,0.3$ (e) $\\frac1{14},\\frac2{14},\\frac3{14},\\frac4{14},\\frac5{14},\\frac6{14},\\frac{15}{14}$",
+    "steps": [
+      "Ushank Sir's check: every $P(\\omega_i)$ must satisfy $0\\le P(\\omega_i)\\le1$ and all must sum to $1$.",
+      "(a) sum $=1.00$, valid. (b) sum $=7\\cdot\\frac17=1$, valid. (c) sum $=2.8\\ne1$, invalid.",
+      "(d) has negative entries, invalid. (e) $\\frac{15}{14}>1$ and sum $=\\frac{36}{14}>1$, invalid."
+    ],
+    "answer": "(c), (d) and (e) are not valid; (a) and (b) are valid.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.11 (NCERT Ex.14.2 Q1)",
+    "tags": [
+      "Axioms",
+      "Validity check"
+    ]
+  },
+  {
+    "id": "math-probability-004",
+    "chapter": "Probability",
+    "topic": "Sample space and equally likely outcomes",
+    "level": "Medium",
+    "prompt": "A fair coin is tossed four times. A person wins \\text{Rs. }$1$ for each head and loses \\text{Rs. }$1.50$ for each tail. How many different amounts can the person have after four tosses, and what is the probability of each amount?",
+    "steps": [
+      "Total outcomes $=2^4=16$. If $h$ heads occur, amount $=h-1.5(4-h)=2.5h-6$, so $h=4,3,2,1,0$ gives \\text{Rs. }$4$, \\text{Rs. }$1.50$, $-\\text{Rs. }1$, $-\\text{Rs. }3.50$, $-\\text{Rs. }6$: five amounts.",
+      "Count outcomes by choosing head positions: $\\binom44=1$, $\\binom43=4$, $\\binom42=6$, $\\binom41=4$, $\\binom40=1$.",
+      "Divide by $16$; check $1+4+6+4+1=16$."
+    ],
+    "answer": "\\text{Rs. }$4:\\frac1{16}$, \\text{Rs. }$1.50:\\frac14$, $-\\text{Rs. }1:\\frac38$, $-\\text{Rs. }3.50:\\frac14$, $-\\text{Rs. }6:\\frac1{16}$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.16 (NCERT Ex.14.2 Q7)",
+    "tags": [
+      "Sample space",
+      "Case work",
+      "Complement check"
+    ]
+  },
+  {
+    "id": "math-probability-005",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "Events $E$ and $F$ satisfy $P(\\text{not }E\\text{ or not }F)=0.25$. State whether $E$ and $F$ are mutually exclusive.",
+    "formula": "$P(A')=1-P(A)$",
+    "steps": [
+      "By De Morgan, $(\\text{not }E)\\cup(\\text{not }F)=(E\\cap F)'$.",
+      "So $0.25=P((E\\cap F)')=1-P(E\\cap F)$, giving $P(E\\cap F)=0.75$.",
+      "Mutually exclusive events need $P(E\\cap F)=0$; here it is $0.75\\ne0$."
+    ],
+    "answer": "$E$ and $F$ are not mutually exclusive.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.19 (NCERT Ex.14.2 Q16)",
+    "tags": [
+      "De Morgan",
+      "Complement",
+      "Mutually exclusive"
+    ]
+  },
+  {
+    "id": "math-probability-006",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "The probability that a student passes both English and Hindi is $0.5$ and the probability of passing neither is $0.1$. If the probability of passing English is $0.75$, find the probability of passing Hindi.",
+    "formula": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$",
+    "steps": [
+      "Let $E,H$ be passing English, Hindi. Passing at least one is the complement of passing neither: $P(E\\cup H)=1-0.1=0.90$.",
+      "Addition rule: $P(E\\cup H)=P(E)+P(H)-P(E\\cap H)$, so $0.90=0.75+P(H)-0.5$.",
+      "Hence $P(H)=0.90-0.25=0.65$, which lies in $[0,1]$ as required."
+    ],
+    "answer": "$0.65$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.23 (NCERT Ex.14.2 Q20)",
+    "tags": [
+      "Addition rule",
+      "Complement"
+    ]
+  },
+  {
+    "id": "math-probability-007",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "In a class of $60$ students, $30$ opted for NCC, $32$ for NSS and $24$ for both. One student is selected at random. Find the probability that the student opted for (i) NCC or NSS, (ii) neither, (iii) NSS but not NCC.",
+    "steps": [
+      "$P(\\text{NCC})=\\frac{30}{60}$, $P(\\text{NSS})=\\frac{32}{60}$, $P(\\text{both})=\\frac{24}{60}$.",
+      "(i) $P(\\text{or})=\\frac{30+32-24}{60}=\\frac{38}{60}=\\frac{19}{30}$. (ii) Neither $=1-\\frac{38}{60}=\\frac{22}{60}=\\frac{11}{30}$.",
+      "(iii) NSS only $=P(\\text{NSS})-P(\\text{both})=\\frac{32-24}{60}=\\frac{8}{60}=\\frac2{15}$. Check regions: $6+24+8+22=60$."
+    ],
+    "answer": "(i) $\\frac{19}{30}$ (ii) $\\frac{11}{30}$ (iii) $\\frac2{15}$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.24 (NCERT Ex.14.2 Q21)",
+    "tags": [
+      "Addition rule",
+      "Complement",
+      "Venn regions"
+    ]
+  },
+  {
+    "id": "math-probability-008",
+    "chapter": "Probability",
+    "topic": "Combinations in probability",
+    "level": "Hard",
+    "prompt": "A box contains $10$ red, $20$ blue and $30$ green marbles. Five marbles are drawn. Find the probability that (i) all are blue, (ii) at least one is green.",
+    "steps": [
+      "Total ways $=\\binom{60}{5}$. (i) All blue: choose $5$ from $20$ blue, so $P=\\frac{\\binom{20}{5}}{\\binom{60}{5}}=\\frac{34}{11977}$.",
+      "(ii) Use complement: no green means choose $5$ from the $30$ non-green marbles, $P(\\text{no green})=\\frac{\\binom{30}{5}}{\\binom{60}{5}}$.",
+      "$P(\\text{at least one green})=1-\\frac{\\binom{30}{5}}{\\binom{60}{5}}=\\frac{4367}{4484}\\approx0.974$."
+    ],
+    "answer": "(i) $\\frac{34}{11977}$ (ii) $\\frac{4367}{4484}$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.26 (NCERT Misc. Ex. Q1)",
+    "tags": [
+      "Combinations",
+      "Complement",
+      "At least one"
+    ]
+  },
+  {
+    "id": "math-probability-009",
+    "chapter": "Probability",
+    "topic": "Combinations in probability",
+    "level": "Hard",
+    "prompt": "In a lottery $10{,}000$ tickets are sold and ten equal prizes are awarded. Find the probability of not getting a prize if you buy (a) one ticket, (b) two tickets, (c) ten tickets.",
+    "steps": [
+      "Non-prize tickets $=10000-10=9990$. (a) $P=\\frac{9990}{10000}=\\frac{999}{1000}$.",
+      "(b) Both tickets must come from the $9990$ non-prize tickets: $P=\\frac{\\binom{9990}{2}}{\\binom{10000}{2}}=\\frac{1108779}{1111000}\\approx0.9980$.",
+      "(c) $P=\\frac{\\binom{9990}{10}}{\\binom{10000}{10}}\\approx0.9900$. Each extra ticket can only lower the no-prize probability, as the values confirm."
+    ],
+    "answer": "(a) $\\frac{999}{1000}$ (b) $\\frac{\\binom{9990}{2}}{\\binom{10000}{2}}$ (c) $\\frac{\\binom{9990}{10}}{\\binom{10000}{10}}$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.28 (NCERT Misc. Ex. Q4)",
+    "tags": [
+      "Combinations",
+      "Complement"
+    ]
+  },
+  {
+    "id": "math-probability-010",
+    "chapter": "Probability",
+    "topic": "Combinations in probability",
+    "level": "Medium",
+    "prompt": "Out of $100$ students, two sections of $40$ and $60$ are formed. You and your friend are among the $100$. Find the probability that you both enter (a) the same section, (b) different sections.",
+    "steps": [
+      "Total ways to place the pair $=\\binom{100}{2}$. (a) Same section: $\\binom{40}{2}+\\binom{60}{2}$ ways.",
+      "$P(\\text{same})=\\frac{\\binom{40}{2}+\\binom{60}{2}}{\\binom{100}{2}}=\\frac{780+1770}{4950}=\\frac{17}{33}$.",
+      "(b) Different sections: $40\\cdot60$ ways, $P=\\frac{2400}{4950}=\\frac{16}{33}$. Check $\\frac{17}{33}+\\frac{16}{33}=1$."
+    ],
+    "answer": "(a) $\\frac{17}{33}$ (b) $\\frac{16}{33}$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.29 (NCERT Misc. Ex. Q5)",
+    "tags": [
+      "Combinations",
+      "Case work",
+      "Complement check"
+    ]
+  },
+  {
+    "id": "math-probability-011",
+    "chapter": "Probability",
+    "topic": "Permutations in probability",
+    "level": "Hard",
+    "prompt": "Four-digit numbers greater than $5000$ are randomly formed from the digits $0,1,3,5,7$. Find the probability that the number is divisible by $5$ when (i) digits may repeat, (ii) repetition is not allowed.",
+    "steps": [
+      "Box method (Ushank Sir): thousands digit is $5$ or $7$; divisible by $5$ needs units digit $0$ or $5$.",
+      "(i) Total $=2\\cdot5^3-1=249$ (subtract $5000$, which is not $>5000$). Favourable: thousands $7$: $1\\cdot5\\cdot5\\cdot2=50$; thousands $5$: $25$ middle choices $\\times2$ units, minus $5000$ itself $=49$. Total $99$, so $P=\\frac{99}{249}=\\frac{33}{83}$.",
+      "(ii) Total $=2\\cdot4\\cdot3\\cdot2=48$. Favourable by thousands digit: start $5$: units must be $0$, middle $3\\cdot2=6$; start $7$: units $0$ or $5$, middle $3\\cdot2$ each, $12$. Total $18$, so $P=\\frac{18}{48}=\\frac38$."
+    ],
+    "answer": "(i) $\\frac{33}{83}$ (ii) $\\frac38$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide p.30 (NCERT Misc. Ex. Q9)",
+    "tags": [
+      "Box method",
+      "Case work",
+      "Digit formation"
+    ]
+  },
+  {
+    "id": "math-probability-012",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "Check whether $P(A),P(B)$ are consistently defined: (i) $P(A)=0.5$, $P(B)=0.7$, $P(A\\cap B)=0.6$; (ii) $P(A)=0.5$, $P(B)=0.4$, $P(A\\cup B)=0.8$.",
+    "steps": [
+      "Consistency needs every Venn region non-negative; in particular $P(A\\cap B)\\le P(A)$ and $P(A\\cap B)\\le P(B)$.",
+      "(i) $P(A\\cap B)=0.6>0.5=P(A)$, impossible. Not consistently defined.",
+      "(ii) $P(A\\cap B)=P(A)+P(B)-P(A\\cup B)=0.5+0.4-0.8=0.1$. Regions are $0.4,0.3,0.1,0.2$, all non-negative, so it is consistent."
+    ],
+    "answer": "(i) No (ii) Yes.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 14.2 Q12",
+    "tags": [
+      "Consistency",
+      "Venn regions",
+      "Addition rule"
+    ]
+  },
+  {
+    "id": "math-probability-013",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "Two students Anil and Ashima appeared in an examination. $P(\\text{Anil qualifies})=0.05$, $P(\\text{Ashima qualifies})=0.10$, $P(\\text{both qualify})=0.02$. Find the probability that (a) neither qualifies, (b) at least one does not qualify, (c) exactly one qualifies.",
+    "steps": [
+      "$P(\\text{at least one qualifies})=0.05+0.10-0.02=0.13$ by the addition rule.",
+      "(a) Neither $=1-0.13=0.87$. (b) At least one does not qualify $=1-P(\\text{both qualify})=1-0.02=0.98$.",
+      "(c) Exactly one $=(0.05-0.02)+(0.10-0.02)=0.11$. Check regions: $0.03+0.08+0.02+0.87=1$."
+    ],
+    "answer": "(a) $0.87$ (b) $0.98$ (c) $0.11$.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Example 12 (Miscellaneous Examples)",
+    "tags": [
+      "Addition rule",
+      "Complement",
+      "Venn regions"
+    ]
+  },
+  {
+    "id": "math-probability-014",
+    "chapter": "Probability",
+    "topic": "Permutations in probability",
+    "level": "Hard",
+    "prompt": "Three letters are dictated to three persons and an envelope is addressed to each. The letters are inserted at random, one per envelope. Find the probability that at least one letter is in its proper envelope.",
+    "steps": [
+      "Total arrangements of $3$ letters $=3!=6$, all equally likely.",
+      "Enumerate: all correct ($1$ way) and exactly one correct ($3$ ways: choose the correct letter, the other two must swap). So favourable $=4$.",
+      "$P=\\frac46=\\frac23$. Complement check: derangements of $3$ are the two cyclic shifts, $1-\\frac26=\\frac23$."
+    ],
+    "answer": "$\\frac23$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise Q6",
+    "tags": [
+      "Enumeration",
+      "Complement",
+      "Derangement"
+    ]
+  },
+  {
+    "id": "math-probability-015",
+    "chapter": "Probability",
+    "topic": "Permutations in probability",
+    "level": "Medium",
+    "prompt": "Veena visits four cities $A,B,C,D$ in random order. Find the probability that she visits (i) $A$ before $B$, (ii) $A$ before $B$ and $B$ before $C$, (iii) $A$ first and $B$ last, (iv) $A$ first or second, (v) $A$ just before $B$.",
+    "steps": [
+      "Total orders $=4!=24$. (i) Half have $A$ before $B$: $P=\\frac{12}{24}=\\frac12$. (ii) Among $A,B,C$ all $3!$ relative orders are equally likely and one is $A<B<C$: $P=\\frac16$.",
+      "(iii) Fix $A$ first, $B$ last; $C,D$ arrange in $2!$ ways: $P=\\frac2{24}=\\frac1{12}$. (iv) $A$ is equally likely in any of $4$ positions: $P=\\frac24=\\frac12$.",
+      "(v) Glue $AB$ as one block: $3!$ orders, $P=\\frac6{24}=\\frac14$."
+    ],
+    "answer": "(i) $\\frac12$ (ii) $\\frac16$ (iii) $\\frac1{12}$ (iv) $\\frac12$ (v) $\\frac14$.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Example 14",
+    "tags": [
+      "Permutations",
+      "Block method",
+      "Symmetry"
+    ]
+  },
+  {
+    "id": "math-probability-016",
+    "chapter": "Probability",
+    "topic": "Combinations in probability",
+    "level": "Hard",
+    "prompt": "A hand of $7$ cards is drawn from a well-shuffled deck of $52$ cards. Find the probability it contains (i) all $4$ kings, (ii) exactly $3$ kings, (iii) at least $3$ kings.",
+    "steps": [
+      "Total hands $=\\binom{52}{7}$. (i) Take all $4$ kings and $3$ from the other $48$: $P=\\frac{\\binom{48}{3}}{\\binom{52}{7}}=\\frac1{7735}$.",
+      "(ii) Exactly $3$ kings: $\\binom43\\binom{48}{4}$ hands, $P=\\frac{\\binom43\\binom{48}{4}}{\\binom{52}{7}}=\\frac9{1547}$.",
+      "(iii) At least $3$ kings $=$ exactly $3$ or $4$ (mutually exclusive): $P=\\frac9{1547}+\\frac1{7735}=\\frac{46}{7735}$."
+    ],
+    "answer": "(i) $\\frac1{7735}$ (ii) $\\frac9{1547}$ (iii) $\\frac{46}{7735}$.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Example 15",
+    "tags": [
+      "Combinations",
+      "Cards",
+      "At least one"
+    ]
+  },
+  {
+    "id": "math-probability-017",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Hard",
+    "prompt": "If $A,B,C$ are three events, prove that $P(A\\cup B\\cup C)=P(A)+P(B)+P(C)-P(A\\cap B)-P(A\\cap C)-P(B\\cap C)+P(A\\cap B\\cap C)$.",
+    "formula": "$P(A\\cup B)=P(A)+P(B)-P(A\\cap B)$",
+    "steps": [
+      "Set $E=B\\cup C$. Then $P(A\\cup B\\cup C)=P(A\\cup E)=P(A)+P(E)-P(A\\cap E)$ by the two-event addition rule.",
+      "$P(E)=P(B)+P(C)-P(B\\cap C)$. Also $A\\cap E=(A\\cap B)\\cup(A\\cap C)$, so $P(A\\cap E)=P(A\\cap B)+P(A\\cap C)-P(A\\cap B\\cap C)$.",
+      "Substituting gives $P(A)+P(B)+P(C)-P(B\\cap C)-P(A\\cap B)-P(A\\cap C)+P(A\\cap B\\cap C)$, as required."
+    ],
+    "answer": "Proved by applying the two-event addition rule twice.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Example 16",
+    "tags": [
+      "Proving",
+      "Addition rule",
+      "Inclusion-exclusion"
+    ]
+  },
+  {
+    "id": "math-probability-018",
+    "chapter": "Probability",
+    "topic": "Permutations in probability",
+    "level": "Medium",
+    "prompt": "The letters of the word ALGORITHM are arranged at random in a row. Find the probability that the letters $G,O,R$ remain together as a unit.",
+    "steps": [
+      "ALGORITHM has $9$ distinct letters, total arrangements $9!$.",
+      "Treat $G,O,R$ as one block: $7$ objects arrange in $7!$ ways, and inside the block $G,O,R$ arrange in $3!$ ways.",
+      "$P=\\frac{7!\\cdot3!}{9!}=\\frac6{9\\cdot8}=\\frac1{12}$."
+    ],
+    "answer": "$\\frac1{12}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Short Answer Q1",
+    "tags": [
+      "Block method",
+      "Permutations"
+    ]
+  },
+  {
+    "id": "math-probability-019",
+    "chapter": "Probability",
+    "topic": "Permutations in probability",
+    "level": "Medium",
+    "prompt": "Six new employees, two of whom are married to each other, are assigned six desks in a row at random. Find the probability that the married couple get non-adjacent desks.",
+    "steps": [
+      "Total assignments $=6!$. Count adjacent first (complement method): glue the couple into one block, $5!$ arrangements, with $2!$ orders inside.",
+      "$P(\\text{adjacent})=\\frac{5!\\cdot2!}{6!}=\\frac13$.",
+      "$P(\\text{non-adjacent})=1-\\frac13=\\frac23$."
+    ],
+    "answer": "$\\frac23$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Short Answer Q2",
+    "tags": [
+      "Block method",
+      "Complement"
+    ]
+  },
+  {
+    "id": "math-probability-020",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "An integer from $1$ through $1000$ is chosen at random. Find the probability that it is a multiple of $2$ or a multiple of $9$.",
+    "steps": [
+      "Multiples of $2$: $500$. Multiples of $9$: $\\lfloor1000/9\\rfloor=111$. Multiples of both are multiples of $18$: $\\lfloor1000/18\\rfloor=55$.",
+      "By inclusion-exclusion, favourable $=500+111-55=556$ out of $1000$.",
+      "$P=\\frac{556}{1000}=\\frac{139}{250}=0.556$."
+    ],
+    "answer": "$\\frac{139}{250}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Short Answer Q3",
+    "tags": [
+      "Inclusion-exclusion",
+      "Counting multiples"
+    ]
+  },
+  {
+    "id": "math-probability-021",
+    "chapter": "Probability",
+    "topic": "Sample space and equally likely outcomes",
+    "level": "Hard",
+    "prompt": "An experiment consists of rolling a die until a $2$ appears. How many elements of the sample space correspond to the event that the $2$ appears (i) on the $k$-th roll, (ii) not later than the $k$-th roll?",
+    "steps": [
+      "(i) The first $k-1$ rolls must each avoid $2$ ($5$ choices each) and the $k$-th roll is $2$ ($1$ choice): $5^{\\,k-1}$ outcomes.",
+      "(ii) Add the counts for first appearance on rolls $1,2,\\dots,k$: $1+5+5^2+\\dots+5^{\\,k-1}$.",
+      "This geometric sum equals $\\frac{5^k-1}{5-1}=\\frac{5^k-1}{4}$."
+    ],
+    "answer": "(i) $5^{\\,k-1}$ (ii) $\\frac{5^k-1}{4}$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Short Answer Q4",
+    "tags": [
+      "Sample space",
+      "Geometric series",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-probability-022",
+    "chapter": "Probability",
+    "topic": "Axiomatic probability",
+    "level": "Medium",
+    "prompt": "A die is loaded so that each odd number is twice as likely to occur as each even number. Find $P(G)$, where $G$ is the event that a number greater than $3$ occurs on a single roll.",
+    "steps": [
+      "Let each even face have probability $p$; each odd face then has probability $2p$. Outcomes are not equally likely, so do not use favourable/total.",
+      "Sum of probabilities: $3(2p)+3p=9p=1$, so $p=\\frac19$ and each odd face has probability $\\frac29$.",
+      "$G=\\{4,5,6\\}$, so $P(G)=\\frac19+\\frac29+\\frac19=\\frac49$."
+    ],
+    "answer": "$\\frac49$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Short Answer Q5",
+    "tags": [
+      "Unequal probabilities",
+      "Axioms"
+    ]
+  },
+  {
+    "id": "math-probability-023",
+    "chapter": "Probability",
+    "topic": "Axiomatic probability",
+    "level": "Medium",
+    "prompt": "Four candidates $A,B,C,D$ apply to coach a school cricket team. $A$ is twice as likely to be selected as $B$; $B$ and $C$ have the same chance; $C$ is twice as likely as $D$. Find the probability that (a) $C$ is selected, (b) $A$ is not selected.",
+    "steps": [
+      "Let $P(D)=x$. Then $P(C)=2x$, $P(B)=2x$, $P(A)=4x$.",
+      "Exactly one is selected, so $4x+2x+2x+x=9x=1$, giving $x=\\frac19$.",
+      "(a) $P(C)=\\frac29$. (b) $P(A\\text{ not selected})=1-\\frac49=\\frac59$."
+    ],
+    "answer": "(a) $\\frac29$ (b) $\\frac59$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Short Answer Q9",
+    "tags": [
+      "Unequal probabilities",
+      "Complement"
+    ]
+  },
+  {
+    "id": "math-probability-024",
+    "chapter": "Probability",
+    "topic": "Sample space and equally likely outcomes",
+    "level": "Hard",
+    "prompt": "One urn contains two black balls $B_1,B_2$ and one white ball; a second urn contains one black ball and two white balls $W_1,W_2$. One urn is chosen at random, then two balls are drawn from it without replacement. Find the probability that (a) both balls are black, (b) the balls are of opposite colours.",
+    "steps": [
+      "List ordered outcomes. Urn 1: $B_1B_2,B_2B_1,B_1W,B_2W,WB_1,WB_2$. Urn 2: $W_1W_2,W_2W_1,W_1B,W_2B,BW_1,BW_2$. Total $12$, each with probability $\\frac12\\cdot\\frac13\\cdot\\frac12=\\frac1{12}$, so equally likely.",
+      "(a) Both black: $B_1B_2,B_2B_1$, so $P=\\frac2{12}=\\frac16$.",
+      "(b) Opposite colours: $4$ outcomes from each urn, $8$ in all, so $P=\\frac8{12}=\\frac23$. Check: both white also has probability $\\frac16$, and $\\frac16+\\frac23+\\frac16=1$."
+    ],
+    "answer": "(a) $\\frac16$ (b) $\\frac23$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Long Answer Q12",
+    "tags": [
+      "Sample space",
+      "Enumeration",
+      "Without replacement"
+    ]
+  },
+  {
+    "id": "math-probability-025",
+    "chapter": "Probability",
+    "topic": "Permutations in probability",
+    "level": "Hard",
+    "prompt": "The letters of the word ASSASSINATION are arranged at random. Find the probability that no two $A$'s come together.",
+    "steps": [
+      "ASSASSINATION has $13$ letters: $3$ $A$'s, $4$ $S$'s, $2$ $I$'s, $2$ $N$'s, $1$ $T$, $1$ $O$. Total arrangements $=\\frac{13!}{3!\\,4!\\,2!\\,2!}$.",
+      "Gap method: arrange the $10$ non-$A$ letters in $\\frac{10!}{4!\\,2!\\,2!}$ ways; this creates $11$ gaps. Place the $3$ identical $A$'s in $3$ different gaps: $\\binom{11}{3}$ ways.",
+      "$P=\\frac{\\frac{10!}{4!\\,2!\\,2!}\\binom{11}{3}}{\\frac{13!}{3!\\,4!\\,2!\\,2!}}=\\frac{15}{26}$."
+    ],
+    "answer": "$\\frac{15}{26}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Long Answer Q14(d)",
+    "tags": [
+      "Gap method",
+      "Repeated letters",
+      "Permutations"
+    ]
+  },
+  {
+    "id": "math-probability-026",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "A card is drawn from a deck of $52$ cards. Find the probability of getting a king or a heart or a red card.",
+    "steps": [
+      "Count favourable cards directly: all $26$ red cards qualify (hearts are already red), plus the $2$ black kings. Favourable $=28$.",
+      "Check by inclusion-exclusion: $4+13+26-1-2-13+1=28$.",
+      "$P=\\frac{28}{52}=\\frac7{13}$."
+    ],
+    "answer": "$\\frac7{13}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Long Answer Q15",
+    "tags": [
+      "Cards",
+      "Inclusion-exclusion"
+    ]
+  },
+  {
+    "id": "math-probability-027",
+    "chapter": "Probability",
+    "topic": "Sample space and equally likely outcomes",
+    "level": "Medium",
+    "prompt": "In a non-leap year, find the probability of having $53$ Tuesdays or $53$ Wednesdays.",
+    "steps": [
+      "A non-leap year has $365=52\\cdot7+1$ days, so every weekday occurs $52$ times and one extra weekday occurs a $53$rd time.",
+      "The extra day is equally likely to be any of the $7$ weekdays; $2$ of them (Tuesday, Wednesday) are favourable.",
+      "$P=\\frac27$."
+    ],
+    "answer": "$\\frac27$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Objective Q18",
+    "tags": [
+      "Case work",
+      "Equally likely outcomes"
+    ]
+  },
+  {
+    "id": "math-probability-028",
+    "chapter": "Probability",
+    "topic": "Combinations in probability",
+    "level": "Medium",
+    "prompt": "Three numbers are chosen at random from $1$ to $20$. Find the probability that they are not consecutive.",
+    "steps": [
+      "Total choices $=\\binom{20}{3}=1140$.",
+      "Consecutive triples are $(1,2,3),(2,3,4),\\dots,(18,19,20)$: $18$ of them. Use the complement.",
+      "$P(\\text{not consecutive})=1-\\frac{18}{1140}=\\frac{187}{190}$."
+    ],
+    "answer": "$\\frac{187}{190}$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Objective Q19",
+    "tags": [
+      "Combinations",
+      "Complement"
+    ]
+  },
+  {
+    "id": "math-probability-029",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "If $A$ and $B$ are mutually exclusive events, prove that $P(A)\\le P(B')$.",
+    "steps": [
+      "Mutually exclusive means $A\\cap B=\\phi$, so every outcome in $A$ lies outside $B$: $A\\subseteq B'$.",
+      "A subset cannot have larger probability than the set containing it, so $P(A)\\le P(B')$.",
+      "Equality can occur, e.g. $A=B'$, so the inequality cannot be made strict in general."
+    ],
+    "answer": "$P(A)\\le P(B')$, proved.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Objective Q23",
+    "tags": [
+      "Proving",
+      "Mutually exclusive",
+      "Complement"
+    ]
+  },
+  {
+    "id": "math-probability-030",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Hard",
+    "prompt": "If $P(A\\cup B)=P(A\\cap B)$ for events $A$ and $B$, prove that $P(A)=P(B)$.",
+    "steps": [
+      "Since $A\\cap B\\subseteq A\\subseteq A\\cup B$, we have $P(A\\cap B)\\le P(A)\\le P(A\\cup B)$.",
+      "The two ends are equal by hypothesis, so $P(A)=P(A\\cap B)=P(A\\cup B)$.",
+      "Similarly $A\\cap B\\subseteq B\\subseteq A\\cup B$ gives $P(B)=P(A\\cap B)$. Hence $P(A)=P(B)$."
+    ],
+    "answer": "$P(A)=P(B)$, proved.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Objective Q24",
+    "tags": [
+      "Proving",
+      "Subset inequality"
+    ]
+  },
+  {
+    "id": "math-probability-031",
+    "chapter": "Probability",
+    "topic": "Addition and complement rules",
+    "level": "Medium",
+    "prompt": "The probability that $A$ fails an examination is $0.2$ and that $B$ fails is $0.3$. Show that the probability that either $A$ or $B$ fails is at most $0.5$, and find its smallest possible value.",
+    "steps": [
+      "Let $E,F$ be the failure events. $P(E\\cup F)=P(E)+P(F)-P(E\\cap F)=0.5-P(E\\cap F)$.",
+      "Since $P(E\\cap F)\\ge0$, $P(E\\cup F)\\le0.5$, with equality only if they never fail together.",
+      "Also $P(E\\cap F)\\le\\min(0.2,0.3)=0.2$, so $P(E\\cup F)\\ge0.5-0.2=0.3$."
+    ],
+    "answer": "At most $0.5$; smallest possible value $0.3$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Objective Q27",
+    "tags": [
+      "Addition rule",
+      "Bounds",
+      "Proving"
+    ]
+  }
+]

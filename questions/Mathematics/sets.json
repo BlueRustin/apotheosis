@@ -1,0 +1,497 @@
+[
+  {
+    "id": "math-sets-001",
+    "chapter": "Sets",
+    "topic": "Subsets",
+    "level": "Medium",
+    "prompt": "Two finite sets have $m$ and $n$ elements respectively. The total number of subsets of the first set is $56$ more than the total number of subsets of the second set. Find $m$ and $n$.",
+    "steps": [
+      "Number of subsets are $2^m$ and $2^n$, so $2^m-2^n=56$.",
+      "Factor the smaller power: $2^n(2^{m-n}-1)=56=2^3\\cdot 7$.",
+      "The bracket $2^{m-n}-1$ is odd, so it must be the odd factor $7$, and $2^n=2^3$.||Thus $n=3$ and $2^{m-n}-1=7$, giving $m-n=3$.",
+      "Hence $m=6$. Check: $2^6-2^3=64-8=56$."
+    ],
+    "answer": "$m=6,\\ n=3$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 25",
+    "tags": [
+      "Subset counting",
+      "Factorisation"
+    ],
+    "formula": "$n(P(A))=2^{n(A)}$"
+  },
+  {
+    "id": "math-sets-002",
+    "chapter": "Sets",
+    "topic": "Subsets",
+    "level": "Hard",
+    "prompt": "If $X=\\{8^n-7n-1\\mid n\\in\\mathbb{N}\\}$ and $Y=\\{49n-49\\mid n\\in\\mathbb{N}\\}$, prove that $X\\subset Y$.",
+    "steps": [
+      "Take an arbitrary element of $X$, say $8^n-7n-1$ with $n\\in\\mathbb{N}$. It is enough to show it is a multiple of $49$.",
+      "Write $8^n=(1+7)^n=1+7n+\\binom{n}{2}7^2+\\binom{n}{3}7^3+\\cdots+7^n$ by the binomial theorem (for $n=1$ the later terms are absent).",
+      "Subtracting $7n+1$ leaves $8^n-7n-1=49\\left[\\binom{n}{2}+\\binom{n}{3}7+\\cdots+7^{n-2}\\right]=49k$, where $k$ is a non-negative integer.",
+      "Then $49k=49(k+1)-49$ with $k+1\\in\\mathbb{N}$, so the element belongs to $Y$. Hence every element of $X$ is in $Y$, i.e. $X\\subset Y$."
+    ],
+    "answer": "$X\\subset Y$ is proved.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 26",
+    "tags": [
+      "Element method",
+      "Binomial expansion",
+      "Divisibility"
+    ]
+  },
+  {
+    "id": "math-sets-003",
+    "chapter": "Sets",
+    "topic": "Operations on sets",
+    "level": "Hard",
+    "prompt": "Let $A$, $B$ and $C$ be sets such that $A\\cup B=A\\cup C$ and $A\\cap B=A\\cap C$. Show that $B=C$.",
+    "steps": [
+      "Start from $A\\cup B=A\\cup C$ and take intersection with $B$ on both sides: $B\\cap(A\\cup B)=B\\cap(A\\cup C)$.",
+      "Distributing, $(B\\cap A)\\cup B=(B\\cap A)\\cup(B\\cap C)$. Since $A\\cap B\\subset B$, the left side is $B$, so $B=(A\\cap B)\\cup(B\\cap C)$ ...(1)",
+      "Similarly, taking intersection with $C$ on both sides of $A\\cup B=A\\cup C$ gives $C=(A\\cap C)\\cup(B\\cap C)$ ...(2)",
+      "But $A\\cap B=A\\cap C$ is given, so the right sides of (1) and (2) are equal. Therefore $B=C$."
+    ],
+    "answer": "$B=C$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 50",
+    "tags": [
+      "Taking intersection both sides",
+      "Distributive law"
+    ]
+  },
+  {
+    "id": "math-sets-004",
+    "chapter": "Sets",
+    "topic": "Operations on sets",
+    "level": "Hard",
+    "prompt": "Let $A$ and $B$ be sets. If $A\\cap X=B\\cap X=\\varnothing$ and $A\\cup X=B\\cup X$ for some set $X$, show that $A=B$.",
+    "steps": [
+      "From $A\\cup X=B\\cup X$, take intersection with $A$ on both sides: $A\\cap(A\\cup X)=A\\cap(B\\cup X)$.",
+      "Distributing: $A=(A\\cap B)\\cup(A\\cap X)=(A\\cap B)\\cup\\varnothing=A\\cap B$ ...(1), using $A\\cap X=\\varnothing$.",
+      "Similarly, taking intersection with $B$ on both sides gives $B=(A\\cap B)\\cup(B\\cap X)=A\\cap B$ ...(2), using $B\\cap X=\\varnothing$.",
+      "From (1) and (2), $A=A\\cap B=B$."
+    ],
+    "answer": "$A=B$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 52",
+    "tags": [
+      "Taking intersection both sides",
+      "Distributive law"
+    ]
+  },
+  {
+    "id": "math-sets-005",
+    "chapter": "Sets",
+    "topic": "Operations on sets",
+    "level": "Medium",
+    "prompt": "Show that $A\\cup B=A\\cap B$ implies $A=B$.",
+    "steps": [
+      "Let $x\\in A$ be arbitrary. Then $x\\in A\\cup B$, and since $A\\cup B=A\\cap B$, we get $x\\in A\\cap B$, so $x\\in B$. Thus $A\\subset B$.",
+      "Similarly, let $y\\in B$. Then $y\\in A\\cup B=A\\cap B$, so $y\\in A$. Thus $B\\subset A$.",
+      "Subset both ways gives $A=B$."
+    ],
+    "answer": "$A=B$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 53",
+    "tags": [
+      "Element method",
+      "Subset both ways"
+    ]
+  },
+  {
+    "id": "math-sets-006",
+    "chapter": "Sets",
+    "topic": "Difference of sets",
+    "level": "Medium",
+    "prompt": "Show that if $A\\subset B$, then $C-B\\subset C-A$.",
+    "steps": [
+      "Let $x\\in C-B$ be arbitrary. Then $x\\in C$ but $x\\notin B$.",
+      "Since $A\\subset B$, anything outside $B$ is also outside $A$; so $x\\notin A$.",
+      "Thus $x\\in C$ and $x\\notin A$, i.e. $x\\in C-A$. Hence $C-B\\subset C-A$."
+    ],
+    "answer": "$C-B\\subset C-A$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 54",
+    "tags": [
+      "Element method",
+      "Contrapositive"
+    ]
+  },
+  {
+    "id": "math-sets-007",
+    "chapter": "Sets",
+    "topic": "Difference of sets",
+    "level": "Medium",
+    "prompt": "For all sets $A$, $B$ and $C$, is $(A-B)\\cap(C-B)=(A\\cap C)-B$? Justify your answer.",
+    "steps": [
+      "Yes. First let $x\\in(A-B)\\cap(C-B)$. Then $x\\in A$, $x\\notin B$ and $x\\in C$, $x\\notin B$, so $x\\in A\\cap C$ and $x\\notin B$, i.e. $x\\in(A\\cap C)-B$. Thus $(A-B)\\cap(C-B)\\subset(A\\cap C)-B$.",
+      "Conversely, let $y\\in(A\\cap C)-B$. Then $y\\in A$, $y\\in C$ and $y\\notin B$, so $y\\in A-B$ and $y\\in C-B$, i.e. $y\\in(A-B)\\cap(C-B)$. Thus $(A\\cap C)-B\\subset(A-B)\\cap(C-B)$.",
+      "Subset both ways gives equality."
+    ],
+    "answer": "Yes, $(A-B)\\cap(C-B)=(A\\cap C)-B$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 55",
+    "tags": [
+      "Element method",
+      "Subset both ways"
+    ]
+  },
+  {
+    "id": "math-sets-008",
+    "chapter": "Sets",
+    "topic": "Operations on sets",
+    "level": "Medium",
+    "prompt": "Let $A$, $B$ and $C$ be sets. Show that $A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C)$.",
+    "steps": [
+      "Let $x\\in A\\cup(B\\cap C)$. Then $x\\in A$ or ($x\\in B$ and $x\\in C$), so ($x\\in A$ or $x\\in B$) and ($x\\in A$ or $x\\in C$), i.e. $x\\in(A\\cup B)\\cap(A\\cup C)$. Hence $A\\cup(B\\cap C)\\subset(A\\cup B)\\cap(A\\cup C)$.",
+      "Conversely, let $y\\in(A\\cup B)\\cap(A\\cup C)$. If $y\\in A$ we are done; otherwise $y\\in B$ and $y\\in C$, so $y\\in B\\cap C$. In both cases $y\\in A\\cup(B\\cap C)$. Hence $(A\\cup B)\\cap(A\\cup C)\\subset A\\cup(B\\cap C)$.",
+      "Subset both ways gives $A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C)$."
+    ],
+    "answer": "$A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 56",
+    "tags": [
+      "Element method",
+      "Subset both ways",
+      "Distributive law"
+    ]
+  },
+  {
+    "id": "math-sets-009",
+    "chapter": "Sets",
+    "topic": "Operations on sets",
+    "level": "Medium",
+    "prompt": "Let $A$, $B$ and $C$ be sets. Show that $A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)$.",
+    "steps": [
+      "Let $x\\in A\\cap(B\\cup C)$. Then $x\\in A$ and ($x\\in B$ or $x\\in C$), so ($x\\in A$ and $x\\in B$) or ($x\\in A$ and $x\\in C$), i.e. $x\\in(A\\cap B)\\cup(A\\cap C)$. Hence $A\\cap(B\\cup C)\\subset(A\\cap B)\\cup(A\\cap C)$.",
+      "Conversely, let $y\\in(A\\cap B)\\cup(A\\cap C)$. Then $y\\in A$ and ($y\\in B$ or $y\\in C$), so $y\\in A\\cap(B\\cup C)$. Hence $(A\\cap B)\\cup(A\\cap C)\\subset A\\cap(B\\cup C)$.",
+      "Subset both ways gives $A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)$."
+    ],
+    "answer": "$A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 57",
+    "tags": [
+      "Element method",
+      "Subset both ways",
+      "Distributive law"
+    ]
+  },
+  {
+    "id": "math-sets-010",
+    "chapter": "Sets",
+    "topic": "Difference of sets",
+    "level": "Medium",
+    "prompt": "Show that for any sets $A$ and $B$, $A=(A\\cap B)\\cup(A-B)$ and $A\\cup(B-A)=A\\cup B$.",
+    "steps": [
+      "Use $A-B=A\\cap B'$. Then $(A\\cap B)\\cup(A-B)=(A\\cap B)\\cup(A\\cap B')=A\\cap(B\\cup B')=A\\cap U=A$, proving the first identity.",
+      "For the second, $B-A=B\\cap A'$, so $A\\cup(B-A)=A\\cup(B\\cap A')=(A\\cup B)\\cap(A\\cup A')$ by distributivity.",
+      "Since $A\\cup A'=U$, this is $(A\\cup B)\\cap U=A\\cup B$."
+    ],
+    "answer": "Both identities hold: $A=(A\\cap B)\\cup(A-B)$ and $A\\cup(B-A)=A\\cup B$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 58",
+    "tags": [
+      "Set algebra",
+      "Complement laws"
+    ]
+  },
+  {
+    "id": "math-sets-011",
+    "chapter": "Sets",
+    "topic": "Difference of sets",
+    "level": "Medium",
+    "prompt": "Use the properties of sets to prove that for all sets $A$ and $B$, $A-(A\\cap B)=A-B$.",
+    "steps": [
+      "Write difference as intersection with complement: $A-(A\\cap B)=A\\cap(A\\cap B)'$.",
+      "By De Morgan's law, $(A\\cap B)'=A'\\cup B'$, so the expression is $A\\cap(A'\\cup B')$.",
+      "Distributing, $(A\\cap A')\\cup(A\\cap B')=\\varnothing\\cup(A\\cap B')=A\\cap B'=A-B$."
+    ],
+    "answer": "$A-(A\\cap B)=A-B$",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 60",
+    "tags": [
+      "Set algebra",
+      "De Morgan law"
+    ],
+    "formula": "$A-B=A\\cap B'$"
+  },
+  {
+    "id": "math-sets-012",
+    "chapter": "Sets",
+    "topic": "Subsets",
+    "level": "Hard",
+    "prompt": "Determine whether each statement is true or false. If true, prove it; if false, give an example. (i) If $x\\in A$ and $A\\in B$, then $x\\in B$. (ii) If $A\\in B$ and $B\\subset C$, then $A\\subset C$. (iii) If $A\\subset B$ and $B\\subset C$, then $A\\subset C$. (iv) If $A\\subset B$ and $B\\in C$, then $A\\in C$. (v) If $x\\in A$ and $A\\subset B$, then $x\\in B$. (vi) If $A\\subset B$ and $x\\notin B$, then $x\\notin A$.",
+    "steps": [
+      "(i) False. Take $A=\\{1\\}$, $B=\\{\\{1\\}\\}$: $1\\in A$ and $A\\in B$, but $1\\notin B$. Membership does not pass through a set of sets.",
+      "(ii) False. Take $A=\\{1,2\\}$, $B=\\{\\{1,2\\},3\\}$, $C=\\{\\{1,2\\},3,4\\}$: $A\\in B$ and $B\\subset C$, but $1\\in A$ while $1\\notin C$, so $A\\not\\subset C$. What follows is only $A\\in C$.",
+      "(iii) True. If $x\\in A$ then $x\\in B$ since $A\\subset B$, and then $x\\in C$ since $B\\subset C$. Hence $A\\subset C$.",
+      "(iv) False. Take $A=\\{1\\}$, $B=\\{1,2\\}$, $C=\\{\\{1,2\\}\\}$: $A\\subset B$ and $B\\in C$, but $A\\notin C$.",
+      "(v) True, directly from the definition of subset. (vi) True: if $x\\in A$ then by (v) $x\\in B$, contradicting $x\\notin B$; hence $x\\notin A$."
+    ],
+    "answer": "(i) False, (ii) False, (iii) True, (iv) False, (v) True, (vi) True.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Miscellaneous Exercise Q2",
+    "tags": [
+      "Element versus subset",
+      "Counter-example"
+    ]
+  },
+  {
+    "id": "math-sets-013",
+    "chapter": "Sets",
+    "topic": "Subsets",
+    "level": "Hard",
+    "prompt": "Show that the following four conditions are equivalent: (i) $A\\subset B$; (ii) $A-B=\\varnothing$; (iii) $A\\cup B=B$; (iv) $A\\cap B=A$.",
+    "steps": [
+      "Prove the cycle (i) $\\Rightarrow$ (ii) $\\Rightarrow$ (iii) $\\Rightarrow$ (iv) $\\Rightarrow$ (i). First, if $A\\subset B$ then no element of $A$ lies outside $B$, so $A-B=\\varnothing$.",
+      "If $A-B=\\varnothing$, every element of $A$ is in $B$; hence $A\\cup B$ contains nothing beyond $B$, and clearly $B\\subset A\\cup B$, so $A\\cup B=B$.",
+      "If $A\\cup B=B$, intersect both sides with $A$: $A\\cap(A\\cup B)=A\\cap B$. The left side is $A$ by absorption, so $A\\cap B=A$.",
+      "If $A\\cap B=A$ and $x\\in A$, then $x\\in A\\cap B$, so $x\\in B$. Hence $A\\subset B$, closing the cycle. All four conditions are therefore equivalent."
+    ],
+    "answer": "All four conditions are equivalent.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Miscellaneous Exercise Q4",
+    "tags": [
+      "Equivalence cycle",
+      "Element method"
+    ]
+  },
+  {
+    "id": "math-sets-014",
+    "chapter": "Sets",
+    "topic": "Power set",
+    "level": "Medium",
+    "prompt": "Assume that $P(A)=P(B)$, where $P$ denotes the power set. Show that $A=B$.",
+    "steps": [
+      "Let $x\\in A$. Then $\\{x\\}\\subset A$, so $\\{x\\}\\in P(A)=P(B)$, which means $\\{x\\}\\subset B$, hence $x\\in B$. Thus $A\\subset B$.",
+      "Interchanging the roles of $A$ and $B$ gives $B\\subset A$ by the same argument.",
+      "Subset both ways gives $A=B$."
+    ],
+    "answer": "$A=B$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Miscellaneous Exercise Q6",
+    "tags": [
+      "Power set",
+      "Element method",
+      "Subset both ways"
+    ]
+  },
+  {
+    "id": "math-sets-015",
+    "chapter": "Sets",
+    "topic": "Power set",
+    "level": "Medium",
+    "prompt": "Is it true that for any sets $A$ and $B$, $P(A)\\cup P(B)=P(A\\cup B)$? Justify your answer.",
+    "steps": [
+      "No. Take $A=\\{1\\}$ and $B=\\{2\\}$. Then $P(A)\\cup P(B)=\\{\\varnothing,\\{1\\},\\{2\\}\\}$.",
+      "But $A\\cup B=\\{1,2\\}$, so $P(A\\cup B)=\\{\\varnothing,\\{1\\},\\{2\\},\\{1,2\\}\\}$.",
+      "The mixed subset $\\{1,2\\}$ is in $P(A\\cup B)$ but in neither $P(A)$ nor $P(B)$. Hence equality fails in general."
+    ],
+    "answer": "False in general; counter-example $A=\\{1\\}, B=\\{2\\}$.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Miscellaneous Exercise Q7",
+    "tags": [
+      "Power set",
+      "Counter-example"
+    ]
+  },
+  {
+    "id": "math-sets-016",
+    "chapter": "Sets",
+    "topic": "Power set",
+    "level": "Medium",
+    "prompt": "For any sets $A$ and $B$, show that $P(A\\cap B)=P(A)\\cap P(B)$.",
+    "steps": [
+      "Let $X\\in P(A\\cap B)$. Then $X\\subset A\\cap B$, so $X\\subset A$ and $X\\subset B$, giving $X\\in P(A)$ and $X\\in P(B)$, i.e. $X\\in P(A)\\cap P(B)$. Hence $P(A\\cap B)\\subset P(A)\\cap P(B)$.",
+      "Conversely, let $Y\\in P(A)\\cap P(B)$. Then $Y\\subset A$ and $Y\\subset B$, so $Y\\subset A\\cap B$, i.e. $Y\\in P(A\\cap B)$. Hence $P(A)\\cap P(B)\\subset P(A\\cap B)$.",
+      "Subset both ways gives $P(A\\cap B)=P(A)\\cap P(B)$."
+    ],
+    "answer": "$P(A\\cap B)=P(A)\\cap P(B)$",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Miscellaneous Example 31",
+    "tags": [
+      "Power set",
+      "Element method",
+      "Subset both ways"
+    ]
+  },
+  {
+    "id": "math-sets-017",
+    "chapter": "Sets",
+    "topic": "Counting with sets",
+    "level": "Hard",
+    "prompt": "A college awarded $38$ medals in football, $15$ in basketball and $20$ in cricket. If these medals went to a total of $58$ men and only three men got medals in all three sports, how many received medals in exactly two of the three sports?",
+    "steps": [
+      "Let $F$, $B$, $C$ be the medal sets. Inclusion-exclusion gives $58=38+15+20-n(F\\cap B)-n(F\\cap C)-n(B\\cap C)+3$, so $n(F\\cap B)+n(F\\cap C)+n(B\\cap C)=18$.",
+      "Let $a$, $b$, $c$ be the numbers receiving medals in exactly the pairs football-basketball, football-cricket and basketball-cricket respectively. Each pairwise intersection also contains the $3$ men with all three medals, so the sum above is $(a+3)+(b+3)+(c+3)=a+b+c+9$.",
+      "Thus $a+b+c+9=18$, so $a+b+c=9$."
+    ],
+    "answer": "$9$ men",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Miscellaneous Example 34",
+    "tags": [
+      "Inclusion-exclusion",
+      "Venn regions"
+    ],
+    "formula": "$n(A\\cup B\\cup C)=n(A)+n(B)+n(C)-n(A\\cap B)-n(A\\cap C)-n(B\\cap C)+n(A\\cap B\\cap C)$"
+  },
+  {
+    "id": "math-sets-018",
+    "chapter": "Sets",
+    "topic": "Operations on sets",
+    "level": "Medium",
+    "prompt": "For all sets $A$, $B$ and $C$, is $(A\\cap B)\\cup C=A\\cap(B\\cup C)$? Justify your statement.",
+    "steps": [
+      "No; a counter-example settles it. Take $A=\\{1,2,3\\}$, $B=\\{2,3,5\\}$ and $C=\\{4,5,6\\}$.",
+      "Then $(A\\cap B)\\cup C=\\{2,3\\}\\cup\\{4,5,6\\}=\\{2,3,4,5,6\\}$.",
+      "Whereas $A\\cap(B\\cup C)=\\{1,2,3\\}\\cap\\{2,3,4,5,6\\}=\\{2,3\\}$. The two sides differ, so the identity is false in general."
+    ],
+    "answer": "False in general; counter-example $A=\\{1,2,3\\}, B=\\{2,3,5\\}, C=\\{4,5,6\\}$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Solved Example 8",
+    "tags": [
+      "Counter-example"
+    ]
+  },
+  {
+    "id": "math-sets-019",
+    "chapter": "Sets",
+    "topic": "Subsets",
+    "level": "Hard",
+    "prompt": "Let $P$ be the set of prime numbers and let $S=\\{t\\mid 2^t-1\\text{ is a prime}\\}$, where $t$ is a natural number. Prove that $S\\subset P$.",
+    "steps": [
+      "Let $t\\in S$, so $2^t-1$ is prime. First $t\\ne 1$, since $2^1-1=1$ is not prime.",
+      "Suppose $t$ were composite, say $t=ab$ with $a,b>1$. Then $2^t-1=(2^a)^b-1=(2^a-1)\\big((2^a)^{b-1}+\\cdots+2^a+1\\big)$.",
+      "Both factors exceed $1$ (since $a>1$ gives $2^a-1\\ge 3$, and the second factor has $b>1$ terms), so $2^t-1$ would be composite, contradicting $t\\in S$.",
+      "Hence $t$ is not composite and $t\\ne 1$, so $t$ is prime, i.e. $t\\in P$. Therefore $S\\subset P$."
+    ],
+    "answer": "$S\\subset P$ is proved.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Solved Example 12",
+    "tags": [
+      "Element method",
+      "Factorisation",
+      "Contradiction"
+    ]
+  },
+  {
+    "id": "math-sets-020",
+    "chapter": "Sets",
+    "topic": "Difference of sets",
+    "level": "Medium",
+    "prompt": "Determine whether the statement is true or false. Justify your answer: for all sets $A$, $B$ and $C$, $A-(B-C)=(A-B)-C$.",
+    "steps": [
+      "False. Take $A=\\{1,2\\}$, $B=\\{2\\}$ and $C=\\{2\\}$. Then $B-C=\\varnothing$, so $A-(B-C)=A=\\{1,2\\}$.",
+      "But $(A-B)-C=\\{1\\}-\\{2\\}=\\{1\\}$. The two sides differ.",
+      "The reason: an element of both $B$ and $C$ is removed on the right but survives on the left, because $C$ first removes it from $B$. Difference is not associative."
+    ],
+    "answer": "False in general; counter-example $A=\\{1,2\\}, B=\\{2\\}, C=\\{2\\}$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Exercise Q14",
+    "tags": [
+      "Counter-example"
+    ]
+  },
+  {
+    "id": "math-sets-021",
+    "chapter": "Sets",
+    "topic": "Difference of sets",
+    "level": "Medium",
+    "prompt": "Using properties of sets, prove that for all sets $A$ and $B$, $A-(A-B)=A\\cap B$.",
+    "steps": [
+      "Write $A-B=A\\cap B'$, so $A-(A-B)=A\\cap(A\\cap B')'$.",
+      "By De Morgan's law, $(A\\cap B')'=A'\\cup B$, giving $A\\cap(A'\\cup B)$.",
+      "Distributing, $(A\\cap A')\\cup(A\\cap B)=\\varnothing\\cup(A\\cap B)=A\\cap B$."
+    ],
+    "answer": "$A-(A-B)=A\\cap B$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Exercise Q19",
+    "tags": [
+      "Set algebra",
+      "De Morgan law"
+    ],
+    "formula": "$A-B=A\\cap B'$"
+  },
+  {
+    "id": "math-sets-022",
+    "chapter": "Sets",
+    "topic": "Difference of sets",
+    "level": "Medium",
+    "prompt": "Using properties of sets, prove that for all sets $A$ and $B$, $(A\\cup B)-B=A-B$.",
+    "steps": [
+      "Write the difference as an intersection with a complement: $(A\\cup B)-B=(A\\cup B)\\cap B'$.",
+      "Distributing, $(A\\cap B')\\cup(B\\cap B')=(A\\cap B')\\cup\\varnothing=A\\cap B'$.",
+      "And $A\\cap B'=A-B$, which completes the proof."
+    ],
+    "answer": "$(A\\cup B)-B=A-B$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Exercise Q21",
+    "tags": [
+      "Set algebra",
+      "Distributive law"
+    ],
+    "formula": "$A-B=A\\cap B'$"
+  },
+  {
+    "id": "math-sets-023",
+    "chapter": "Sets",
+    "topic": "Empty set",
+    "level": "Medium",
+    "prompt": "Let $T=\\left\\{x\\ \\middle|\\ \\dfrac{x+5}{x-7}-5=\\dfrac{4x-40}{13-x}\\right\\}$. Is $T$ an empty set? Justify your answer.",
+    "steps": [
+      "The fractions require $x\\ne 7$ and $x\\ne 13$; any solution must respect these restrictions.",
+      "Simplify the left side: $\\dfrac{x+5}{x-7}-5=\\dfrac{x+5-5x+35}{x-7}=\\dfrac{-4x+40}{x-7}=\\dfrac{-4(x-10)}{x-7}$. The right side is $\\dfrac{4(x-10)}{13-x}=\\dfrac{-4(x-10)}{x-13}$.",
+      "Hence $-4(x-10)\\left(\\dfrac{1}{x-7}-\\dfrac{1}{x-13}\\right)=0$. The bracket is never $0$ since $x-7\\ne x-13$, so $x-10=0$, i.e. $x=10$.",
+      "$x=10$ satisfies the domain restrictions, so $T=\\{10\\}$, which is not empty."
+    ],
+    "answer": "No, $T=\\{10\\}$ is not empty.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Exercise Q22",
+    "tags": [
+      "Domain check",
+      "Factorisation"
+    ]
+  },
+  {
+    "id": "math-sets-024",
+    "chapter": "Sets",
+    "topic": "Complement of a set",
+    "level": "Medium",
+    "prompt": "Simplify $(A\\cap B')'\\cup(B\\cap C)$ for sets $A$, $B$ and $C$, proving your answer.",
+    "steps": [
+      "By De Morgan's law, $(A\\cap B')'=A'\\cup(B')'=A'\\cup B$.",
+      "So the expression becomes $A'\\cup B\\cup(B\\cap C)=A'\\cup\\big(B\\cup(B\\cap C)\\big)$.",
+      "By the absorption law $B\\cup(B\\cap C)=B$, so the expression simplifies to $A'\\cup B$."
+    ],
+    "answer": "$(A\\cap B')'\\cup(B\\cap C)=A'\\cup B$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Exercise Q31",
+    "tags": [
+      "Set algebra",
+      "De Morgan law",
+      "Absorption law"
+    ]
+  },
+  {
+    "id": "math-sets-025",
+    "chapter": "Sets",
+    "topic": "Counting with sets",
+    "level": "Medium",
+    "prompt": "A survey shows that $63\\%$ of the people watch a news channel whereas $76\\%$ watch another channel. If $x\\%$ of the people watch both channels, find all possible values of $x$, with justification.",
+    "steps": [
+      "Let $A$ and $B$ be the two viewer sets, as percentages of the population. Then the percentage watching at least one is $63+76-x=139-x$.",
+      "This cannot exceed $100$, so $139-x\\le 100$, giving $x\\ge 39$. Also those watching both are among the $63\\%$ watching the first channel, so $x\\le 63$.",
+      "Both endpoints can occur: $x=39$ when everyone watches at least one channel, and $x=63$ when every viewer of the first channel also watches the second. Hence $39\\le x\\le 63$."
+    ],
+    "answer": "$39\\le x\\le 63$",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Chapter 1, Exercise Q38",
+    "tags": [
+      "Inclusion-exclusion",
+      "Bounding"
+    ],
+    "formula": "$n(A\\cup B)=n(A)+n(B)-n(A\\cap B)$"
+  }
+]

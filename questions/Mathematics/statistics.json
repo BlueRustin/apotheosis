@@ -1,0 +1,466 @@
+[
+  {
+    "id": "math-statistics-001",
+    "chapter": "Statistics",
+    "topic": "Variance: remaining observations",
+    "level": "Hard",
+    "prompt": "The mean and variance of eight observations are $9$ and $9.25$, respectively. If six of the observations are $6,7,10,12,12$ and $13$, find the remaining two observations.",
+    "steps": [
+      "Let the remaining observations be $x$ and $y$. From the mean, $\\dfrac{6+7+10+12+12+13+x+y}{8}=9$, so $x+y=12$.",
+      "Variance is $\\dfrac{\\sum (x_i-\\bar x)^2}{N}$. Hence $\\sum (x_i-9)^2=8(9.25)=74$. The six known squared deviations are $9+4+1+9+9+16=48$, so $(x-9)^2+(y-9)^2=26$.",
+      "Put $y=12-x$: $(x-9)^2+(3-x)^2=26\\Rightarrow 2x^2-24x+64=0\\Rightarrow x^2-12x+32=0\\Rightarrow (x-4)(x-8)=0$.",
+      "If $x=4$ then $y=8$; if $x=8$ then $y=4$. Check: sum $=72$ and squared-deviation sum $=48+25+1=74$."
+    ],
+    "answer": "The remaining observations are $4$ and $8$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 16 of 18 (also NCERT Miscellaneous Exercise Q1)",
+    "tags": [
+      "Remaining observations",
+      "Mean and variance",
+      "Quadratic equation"
+    ]
+  },
+  {
+    "id": "math-statistics-002",
+    "chapter": "Statistics",
+    "topic": "Correcting a wrong observation",
+    "level": "Hard",
+    "prompt": "The mean and standard deviation of $20$ observations are $10$ and $2$, respectively. On rechecking, an observation $8$ was found incorrect. Find the correct mean and standard deviation if (i) the wrong item is omitted, (ii) it is replaced by $12$.",
+    "steps": [
+      "Recover the two sums first: $\\sum x=20(10)=200$ and, since $\\sigma^2=\\dfrac{\\sum x^2}{N}-\\bar x^2$, $\\sum x^2=20(2^2+10^2)=2080$.",
+      "(i) Omitting $8$: $N=19$, $\\sum x=192$, $\\sum x^2=2080-64=2016$. Correct mean $=\\dfrac{192}{19}\\approx10.11$.",
+      "Correct variance $=\\dfrac{2016}{19}-\\left(\\dfrac{192}{19}\\right)^2\\approx3.989$, so correct S.D. $\\approx1.997$.",
+      "(ii) Replacing $8$ by $12$: $N=20$, $\\sum x=204$, $\\sum x^2=2080-64+144=2160$. Correct mean $=\\dfrac{204}{20}=10.2$.",
+      "Correct variance $=\\dfrac{2160}{20}-(10.2)^2=108-104.04=3.96$, so correct S.D. $=\\sqrt{3.96}\\approx1.99$."
+    ],
+    "answer": "(i) Mean $\\approx10.11$, S.D. $\\approx2.00$. (ii) Mean $=10.2$, S.D. $\\approx1.99$.",
+    "source": "Ushank Sir Super One Shot",
+    "sourceRef": "Slide 17 of 18 (also NCERT Miscellaneous Exercise Q5)",
+    "tags": [
+      "Correcting observations",
+      "Sum and sum of squares"
+    ]
+  },
+  {
+    "id": "math-statistics-003",
+    "chapter": "Statistics",
+    "topic": "Mean deviation about median: inclusive classes",
+    "level": "Medium",
+    "prompt": "Calculate the mean deviation about the median age for the age distribution of $100$ persons: $\\begin{array}{c|cccccccc}\\text{Age} & 16\\text{-}20 & 21\\text{-}25 & 26\\text{-}30 & 31\\text{-}35 & 36\\text{-}40 & 41\\text{-}45 & 46\\text{-}50 & 51\\text{-}55\\\\ \\hline \\text{Number} & 5 & 6 & 12 & 14 & 26 & 12 & 16 & 9\\end{array}$",
+    "steps": [
+      "The classes are inclusive, so first make them continuous by subtracting $0.5$ from each lower limit and adding $0.5$ to each upper limit: $15.5\\text{-}20.5,\\dots,50.5\\text{-}55.5$. Class marks are $18,23,28,33,38,43,48,53$.",
+      "Cumulative frequencies are $5,11,23,37,63,75,91,100$. Since $N/2=50$, the median class is $35.5\\text{-}40.5$.",
+      "Median $=l+\\dfrac{N/2-cf}{f}\\times h=35.5+\\dfrac{50-37}{26}\\times5=38$.",
+      "$\\sum f|x_i-\\text{Med}|=5(20)+6(15)+12(10)+14(5)+26(0)+12(5)+16(10)+9(15)=735$.",
+      "M.D. about median $=\\dfrac{\\sum f|x_i-\\text{Med}|}{\\sum f}=\\dfrac{735}{100}=7.35$ years."
+    ],
+    "answer": "Median age $=38$ years; mean deviation about the median $=7.35$ years.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 13.1, Q12",
+    "tags": [
+      "Inclusive classes",
+      "Median class",
+      "Mean deviation"
+    ]
+  },
+  {
+    "id": "math-statistics-004",
+    "chapter": "Statistics",
+    "topic": "Mean and variance of first n natural numbers",
+    "level": "Medium",
+    "prompt": "Find the mean and variance of the first $n$ natural numbers.",
+    "steps": [
+      "$\\sum_{i=1}^{n} i=\\dfrac{n(n+1)}{2}$, so $\\bar x=\\dfrac{n+1}{2}$.",
+      "$\\sum_{i=1}^{n} i^2=\\dfrac{n(n+1)(2n+1)}{6}$.",
+      "Using $\\sigma^2=\\dfrac{\\sum x_i^2}{n}-\\bar x^2=\\dfrac{(n+1)(2n+1)}{6}-\\dfrac{(n+1)^2}{4}$.",
+      "$\\sigma^2=\\dfrac{n+1}{12}\\big[2(2n+1)-3(n+1)\\big]=\\dfrac{(n+1)(n-1)}{12}=\\dfrac{n^2-1}{12}$."
+    ],
+    "answer": "Mean $=\\dfrac{n+1}{2}$; variance $=\\dfrac{n^2-1}{12}$.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 13.2, Q2",
+    "tags": [
+      "Standard results",
+      "Sum of squares"
+    ]
+  },
+  {
+    "id": "math-statistics-005",
+    "chapter": "Statistics",
+    "topic": "Standard deviation: inclusive classes",
+    "level": "Medium",
+    "prompt": "The diameters of circles (in mm) are: $\\begin{array}{c|ccccc}\\text{Diameter} & 33\\text{-}36 & 37\\text{-}40 & 41\\text{-}44 & 45\\text{-}48 & 49\\text{-}52\\\\ \\hline \\text{No. of circles} & 15 & 17 & 21 & 22 & 25\\end{array}$ Calculate the mean diameter and the standard deviation.",
+    "steps": [
+      "Make the classes continuous: $32.5\\text{-}36.5,\\dots,48.5\\text{-}52.5$. Class marks $x_i$ are $34.5,38.5,42.5,46.5,50.5$ and $N=100$.",
+      "$\\sum f_ix_i=15(34.5)+17(38.5)+21(42.5)+22(46.5)+25(50.5)=4350$, so $\\bar x=43.5$ mm.",
+      "$\\sum f_i(x_i-\\bar x)^2=15(81)+17(25)+21(1)+22(9)+25(49)=3084$.",
+      "Variance $=\\dfrac{3084}{100}=30.84$, so S.D. $=\\sqrt{30.84}\\approx5.55$ mm."
+    ],
+    "answer": "Mean diameter $=43.5$ mm; standard deviation $\\approx5.55$ mm.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Exercise 13.2, Q10",
+    "tags": [
+      "Inclusive classes",
+      "Class marks",
+      "Standard deviation"
+    ]
+  },
+  {
+    "id": "math-statistics-006",
+    "chapter": "Statistics",
+    "topic": "Effect of scaling on mean and variance",
+    "level": "Medium",
+    "prompt": "Given that $\\bar x$ is the mean and $\\sigma^2$ is the variance of $n$ observations $x_1,x_2,\\dots,x_n$, prove that the mean and variance of $ax_1,ax_2,\\dots,ax_n$ are $a\\bar x$ and $a^2\\sigma^2$ respectively, where $a\\ne0$.",
+    "steps": [
+      "Mean of the new observations $=\\dfrac{ax_1+ax_2+\\cdots+ax_n}{n}=a\\cdot\\dfrac{x_1+\\cdots+x_n}{n}=a\\bar x$.",
+      "Each new deviation is $ax_i-a\\bar x=a(x_i-\\bar x)$.",
+      "New variance $=\\dfrac{1}{n}\\sum a^2(x_i-\\bar x)^2=a^2\\cdot\\dfrac{1}{n}\\sum(x_i-\\bar x)^2=a^2\\sigma^2$.",
+      "Hence the new standard deviation is $|a|\\sigma$ (the sign of $a$ disappears on squaring)."
+    ],
+    "answer": "New mean $=a\\bar x$ and new variance $=a^2\\sigma^2$.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise, Q4",
+    "tags": [
+      "Change of scale",
+      "Proof"
+    ]
+  },
+  {
+    "id": "math-statistics-007",
+    "chapter": "Statistics",
+    "topic": "Omitting incorrect observations",
+    "level": "Hard",
+    "prompt": "The mean and standard deviation of $100$ observations were found to be $20$ and $3$, respectively. Later it was found that three observations recorded as $21$, $21$ and $18$ were incorrect. Find the mean and standard deviation if the incorrect observations are omitted.",
+    "steps": [
+      "$\\sum x=100(20)=2000$ and $\\sum x^2=100(3^2+20^2)=40900$.",
+      "Omitting $21,21,18$: $N=97$, $\\sum x=2000-60=1940$, $\\sum x^2=40900-(441+441+324)=39694$.",
+      "Correct mean $=\\dfrac{1940}{97}=20$.",
+      "Correct variance $=\\dfrac{39694}{97}-20^2\\approx409.216-400=9.216$, so S.D. $\\approx3.04$."
+    ],
+    "answer": "Mean $=20$; standard deviation $\\approx3.04$.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Exercise, Q6",
+    "tags": [
+      "Correcting observations",
+      "Sum and sum of squares"
+    ]
+  },
+  {
+    "id": "math-statistics-008",
+    "chapter": "Statistics",
+    "topic": "Effect of shifting on variance",
+    "level": "Medium",
+    "prompt": "If each observation $x_1,x_2,\\dots,x_n$ is increased by $a$, where $a$ is any positive or negative number, show that the variance remains unchanged.",
+    "steps": [
+      "Let $\\bar x$ be the original mean. The new observations are $y_i=x_i+a$, with mean $\\bar y=\\dfrac{\\sum(x_i+a)}{n}=\\bar x+a$.",
+      "Each new deviation is $y_i-\\bar y=(x_i+a)-(\\bar x+a)=x_i-\\bar x$, exactly the old deviation.",
+      "Therefore new variance $=\\dfrac{1}{n}\\sum(y_i-\\bar y)^2=\\dfrac{1}{n}\\sum(x_i-\\bar x)^2=$ original variance. The mean shifts by $a$; the spread does not."
+    ],
+    "answer": "The variance (and standard deviation) is unchanged by a shift of origin.",
+    "source": "NCERT Class 11 Mathematics",
+    "sourceRef": "Miscellaneous Examples, Example 15",
+    "tags": [
+      "Change of origin",
+      "Proof"
+    ]
+  },
+  {
+    "id": "math-statistics-009",
+    "chapter": "Statistics",
+    "topic": "Mean deviation of first n natural numbers (odd n)",
+    "level": "Hard",
+    "prompt": "Calculate the mean deviation about the mean of the set of the first $n$ natural numbers when $n$ is odd.",
+    "steps": [
+      "Write $n=2m+1$. The mean is $\\dfrac{n+1}{2}=m+1$, the middle number itself.",
+      "Deviations from $m+1$ are $-m,\\dots,-1,0,1,\\dots,m$, so the absolute deviations are $m,\\dots,1,0,1,\\dots,m$.",
+      "Sum of absolute deviations $=2(1+2+\\cdots+m)=m(m+1)$.",
+      "M.D. $=\\dfrac{m(m+1)}{2m+1}$. In terms of $n$, since $m=\\dfrac{n-1}{2}$: M.D. $=\\dfrac{n^2-1}{4n}$."
+    ],
+    "answer": "M.D. about the mean $=\\dfrac{n^2-1}{4n}$ for odd $n$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Short Answer Q3",
+    "tags": [
+      "Mean deviation",
+      "Standard results",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-statistics-010",
+    "chapter": "Statistics",
+    "topic": "Mean deviation of first n natural numbers (even n)",
+    "level": "Hard",
+    "prompt": "Calculate the mean deviation about the mean of the set of the first $n$ natural numbers when $n$ is even.",
+    "steps": [
+      "Write $n=2m$. The mean is $\\dfrac{n+1}{2}=m+\\dfrac12$, lying between the two middle numbers.",
+      "Absolute deviations are $m-\\dfrac12,m-\\dfrac32,\\dots,\\dfrac12,\\dfrac12,\\dots,m-\\dfrac12$: each of $\\dfrac12,\\dfrac32,\\dots,m-\\dfrac12$ occurs twice.",
+      "Sum $=2\\left[\\dfrac12+\\dfrac32+\\cdots+\\left(m-\\dfrac12\\right)\\right]=2\\cdot\\dfrac{m^2}{2}=m^2$.",
+      "M.D. $=\\dfrac{m^2}{2m}=\\dfrac{m}{2}=\\dfrac{n}{4}$."
+    ],
+    "answer": "M.D. about the mean $=\\dfrac{n}{4}$ for even $n$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Short Answer Q4",
+    "tags": [
+      "Mean deviation",
+      "Standard results",
+      "Case work"
+    ]
+  },
+  {
+    "id": "math-statistics-011",
+    "chapter": "Statistics",
+    "topic": "Combining two sets of observations",
+    "level": "Hard",
+    "prompt": "For data on the time taken to complete a test: number of observations $=25$, mean $=18.2$ seconds, standard deviation $=3.25$ seconds. Another set of $15$ observations $x_1,\\dots,x_{15}$ (in seconds) has $\\sum_{i=1}^{15}x_i=279$ and $\\sum_{i=1}^{15}x_i^2=5524$. Calculate the standard deviation based on all $40$ observations.",
+    "steps": [
+      "For the first set, $\\sum x=25(18.2)=455$ and $\\sum x^2=25\\big(3.25^2+18.2^2\\big)=25(341.8025)=8545.0625$.",
+      "Combined: $\\sum x=455+279=734$ and $\\sum x^2=8545.0625+5524=14069.0625$, with $N=40$.",
+      "Combined mean $=\\dfrac{734}{40}=18.35$ seconds.",
+      "Variance $=\\dfrac{14069.0625}{40}-(18.35)^2=351.7266-336.7225\\approx15.004$, so S.D. $\\approx3.87$ seconds."
+    ],
+    "answer": "Combined standard deviation $\\approx3.87$ seconds.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Short Answer Q6",
+    "tags": [
+      "Combined data",
+      "Sum and sum of squares"
+    ]
+  },
+  {
+    "id": "math-statistics-012",
+    "chapter": "Statistics",
+    "topic": "Combined standard deviation formula",
+    "level": "Hard",
+    "prompt": "The mean and standard deviation of $n_1$ observations are $\\bar x_1$ and $s_1$; those of another $n_2$ observations are $\\bar x_2$ and $s_2$. Show that the standard deviation of the combined set of $n_1+n_2$ observations is $\\sqrt{\\dfrac{n_1s_1^2+n_2s_2^2+\\dfrac{n_1n_2}{n_1+n_2}(\\bar x_1-\\bar x_2)^2}{n_1+n_2}}$.",
+    "steps": [
+      "For each set recover the sums: $\\sum x=n_1\\bar x_1+n_2\\bar x_2$ and $\\sum x^2=n_1(s_1^2+\\bar x_1^2)+n_2(s_2^2+\\bar x_2^2)$, using $\\sum x^2=n(s^2+\\bar x^2)$.",
+      "Combined mean $\\bar x=\\dfrac{n_1\\bar x_1+n_2\\bar x_2}{n_1+n_2}$. Combined variance $=\\dfrac{\\sum x^2}{n_1+n_2}-\\bar x^2$.",
+      "Substituting and simplifying, the $\\bar x_1^2,\\bar x_2^2$ terms collapse: $(n_1+n_2)\\big(n_1\\bar x_1^2+n_2\\bar x_2^2\\big)-(n_1\\bar x_1+n_2\\bar x_2)^2=n_1n_2(\\bar x_1-\\bar x_2)^2$.",
+      "Hence variance $=\\dfrac{n_1s_1^2+n_2s_2^2+\\dfrac{n_1n_2}{n_1+n_2}(\\bar x_1-\\bar x_2)^2}{n_1+n_2}$, and S.D. is its square root. The last term is the extra spread caused by the two means being apart."
+    ],
+    "answer": "Proved: combined S.D. $=\\sqrt{\\dfrac{n_1s_1^2+n_2s_2^2+\\dfrac{n_1n_2}{n_1+n_2}(\\bar x_1-\\bar x_2)^2}{n_1+n_2}}$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Short Answer Q7",
+    "tags": [
+      "Combined data",
+      "Proof"
+    ]
+  },
+  {
+    "id": "math-statistics-013",
+    "chapter": "Statistics",
+    "topic": "Combining two sets with equal standard deviation",
+    "level": "Medium",
+    "prompt": "Two sets, each of $20$ observations, have the same standard deviation $5$. The first set has mean $17$ and the second has mean $22$. Determine the standard deviation of the set obtained by combining the two sets.",
+    "steps": [
+      "$\\sum x=20(17)+20(22)=780$, so combined mean $=\\dfrac{780}{40}=19.5$.",
+      "$\\sum x^2=20(5^2+17^2)+20(5^2+22^2)=20(314)+20(509)=16460$.",
+      "Variance $=\\dfrac{16460}{40}-(19.5)^2=411.5-380.25=31.25$.",
+      "S.D. $=\\sqrt{31.25}\\approx5.59$, larger than $5$ because the two means are $5$ apart."
+    ],
+    "answer": "Combined standard deviation $\\approx5.59$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Short Answer Q8",
+    "tags": [
+      "Combined data",
+      "Sum and sum of squares"
+    ]
+  },
+  {
+    "id": "math-statistics-014",
+    "chapter": "Statistics",
+    "topic": "Unknown scale in a frequency distribution",
+    "level": "Hard",
+    "prompt": "The frequency distribution $\\begin{array}{c|cccccc}x & A & 2A & 3A & 4A & 5A & 6A\\\\ \\hline f & 2 & 1 & 1 & 1 & 1 & 1\\end{array}$, where $A$ is a positive integer, has variance $160$. Determine $A$.",
+    "steps": [
+      "Factor out $A$: the values are $A$ times $1,2,3,4,5,6$ with frequencies $2,1,1,1,1,1$, so variance $=A^2\\times$ variance of $1,\\dots,6$ with those frequencies.",
+      "For $1,\\dots,6$: $N=7$, $\\sum fx=2+2+3+4+5+6=22$, $\\sum fx^2=2+4+9+16+25+36=92$.",
+      "Variance $=\\dfrac{92}{7}-\\left(\\dfrac{22}{7}\\right)^2=\\dfrac{644-484}{49}=\\dfrac{160}{49}$.",
+      "Thus $A^2\\cdot\\dfrac{160}{49}=160\\Rightarrow A^2=49\\Rightarrow A=7$ (positive)."
+    ],
+    "answer": "$A=7$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Short Answer Q9",
+    "tags": [
+      "Change of scale",
+      "Unknown parameter"
+    ]
+  },
+  {
+    "id": "math-statistics-015",
+    "chapter": "Statistics",
+    "topic": "Frequencies given in terms of x",
+    "level": "Hard",
+    "prompt": "There are $60$ students in a class. The frequency distribution of marks in a test is $\\begin{array}{c|cccccc}\\text{Marks} & 0 & 1 & 2 & 3 & 4 & 5\\\\ \\hline \\text{Frequency} & x-2 & x & x^2 & (x+1)^2 & 2x & x+1\\end{array}$, where $x$ is a positive integer. Determine the mean and standard deviation of the marks.",
+    "steps": [
+      "Total frequency: $(x-2)+x+x^2+(x+1)^2+2x+(x+1)=60\\Rightarrow2x^2+7x-60=0$.",
+      "$(2x+15)(x-4)=0$, and $x$ is a positive integer, so $x=4$. Frequencies are $2,4,16,25,8,5$.",
+      "$\\sum fx=0(2)+1(4)+2(16)+3(25)+4(8)+5(5)=168$, so mean $=\\dfrac{168}{60}=2.8$.",
+      "$\\sum fx^2=0+4+64+225+128+125=546$. Variance $=\\dfrac{546}{60}-(2.8)^2=9.1-7.84=1.26$, so S.D. $\\approx1.12$."
+    ],
+    "answer": "$x=4$; mean $=2.8$ marks, standard deviation $\\approx1.12$ marks.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Short Answer Q11",
+    "tags": [
+      "Unknown frequency",
+      "Quadratic equation",
+      "Standard deviation"
+    ]
+  },
+  {
+    "id": "math-statistics-016",
+    "chapter": "Statistics",
+    "topic": "Unequal class widths",
+    "level": "Medium",
+    "prompt": "Find the mean and variance of the frequency distribution $\\begin{array}{c|cccc}x & 1\\le x<3 & 3\\le x<5 & 5\\le x<7 & 7\\le x<10\\\\ \\hline f & 6 & 4 & 5 & 1\\end{array}$",
+    "steps": [
+      "Use class marks, noting the last class is wider: marks are $2,4,6,8.5$ with frequencies $6,4,5,1$; $N=16$.",
+      "$\\sum fx=12+16+30+8.5=66.5$, so mean $=\\dfrac{66.5}{16}=4.15625$.",
+      "$\\sum fx^2=24+64+180+72.25=340.25$. Variance $=\\dfrac{340.25}{16}-(4.15625)^2\\approx21.266-17.274\\approx3.99$."
+    ],
+    "answer": "Mean $\\approx4.16$; variance $\\approx3.99$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Short Answer Q15",
+    "tags": [
+      "Class marks",
+      "Unequal class widths"
+    ]
+  },
+  {
+    "id": "math-statistics-017",
+    "chapter": "Statistics",
+    "topic": "Mean deviation about median: grouped data",
+    "level": "Medium",
+    "prompt": "Calculate the mean deviation from the median of the data: $\\begin{array}{c|ccccc}\\text{Class interval} & 0\\text{-}6 & 6\\text{-}12 & 12\\text{-}18 & 18\\text{-}24 & 24\\text{-}30\\\\ \\hline \\text{Frequency} & 4 & 5 & 3 & 6 & 2\\end{array}$",
+    "steps": [
+      "$N=20$, cumulative frequencies $4,9,12,18,20$. Since $N/2=10$, the median class is $12\\text{-}18$.",
+      "Median $=12+\\dfrac{10-9}{3}\\times6=14$. Class marks are $3,9,15,21,27$.",
+      "$\\sum f|x_i-\\text{Med}|=4(11)+5(5)+3(1)+6(7)+2(13)=44+25+3+42+26=140$.",
+      "M.D. about median $=\\dfrac{140}{20}=7$."
+    ],
+    "answer": "Median $=14$; mean deviation about the median $=7$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Long Answer Q17",
+    "tags": [
+      "Median class",
+      "Mean deviation"
+    ]
+  },
+  {
+    "id": "math-statistics-018",
+    "chapter": "Statistics",
+    "topic": "Variance by step-deviation (shortcut) method",
+    "level": "Medium",
+    "prompt": "The weights of coffee in $70$ jars are: $\\begin{array}{c|cccccc}\\text{Weight (g)} & 200\\text{-}201 & 201\\text{-}202 & 202\\text{-}203 & 203\\text{-}204 & 204\\text{-}205 & 205\\text{-}206\\\\ \\hline \\text{Frequency} & 13 & 27 & 18 & 10 & 1 & 1\\end{array}$ Determine the variance and standard deviation.",
+    "steps": [
+      "Class marks are $200.5,\\dots,205.5$. Use the shortcut method with assumed mean $A=202.5$ and $h=1$, so $d=\\dfrac{x-A}{h}$ takes values $-2,-1,0,1,2,3$.",
+      "$\\sum fd=13(-2)+27(-1)+18(0)+10(1)+1(2)+1(3)=-38$ and $\\sum fd^2=52+27+0+10+4+9=102$.",
+      "Variance $=h^2\\left[\\dfrac{\\sum fd^2}{\\sum f}-\\left(\\dfrac{\\sum fd}{\\sum f}\\right)^2\\right]=\\dfrac{102}{70}-\\left(\\dfrac{38}{70}\\right)^2\\approx1.457-0.295\\approx1.162$.",
+      "S.D. $=\\sqrt{1.162}\\approx1.08$ g. (Mean, if needed: $202.5-\\dfrac{38}{70}\\approx201.96$ g.)"
+    ],
+    "answer": "Variance $\\approx1.16\\ \\text{g}^2$; standard deviation $\\approx1.08$ g.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Long Answer Q19",
+    "tags": [
+      "Step-deviation method",
+      "Assumed mean"
+    ]
+  },
+  {
+    "id": "math-statistics-019",
+    "chapter": "Statistics",
+    "topic": "Mean and S.D. of an arithmetic progression",
+    "level": "Hard",
+    "prompt": "Determine the mean and standard deviation of the first $n$ terms of an A.P. whose first term is $a$ and common difference is $d$.",
+    "steps": [
+      "The terms are $a,a+d,\\dots,a+(n-1)d$. Mean $=a+\\dfrac{d}{n}\\big(0+1+\\cdots+(n-1)\\big)=a+\\dfrac{(n-1)d}{2}$.",
+      "Each term is $a$ plus $d$ times $0,1,\\dots,n-1$. Shifting by $a$ does not affect variance; scaling by $d$ multiplies variance by $d^2$.",
+      "The numbers $0,1,\\dots,n-1$ are the first $n$ natural numbers shifted by $-1$, so their variance is $\\dfrac{n^2-1}{12}$.",
+      "Hence variance $=d^2\\cdot\\dfrac{n^2-1}{12}$ and S.D. $=|d|\\sqrt{\\dfrac{n^2-1}{12}}$."
+    ],
+    "answer": "Mean $=a+\\dfrac{(n-1)d}{2}$; standard deviation $=|d|\\sqrt{\\dfrac{n^2-1}{12}}$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Long Answer Q20",
+    "tags": [
+      "Arithmetic progression",
+      "Change of origin and scale"
+    ]
+  },
+  {
+    "id": "math-statistics-020",
+    "chapter": "Statistics",
+    "topic": "Correcting two wrong observations",
+    "level": "Hard",
+    "prompt": "The mean and standard deviation of $100$ observations were found to be $40$ and $10$, respectively. At the time of calculation, two observations were wrongly taken as $30$ and $70$ in place of $3$ and $27$. Find the correct mean and standard deviation.",
+    "steps": [
+      "Wrong sums: $\\sum x=100(40)=4000$ and $\\sum x^2=100(10^2+40^2)=170000$.",
+      "Correct $\\sum x=4000-30-70+3+27=3930$, so correct mean $=39.3$.",
+      "Correct $\\sum x^2=170000-900-4900+9+729=164938$.",
+      "Correct variance $=\\dfrac{164938}{100}-(39.3)^2=1649.38-1544.49=104.89$, so correct S.D. $\\approx10.24$."
+    ],
+    "answer": "Correct mean $=39.3$; correct standard deviation $\\approx10.24$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Long Answer Q22",
+    "tags": [
+      "Correcting observations",
+      "Sum and sum of squares"
+    ]
+  },
+  {
+    "id": "math-statistics-021",
+    "chapter": "Statistics",
+    "topic": "Linear transformation: find l and k",
+    "level": "Medium",
+    "prompt": "Let $w_i=lx_i+k$ for $i=1,\\dots,n$, where $l>0$ and $k$ are constants. The mean of the $x_i$ is $48$ and their standard deviation is $12$; the mean of the $w_i$ is $55$ and their standard deviation is $15$. Find $l$ and $k$.",
+    "steps": [
+      "Scaling: S.D. of $w$ is $|l|$ times S.D. of $x$, so $15=|l|(12)$, giving $l=1.25$ since $l>0$. The shift $k$ does not affect S.D.",
+      "Mean of $w$ is $l(\\text{mean of }x)+k$: $55=1.25(48)+k=60+k$.",
+      "Hence $k=-5$."
+    ],
+    "answer": "$l=1.25$, $k=-5$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Objective Q33 (options omitted; $l>0$ stated)",
+    "tags": [
+      "Change of origin and scale",
+      "Linear transformation"
+    ]
+  },
+  {
+    "id": "math-statistics-022",
+    "chapter": "Statistics",
+    "topic": "Equivalence of the two S.D. formulae",
+    "level": "Medium",
+    "prompt": "Show that the two formulae for the standard deviation of ungrouped data, $\\sigma=\\sqrt{\\dfrac{\\sum (x_i-\\bar x)^2}{n}}$ and $\\sigma'=\\sqrt{\\dfrac{\\sum x_i^2}{n}-\\bar x^2}$, are equivalent.",
+    "steps": [
+      "Expand: $\\sum(x_i-\\bar x)^2=\\sum x_i^2-2\\bar x\\sum x_i+n\\bar x^2$.",
+      "Since $\\sum x_i=n\\bar x$, this is $\\sum x_i^2-2n\\bar x^2+n\\bar x^2=\\sum x_i^2-n\\bar x^2$.",
+      "Dividing by $n$: $\\dfrac{\\sum(x_i-\\bar x)^2}{n}=\\dfrac{\\sum x_i^2}{n}-\\bar x^2$. Taking square roots gives $\\sigma=\\sigma'$."
+    ],
+    "answer": "Proved: $\\sigma=\\sigma'$.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Solved Examples, Example 3",
+    "tags": [
+      "Proof",
+      "Shortcut formula"
+    ]
+  },
+  {
+    "id": "math-statistics-023",
+    "chapter": "Statistics",
+    "topic": "Sum of squared deviations is least about the mean",
+    "level": "Hard",
+    "prompt": "Let $\\bar x$ be the mean of $n$ values $x_1,\\dots,x_n$. Prove that (i) $\\sum_{i=1}^{n}(x_i-\\bar x)=0$, and (ii) for any $a\\ne\\bar x$, $\\sum_{i=1}^{n}(x_i-a)^2>\\sum_{i=1}^{n}(x_i-\\bar x)^2$.",
+    "steps": [
+      "(i) $\\sum(x_i-\\bar x)=\\sum x_i-n\\bar x=n\\bar x-n\\bar x=0$.",
+      "(ii) Write $x_i-a=(x_i-\\bar x)+(\\bar x-a)$ and square: $\\sum(x_i-a)^2=\\sum(x_i-\\bar x)^2+2(\\bar x-a)\\sum(x_i-\\bar x)+n(\\bar x-a)^2$.",
+      "By (i) the middle term is $0$, so $\\sum(x_i-a)^2=\\sum(x_i-\\bar x)^2+n(\\bar x-a)^2$.",
+      "Since $a\\ne\\bar x$, $n(\\bar x-a)^2>0$, hence $\\sum(x_i-a)^2>\\sum(x_i-\\bar x)^2$: squared deviation is minimum about the mean."
+    ],
+    "answer": "Proved: deviations from the mean sum to zero, and the sum of squared deviations is least about the mean.",
+    "source": "NCERT Exemplar Class 11 Mathematics",
+    "sourceRef": "Exercise, Fill in the Blanks Q41 and Q44 (as proof)",
+    "tags": [
+      "Proof",
+      "Properties of mean"
+    ]
+  }
+]
