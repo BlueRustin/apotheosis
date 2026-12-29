@@ -102,6 +102,7 @@ input[type=checkbox]{margin:0;accent-color:#c8e4ef;width:15px;height:15px;cursor
 .recordTop{gap:4px}
 .recordTop small{font-size:13px}
 .recordTop .number{font:13px Consolas;color:#91979e;margin:0 8px}
+.partBreak{display:block;height:.38em}.part{opacity:.75}
 .srcTag{flex:none;font-size:9px;font-weight:400;letter-spacing:.14em;color:#8b939c;border:.5px solid #ffffff1f;border-radius:999px;padding:1px 6px;margin-left:auto}
 .recordTop .metadata{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .recordTop button{padding:6px;color:#848b92}

@@ -8,7 +8,8 @@ const paths={
 const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>'
 document.querySelectorAll('[data-i]').forEach(el=>el.insertAdjacentHTML('afterbegin',icon(el.dataset.i)))
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
-const math=s=>s.split('$').map((p,i)=>i%2?katex.renderToString(p,{throwOnError:false,trust:false,maxSize:10}):esc(p)).join('')
+const partRe=/\((?:i|ii|iii|iv|v|vi|a|b|c|d|e)\)(?=\s)/g
+const math=s=>{const multi=(s.match(partRe)||[]).length>=2;return s.split('$').map((p,i)=>i%2?katex.renderToString(p,{throwOnError:false,trust:false,maxSize:10}):esc(p).replace(/([\s,;:.])\((i|ii|iii|iv|v|vi|a|b|c|d|e)\)\s/g,(m,pre,part)=>multi?'<span class="partBreak"></span><span class="part">('+part+')</span> ':m)).join('')}
 const btn=(action,k,label='',active=false,title=label)=>`<button data-action="${action}" class="${active?'on':''}" title="${title}" aria-label="${title}">${icon(k)}${label}</button>`
 Object.assign(paths,{more:'M4 12h.1M12 12h.1M20 12h.1',layers:'M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5',edit:'M3 21l5-1L21 7l-4-4L4 16zM14 6l4 4',plus:'M5 12h14M12 5v14',archive:'M3 4h18v5H3zM5 9v11h14V9M10 13h4',download:'M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5'})
 
@@ -22,7 +23,7 @@ const state=p=>db['q:'+p.id]??={},save=persist,num=i=>String(i).padStart(2,'0')
 const active=()=>bank.filter(p=>!state(p).archived),unique=a=>[...new Set(a)]
 let q=active().find(p=>p.id===db.last)||active()[0],pool=q?active().filter(p=>p.subject===q.subject):[]
 let mode='practice',count=0,answer=false,sub='',chapter='',filter='',list=[],matches=[],linking=false
-const rich=s=>s.split('$').map((x,i)=>i%2?'<span class="inline">'+math('$'+x+'$')+'</span>':x.split(/(\s+)/).map(w=>w.trim()?'<span class="word">'+esc(w)+'</span>':w).join('')).join('')
+const rich=s=>{const multi=(s.match(partRe)||[]).length>=2;return s.split('$').map((x,i)=>i%2?'<span class="inline">'+math('$'+x+'$')+'</span>':x.split(/(\s+)/).map(w=>{const m=w.trim().match(/^\((i|ii|iii|iv|v|vi|a|b|c|d|e)\)$/);return m&&multi?'<span class="partBreak"></span><span class="word part">'+esc(w.trim())+'</span> ':w.trim()?'<span class="word">'+esc(w)+'</span>':w}).join('')).join('')}
 function start(p=q,items=pool){
  mode='practice';q=p;pool=items;count=0;answer=false;if(q){db.last=q.id;save()}
  document.body.classList.remove('catalog');if(location.hash)history.replaceState(null,'',location.href.split('#')[0]);main.className='practice'
